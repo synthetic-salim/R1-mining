@@ -115,32 +115,119 @@ Kriterien lockern wäre hier falsch: bei 0,44 Å Maximalabweichung holt man
 nur Kristallkontakt-Rauschen herein.
 
 ### DctB (3E4Q apo / 3E4O Succinat / 3E4P+2ZBB Malonat) — verworfen
-**Der wichtigste methodische Befund der ganzen Serie.** Gegen apo aus einem
-anderen Kristall sieht DctB nach Signal aus: 0,68 Å und 16 Reste mit
-z-Werten bis 47,6. Das ist vollständig Artefakt.
 
-In 3E4O sitzt das Succinat **nur in Kette A**; Kette B ist leer. Und:
+**Der wichtigste methodische Befund der ganzen Serie.** Wer wissen will,
+warum DctB gescheitert ist, findet hier die vollständige Antwort — der Fehler
+ist nicht DctB-spezifisch, er lauert in jedem Lauf.
 
-    3E4O A vs 3E4O B (gleicher Kristall, mit/ohne Succinat):  0,23 Å
-    2ZBB-Ketten untereinander (alle Malonat):            0,34–0,48 Å
-    3E4Q A vs B (beide apo):                                  0,41 Å
+Auf den ersten Blick sah DctB nach einem guten Kandidaten aus: 0,68 Å
+mittlere DDM-Änderung gegen apo, 16 Reste mit z-Werten bis 47,6, ein Patch
+von 759 Å² mit 36 % beweglichem Footprint-Anteil. Alles davon ist Artefakt.
 
-Die beladene und die leere Kette desselben Kristalls sind sich **ähnlicher**
-als zwei Ketten gleichen Zustands in jedem anderen Kristall. Mit 3E4O B als
-Referenz landet die Succinat-Kette bei 0,23 Å — dem niedrigsten Wert
-überhaupt — und `shift` findet 0 Reste. Siehe
-[`config_dctb_gegenprobe.json`](config_dctb_gegenprobe.json) und
-[`runs/dctb_gegenprobe.txt`](runs/dctb_gegenprobe.txt).
+#### Die stille Annahme
 
-Die 0,68 Å sind Kristallform plus SeMet (3E4O ist ein SeMet-Kristall, die
-vier MSE pro Kette stehen als HETATM und fallen aus der Cα-Liste, 250 statt
-254 Reste). Der frühere AHoJ-basierte Lauf hatte zusätzlich die unbeladene
-Kette 3E4O B fälschlich in `holo`.
+Die Pipeline fragt nicht „ändert der Ligand die Form", sondern nur
+„unterscheiden sich diese beiden Dateien". Dass der Ligand der Grund für den
+Unterschied ist, ist eine Annahme des Studiendesigns, keine Erkenntnis des
+Skripts. Zwei Kristalle unterscheiden sich aber auch durch Packung,
+Auflösung, Temperatur und Puffer — und bei 3E4O zusätzlich dadurch, dass es
+ein Selenomethionin-Kristall ist, also ein chemisch leicht anderes Protein.
 
-**Konsequenz für alle anderen Kandidaten:** eine Nullverteilung aus einem
-anderen Kristall misst den Kristallunterschied mit. Belastbar ist nur eine
-Kontrolle innerhalb derselben Asymmetrieeinheit — so wie 3E4O sie hier
-liefert und so wie sie BxlE und SpuD fehlt.
+Referenz war 3E4Q (apo), holo war 3E4O (Succinat). Zwei verschiedene
+Kristalle. Die gemessenen 0,68 Å sind damit „Succinat **plus** alles, wodurch
+sich 3E4O von 3E4Q unterscheidet", und die Pipeline kann beide Anteile nicht
+trennen.
+
+#### Warum klar ist, dass nur der zweite Anteil übrig bleibt
+
+3E4O hat zwei Ketten in derselben Elementarzelle, und das Succinat sitzt
+**nur in Kette A**. Kette B ist leer. Gleicher Kristall, gleicher Puffer,
+gleiche Messung, gleiches SeMet-Protein — der einzige Unterschied zwischen A
+und B ist der Ligand:
+
+| Vergleich | Unterschied | was darin steckt |
+|---|---|---|
+| 3E4O **A** gegen 3E4O **B** | **0,23 Å** | nur Succinat |
+| 3E4O A gegen 3E4Q A | 0,68 Å | Succinat + Kristall |
+| 3E4O **B** gegen 3E4Q A | **0,67 Å** | **nur Kristall** (B hat kein Succinat) |
+
+Die letzte Zeile ist der Beweis: die *unbeladene* Kette weicht von apo
+genauso stark ab wie die beladene. 0,67 der 0,68 Å sind Kristall. Für den
+Liganden bleiben 0,23 Å — weniger als die 0,41 Å, um die sich die zwei
+apo-Ketten von 3E4Q voneinander unterscheiden. Also weniger als das Rauschen.
+
+Zum Vergleich das Rauschen gleichartiger Ketten:
+
+    2ZBB A–D untereinander (alle Malonat, ein Kristall):  0,34–0,48 Å
+    3E4Q A gegen B (beide apo):                                0,41 Å
+    3E4O A gegen B (mit/ohne Succinat):                        0,23 Å  <-- kleinster Wert der Tabelle
+
+#### Warum die Statistik es nicht gefangen hat
+
+Das ist der eigentliche Fehler. Die Nullverteilung kam aus 2ZBB, dessen vier
+Ketten alle im *selben* Kristall liegen. Ihre Streuung misst also **Rauschen
+innerhalb eines Kristalls**. Das Signal war aber ein Unterschied **zwischen
+zwei Kristallen**. Der Zähler enthielt damit eine Variationsquelle, die im
+Nenner überhaupt nicht vorkam.
+
+Daher die absurden z-Werte bis 47,6. Die bedeuten nicht „starkes Signal",
+sondern „diese Art von Unterschied kennt meine Rauschschätzung nicht".
+
+#### Der Blindtest
+
+Setzt man die **unbeladene** Kette 3E4O B als `holo` ein, findet derselbe
+Test **19 Reste mit z bis 48,8** — also mehr als die beladene Kette A mit 16
+Resten und z bis 47,6, und weitgehend an denselben Positionen (119, 141,
+245–257).
+
+Ein Test, der an einer Kette *ohne* Liganden ein stärkeres „Ligandensignal"
+findet als an der Kette *mit* Liganden, misst den Liganden nicht.
+
+Alle drei Läufe sind als Config abgelegt und nachrechenbar:
+
+| Config | `holo` | Ergebnis |
+|---|---|---|
+| [`config_dctb.json`](config_dctb.json) | 3E4O A (Succinat) | 16 Reste, z bis 47,6 |
+| [`config_dctb_blindtest.json`](config_dctb_blindtest.json) | 3E4O B (**leer**) | 19 Reste, z bis 48,8 |
+| [`config_dctb_gegenprobe.json`](config_dctb_gegenprobe.json) | 3E4O A, Referenz 3E4O B | **0 Reste** |
+
+Die dritte Zeile ist die saubere Messung: beladen gegen unbeladen im selben
+Kristall, kein einziger Rest übersteht die Kriterien. Reports in
+[`runs/`](runs/).
+
+#### Die zwei Fehler, die sich gegenseitig verdeckt haben
+
+1. Die ursprüngliche Config führte `3e4o B` in `holo` — eine Kette ohne
+   Succinat. Das kam aus den AHoJ-Dateinamen
+   (`cndt_3e4oB_aligned_to_3e4pA.cif.gz` sagt nichts über den
+   Ligandeninhalt), und die Inventurzeile deckte es, weil `heteroatome()` die
+   HETATM über die **ganze Datei** zählt statt pro Kette. Es stand `SIN*16`
+   neben beiden Ketten, obwohl das Succinat nur in einer sitzt.
+2. `null` kam aus einem anderen Kristall als `holo`.
+
+Erst der zweite Fehler macht den ersten tödlich: bei einer Nullverteilung aus
+demselben Kristall wäre die leere Kette aufgefallen.
+
+Nebenbei: 3E4O ist ein SeMet-Kristall, die vier MSE pro Kette stehen als
+HETATM und fallen aus der Cα-Liste (250 statt 254 Reste). Vier Positionen
+sind für diesen Kandidaten blind.
+
+#### Konsequenz für alle anderen Kandidaten
+
+Eine Nullverteilung aus einem anderen Kristall misst den Kristallunterschied
+mit. Belastbar ist nur eine Kontrolle innerhalb derselben Asymmetrieeinheit —
+so wie 3E4O sie liefert, und so wie sie **BxlE und SpuD fehlt**.
+
+Die Goldstandard-Kontrolle ist beladene und unbeladene Kette in derselben
+Elementarzelle. Zweitbeste Variante ist XylFs 3M9X: Ligand gebunden, aber
+Konformation offen — bleibt das ohne Signal, kommt das Signal der
+geschlossenen Form vom Schließen.
+
+**BxlE, der bisher beste Treffer, hat strukturell dieselbe Konstellation wie
+DctB:** beide holo-Ketten aus einem Kristall, apo aus einem anderen, keine
+unbeladene Kette daneben. Dass BxlE mit 1,45 Å sechsmal stärker ausschlägt
+als DctBs 0,23 Å spricht dafür, dass dort echtes Signal ist. Bewiesen ist es
+nicht.
 
 ## Offene Baustellen an der Pipeline
 

@@ -73,6 +73,11 @@ der schon passiert ist.
    bis 47 — und ein Blindtest mit der unbeladenen Kette als `holo` liefert z
    bis 48. Der Test war blind.
 
+   → **Der DctB-Abschnitt in [`NOTES.md`](NOTES.md) erklärt das vollständig,
+   mit Zahlen und drei nachrechenbaren Configs.** Das ist das Lehrstück zu
+   dieser Pipeline; wer verstehen will, wie sie in die Irre führt, liest
+   dort.
+
 6. **Liganden, die binden ohne zu schalten, gehören in `null`,** nicht in
    `holo`. Das ist die wertvollste Kontrolle. Zwei Formen, nach Qualität:
    - beladene und unbeladene Kette in **derselben Elementarzelle**

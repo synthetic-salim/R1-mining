@@ -18,7 +18,11 @@ Zwei Modi:
 
 Strukturdaten liegen nicht im Repo. Nachladen mit:
 
-    py fetch_structures.py
+    python fetch_structures.py
+
+`python` heisst hier das Interpreter des venv (`.venv/Scripts/python.exe` bzw.
+`.venv/bin/python`) -- die Pipeline braucht numpy, ein System-Python ohne venv
+bricht ab. Ein `py`-Launcher existiert nicht auf jedem Rechner.
 
 ## Ergebnisse
 

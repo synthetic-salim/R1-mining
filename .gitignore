@@ -3,3 +3,6 @@ ApoHolo/
 
 __pycache__/
 *.pyc
+
+# venv: pro Rechner neu anzulegen, siehe CLAUDE.md
+.venv/

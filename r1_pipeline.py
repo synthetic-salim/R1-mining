@@ -6,11 +6,11 @@ Superpositionsfrei (Differenz-Distanzmatrix auf internen CA-CA-Abstaenden).
 Liest mmCIF (auch .gz) direkt als Text -- kein ChimeraX, kein gemmi.
 
 Aufruf:
-    python3 r1_pipeline.py config.json
-    python3 r1_pipeline.py --beispiel        # schreibt eine Beispiel-config
+    python r1_pipeline.py config.json
+    python r1_pipeline.py --beispiel         # schreibt eine Beispiel-config
 
 Braucht nur numpy:
-    py -m pip install numpy
+    python -m pip install numpy
 """
 
 import gzip

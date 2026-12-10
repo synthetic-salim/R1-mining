@@ -25,12 +25,20 @@ ergibt, gehört es dorthin, nicht nur in die Antwort.
 
 Nach einem frischen Clone:
 
-    py -m pip install numpy
-    py fetch_structures.py
-    py r1_pipeline.py config_bxle.json
+    python -m venv .venv
+    .venv/Scripts/python.exe -m pip install numpy    # Windows
+    .venv/bin/python -m pip install numpy            # Linux/macOS
+    python fetch_structures.py
+    python r1_pipeline.py config_bxle.json
 
 Der letzte Befehl ist die Gegenprobe und muss
 `Patch 1: ... (12 Reste, 814 A^2)` liefern.
+
+**`python` heisst immer das Interpreter des venv**, nicht das System-Python —
+die Pipeline braucht numpy. **Nicht `py`:** der Launcher existiert nicht auf
+jedem Rechner (auf dem Arbeitsplatzrechner nicht), und wo er existiert, zeigt
+er aufs System-Python ohne numpy. Die Doku hatte ihn ueberall stehen, das ist
+korrigiert.
 
 ## Wie gerechnet wird
 

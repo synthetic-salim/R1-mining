@@ -1,0 +1,93 @@
+=== SpuD / Putrescin (PotD/PotF-Familie, P. aeruginosa) ===
+Modus: composite   Referenz: 3ttk A
+
+--- Inventur ---
+3ttk A       apo_offen    26-365 (340 CA)  HET: -
+3ttk B       apo_offen    26-365 (340 CA)  HET: -
+3ttk C       apo_offen    26-365 (340 CA)  HET: -
+3ttm A       put_zu       26-366 (341 CA)  HET: PUT*12
+3ttm B       put_zu       26-366 (341 CA)  HET: PUT*12
+
+gemeinsame Reste: 340  (26-365)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3ttm B       put_zu           1.96    14.66
+3ttm A       put_zu           1.95    14.87
+3ttk C       apo_offen        0.33     2.48
+3ttk B       apo_offen        0.28     2.14
+3ttk A       apo_offen        0.00     0.00
+
+Signal/Rauschen: 11.0
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3ttk A, < 10.0 A in allen holo-Ketten
+
+30 Paare:
+     61 <->   222    21.1 ->   8.8 A   (-12.3)
+     36 <->   224    19.9 ->   7.8 A   (-12.1)
+     61 <->   179    21.0 ->   8.9 A   (-12.1)
+     60 <->   224    21.1 ->   9.1 A   (-12.0)
+     61 <->   223    17.7 ->   5.8 A   (-11.8)
+     60 <->   223    21.2 ->   9.4 A   (-11.8)
+     37 <->   224    20.2 ->   8.6 A   (-11.6)
+     61 <->   178    20.9 ->   9.6 A   (-11.3)
+     61 <->   225    20.8 ->   9.7 A   (-11.1)
+     61 <->   224    17.4 ->   6.3 A   (-11.1)
+     62 <->   179    18.7 ->   7.8 A   (-10.9)
+     36 <->   223    20.8 ->   9.9 A   (-10.9)
+     37 <->   227    20.3 ->   9.5 A   (-10.8)
+     61 <->   180    20.0 ->   9.3 A   (-10.6)
+     35 <->   224    20.0 ->   9.7 A   (-10.3)
+     62 <->   180    17.2 ->   7.0 A   (-10.2)
+     62 <->   222    19.4 ->   9.5 A   (-9.9)
+     64 <->   181    19.6 ->   9.8 A   (-9.9)
+     62 <->   178    18.9 ->   9.4 A   (-9.5)
+     64 <->   180    17.8 ->   8.4 A   (-9.4)
+     62 <->   223    16.1 ->   7.1 A   (-9.0)
+     63 <->   180    17.0 ->   8.2 A   (-8.8)
+     37 <->   244    15.9 ->   7.6 A   (-8.3)
+     64 <->   182    17.5 ->   9.7 A   (-7.8)
+     62 <->   224    16.7 ->   9.2 A   (-7.5)
+     63 <->   182    16.7 ->   9.6 A   (-7.1)
+     36 <->   244    16.7 ->   9.8 A   (-6.9)
+     37 <->   247    15.2 ->   8.5 A   (-6.7)
+     38 <->   244    15.5 ->   8.9 A   (-6.6)
+    248 <->   309    15.1 ->  10.0 A   (-5.1)
+
+--- SASA (in 3ttm A, Schwelle 20.0 A^2) ---
+     35     18.1 A^2   <- verworfen
+     36     33.0 A^2
+     37     59.5 A^2
+     38      5.3 A^2   <- verworfen
+     60     10.3 A^2   <- verworfen
+     61     39.6 A^2
+     62     13.7 A^2   <- verworfen
+     63      7.7 A^2   <- verworfen
+     64     56.1 A^2
+    178      0.0 A^2   <- verworfen
+    179     45.1 A^2
+    180      6.6 A^2   <- verworfen
+    181     10.9 A^2   <- verworfen
+    182     10.3 A^2   <- verworfen
+    222     61.5 A^2
+    223      7.7 A^2   <- verworfen
+    224     34.8 A^2
+    225    111.4 A^2
+    227      4.2 A^2   <- verworfen
+    244     10.7 A^2   <- verworfen
+    247     16.8 A^2   <- verworfen
+    248      0.6 A^2   <- verworfen
+    309      1.8 A^2   <- verworfen
+
+8 exponierte Reste, 441 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 8 Reste  [36, 37, 61, 64, 179, 222, 224, 225]
+      Patchflaeche: 441 A^2
+      Footprint: 45 Reste, davon 18 % beweglich
+      Footprintflaeche: 1244 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu PUT: 4.3 - 11.9 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 36, 37, 61, 64, 179, 222, 224, 225  (8 Reste, 441 A^2)

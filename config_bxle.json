@@ -1,0 +1,22 @@
+{
+  "name": "BxlE / Xylobiose (S. thermoviolaceus OPC-520)",
+  "mode": "composite",
+  "ordner": "ApoHolo/BxlE_coords",
+  "ausgabe": "runs/bxle_composite.txt",
+  "strukturen": {
+    "3vxb A": {"datei": "3vxb.cif", "kette": "A", "zustand": "apo"},
+    "3vxc A": {"datei": "3vxc.cif", "kette": "A", "zustand": "xylobiose"},
+    "3vxc B": {"datei": "3vxc.cif", "kette": "B", "zustand": "xylobiose"}
+  },
+  "referenz": "3vxb A",
+  "holo": ["3vxc A", "3vxc B"],
+  "null": ["3vxc A", "3vxc B"],
+  "ligand": "XYP",
+  "z_min": 3.0,
+  "shift_min": 1.0,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

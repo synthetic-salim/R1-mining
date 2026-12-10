@@ -1,0 +1,23 @@
+{
+  "name": "CmpA / Bicarbonat (Synechocystis sp. PCC 6803)",
+  "mode": "composite",
+  "ordner": "ApoHolo/CmpA_coords",
+  "ausgabe": "runs/cmpa_composite.txt",
+  "strukturen": {
+    "2i49 A": {"datei": "2i49.cif", "kette": "A", "zustand": "apo"},
+    "2i48 A": {"datei": "2i48.cif", "kette": "A", "zustand": "carbonat"},
+    "2i4b A": {"datei": "2i4b.cif", "kette": "A", "zustand": "bicarbonat"},
+    "2i4c A": {"datei": "2i4c.cif", "kette": "A", "zustand": "bicarbonat"}
+  },
+  "referenz": "2i49 A",
+  "holo": ["2i4b A", "2i4c A"],
+  "null": ["2i4b A", "2i4c A"],
+  "ligand": "BCT",
+  "z_min": 3.0,
+  "shift_min": 1.0,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,74 @@
+=== BxlE / Xylobiose (S. thermoviolaceus OPC-520) ===
+Modus: composite   Referenz: 3vxb A
+
+--- Inventur ---
+3vxb A       apo          38-436 (399 CA)  HET: GOL*24
+3vxc A       xylobiose    38-435 (398 CA)  HET: XYP*38
+3vxc B       xylobiose    38-435 (398 CA)  HET: XYP*38
+
+gemeinsame Reste: 398  (38-435)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3vxc A       xylobiose        1.46    10.67
+3vxc B       xylobiose        1.45    10.55
+3vxb A       apo              0.00     0.00
+
+Signal/Rauschen: 178.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3vxb A, < 10.0 A in allen holo-Ketten
+
+21 Paare:
+     47 <->   267    19.9 ->   9.9 A   (-10.0)
+     81 <->   202    19.1 ->   9.6 A   (-9.5)
+     78 <->   265    18.5 ->   9.1 A   (-9.3)
+     46 <->   266    18.2 ->   9.0 A   (-9.2)
+     80 <->   201    18.8 ->   9.5 A   (-9.2)
+     47 <->   266    19.2 ->  10.0 A   (-9.2)
+     80 <->   263    18.8 ->   9.8 A   (-9.1)
+     47 <->   294    18.3 ->   9.3 A   (-8.9)
+     80 <->   202    16.0 ->   7.2 A   (-8.8)
+     46 <->   265    16.2 ->   7.5 A   (-8.7)
+     79 <->   265    15.3 ->   6.9 A   (-8.4)
+     80 <->   264    17.9 ->   9.6 A   (-8.3)
+     79 <->   266    17.6 ->   9.5 A   (-8.1)
+     47 <->   265    17.5 ->   9.5 A   (-8.0)
+     79 <->   202    17.6 ->   9.8 A   (-7.8)
+     47 <->   290    15.2 ->   7.4 A   (-7.8)
+     48 <->   290    15.5 ->   7.9 A   (-7.7)
+     80 <->   266    16.8 ->   9.3 A   (-7.4)
+     48 <->   293    16.4 ->   9.3 A   (-7.1)
+     47 <->   293    15.3 ->   8.3 A   (-7.0)
+     46 <->   290    15.9 ->   9.3 A   (-6.5)
+
+--- SASA (in 3vxc A, Schwelle 20.0 A^2) ---
+     46     46.1 A^2
+     47     88.6 A^2
+     48     21.9 A^2
+     78     92.2 A^2
+     79     16.8 A^2   <- verworfen
+     80     73.9 A^2
+     81     90.2 A^2
+    201     79.9 A^2
+    202     25.5 A^2
+    263     20.0 A^2   <- verworfen
+    264     18.2 A^2   <- verworfen
+    265     50.2 A^2
+    266    111.9 A^2
+    267      6.3 A^2   <- verworfen
+    290     19.5 A^2   <- verworfen
+    293     60.0 A^2
+    294     73.6 A^2
+
+12 exponierte Reste, 814 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 12 Reste  [46, 47, 48, 78, 80, 81, 201, 202, 265, 266, 293, 294]
+      Patchflaeche: 814 A^2
+      Footprint: 60 Reste, davon 20 % beweglich
+      Footprintflaeche: 2063 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu XYP: 5.6 - 13.3 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 46, 47, 48, 78, 80, 81, 201, 202, 265, 266, 293, 294  (12 Reste, 814 A^2)

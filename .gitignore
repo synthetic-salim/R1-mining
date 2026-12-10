@@ -1,0 +1,5 @@
+# Strukturdaten: reproduzierbar via fetch_structures.py, gehoeren nicht ins Repo
+ApoHolo/
+
+__pycache__/
+*.pyc

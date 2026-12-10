@@ -1,0 +1,27 @@
+{
+  "name": "AlgQ1 / Alginat-Oligosaccharide (Sphingomonas sp. A1)",
+  "mode": "composite",
+  "ordner": "ApoHolo/AlgQ1_coords",
+  "ausgabe": "runs/algq1_composite.txt",
+  "strukturen": {
+    "1y3q A": {"datei": "1y3q.cif", "kette": "A", "zustand": "apo"},
+    "1y3n A": {"datei": "1y3n.cif", "kette": "A", "zustand": "dimer"},
+    "1y3p A": {"datei": "1y3p.cif", "kette": "A", "zustand": "tetramer"},
+    "3vlu A": {"datei": "3vlu.cif", "kette": "A", "zustand": "trimer_ges"},
+    "3vlv A": {"datei": "3vlv.cif", "kette": "A", "zustand": "trimer_unges"},
+    "3vlw A": {"datei": "3vlw.cif", "kette": "A", "zustand": "man_gul"},
+    "3vlw B": {"datei": "3vlw.cif", "kette": "B", "zustand": "man_gul"},
+    "3a09 A": {"datei": "3a09.cif", "kette": "A", "zustand": "trimannuronat"}
+  },
+  "referenz": "1y3q A",
+  "holo": ["1y3n A", "1y3p A", "3vlu A", "3vlv A", "3vlw A", "3vlw B", "3a09 A"],
+  "null": ["1y3n A", "1y3p A", "3vlu A", "3vlv A", "3vlw A", "3vlw B", "3a09 A"],
+  "ligand": "BEM",
+  "z_min": 3.0,
+  "shift_min": 1.0,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

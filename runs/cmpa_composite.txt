@@ -1,0 +1,26 @@
+=== CmpA / Bicarbonat (Synechocystis sp. PCC 6803) ===
+Modus: composite   Referenz: 2i49 A
+
+--- Inventur ---
+2i49 A       apo          55-452 (398 CA)  HET: -
+2i48 A       carbonat     54-452 (399 CA)  HET: CO3*4
+2i4b A       bicarbonat   52-452 (401 CA)  HET: BCT*4, CA*1
+2i4c A       bicarbonat   52-452 (401 CA)  HET: BCT*4, CA*1
+
+gemeinsame Reste: 398  (55-452)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2i4c A       bicarbonat       0.24     1.72
+2i4b A       bicarbonat       0.11     1.22
+2i48 A       carbonat         0.09     0.44
+2i49 A       apo              0.00     0.00
+
+Signal/Rauschen: 1.9
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2i49 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.

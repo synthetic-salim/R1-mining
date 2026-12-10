@@ -1,0 +1,91 @@
+=== AlgQ1 / Alginat-Oligosaccharide (Sphingomonas sp. A1) ===
+Modus: composite   Referenz: 1y3q A
+
+--- Inventur ---
+1y3q A       apo          1-490 (490 CA)  HET: CA*1
+1y3n A       dimer        1-490 (490 CA)  HET: BEM*11, CA*1, MAV*13
+1y3p A       tetramer     1-490 (490 CA)  HET: BEM*11, CA*1, LGU*12, MAV*25
+3vlu A       trimer_ges   1-490 (490 CA)  HET: BEM*37, CA*1
+3vlv A       trimer_unges 1-490 (490 CA)  HET: CA*1, LGU*25, MAW*11
+3vlw A       man_gul      2-490 (489 CA)  HET: BEM*24, CA*2, GOL*108, LGU*26
+3vlw B       man_gul      2-490 (489 CA)  HET: BEM*24, CA*2, GOL*108, LGU*26
+3a09 A       trimannuronat 1-490 (490 CA)  HET: BEM*12, CA*1, MAV*13, MAW*11
+
+gemeinsame Reste: 489  (2-490)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3a09 A       trimannuronat     2.20    15.86
+1y3n A       dimer            2.19    15.81
+3vlw B       man_gul          2.18    15.68
+3vlv A       trimer_unges     2.17    15.74
+3vlu A       trimer_ges       2.15    15.90
+1y3p A       tetramer         2.13    15.57
+3vlw A       man_gul          2.11    15.07
+1y3q A       apo              0.00     0.00
+
+Signal/Rauschen: 68.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1y3q A, < 10.0 A in allen holo-Ketten
+
+21 Paare:
+     22 <->   252    21.7 ->   9.6 A   (-12.2)
+    281 <->   371    19.1 ->   8.8 A   (-10.3)
+    280 <->   371    15.3 ->   5.6 A   (-9.7)
+     20 <->   252    19.4 ->  10.0 A   (-9.4)
+    280 <->   372    17.4 ->   8.2 A   (-9.2)
+    280 <->   370    17.5 ->   8.3 A   (-9.1)
+    277 <->   372    18.1 ->   9.1 A   (-9.1)
+    277 <->   371    16.9 ->   8.5 A   (-8.5)
+    277 <->   373    16.4 ->   8.7 A   (-7.7)
+    280 <->   369    16.6 ->   9.1 A   (-7.5)
+    280 <->   373    16.6 ->   9.5 A   (-7.1)
+    274 <->   373    15.5 ->   8.6 A   (-7.0)
+    276 <->   372    15.7 ->   8.8 A   (-6.9)
+    279 <->   370    16.6 ->   9.9 A   (-6.7)
+     78 <->   439    16.4 ->   9.7 A   (-6.7)
+    279 <->   371    15.2 ->   8.6 A   (-6.5)
+     81 <->   435    16.2 ->   9.8 A   (-6.4)
+    273 <->   376    15.5 ->   9.2 A   (-6.3)
+     75 <->   208    15.8 ->   9.6 A   (-6.3)
+    275 <->   373    15.9 ->   9.7 A   (-6.1)
+    276 <->   374    15.3 ->   9.7 A   (-5.6)
+
+--- SASA (in 1y3n A, Schwelle 20.0 A^2) ---
+     20     58.6 A^2
+     22     97.6 A^2
+     75     59.3 A^2
+     78     51.4 A^2
+     81      5.4 A^2   <- verworfen
+    208     53.1 A^2
+    252     40.8 A^2
+    273      2.2 A^2   <- verworfen
+    274      0.0 A^2   <- verworfen
+    275      0.0 A^2   <- verworfen
+    276     18.7 A^2   <- verworfen
+    277      7.8 A^2   <- verworfen
+    279    100.0 A^2
+    280     31.2 A^2
+    281     19.3 A^2   <- verworfen
+    369    165.5 A^2
+    370     23.2 A^2
+    371     51.1 A^2
+    372    105.7 A^2
+    373      4.2 A^2   <- verworfen
+    374      1.8 A^2   <- verworfen
+    376     40.6 A^2
+    435     22.3 A^2
+    439     62.2 A^2
+
+15 exponierte Reste, 962 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 15 Reste  [20, 22, 75, 78, 208, 252, 279, 280, 369, 370, 371, 372, 376, 435, 439]
+      Patchflaeche: 962 A^2
+      Footprint: 97 Reste, davon 15 % beweglich
+      Footprintflaeche: 4211 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu BEM: 7.8 - 28.0 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 20, 22, 75, 78, 208, 252, 279, 280, 369, 370, 371, 372, 376, 435, 439  (15 Reste, 962 A^2)

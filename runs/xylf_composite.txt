@@ -1,0 +1,102 @@
+=== XylF / Xylose (D-Xylose-Bindeprotein, E. coli) ===
+Modus: composite   Referenz: 3m9w A
+
+--- Inventur ---
+3m9w A       apo_offen    3-307 (305 CA)  HET: PO4*5
+3m9x A       xyp_offen    3-307 (305 CA)  HET: XYP*10
+3ma0 A       xyp_zu       1-313 (313 CA)  HET: XYP*30
+3ma0 B       xyp_zu       2-307 (306 CA)  HET: XYP*30
+3ma0 C       xyp_zu       2-307 (306 CA)  HET: XYP*30
+
+gemeinsame Reste: 305  (3-307)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3ma0 A       xyp_zu           1.78    13.96
+3ma0 B       xyp_zu           1.74    13.86
+3ma0 C       xyp_zu           1.74    13.85
+3m9x A       xyp_offen        0.16     1.30
+3m9w A       apo_offen        0.00     0.00
+
+Signal/Rauschen: 74.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3m9w A, < 10.0 A in allen holo-Ketten
+
+33 Paare:
+     13 <->   170    21.8 ->   8.6 A   (-13.3)
+     13 <->   198    21.7 ->   9.5 A   (-12.2)
+     13 <->   169    21.4 ->   9.4 A   (-11.9)
+     13 <->   168    21.1 ->   9.9 A   (-11.2)
+     42 <->   168    18.4 ->   7.2 A   (-11.2)
+     14 <->   198    18.1 ->   7.1 A   (-11.0)
+     14 <->   171    20.5 ->   9.7 A   (-10.7)
+     14 <->   170    19.0 ->   8.8 A   (-10.2)
+     68 <->   134    15.0 ->   4.9 A   (-10.2)
+     14 <->   169    18.5 ->   8.4 A   (-10.1)
+     14 <->   197    19.3 ->   9.2 A   (-10.1)
+     14 <->   196    19.8 ->   9.9 A   (-10.0)
+     11 <->   168    19.6 ->   9.7 A   (-9.9)
+     68 <->   133    18.5 ->   8.6 A   (-9.9)
+     67 <->   134    16.7 ->   7.1 A   (-9.6)
+     71 <->   134    18.9 ->   9.6 A   (-9.2)
+     67 <->   132    18.1 ->   8.9 A   (-9.1)
+     69 <->   134    15.6 ->   6.6 A   (-9.1)
+     66 <->   134    18.0 ->   9.1 A   (-9.0)
+     67 <->   168    17.3 ->   8.7 A   (-8.6)
+     68 <->   132    17.5 ->   9.0 A   (-8.5)
+     15 <->   198    16.9 ->   8.5 A   (-8.4)
+     70 <->   134    15.7 ->   7.5 A   (-8.2)
+     15 <->   197    17.5 ->   9.6 A   (-7.9)
+     66 <->   135    15.6 ->   7.8 A   (-7.8)
+     14 <->   224    16.1 ->   8.7 A   (-7.3)
+     14 <->   222    16.5 ->   9.2 A   (-7.3)
+     65 <->   135    17.3 ->   9.9 A   (-7.3)
+     15 <->   226    17.3 ->  10.0 A   (-7.3)
+     93 <->   135    15.2 ->   9.1 A   (-6.1)
+     66 <->   136    15.3 ->   9.4 A   (-6.0)
+     15 <->   223    15.1 ->   9.2 A   (-5.9)
+     67 <->   136    15.3 ->   9.7 A   (-5.6)
+
+--- SASA (in 3ma0 A, Schwelle 20.0 A^2) ---
+     11     19.6 A^2   <- verworfen
+     13    171.6 A^2
+     14     15.6 A^2   <- verworfen
+     15     71.8 A^2
+     42     25.3 A^2
+     65      4.8 A^2   <- verworfen
+     66      1.7 A^2   <- verworfen
+     67     46.5 A^2
+     68     17.4 A^2   <- verworfen
+     69      4.8 A^2   <- verworfen
+     70     99.3 A^2
+     71     51.8 A^2
+     93      0.0 A^2   <- verworfen
+    132      5.1 A^2   <- verworfen
+    133     54.0 A^2
+    134     46.5 A^2
+    135      5.6 A^2   <- verworfen
+    136     34.9 A^2
+    168     26.8 A^2
+    169     11.9 A^2   <- verworfen
+    170     37.4 A^2
+    171     61.5 A^2
+    196      3.4 A^2   <- verworfen
+    197      0.6 A^2   <- verworfen
+    198     20.1 A^2
+    222     13.7 A^2   <- verworfen
+    223      0.0 A^2   <- verworfen
+    224     17.8 A^2   <- verworfen
+    226     52.0 A^2
+
+14 exponierte Reste, 800 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 14 Reste  [13, 15, 42, 67, 70, 71, 133, 134, 136, 168, 170, 171, 198, 226]
+      Patchflaeche: 800 A^2
+      Footprint: 81 Reste, davon 17 % beweglich
+      Footprintflaeche: 2683 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu XYP: 7.0 - 16.1 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 13, 15, 42, 67, 70, 71, 133, 134, 136, 168, 170, 171, 198, 226  (14 Reste, 800 A^2)

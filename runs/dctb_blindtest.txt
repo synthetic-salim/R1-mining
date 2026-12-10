@@ -1,0 +1,92 @@
+=== DctB BLINDTEST / die UNBELADENE Kette 3E4O B als holo ===
+Modus: shift   Referenz: 3e4q A
+
+--- Inventur ---
+3e4q A       apo          55-308 (254 CA)  HET: CA*2
+3e4q B       apo          55-308 (254 CA)  HET: CA*2
+3e4o A       succinat     55-308 (250 CA)  HET: MG*2, MSE*64, SIN*16
+3e4o B       leer_semet   55-308 (250 CA)  HET: MG*2, MSE*64, SIN*16
+3e4p A       malonat_sr   55-308 (254 CA)  HET: MLA*14, SR*3
+3e4p B       malonat_sr   56-308 (253 CA)  HET: MLA*14, SR*3
+2zbb A       malonat      54-308 (255 CA)  HET: MLA*28
+2zbb B       malonat      54-308 (255 CA)  HET: MLA*28
+2zbb C       malonat      54-308 (255 CA)  HET: MLA*28
+2zbb D       malonat      54-308 (255 CA)  HET: MLA*28
+
+gemeinsame Reste: 249  (56-308)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3e4o A       succinat         0.68     7.61
+3e4o B       leer_semet       0.67     7.71
+3e4p B       malonat_sr       0.45     4.60
+2zbb A       malonat          0.43     5.58
+2zbb B       malonat          0.43     6.42
+2zbb C       malonat          0.40     4.92
+3e4q B       apo              0.40     4.38
+2zbb D       malonat          0.38     5.03
+3e4p A       malonat_sr       0.22     2.72
+3e4q A       apo              0.00     0.00
+
+Signal/Rauschen: 28.9
+
+--- Reste mit Verschiebung ---
+Nullverteilung: SD 0.01-0.59 A
+Kriterien: z > 3.0 UND > 1.0 A in allen holo-Ketten
+
+19 Reste:
+    119  z=   7.9   1.18 A
+    141  z=   9.9   1.10 A
+    150  z=  21.2   1.09 A
+    151  z=  10.2   1.07 A
+    172  z=   3.0   1.22 A
+    173  z=   3.1   1.27 A
+    187  z=   5.0   1.04 A
+    241  z=   3.4   1.23 A
+    245  z=  10.6   1.47 A
+    246  z=   7.4   1.18 A
+    248  z=  22.7   1.43 A
+    249  z=  48.8   2.01 A
+    250  z=  26.8   1.72 A
+    251  z=  26.0   2.51 A
+    252  z=  23.9   1.34 A
+    253  z=  22.4   1.79 A
+    254  z=  31.9   2.72 A
+    255  z=   3.8   1.37 A
+    257  z=  16.1   1.35 A
+
+--- SASA (in 3e4o B, Schwelle 20.0 A^2) ---
+    119     91.2 A^2
+    141    132.0 A^2
+    150     36.0 A^2
+    151    102.3 A^2
+    172     47.2 A^2
+    173     28.9 A^2
+    187    131.1 A^2
+    241    107.3 A^2
+    245     38.8 A^2
+    246     64.5 A^2
+    248     89.1 A^2
+    249    152.6 A^2
+    250     54.7 A^2
+    251     90.6 A^2
+    252     29.3 A^2
+    253     14.3 A^2   <- verworfen
+    254     39.1 A^2
+    255    151.2 A^2
+    257     78.5 A^2
+
+18 exponierte Reste, 1465 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 16 Reste  [141, 150, 151, 172, 173, 241, 245, 246, 248, 249, 250, 251, 252, 254, 255, 257]
+      Patchflaeche: 1242 A^2
+      Footprint: 54 Reste, davon 30 % beweglich
+      Footprintflaeche: 3320 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu SIN: 3.6 - 24.0 A
+  Patch 2: 1 Reste  [119]   <- zu klein fuer ein Epitop
+  Patch 3: 1 Reste  [187]   <- zu klein fuer ein Epitop
+
+=== Epitop-Kandidaten ===
+Patch 1: 141, 150, 151, 172, 173, 241, 245, 246, 248, 249, 250, 251, 252, 254, 255, 257  (16 Reste, 1242 A^2)
+Einzelreste (verworfen): 119, 187

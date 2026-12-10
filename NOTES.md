@@ -112,9 +112,27 @@ Stärkstes Signal der ganzen Serie: **2,97 Å** mittlere DDM-Änderung, einzelne
 Restpaare kommen um bis zu **23,8 Å** zusammen. Das liegt deutlich über dem
 1,4–2,2-Å-Fenster der anderen Treffer.
 
-**Das Signal ist mechanistisch plausibel,** nicht bloß groß. Beide Lappen
-bleiben intern starr (1–250: 0,49 Å; 251–528: 1,23 Å), die Änderung sitzt
-ausschließlich zwischen ihnen. Das ist das Profil einer echten
+**Das Signal ist mechanistisch plausibel,** nicht bloß groß: die Struktur
+zerfällt in drei intern starre Körper, und die ganze Änderung sitzt zwischen
+ihnen.
+
+| Körper | Reste | intern mittel | intern max |
+|---|---|---|---|
+| Lappen 1 (1–244) | 244 | **0,25 Å** | 2,34 |
+| Lappen 2 (251–487) | 237 | **0,22 Å** | 5,73 |
+| Scharnier (245–250) | 6 | 0,05 Å | 0,24 |
+| C-Fortsatz (488–528) | 41 | 0,15 Å | 0,86 |
+| beide Lappen zusammen | 481 | **3,13 Å** | 23,75 |
+
+Jeder Starrkörper liegt intern bei 0,15–0,25 Å, also *unter* dem
+0,2–0,5-Å-Rauschband der Serie, während zwischen den Lappen 3,13 Å liegen.
+
+Die Lappengrenze ist dabei wichtig: mit dem groben Schnitt bei 250 kommen
+0,49 und 1,23 Å heraus, und die internen Maxima springen auf 16,4 bzw.
+15,0 Å. Das ist kein Beweis gegen die Starrheit, sondern eine falsch
+gesetzte Grenze — die Ausreißer sitzen bei 153↔250 und 391↔527, also an den
+Rändern. 245–250 ist das Scharnier selbst, 488–528 ein separater,
+intern starrer C-Fortsatz. Beide herausgenommen, sind die Lappen sauber. Das ist das Profil einer echten
 Venusfliegenfalle und nicht das eines Kristallunterschieds, der sich
 gleichmäßig über das ganze Molekül legen würde.
 

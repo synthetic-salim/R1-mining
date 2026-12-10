@@ -34,11 +34,21 @@ Nach einem frischen Clone:
 Der letzte Befehl ist die Gegenprobe und muss
 `Patch 1: ... (12 Reste, 814 A^2)` liefern.
 
-**`python` heisst immer das Interpreter des venv**, nicht das System-Python —
-die Pipeline braucht numpy. **Nicht `py`:** der Launcher existiert nicht auf
-jedem Rechner (auf dem Arbeitsplatzrechner nicht), und wo er existiert, zeigt
-er aufs System-Python ohne numpy. Die Doku hatte ihn ueberall stehen, das ist
-korrigiert.
+**Welcher Interpreter, ist pro Rechner verschieden** — erst prüfen, nicht
+annehmen:
+
+    (Get-Command py, python, python3 -ErrorAction SilentlyContinue).Source
+    $env:VIRTUAL_ENV
+
+- Auf einem Rechner der Serie gibt es **kein `py`**; dort ist der venv-Weg
+  oben der richtige, und `python` muss das venv-Interpreter sein, sonst
+  fehlt numpy.
+- Auf dem anderen existiert `py` und zeigt auf ein System-Python **mit**
+  numpy (3.14.10 / numpy 2.5.5, kein venv); dort genügt `py <skript>`.
+
+Die Doku nennt `python`, weil das überall funktioniert, sobald ein venv
+aktiv ist. Wenn ein Befehl aus dieser Datei scheitert, liegt es fast immer
+hieran und nicht am Skript.
 
 ## Wie gerechnet wird
 

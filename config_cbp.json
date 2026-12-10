@@ -1,0 +1,42 @@
+{
+  "name": "CBP Vibrio cholerae / Chitobiose (1ZTY apo -> 1ZU0 holo) -- KEINE Kontrolle, siehe NOTES",
+  "notiz": "4GF8/4GFR sind NICHT ein zweites unabhaengiges Paar, sondern Neuverfeinerungen derselben zwei Kristalle (gleiche Raumgruppe, Zelle auf 0,02 A gleich, 4GFR mit demselben Messdatum wie 1ZU0). Sie stehen hier nur als Reproduzierbarkeitsprobe, NICHT in null. null hat deshalb nur eine Kette und das Skript gibt bewusst keine S/N-Zahl aus -- Regel 4.",
+  "mode": "composite",
+  "ordner": "ApoHolo/CBP_coords",
+  "ausgabe": "runs/cbp_composite.txt",
+  "strukturen": {
+    "1zty A": {
+      "datei": "1zty.cif",
+      "kette": "A",
+      "zustand": "apo"
+    },
+    "4gf8 A": {
+      "datei": "4gf8.cif",
+      "kette": "A",
+      "zustand": "apo_neuverf"
+    },
+    "1zu0 A": {
+      "datei": "1zu0.cif",
+      "kette": "A",
+      "zustand": "chitobiose"
+    },
+    "4gfr A": {
+      "datei": "4gfr.cif",
+      "kette": "A",
+      "zustand": "chito_neuverf"
+    }
+  },
+  "referenz": "1zty A",
+  "holo": [
+    "1zu0 A"
+  ],
+  "null": [
+    "1zu0 A"
+  ],
+  "ligand": "NAG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

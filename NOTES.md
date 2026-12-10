@@ -32,12 +32,15 @@ bricht ab. Ein `py`-Launcher existiert nicht auf jedem Rechner.
 | BxlE | Xylobiose | 1,45–1,46 | 2 | 12 Reste | 814 Å² | 20 % | **bester Gesamttreffer** |
 | XylF | Xylose | 1,74–1,78 | 3 | 14 Reste | 800 Å² | 17 % | **gut, mit echter Kontrolle** |
 | SpuD | Putrescin | 1,95–1,96 | 2 | 8 Reste | 441 Å² | 18 % | Patch zu klein |
+| CBP | Chitobiose | 2,97 | 1 | 14 Reste³ | 860 Å² | 25 % | stärkstes Signal, Kontrolle fehlt |
 | CmpA | Bicarbonat | 0,11–0,24 | 2 | 0 | — | — | verworfen: kein Signal |
 | DctB | Succinat | 0,23² | 1 | 0 | — | — | verworfen: Kristallartefakt |
 
 ¹ Das Skript meldet 15 Reste / 962 Å² — das ist ein Verkettungsartefakt, siehe unten.
 ² Gegen die leere Kette desselben Kristalls. Gegen apo aus einem anderen
   Kristall scheinbar 0,68 Å — das ist der Artefakt.
+³ Das Skript meldet 34 Reste / 2089 Å² bei 42,2 Å Durchmesser — dasselbe
+  Verkettungsartefakt wie bei AlgQ1, siehe unten.
 
 ## Was bei jedem Kandidaten zu beachten ist
 
@@ -101,6 +104,74 @@ Patch mit 441 Å² unter dem Paratop-Fenster. Verworfen wurden Reste, die
 geometrisch mitten im Patch liegen: 35 (18,1 Å²), 62 (13,7), 181 (10,9),
 244 (10,7), 223 (7,7). `sasa_min` auf ~10 würde ihn vergrößern — nicht
 getestet.
+
+### CBP (1ZTY apo / 1ZU0 Chitobiose; 4GF8+4GFR sind Neuverfeinerungen)
+
+Chitin-Oligosaccharid-Bindeprotein aus *Vibrio cholerae*, 528 Reste.
+Stärkstes Signal der ganzen Serie: **2,97 Å** mittlere DDM-Änderung, einzelne
+Restpaare kommen um bis zu **23,8 Å** zusammen. Das liegt deutlich über dem
+1,4–2,2-Å-Fenster der anderen Treffer.
+
+**Das Signal ist mechanistisch plausibel,** nicht bloß groß. Beide Lappen
+bleiben intern starr (1–250: 0,49 Å; 251–528: 1,23 Å), die Änderung sitzt
+ausschließlich zwischen ihnen. Das ist das Profil einer echten
+Venusfliegenfalle und nicht das eines Kristallunterschieds, der sich
+gleichmäßig über das ganze Molekül legen würde.
+
+**Der vorgeschlagene Aufbau trägt aber nicht.** Die Idee war, 1ZTY/1ZU0 und
+4GF8/4GFR als zwei *unabhängige* apo/holo-Paare zu nehmen und damit endlich
+`null` und `holo` zu trennen. 4GF8 und 4GFR sind jedoch keine zweiten
+Kristalle, sondern **Neuverfeinerungen derselben beiden Datensätze**:
+
+| | 1ZTY | 4GF8 | 1ZU0 | 4GFR |
+|---|---|---|---|---|
+| Raumgruppe | P 3₂ 2 1 | P 3₂ 2 1 | P 2₁2₁2₁ | P 2₁2₁2₁ |
+| Zelle a | 92,813 | 92,791 | 60,484 | 60,469 |
+| Messdatum | 2004-03-23 | ? | 2004-07-31 | **2004-07-31** |
+| Deponiert | 2005 | 2012 | 2005 | 2012 |
+
+Die DDM-Abstände bestätigen es: **1ZTY gegen 4GF8 sind 0,042 Å, 1ZU0 gegen
+4GFR 0,013 Å** — eine Größenordnung unter jedem Kettenrauschen der Serie
+(0,2–0,5 Å). Das sind dieselben Koordinaten, nur neu verfeinert.
+
+Hätte man 4GF8 als `null` gegen 1ZU0 als `holo` gesetzt, wäre genau der
+DctB-Fehler wieder passiert, sogar verschärft: der Nenner hätte das Rauschen
+einer Neuverfeinerung gemessen (praktisch null), der Zähler den Unterschied
+zwischen zwei Kristallen. Die S/N-Zahl wäre beliebig groß geworden und hätte
+nichts bedeutet. Die Config führt die beiden deshalb nur als
+Reproduzierbarkeitsprobe und **nicht** in `null`.
+
+Damit bleibt: je ein Kristall pro Zustand, eine Proteinkette pro Datei, keine
+unbeladene Kette daneben. Nach Regel 4 gibt es keine Nullverteilung, also
+auch keine S/N-Zahl — das Skript gibt bewusst keine aus. `shift` ist hier
+sinnlos, gerechnet wurde `composite`.
+
+**Patch:** Das Skript meldet 34 Reste / 2089 Å² bei **42,2 Å Durchmesser** —
+das AlgQ1-Artefakt, nur schlimmer. Erst bei `max_dist=7` fällt es in echte
+Patches:
+
+- **10, 11, 12, 201, 202, 204, 205, 360, 362, 363, 389, 390, 391, 394** —
+  14 Reste, **860 Å²**, 22,2 Å Durchmesser, 25 % beweglicher Footprint,
+  3,6–12,2 Å vom Zucker. Mitten im Paratop-Fenster und am Liganden. Der
+  beste Patch der Serie, besser als BxlEs 814 Å².
+- 96, 97, 98, 101, 102, 426–434 — 13 Reste, 805 Å², 17,1 Å, 27 % beweglich,
+  aber 8,7–22,9 Å vom Zucker. Ebenfalls brauchbar, nur weiter weg.
+- 22, 23, 24 — 209 Å², zu klein.
+
+Dass **zwei** Patches unabhängig im Paratop-Fenster landen, hat kein anderer
+Kandidat geschafft.
+
+Nebenbei: die Chitobiose sitzt in 1ZU0 und 4GFR unter der auth-Kette B, die
+keine Cα-Atome hat (verzweigte Entität). Dieselbe Konstellation wie bei
+BxlE — `ligandenabstand` filtert nur über comp_id und findet sie trotzdem.
+
+**Urteil:** das aussichtsreichste Signal der Serie, mit dem besten Patch und
+einem mechanistisch stimmigen Profil — aber **strukturell dieselbe
+unbewiesene Lage wie BxlE:** apo und holo aus verschiedenen Kristallen, keine
+Kontrolle. Dass die Lappen intern starr bleiben, ist ein starkes Indiz gegen
+ein Kristallartefakt, jedoch kein Beweis. Nötig wäre eine CBP-Struktur mit
+beladener und unbeladener Kette in derselben Elementarzelle oder eine
+ligandengebundene offene Form nach dem Muster von XylFs 3M9X.
 
 ### CmpA (2I49 apo / 2I48 Carbonat / 2I4B+2I4C Bicarbonat) — verworfen
 Kein Signal: 0,11–0,24 Å, eine Größenordnung unter den anderen. Das
@@ -252,8 +323,17 @@ nicht.
    ohne Warnung an; in `composite` ist es folgenlos, in `shift` liefert es
    garantiert 0 Treffer (mu wird das holo-Profil selbst, z ≈ 0).
 
+6. Keine Prüfung, ob zwei Strukturen aus **demselben Kristall** stammen. Bei
+   CBP wären 4GF8/4GFR beinahe als unabhängiges Paar in `null` gelandet,
+   obwohl es Neuverfeinerungen derselben Datensätze sind. Raumgruppe, Zelle
+   und Messdatum stehen in der mmCIF und wären in der Inventur billig
+   mitzunehmen. → in die Inventurzeile.
+
 ## Nächste Schritte
 
+- CBP härten: Struktur mit beladener und unbeladener Kette in derselben
+  Elementarzelle suchen, oder eine ligandengebundene offene Form. Das Signal
+  ist das stärkste der Serie, die Kontrolle fehlt komplett.
 - BxlE härten: weitere Strukturen oder Homologe mit mehreren Ketten pro
   Asymmetrieeinheit suchen, um Kristallform auszuschließen.
 - SpuD mit `sasa_min` 10 nachrechnen.

@@ -1,0 +1,70 @@
+=== CmpA / Bicarbonat (Synechocystis sp. PCC 6803) ===
+Modus: composite   Referenz: 2i49 A
+
+--- Inventur ---
+2i49 A       apo          55-452 (398 CA)  HET: -
+2i48 A       carbonat     54-452 (399 CA)  HET: CO3*4
+2i4b A       bicarbonat   52-452 (401 CA)  HET: BCT*4, CA*1
+2i4c A       bicarbonat   52-452 (401 CA)  HET: BCT*4, CA*1
+
+gemeinsame Reste: 398  (55-452)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2i4c A       bicarbonat       0.24     1.72
+2i4b A       bicarbonat       0.11     1.22
+2i48 A       carbonat         0.09     0.44
+2i49 A       apo              0.00     0.00
+
+Signal/Rauschen: 1.9
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2i49 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          429 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.363   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.35   ab Rest 36
+  Nettoladung pH 7 -9.3   (-0.0217 je Rest)
+  pI               5.01 (EMBOSS)   5.18 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     26.8 %
+  hydrophob        40.8 %   laengste Folge 5
+  geladen D/E/K/R  19.8 %
+  Cysteine         0
+  max KD N-Term    +0.43   15er-Fenster ab Rest 31
+  --- ohne die ersten 3 Reste (erkannte Vektor-Motive) ---
+  Laenge           426
+  GRAVY            -0.362
+  Nettoladung pH 7 -9.6
+  pI               4.91 (EMBOSS)   5.11 (Bjellqvist)
+  Cysteine         0
+  Hinweise:
+    - Vektor-Motive am N-Terminus: Klonierungsnarbe GHM (1-3). Die Werte oben gelten fuer das Konstrukt MIT diesen 3 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          CmpA, Bicarbonat-Bindeprotein des Cmp-ABC-Transporters
+  Organismus       Synechocystis sp. PCC 6803
+  Analyt           Bicarbonat (Gegenkontrolle: Carbonat)
+  Sensorfunktion   CO2-Konzentrierungsmechanismus des Cyanobakteriums:
+                   schafft Bicarbonat herein.
+  Domaenentyp      SBP. Deposition: 'C-clamp', alpha-beta protein,
+                   periplasmic solute-binding protein.
+  Mechanismus      C-Klammer -- angelegt wie eine Venusfliegenfalle,
+                   bleibt aber praktisch starr.
+  Mehrwert fuer R1 Keiner. Ein Bicarbonat-Sensor waere attraktiv gewesen,
+                   aber die Form aendert sich nicht: 0,11-0,24 A, eine
+                   Groessenordnung unter den anderen Kandidaten und unter
+                   dem apo-internen Rauschen von SpuD.
+  Vorbehalt        Verworfen. Die Carbonat-Gegenkontrolle traegt nicht,
+                   weil ueberhaupt nichts schaltet -- eine Kontrolle
+                   braucht ein Signal, gegen das sie kontrolliert. Je
+                   eine Kette pro Datei, also keine Nullverteilung
+                   moeglich.

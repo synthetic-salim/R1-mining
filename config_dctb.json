@@ -1,23 +1,80 @@
 {
   "name": "DctB / Succinat (Sensordomaene, V. cholerae)",
+  "steckbrief": {
+    "protein": "DctB, periplasmatische Sensordomaene einer Sensor-Histidinkinase",
+    "organismus": "Sinorhizobium meliloti",
+    "analyt": "Succinat (bzw. Malonat)",
+    "rolle": "Zweikomponenten-System fuer C4-Dicarboxylate: misst draussen und schaltet die Kinase drinnen. Anders als die uebrigen Kandidaten ein echter Sensor, kein Transportprotein.",
+    "domaene": "PAS-Doppeldomaene mit N-terminaler helikaler Dimerisierungsdomaene. Deposition: PAS DOMAIN, TRANSFERASE. Kein SBP.",
+    "mechanismus": "Kolben- bzw. Scherbewegung der PAS-Domaenen, keine Venusfliegenfalle.",
+    "mehrwert": "Keiner als Kandidat -- aber der lehrreichste Lauf der Serie. Von der Biologie her waere DctB der natuerlichste Treffer gewesen: ein echter Sensor, der schalten MUSS. Gemessen wurden 0,68 A, davon sind 0,67 A Kristallunterschied und 0,23 A Ligand.",
+    "vorbehalt": "Verworfen. null kam aus einem anderen Kristall als holo, der Nenner kannte die gemessene Variationsquelle also nicht -- daher z-Werte bis 47,6, die nichts bedeuten. Vollstaendig erklaert im DctB-Abschnitt von NOTES.md."
+  },
   "mode": "shift",
   "ordner": "ApoHolo/DctB_coords",
-  "ausgabe": "runs/dctb_shift.txt",
+  "ausgabe": "runs/miss/dctb_shift.txt",
   "strukturen": {
-    "3e4q A": {"datei": "3e4q.cif", "kette": "A", "zustand": "apo"},
-    "3e4q B": {"datei": "3e4q.cif", "kette": "B", "zustand": "apo"},
-    "3e4o A": {"datei": "3e4o.cif", "kette": "A", "zustand": "succinat"},
-    "3e4o B": {"datei": "3e4o.cif", "kette": "B", "zustand": "leer_semet"},
-    "3e4p A": {"datei": "3e4p.cif", "kette": "A", "zustand": "malonat_sr"},
-    "3e4p B": {"datei": "3e4p.cif", "kette": "B", "zustand": "malonat_sr"},
-    "2zbb A": {"datei": "2zbb.cif", "kette": "A", "zustand": "malonat"},
-    "2zbb B": {"datei": "2zbb.cif", "kette": "B", "zustand": "malonat"},
-    "2zbb C": {"datei": "2zbb.cif", "kette": "C", "zustand": "malonat"},
-    "2zbb D": {"datei": "2zbb.cif", "kette": "D", "zustand": "malonat"}
+    "3e4q A": {
+      "datei": "3e4q.cif",
+      "kette": "A",
+      "zustand": "apo"
+    },
+    "3e4q B": {
+      "datei": "3e4q.cif",
+      "kette": "B",
+      "zustand": "apo"
+    },
+    "3e4o A": {
+      "datei": "3e4o.cif",
+      "kette": "A",
+      "zustand": "succinat"
+    },
+    "3e4o B": {
+      "datei": "3e4o.cif",
+      "kette": "B",
+      "zustand": "leer_semet"
+    },
+    "3e4p A": {
+      "datei": "3e4p.cif",
+      "kette": "A",
+      "zustand": "malonat_sr"
+    },
+    "3e4p B": {
+      "datei": "3e4p.cif",
+      "kette": "B",
+      "zustand": "malonat_sr"
+    },
+    "2zbb A": {
+      "datei": "2zbb.cif",
+      "kette": "A",
+      "zustand": "malonat"
+    },
+    "2zbb B": {
+      "datei": "2zbb.cif",
+      "kette": "B",
+      "zustand": "malonat"
+    },
+    "2zbb C": {
+      "datei": "2zbb.cif",
+      "kette": "C",
+      "zustand": "malonat"
+    },
+    "2zbb D": {
+      "datei": "2zbb.cif",
+      "kette": "D",
+      "zustand": "malonat"
+    }
   },
   "referenz": "3e4q A",
-  "holo": ["3e4o A"],
-  "null": ["2zbb A", "2zbb B", "2zbb C", "2zbb D"],
+  "holo": [
+    "3e4o A"
+  ],
+  "null": [
+    "2zbb A",
+    "2zbb B",
+    "2zbb C",
+    "2zbb D"
+  ],
   "ligand": "SIN",
   "z_min": 3.0,
   "shift_min": 1.0,

@@ -1,0 +1,49 @@
+# Veroeffentlicht site/ als GitHub Pages.
+#
+# Einmal einschalten: Repo -> Settings -> Pages -> Source: "GitHub Actions".
+# Danach laeuft das bei jedem Push auf main, der site/ anfasst.
+#
+# Die Seite ist statisch: index.html plus daten.json und sequenzen.fasta.
+# Kein Build, kein Node -- nur hochladen. site/daten.json wird von
+# build_site.py erzeugt und liegt im Repo, weil ApoHolo/ es nicht tut.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Laeuft ein Deploy schon, den aktuellen zu Ende bringen und nicht abbrechen.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pruefen, dass die Daten dabei sind
+        run: |
+          test -f site/index.html || { echo "site/index.html fehlt"; exit 1; }
+          test -f site/daten.json || { echo "site/daten.json fehlt -- python build_site.py laufen lassen"; exit 1; }
+          python -c "import json;d=json.load(open('site/daten.json'));print(len(d['kandidaten']),'Kandidaten')"
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

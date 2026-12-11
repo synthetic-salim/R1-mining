@@ -1,18 +1,56 @@
 {
   "name": "XylF / Xylose (D-Xylose-Bindeprotein, E. coli)",
+  "steckbrief": {
+    "protein": "XylF, periplasmatisches D-Xylose-Bindeprotein des XylFGH-Importers",
+    "organismus": "Escherichia coli",
+    "analyt": "D-Xylose (Ligandencode XYP, nicht XYS)",
+    "rolle": "Erstkontakt fuer Xylose im Periplasma, liefert sie an den ABC-Transporter.",
+    "domaene": "SBP, zweilappig. Deposition nennt ausdruecklich 'conformational changes'.",
+    "mechanismus": "Venusfliegenfalle.",
+    "mehrwert": "Der einzige Kandidat mit bewiesener Ligandenabhaengigkeit: 3M9X ist xylose-gebunden, bleibt aber offen und liegt bei 0,16 A, waehrend die geschlossenen Ketten 1,74-1,78 A zeigen. Fuer einen Konformationssensor ist das das entscheidende Argument -- das Signal kommt vom Schliessen, nicht vom Liganden. Patch 800 A^2.",
+    "vorbehalt": "null ist identisch zu holo, weil apo-seitig nur zwei Ketten existieren. Die S/N-Zahl ist deshalb nicht lesbar."
+  },
   "mode": "composite",
   "ordner": "ApoHolo/XylF_coords",
-  "ausgabe": "runs/xylf_composite.txt",
+  "ausgabe": "runs/hits/xylf_composite.txt",
   "strukturen": {
-    "3m9w A": {"datei": "3m9w.cif", "kette": "A", "zustand": "apo_offen"},
-    "3m9x A": {"datei": "3m9x.cif", "kette": "A", "zustand": "xyp_offen"},
-    "3ma0 A": {"datei": "3ma0.cif", "kette": "A", "zustand": "xyp_zu"},
-    "3ma0 B": {"datei": "3ma0.cif", "kette": "B", "zustand": "xyp_zu"},
-    "3ma0 C": {"datei": "3ma0.cif", "kette": "C", "zustand": "xyp_zu"}
+    "3m9w A": {
+      "datei": "3m9w.cif",
+      "kette": "A",
+      "zustand": "apo_offen"
+    },
+    "3m9x A": {
+      "datei": "3m9x.cif",
+      "kette": "A",
+      "zustand": "xyp_offen"
+    },
+    "3ma0 A": {
+      "datei": "3ma0.cif",
+      "kette": "A",
+      "zustand": "xyp_zu"
+    },
+    "3ma0 B": {
+      "datei": "3ma0.cif",
+      "kette": "B",
+      "zustand": "xyp_zu"
+    },
+    "3ma0 C": {
+      "datei": "3ma0.cif",
+      "kette": "C",
+      "zustand": "xyp_zu"
+    }
   },
   "referenz": "3m9w A",
-  "holo": ["3ma0 A", "3ma0 B", "3ma0 C"],
-  "null": ["3ma0 A", "3ma0 B", "3ma0 C"],
+  "holo": [
+    "3ma0 A",
+    "3ma0 B",
+    "3ma0 C"
+  ],
+  "null": [
+    "3ma0 A",
+    "3ma0 B",
+    "3ma0 C"
+  ],
   "ligand": "XYP",
   "z_min": 3.0,
   "shift_min": 1.0,

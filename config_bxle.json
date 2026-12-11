@@ -1,16 +1,44 @@
 {
   "name": "BxlE / Xylobiose (S. thermoviolaceus OPC-520)",
+  "steckbrief": {
+    "protein": "BxlE, Substratbindeprotein eines ABC-Importers fuer Xylooligosaccharide",
+    "organismus": "Streptomyces thermoviolaceus OPC-520",
+    "analyt": "Xylobiose",
+    "rolle": "Faengt Xylobiose aus dem Xylan-Abbau im Periplasma ab und uebergibt sie dem ABC-Transporter.",
+    "domaene": "Periplasmatisches Substratbindeprotein (SBP), zweilappige Alpha/Beta-Faltung. Deposition: SUGAR BINDING PROTEIN, ABC Transporter.",
+    "mechanismus": "Venusfliegenfalle -- beide Lappen klappen um den Zucker zu.",
+    "mehrwert": "Xylobiose-Melder. 1,45 A Formaenderung mit dem saubersten Patch der Serie (12 Reste, 814 A^2, mitten im 700-900-Fenster eines Scaffold-Paratops, 5,6-13,3 A vom Zucker). Ein Binder, der nur die geschlossene Form erkennt, meldet damit den Zucker.",
+    "vorbehalt": "Keine Kontrolle im selben Kristall, Kristallform nicht ausgeschlossen -- dieselbe Konstellation wie beim gescheiterten DctB. Siehe NOTES.md."
+  },
   "mode": "composite",
   "ordner": "ApoHolo/BxlE_coords",
-  "ausgabe": "runs/bxle_composite.txt",
+  "ausgabe": "runs/hits/bxle_composite.txt",
   "strukturen": {
-    "3vxb A": {"datei": "3vxb.cif", "kette": "A", "zustand": "apo"},
-    "3vxc A": {"datei": "3vxc.cif", "kette": "A", "zustand": "xylobiose"},
-    "3vxc B": {"datei": "3vxc.cif", "kette": "B", "zustand": "xylobiose"}
+    "3vxb A": {
+      "datei": "3vxb.cif",
+      "kette": "A",
+      "zustand": "apo"
+    },
+    "3vxc A": {
+      "datei": "3vxc.cif",
+      "kette": "A",
+      "zustand": "xylobiose"
+    },
+    "3vxc B": {
+      "datei": "3vxc.cif",
+      "kette": "B",
+      "zustand": "xylobiose"
+    }
   },
   "referenz": "3vxb A",
-  "holo": ["3vxc A", "3vxc B"],
-  "null": ["3vxc A", "3vxc B"],
+  "holo": [
+    "3vxc A",
+    "3vxc B"
+  ],
+  "null": [
+    "3vxc A",
+    "3vxc B"
+  ],
   "ligand": "XYP",
   "z_min": 3.0,
   "shift_min": 1.0,

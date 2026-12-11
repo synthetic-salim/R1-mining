@@ -1,9 +1,19 @@
 {
   "name": "CBP Vibrio cholerae / Chitobiose (1ZTY apo -> 1ZU0 holo) -- KEINE Kontrolle, siehe NOTES",
   "notiz": "4GF8/4GFR sind NICHT ein zweites unabhaengiges Paar, sondern Neuverfeinerungen derselben zwei Kristalle (gleiche Raumgruppe, Zelle auf 0,02 A gleich, 4GFR mit demselben Messdatum wie 1ZU0). Sie stehen hier nur als Reproduzierbarkeitsprobe, NICHT in null. null hat deshalb nur eine Kette und das Skript gibt bewusst keine S/N-Zahl aus -- Regel 4.",
+  "steckbrief": {
+    "protein": "CBP, Chitin-Oligosaccharid-Bindeprotein",
+    "organismus": "Vibrio cholerae",
+    "analyt": "Chitobiose / Chitin-Oligosaccharide (NAG)",
+    "rolle": "Chitin-Verwertung und Signalgebung. Deposition: SUGAR BINDING PROTEIN, SIGNALING PROTEIN -- also laut Hinterlegung selbst schon ein Signalgeber.",
+    "domaene": "SBP, zweilappig, 528 Reste, Alpha-Helix/Beta-Faltblatt. Zerfaellt in drei intern starre Koerper: Lappen 1-244, Lappen 251-487, C-Fortsatz 488-528, dazwischen das Scharnier 245-250.",
+    "mechanismus": "Venusfliegenfalle. Die Lappen bleiben intern bei 0,22-0,25 A, zwischen ihnen liegen 3,13 A -- die Bewegung sitzt ausschliesslich im Scharnier.",
+    "mehrwert": "Groesste Formaenderung der Serie (2,97 A, einzelne Restpaare bis 23,8 A) bei gleichzeitig bestem Patch: 860 A^2 und nur 3,6-12,2 A vom Zucker. Als einziger Kandidat landen ZWEI Patches im Paratop-Fenster. Aussichtsreichster Ausgangspunkt fuer einen Chitobiose-Melder.",
+    "vorbehalt": "Keine Kontrolle: je ein Kristall pro Zustand, eine Proteinkette pro Datei. 4GF8/4GFR sind Neuverfeinerungen derselben Datensaetze und taugen nicht als zweites Paar."
+  },
   "mode": "composite",
   "ordner": "ApoHolo/CBP_coords",
-  "ausgabe": "runs/cbp_composite.txt",
+  "ausgabe": "runs/hits/cbp_composite.txt",
   "strukturen": {
     "1zty A": {
       "datei": "1zty.cif",

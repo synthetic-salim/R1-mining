@@ -165,3 +165,44 @@ Kriterien: > 15.0 A in 1zty A, < 10.0 A in allen holo-Ketten
 
 === Epitop-Kandidaten ===
 Patch 1: 10, 11, 12, 22, 23, 24, 96, 97, 98, 101, 102, 106, 201, 202, 204, 205, 223, 360, 362, 363, 389, 390, 391, 394, 410, 421, 426, 427, 429, 430, 431, 432, 433, 434  (34 Reste, 2089 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          529 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.400   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.81   ab Rest 281
+  Nettoladung pH 7 -13.1   (-0.0248 je Rest)
+  pI               4.92 (EMBOSS)   5.13 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.3 %
+  hydrophob        42.5 %   laengste Folge 4
+  geladen D/E/K/R  22.5 %
+  Cysteine         2
+  max KD N-Term    +0.64   15er-Fenster ab Rest 26
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          CBP, Chitin-Oligosaccharid-Bindeprotein
+  Organismus       Vibrio cholerae
+  Analyt           Chitobiose / Chitin-Oligosaccharide (NAG)
+  Sensorfunktion   Chitin-Verwertung und Signalgebung. Deposition: SUGAR
+                   BINDING PROTEIN, SIGNALING PROTEIN -- also laut
+                   Hinterlegung selbst schon ein Signalgeber.
+  Domaenentyp      SBP, zweilappig, 528 Reste,
+                   Alpha-Helix/Beta-Faltblatt. Zerfaellt in drei intern
+                   starre Koerper: Lappen 1-244, Lappen 251-487,
+                   C-Fortsatz 488-528, dazwischen das Scharnier 245-250.
+  Mechanismus      Venusfliegenfalle. Die Lappen bleiben intern bei
+                   0,22-0,25 A, zwischen ihnen liegen 3,13 A -- die
+                   Bewegung sitzt ausschliesslich im Scharnier.
+  Mehrwert fuer R1 Groesste Formaenderung der Serie (2,97 A, einzelne
+                   Restpaare bis 23,8 A) bei gleichzeitig bestem Patch:
+                   860 A^2 und nur 3,6-12,2 A vom Zucker. Als einziger
+                   Kandidat landen ZWEI Patches im Paratop-Fenster.
+                   Aussichtsreichster Ausgangspunkt fuer einen
+                   Chitobiose-Melder.
+  Vorbehalt        Keine Kontrolle: je ein Kristall pro Zustand, eine
+                   Proteinkette pro Datei. 4GF8/4GFR sind
+                   Neuverfeinerungen derselben Datensaetze und taugen
+                   nicht als zweites Paar.

@@ -1,18 +1,55 @@
 {
   "name": "SpuD / Putrescin (PotD/PotF-Familie, P. aeruginosa)",
+  "steckbrief": {
+    "protein": "SpuD, Putrescin-Bindeprotein eines Polyamin-ABC-Importers",
+    "organismus": "Pseudomonas aeruginosa",
+    "analyt": "Putrescin",
+    "rolle": "Polyamin-Aufnahme. Deposition: 'polyamine receptor', TRANSPORT PROTEIN.",
+    "domaene": "SBP der PotD/PotF-Verwandtschaft, zweilappig.",
+    "mechanismus": "Venusfliegenfalle.",
+    "mehrwert": "Putrescin-Melder, und methodisch der bestbegruendete Kandidat: 1,95 A Signal gegen eine echte apo-seitige Nullverteilung aus drei Ketten (0,28-0,33 A). Das ist die ehrlichste Rauschzahl der Serie, S/N 11 -- klein aussehend, aber im Gegensatz zu XylFs 74,8 oder BxlEs 178,8 belastbar.",
+    "vorbehalt": "Patch nur 441 A^2, unter dem Paratop-Fenster. sasa_min 10 wuerde ihn vergroessern, ist aber ungetestet."
+  },
   "mode": "composite",
   "ordner": "ApoHolo/SpuD_coords",
-  "ausgabe": "runs/spud_composite.txt",
+  "ausgabe": "runs/hits/spud_composite.txt",
   "strukturen": {
-    "3ttk A": {"datei": "3ttk.cif", "kette": "A", "zustand": "apo_offen"},
-    "3ttk B": {"datei": "3ttk.cif", "kette": "B", "zustand": "apo_offen"},
-    "3ttk C": {"datei": "3ttk.cif", "kette": "C", "zustand": "apo_offen"},
-    "3ttm A": {"datei": "3ttm.cif", "kette": "A", "zustand": "put_zu"},
-    "3ttm B": {"datei": "3ttm.cif", "kette": "B", "zustand": "put_zu"}
+    "3ttk A": {
+      "datei": "3ttk.cif",
+      "kette": "A",
+      "zustand": "apo_offen"
+    },
+    "3ttk B": {
+      "datei": "3ttk.cif",
+      "kette": "B",
+      "zustand": "apo_offen"
+    },
+    "3ttk C": {
+      "datei": "3ttk.cif",
+      "kette": "C",
+      "zustand": "apo_offen"
+    },
+    "3ttm A": {
+      "datei": "3ttm.cif",
+      "kette": "A",
+      "zustand": "put_zu"
+    },
+    "3ttm B": {
+      "datei": "3ttm.cif",
+      "kette": "B",
+      "zustand": "put_zu"
+    }
   },
   "referenz": "3ttk A",
-  "holo": ["3ttm A", "3ttm B"],
-  "null": ["3ttk A", "3ttk B", "3ttk C"],
+  "holo": [
+    "3ttm A",
+    "3ttm B"
+  ],
+  "null": [
+    "3ttk A",
+    "3ttk B",
+    "3ttk C"
+  ],
   "ligand": "PUT",
   "z_min": 3.0,
   "shift_min": 1.0,

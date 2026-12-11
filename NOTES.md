@@ -1,9 +1,11 @@
 # R1-Mining: Stand der Kandidatenbewertung
 
 Arbeitsnotizen zur apo/holo-Konformationsanalyse mit [`r1_pipeline.py`](r1_pipeline.py).
-Die Zahlen stehen in [`runs/`](runs/); hier steht, was sie bedeuten.
+Die Zahlen stehen in [`runs/hits/`](runs/hits/) und
+[`runs/miss/`](runs/miss/); hier steht, was sie bedeuten, und in
+[`runs/README.md`](runs/README.md), warum welcher Report wo liegt.
 
-Stand: 10.12.2026
+Stand: 11.12.2026
 
 ## Wie gerechnet wird
 
@@ -30,7 +32,7 @@ bricht ab. Ein `py`-Launcher existiert nicht auf jedem Rechner.
 |---|---|---|---|---|---|---|---|
 | AlgQ1 | Alginat-Oligos | 2,11–2,20 | 7 | 7 Reste¹ | 517 Å² | 23 % | Signal top, Patch zu klein |
 | BxlE | Xylobiose | 1,45–1,46 | 2 | 12 Reste | 814 Å² | 20 % | **bester Gesamttreffer** |
-| XylF | Xylose | 1,74–1,78 | 3 | 14 Reste | 800 Å² | 17 % | **gut, mit echter Kontrolle** |
+| XylF | Xylose | 1,74–1,78 | 3 | 11 Reste⁴ | 504 Å² | 17 % | Kontrolle top, Patch zu klein |
 | SpuD | Putrescin | 1,95–1,96 | 2 | 8 Reste | 441 Å² | 18 % | Patch zu klein |
 | CBP | Chitobiose | 2,97 | 1 | 14 Reste³ | 860 Å² | 25 % | stärkstes Signal, Kontrolle fehlt |
 | CmpA | Bicarbonat | 0,11–0,24 | 2 | 0 | — | — | verworfen: kein Signal |
@@ -41,6 +43,8 @@ bricht ab. Ein `py`-Launcher existiert nicht auf jedem Rechner.
   Kristall scheinbar 0,68 Å — das ist der Artefakt.
 ³ Das Skript meldet 34 Reste / 2089 Å² bei 42,2 Å Durchmesser — dasselbe
   Verkettungsartefakt wie bei AlgQ1, siehe unten.
+⁴ Das Skript meldet 14 Reste / 800 Å², die haben aber 32,7 Å Durchmesser.
+  Bei 8 Å bleiben 11 Reste / 504 Å² bei 25,1 Å. Siehe unten.
 
 ## Was bei jedem Kandidaten zu beachten ist
 
@@ -73,6 +77,48 @@ Das ist das Argument, das allen anderen Kandidaten fehlt.
 Ligandencode ist **XYP**, nicht XYS (die ursprüngliche Config war falsch).
 `null` ist mit `holo` identisch, weil apo-seitig nur zwei Ketten existieren
 (3M9W A + 3M9X A) — drei Ketten gleichen Zustands gibt es nur geschlossen.
+
+**Der Patch ist aber nicht das, was der Report sagt.** Beim Bau der
+interaktiven Seite, die jeden Patch auf Durchmesser prüft, kam heraus: die
+gemeldeten 14 Reste / 800 Å² haben **32,7 Å Durchmesser** — dasselbe
+Verkettungsartefakt wie bei AlgQ1 und CBP, nur war es hier zwei Serien lang
+unbemerkt, weil 800 Å² genau im Paratop-Fenster liegt und deshalb niemand
+nachgesehen hat. Die Zerlegung:
+
+| `max_dist` | Gruppen | Durchmesser |
+|---|---|---|
+| 12–9 Å | 14 Reste, 800 Å² | 32,7 Å |
+| **8 Å** | **11 Reste, 504 Å²** + `[13,15]`, `[226]` | **25,1 Å** |
+| 7 Å | 4 Reste / 146 Å², 3 Reste / 135 Å² + vier Reststücke | 10,7 / 7,9 Å |
+
+Maßgeblich ist die 8-Å-Zeile: **11 Reste, 504 Å², 25,1 Å Durchmesser**, und
+die Eigenform dieses Patches ändert sich um 11,35 Å — ein echter
+Konformationspatch, nur unter dem 700–900-Fenster. XylF steht damit neben
+SpuD und AlgQ1: Signal und Kontrolle sind da, der Patch ist zu klein.
+
+**Korrektur einer eigenen Fehlmessung.** Zwischenzeitlich stand hier, XylFs
+Patch zerfalle in 146 und 135 Å² und sei „formgleich", also als Sensorstelle
+wertlos. Das war ein Artefakt der Prüfung selbst: `build_site.py` clusterte
+bei einem Durchmesser von 25,1 Å gegen eine Grenze von 25,0 Å noch eine Stufe
+enger und zerlegte dadurch eine brauchbare Gruppe. Die Regel heißt „~25 Å";
+eine Gruppe bei 25,1 Å ist keine verkettete. Die Grenze hat jetzt 8 %
+Toleranz. Lehre: **eine Prüfschwelle, die als „ungefähr" formuliert ist,
+darf nicht als harte Kante implementiert werden** — sonst erzeugt die
+Gegenprüfung neue Fehlbefunde.
+
+Zweiter Fehler derselben Runde: exponierte Kernreste, deren Gruppe unter
+`patch_min` bleibt, fielen auf der Seite stillschweigend weg. Bei XylF
+betraf das Rest 42, der im Report steht und mit 25,3 Å² exponiert ist. Sie
+werden jetzt als offene Ringe gezeichnet und namentlich aufgeführt.
+
+Zwei Lehren, die bleiben:
+1. Ein Patch im 700–900-Fenster ist kein Gütesiegel. Regel 8 gilt besonders
+   dann, wenn die Zahl gut aussieht.
+2. Der DDM-Wert eines Restes ist **nicht seine Eigenbewegung**. Er misst die
+   Änderung der Abstände zu allen anderen Resten. Ein stillstehender Rest
+   bekommt einen hohen Wert, sobald sich etwas anderes gegen ihn dreht. Für
+   die Frage, ob ein Binder zwei Zustände unterscheiden kann, zählt die
+   Änderung der Abstände **innerhalb des Patches** — siehe Regel 10.
 
 ### AlgQ1 (1Y3Q apo / sechs holo)
 Stärkstes und reproduzierbarstes Signal: 2,11–2,20 Å über **alle sieben**
@@ -286,7 +332,7 @@ Alle drei Läufe sind als Config abgelegt und nachrechenbar:
 
 Die dritte Zeile ist die saubere Messung: beladen gegen unbeladen im selben
 Kristall, kein einziger Rest übersteht die Kriterien. Reports in
-[`runs/`](runs/).
+[`runs/miss/`](runs/miss/).
 
 #### Die zwei Fehler, die sich gegenseitig verdeckt haben
 
@@ -325,8 +371,11 @@ nicht.
 ## Offene Baustellen an der Pipeline
 
 1. `max_dist` in `patches()` ist mit 12,0 fest verdrahtet und nicht über die
-   Config erreichbar. Bei AlgQ1 hat genau das den Befund verfälscht und
-   musste außerhalb des Skripts nachgerechnet werden. → in die Config heben.
+   Config erreichbar. Das hat inzwischen **drei** Befunde verfälscht — AlgQ1
+   (45,7 Å), CBP (42,2 Å) und XylF (32,7 Å) — und musste jedes Mal außerhalb
+   des Skripts nachgerechnet werden. Das ist die dringendste Baustelle:
+   `build_site.py` prüft den Durchmesser inzwischen von selbst, die Pipeline
+   nicht. → in die Config heben und `patches()` selbst warnen lassen.
 2. `ligandenabstand` nimmt nur einen comp_id und erfasst damit
    Oligosaccharide aus gemischten Resten (AlgQ1) nie vollständig.
    → Liste akzeptieren.
@@ -355,4 +404,24 @@ nicht.
 - BxlE härten: weitere Strukturen oder Homologe mit mehreren Ketten pro
   Asymmetrieeinheit suchen, um Kristallform auszuschließen.
 - SpuD mit `sasa_min` 10 nachrechnen.
-- Punkte 1 und 3 oben einbauen, dann AlgQ1 und DctB neu laufen lassen.
+- Punkte 1 und 3 oben einbauen, dann AlgQ1, XylF und DctB neu laufen lassen.
+- Nach dem XylF-Befund: **jeden** bestehenden Patch auf Durchmesser *und*
+  Eigenform prüfen, bevor eine Zahl weiterverwendet wird. Im Paratop-Fenster
+  bleiben damit CBP (860 Å², 22,2 Å, Eigenform 21,9 Å) und BxlE (814 Å²,
+  22,4 Å, Eigenform 9,9 Å); XylF (504 Å²), AlgQ1 (517 Å²) und SpuD (441 Å²)
+  liegen darunter, sind aber echte Konformationspatches.
+
+## Interaktive Übersicht
+
+[`site/index.html`](site/index.html) zeigt alle Kandidaten als Cα-Spur: Färbung
+nach Verschiebung je Rest, Starrkörper-Zerlegung, Patch und Ligandenlage, mit
+Regler zwischen apo und holo. Gebaut aus den Configs mit
+
+    python build_site.py
+
+Das schreibt `site/daten.json` (rund 200 KB, im Repo, weil `ApoHolo/` es nicht
+ist). Neue Kandidaten erscheinen automatisch, sobald ihre Config existiert.
+Die Seite rechnet nichts eigenes: Kern und Patches kommen aus denselben
+Funktionen wie die Reports — mit dem einen Unterschied, dass sie den
+Patchdurchmesser prüft und beide Fassungen nebeneinander zeigt. Genau daran
+ist der XylF-Befund aufgefallen.

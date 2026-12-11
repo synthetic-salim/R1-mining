@@ -1,0 +1,1449 @@
+<title>Rezeptorkandidaten R1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+  /* Layout: Instrumententafel. Links die Kandidatenliste als Register, rechts
+     der 3D-Befund mit Reglern darunter, darunter die Zahlen. Unter 900px
+     stapelt alles zu einer Spalte, die Liste wird ein waagerechtes Register. */
+  :root {
+    color-scheme: light;
+
+    /* Neutrale mit leichtem Blaustich -- derselbe Ton wie der Akzent,
+       damit die Flaechen nicht nach Standardgrau aussehen. */
+    --bg:        #f7f8fa;
+    --flaeche:   #ffffff;
+    --flaeche-2: #eef1f5;
+    --linie:     #dde2e9;
+    --linie-2:   #c6cdd8;
+    --text:      #171a1f;
+    --text-2:    #5b6472;
+    --text-3:    #8a94a3;
+
+    /* Kategorial, Slots 1-3 der validierten Reihenfolge. Mehr als drei
+       gleichzeitig deckt die Palette nicht ab, darum hat der Ligand eine
+       eigene Form statt einer vierten Farbe. */
+    --akzent:    #257de0;   /* Slot 1 -- Starrkoerper 1 */
+    --patch:     #f47230;   /* Slot 2 -- Patch, in jedem Modus */
+    --koerper2:  #00b894;   /* Slot 3 -- Starrkoerper 2 */
+
+    --gut:       #0aac23;
+    --kritisch:  #dc3c3d;
+
+    --ramp-0: #84b9f3; --ramp-1: #6aabf1; --ramp-2: #519ced; --ramp-3: #338ced;
+    --ramp-4: #257de0; --ramp-5: #2370cd; --ramp-6: #1b64be; --ramp-7: #1757ac;
+    --ramp-8: #0f4a96; --ramp-9: #0e3d7e;
+
+    --serif: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+    --r: 6px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg:        #101216;
+      --flaeche:   #181b21;
+      --flaeche-2: #212630;
+      --linie:     #2c3240;
+      --linie-2:   #3d4553;
+      --text:      #eceef2;
+      --text-2:    #a3acbb;
+      --text-3:    #727c8b;
+      --akzent:    #338ced;
+      --patch:     #e76624;
+      --koerper2:  #00a888;
+      --gut:       #0aac23;
+      --kritisch:  #dc3c3d;
+      /* Gleiche Rampe, Richtung gedreht: wenig Bewegung tritt zur dunklen
+         Flaeche zurueck, viel Bewegung kommt hell nach vorn. */
+      --ramp-0: #1b64be; --ramp-1: #2370cd; --ramp-2: #257de0; --ramp-3: #338ced;
+      --ramp-4: #519ced; --ramp-5: #6aabf1; --ramp-6: #84b9f3; --ramp-7: #9dc8f7;
+      --ramp-8: #b6d5f8; --ramp-9: #cce3fd;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg:        #101216;
+    --flaeche:   #181b21;
+    --flaeche-2: #212630;
+    --linie:     #2c3240;
+    --linie-2:   #3d4553;
+    --text:      #eceef2;
+    --text-2:    #a3acbb;
+    --text-3:    #727c8b;
+    --akzent:    #338ced;
+    --patch:     #e76624;
+    --koerper2:  #00a888;
+    --gut:       #0aac23;
+    --kritisch:  #dc3c3d;
+    --ramp-0: #1b64be; --ramp-1: #2370cd; --ramp-2: #257de0; --ramp-3: #338ced;
+    --ramp-4: #519ced; --ramp-5: #6aabf1; --ramp-6: #84b9f3; --ramp-7: #9dc8f7;
+    --ramp-8: #b6d5f8; --ramp-9: #cce3fd;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: var(--serif); font-size: 14px; line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 1280px; margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 24px 48px;
+  }
+
+  h1 { font-size: 22px; font-weight: 600; letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+  h2 { font-size: 13px; font-weight: 600; margin: 0; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-2); }
+  h3 { font-size: 14px; font-weight: 600; margin: 0; }
+  p { margin: 0; }
+  .kopf { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: baseline; margin-bottom: 4px; }
+  .lead { color: var(--text-2); max-width: 72ch; margin-bottom: 20px; }
+  .lead b { color: var(--text); font-weight: 600; }
+
+  .zahl { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+  /* --- Gesamtraster ------------------------------------------------- */
+  .tafel { display: grid; grid-template-columns: 252px minmax(0, 1fr); gap: 20px; align-items: start; }
+  @media (max-width: 900px) { .tafel { grid-template-columns: minmax(0, 1fr); } }
+
+  /* --- Kandidatenliste ---------------------------------------------- */
+  .liste { display: flex; flex-direction: column; gap: 14px; }
+  .gruppe { display: flex; flex-direction: column; gap: 6px; }
+  .gruppe-kopf { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .kand {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 8px;
+    width: 100%; text-align: left; cursor: pointer;
+    background: var(--flaeche); color: inherit;
+    border: 1px solid var(--linie); border-left: 3px solid var(--linie-2);
+    border-radius: var(--r); padding: 8px 10px; font: inherit;
+  }
+  .kand:hover { border-color: var(--linie-2); background: var(--flaeche-2); }
+  .kand[aria-current="true"] { border-color: var(--akzent); border-left-color: var(--akzent); background: var(--flaeche-2); }
+  .kand:focus-visible { outline: 2px solid var(--akzent); outline-offset: 2px; }
+  .kand .nm { font-weight: 500; }
+  .kand .wert { font-family: var(--mono); font-size: 12px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+  .balken { grid-column: 1 / -1; position: relative; height: 4px; background: var(--flaeche-2); border-radius: 2px; overflow: hidden; }
+  .balken i { position: absolute; inset: 0 auto 0 0; background: var(--akzent); border-radius: 2px; }
+  .balken b { position: absolute; top: -2px; bottom: -2px; width: 1px; background: var(--linie-2); }
+  .skalennote { font-size: 11px; color: var(--text-3); font-family: var(--mono); }
+
+  /* --- Karten ------------------------------------------------------- */
+  .karte { background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--r); }
+  .karte + .karte { margin-top: 16px; }
+  .karte-kopf { padding: 12px 14px; border-bottom: 1px solid var(--linie); display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; }
+  .karte-leib { padding: 14px; }
+
+  .chip {
+    font-family: var(--mono); font-size: 11px; font-weight: 500;
+    padding: 2px 7px; border-radius: 99px; border: 1px solid var(--linie-2);
+    color: var(--text-2); white-space: nowrap;
+  }
+  .chip.gut { border-color: var(--gut); color: var(--gut); }
+  .chip.kritisch { border-color: var(--kritisch); color: var(--kritisch); }
+  .chip.warn { border-color: var(--patch); color: var(--patch); }
+
+  /* --- 3D ----------------------------------------------------------- */
+  .buehne { position: relative; background: var(--flaeche-2); border-bottom: 1px solid var(--linie); }
+  canvas#szene { display: block; width: 100%; height: clamp(300px, 54vh, 540px); touch-action: none; cursor: grab; }
+  canvas#szene.greift { cursor: grabbing; }
+  .tip {
+    position: absolute; pointer-events: none; z-index: 5;
+    background: var(--flaeche); border: 1px solid var(--linie-2); border-radius: 4px;
+    padding: 5px 8px; font-family: var(--mono); font-size: 11px; line-height: 1.45;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.14); white-space: nowrap;
+  }
+  .hinweis { position: absolute; left: 10px; bottom: 8px; font-size: 11px; color: var(--text-3); pointer-events: none; }
+
+  .regler { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; padding: 12px 14px; border-bottom: 1px solid var(--linie); }
+  .feld { display: flex; align-items: center; gap: 8px; }
+  .feld > span.lb { font-size: 12px; color: var(--text-2); }
+  .seg { display: inline-flex; border: 1px solid var(--linie-2); border-radius: var(--r); overflow: hidden; }
+  .seg label { position: relative; }
+  .seg input { position: absolute; opacity: 0; width: 100%; height: 100%; left: 0; top: 0; margin: 0; cursor: pointer; }
+  .seg span { display: block; padding: 5px 11px; font-size: 12.5px; color: var(--text-2); cursor: pointer; }
+  .seg label + label span { border-left: 1px solid var(--linie-2); }
+  .seg input:checked + span { background: var(--akzent); color: #fff; }
+  .seg input:focus-visible + span { outline: 2px solid var(--akzent); outline-offset: -2px; }
+  input[type="range"] { width: 130px; accent-color: var(--akzent); }
+  .schalter { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--text-2); cursor: pointer; }
+  .schalter input { accent-color: var(--akzent); margin: 0; }
+  button.knopf {
+    font: inherit; font-size: 12.5px; padding: 5px 11px; cursor: pointer;
+    background: var(--flaeche); color: var(--text); border: 1px solid var(--linie-2); border-radius: var(--r);
+  }
+  button.knopf:hover { background: var(--flaeche-2); }
+  button.knopf:focus-visible { outline: 2px solid var(--akzent); outline-offset: 2px; }
+
+  select#auflage {
+    font: inherit; font-size: 12.5px; padding: 4px 8px;
+    background: var(--flaeche); color: var(--text);
+    border: 1px solid var(--linie-2); border-radius: var(--r); max-width: 230px;
+  }
+  .merke {
+    padding: 10px 14px; border-bottom: 1px solid var(--linie);
+    font-size: 12.5px; color: var(--text-2); background: var(--flaeche-2);
+  }
+  .merke b { color: var(--text); font-weight: 600; }
+  .merke.achtung { border-left: 3px solid var(--patch); }
+
+  /* --- Legende ------------------------------------------------------ */
+  .legende { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--linie); font-size: 12px; color: var(--text-2); }
+  .lg { display: inline-flex; align-items: center; gap: 6px; }
+  .sw { width: 11px; height: 11px; border-radius: 50%; flex: none; box-shadow: 0 0 0 2px var(--flaeche); }
+  .sw.raute { border-radius: 2px; transform: rotate(45deg); background: none; border: 1.5px solid var(--text-2); }
+  .sw.ring { background: none; border: 2px solid var(--patch); }
+  .rampe { width: 108px; height: 9px; border-radius: 2px; flex: none;
+    background: linear-gradient(to right, var(--ramp-0), var(--ramp-3), var(--ramp-6), var(--ramp-9)); }
+
+  /* --- Profil ------------------------------------------------------- */
+  .profil { position: relative; padding: 12px 14px 6px; border-bottom: 1px solid var(--linie); }
+  .profil svg { display: block; width: 100%; height: 108px; }
+  .profil .tip { position: absolute; }
+  /* Schrift und Linien im Profil ueber CSS, nicht als Attribut: var() ist in
+     Praesentationsattributen nicht ueberall zuverlaessig. */
+  #profil text { font-family: var(--mono); font-size: 9px; fill: var(--text-3); }
+  #profil .gitter { stroke: var(--linie); stroke-width: 1; }
+  #profil .grenze { stroke: var(--linie-2); stroke-width: 1; stroke-dasharray: 4 3; }
+  #profil .kurve { fill: none; stroke: var(--akzent); stroke-width: 2; }
+  #profil .fuell { fill: var(--akzent); fill-opacity: 0.14; }
+  #profil .marke { stroke: var(--patch); stroke-width: 2; }
+  #profil .kreuz { stroke: var(--text-3); stroke-width: 1; opacity: 0; }
+
+  /* --- Tabellen ----------------------------------------------------- */
+  .tabellen { display: grid; grid-template-columns: repeat(auto-fit, minmax(258px, 1fr)); gap: 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+  caption { text-align: left; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-2); padding-bottom: 6px; }
+  th, td { text-align: left; padding: 5px 8px 5px 0; border-bottom: 1px solid var(--linie); vertical-align: baseline; }
+  th { font-weight: 500; color: var(--text-2); white-space: nowrap; }
+  td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  tr.getroffen td { color: var(--patch); }
+  .scroll { overflow-x: auto; }
+  .reste { font-family: var(--mono); font-size: 11.5px; color: var(--text-2); word-break: break-word; }
+
+  dl.sb { display: grid; grid-template-columns: minmax(96px, auto) minmax(0, 1fr); gap: 7px 14px; margin: 0; }
+  dl.sb dt { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-3); }
+  dl.sb dd { margin: 0; }
+
+  .fuss { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--linie); font-size: 12px; color: var(--text-3); display: flex; flex-direction: column; gap: 4px; }
+  code { font-family: var(--mono); font-size: 0.92em; background: var(--flaeche-2); padding: 1px 4px; border-radius: 3px; }
+
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <div class="kopf">
+    <h1>Rezeptorkandidaten R1</h1>
+    <span class="chip" id="stand">lädt …</span>
+  </div>
+  <p class="lead">
+    Apo/holo-Konformationsanalyse: welche Proteine ändern bei Ligandenbindung
+    ihre Form so stark und so zugänglich, dass ein Binder die beiden Zustände
+    unterscheiden kann. Orange markiert den Patch, also die Stelle, an die ein
+    Binder könnte. Zwei Größen sind dabei auseinanderzuhalten:
+    <b>Umgebungsänderung</b> ist das, was die Pipeline rechnet — wie stark sich
+    die Abstände eines Restes zu allen anderen ändern, unabhängig von jeder
+    Überlagerung. <b>Eigenbewegung</b> ist die Strecke, die er im Bild
+    zurücklegt, und die hängt davon ab, welcher Körper festgehalten wird. Ein
+    Rest kann hohe Umgebungsänderung und null Eigenbewegung haben: dann dreht
+    sich der andere Lappen um ihn.
+  </p>
+
+  <div class="tafel">
+    <nav class="liste" id="liste" aria-label="Kandidaten"></nav>
+
+    <div>
+      <section class="karte">
+        <div class="karte-kopf">
+          <div>
+            <h3 id="k-name">—</h3>
+            <p class="zahl" style="font-size:12px;color:var(--text-2)" id="k-paar"></p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px" id="k-chips"></div>
+        </div>
+
+        <div class="buehne">
+          <canvas id="szene"></canvas>
+          <div class="hinweis">ziehen = drehen · Rad = zoomen</div>
+          <div class="tip" id="tip3d" hidden></div>
+        </div>
+
+        <div class="regler">
+          <div class="feld">
+            <span class="lb">Färbung</span>
+            <div class="seg" role="radiogroup" aria-label="Färbung">
+              <label><input type="radio" name="modus" id="m-ddm" value="ddm" checked><span>Umgebung</span></label>
+              <label><input type="radio" name="modus" id="m-weg" value="weg"><span>Eigenbewegung</span></label>
+              <label><input type="radio" name="modus" id="m-koerper" value="koerper"><span>Starrkörper</span></label>
+              <label><input type="radio" name="modus" id="m-patch" value="patch"><span>nur Patch</span></label>
+            </div>
+          </div>
+          <div class="feld">
+            <label class="lb" for="auflage">festgehalten</label>
+            <select id="auflage"></select>
+          </div>
+          <div class="feld">
+            <label class="lb" for="morph">apo ↔ holo</label>
+            <input type="range" id="morph" min="0" max="100" value="100" step="1">
+            <span class="zahl" id="morph-wert" style="font-size:12px;color:var(--text-2);min-width:4ch">holo</span>
+          </div>
+          <button class="knopf" id="spielen" type="button">Bewegung zeigen</button>
+          <label class="schalter"><input type="checkbox" id="s-patch" checked> Patch</label>
+          <label class="schalter"><input type="checkbox" id="s-lig" checked> Ligand</label>
+          <label class="schalter"><input type="checkbox" id="s-apo"> apo-Spur</label>
+        </div>
+
+        <div class="legende" id="legende"></div>
+
+        <p class="merke" id="merke"></p>
+
+        <div class="profil">
+          <h2 style="margin-bottom:8px" id="profil-titel">Umgebungsänderung je Rest</h2>
+          <svg id="profil" role="img" aria-label="Verschiebung je Rest entlang der Sequenz"></svg>
+          <div class="tip" id="tipp" hidden></div>
+        </div>
+
+        <div class="karte-leib">
+          <div class="tabellen">
+            <div><table id="t-kenn"><caption>Kennzahlen</caption><tbody></tbody></table></div>
+            <div><table id="t-koerper"><caption>Starrkörper</caption><tbody></tbody></table></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="karte">
+        <div class="karte-kopf"><h2>Patches — wo ein Binder ansetzen könnte</h2></div>
+        <div class="karte-leib">
+          <div class="scroll"><table id="t-patch"><tbody></tbody></table></div>
+          <p id="p-rest" style="margin-top:10px;font-size:12.5px;color:var(--text-2)" hidden></p>
+          <p id="p-warn" style="margin-top:10px;font-size:12.5px;color:var(--text-2)" hidden></p>
+          <div class="scroll" style="margin-top:16px">
+            <table id="t-stufen"><caption>Zerlegungsstufen — <code>max_dist</code> entscheidet, was ein Patch ist</caption><tbody></tbody></table>
+          </div>
+        </div>
+      </section>
+
+      <section class="karte" id="lig-karte">
+        <div class="karte-kopf">
+          <h2>Ligand</h2>
+          <span class="chip" id="lig-chip"></span>
+        </div>
+        <div class="karte-leib">
+          <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start">
+            <div>
+              <div id="lig-bild" style="width:200px;height:200px;background:#fff;
+                   border:1px solid var(--linie);border-radius:var(--r);overflow:hidden"></div>
+              <p style="font-size:11px;color:var(--text-3);margin-top:6px;max-width:200px">
+                2D-Formel: <a id="lig-link" href="#" target="_blank" rel="noopener">PDBeChem</a>.
+                Weißer Grund, weil Strukturformeln so gelesen werden.
+              </p>
+            </div>
+            <div style="flex:1;min-width:0">
+              <div class="scroll"><table id="t-lig"><tbody></tbody></table></div>
+              <p id="lig-warn" style="margin-top:10px;font-size:12.5px;color:var(--text-2)"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="karte">
+        <div class="karte-kopf">
+          <h2>Löslichkeit — Sequenzdeskriptoren</h2>
+          <span class="chip warn">kein Vorhersagemodell</span>
+        </div>
+        <div class="karte-leib" id="loes-leib">
+          <p id="loes-vorwort" style="font-size:12.5px;color:var(--text-2);margin-bottom:12px"></p>
+          <div class="tabellen">
+            <div><table id="t-loes"><caption>Deskriptoren</caption><tbody></tbody></table></div>
+            <div>
+              <table id="t-loes-hinweis"><caption>Hinweise</caption><tbody></tbody></table>
+              <div id="fasta-box" style="margin-top:14px">
+                <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px">
+                  <h3 style="font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--text-2)">FASTA</h3>
+                  <button class="knopf" id="fasta-kopie" type="button">kopieren</button>
+                  <span id="fasta-status" style="font-size:11.5px;color:var(--text-3)"></span>
+                </div>
+                <textarea id="fasta" readonly rows="5" spellcheck="false"
+                  style="width:100%;font-family:var(--mono);font-size:11px;line-height:1.45;
+                         background:var(--flaeche-2);color:var(--text-2);border:1px solid var(--linie);
+                         border-radius:var(--r);padding:8px;resize:vertical"></textarea>
+                <p style="font-size:11.5px;color:var(--text-3);margin-top:6px">
+                  Für eine validierte Zahl diese Sequenz bei
+                  <a href="https://protein-sol.manchester.ac.uk/" target="_blank" rel="noopener">Protein-Sol</a>
+                  einsetzen — ein trainiertes Modell auf E.-coli-Daten, das sich hier nicht nachbauen lässt.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="karte">
+        <div class="karte-kopf"><h2>Steckbrief</h2></div>
+        <div class="karte-leib"><dl class="sb" id="t-sb"></dl></div>
+      </section>
+    </div>
+  </div>
+
+  <div class="fuss">
+    <span>Erzeugt aus den <code>config_*.json</code> des Repos durch <code>build_site.py</code>; die Zahlen stammen aus denselben Funktionen wie die Reports in <code>runs/</code>.</span>
+    <span>Gezeigt wird nur die Cα-Spur. Der Regler interpoliert geradlinig zwischen apo und holo — das ist eine Darstellung der Endzustände, keine berechnete Trajektorie.</span>
+  </div>
+</div>
+
+<script>
+(() => {
+  "use strict";
+
+  const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const RAMPE = () => Array.from({length: 10}, (_, i) => css(`--ramp-${i}`));
+
+  let daten = null, aktiv = null, animation = null;
+  const sicht = { rotX: 0.35, rotY: 0.6, zoom: 1, t: 1, modus: "ddm",
+                  patch: true, lig: true, apo: false, auflage: 0 };
+
+  // Die zwei Groessen, die man nicht verwechseln darf.
+  const GROESSEN = {
+    ddm: {
+      titel: "Umgebungsänderung je Rest",
+      kurz: "Umgebungsänderung",
+      werte: (k) => k.ddm,
+      hilfe: "mittlere Änderung der Abstände zu allen anderen Resten, " +
+             "superpositionsfrei — nicht die Eigenbewegung des Restes",
+    },
+    weg: {
+      titel: "Eigenbewegung je Rest",
+      kurz: "Eigenbewegung",
+      werte: (k) => k._weg,
+      hilfe: "Strecke, die der Rest im Bild zurücklegt — abhängig davon, " +
+             "welcher Körper festgehalten wird",
+    },
+  };
+
+  /* Holo-Lage, Ligand und Eigenbewegung fuer die gewaehlte Auflage.
+     Die Auflage ist eine Wahl der Darstellung: sie legt fest, welcher Teil
+     stillsteht. Ein Patch im festgehaltenen Koerper bewegt sich im Bild
+     zwangsläufig nicht -- das ist kein Befund, sondern das Bezugssystem. */
+  function baueFit() {
+    const k = aktiv, a = k.auflagen[sicht.auflage] || k.auflagen[0];
+    const R = a.R, t = a.t;
+    const dreh = (p) => [
+      R[0] * p[0] + R[1] * p[1] + R[2] * p[2] + t[0],
+      R[3] * p[0] + R[4] * p[1] + R[5] * p[2] + t[1],
+      R[6] * p[0] + R[7] * p[1] + R[8] * p[2] + t[2],
+    ];
+    k._holo = k.holo_roh.map(dreh);
+    k._lig = k.ligand_roh.map(dreh);
+    k._weg = k._holo.map((p, i) => {
+      const q = k.apo[i];
+      return Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]);
+    });
+    k._auflage = a;
+  }
+
+  /* ---------- Daten ---------- */
+  fetch("daten.json").then(r => {
+    if (!r.ok) throw new Error(r.status);
+    return r.json();
+  }).then(d => {
+    daten = d;
+    document.getElementById("stand").textContent =
+      `${d.kandidaten.length} Kandidaten`;
+    bauListe();
+    waehle(d.kandidaten[0].id);
+  }).catch(e => {
+    document.getElementById("stand").textContent = "daten.json nicht geladen";
+    document.getElementById("k-name").textContent = "Daten fehlen";
+    document.getElementById("k-paar").textContent =
+      "build_site.py ausführen, damit site/daten.json entsteht (" + e.message + ")";
+  });
+
+  /* ---------- Kandidatenliste ---------- */
+  const SKALA = 3.0;            // Balkenmaßstab in A, fuer alle gleich
+  const RAUSCHEN = 0.5;         // darunter ist es Rauschen -- Marke im Balken
+
+  function bauListe() {
+    const nav = document.getElementById("liste");
+    nav.textContent = "";
+    const titel = { hits: "Weiterverfolgt", miss: "Verworfen", unsortiert: "Unsortiert" };
+    for (const s of ["hits", "unsortiert", "miss"]) {
+      const ks = daten.kandidaten.filter(k => k.schublade === s);
+      if (!ks.length) continue;
+      const g = document.createElement("div");
+      g.className = "gruppe";
+      const kopf = document.createElement("div");
+      kopf.className = "gruppe-kopf";
+      const h = document.createElement("h2");
+      h.textContent = titel[s] || s;
+      const note = document.createElement("span");
+      note.className = "skalennote";
+      note.textContent = "0–3 Å";
+      kopf.append(h, note);
+      g.append(kopf);
+
+      for (const k of ks) {
+        const b = document.createElement("button");
+        b.className = "kand";
+        b.type = "button";
+        b.dataset.id = k.id;
+        b.setAttribute("aria-current", "false");
+
+        const nm = document.createElement("span");
+        nm.className = "nm";
+        nm.textContent = kurz(k);
+        const w = document.createElement("span");
+        w.className = "wert";
+        w.textContent = k.ddm_mittel.toFixed(2) + " Å";
+        const bar = document.createElement("span");
+        bar.className = "balken";
+        const i = document.createElement("i");
+        i.style.width = Math.min(100, k.ddm_mittel / SKALA * 100).toFixed(1) + "%";
+        if (k.schublade === "miss") i.style.background = "var(--linie-2)";
+        const mark = document.createElement("b");
+        mark.style.left = (RAUSCHEN / SKALA * 100).toFixed(1) + "%";
+        mark.title = "Rauschgrenze 0,5 Å";
+        bar.append(i, mark);
+        b.append(nm, w, bar);
+        b.addEventListener("click", () => waehle(k.id));
+        g.append(b);
+      }
+      nav.append(g);
+    }
+  }
+
+  function kurz(k) {
+    const p = k.steckbrief && k.steckbrief.protein;
+    const name = p ? p.split(",")[0].trim() : k.id;
+    return k.id.includes("_") ? name + " · " + k.id.split("_").slice(1).join(" ") : name;
+  }
+
+  /* ---------- Auswahl ---------- */
+  function waehle(id) {
+    aktiv = daten.kandidaten.find(k => k.id === id);
+    if (!aktiv) return;
+    for (const b of document.querySelectorAll(".kand"))
+      b.setAttribute("aria-current", String(b.dataset.id === id));
+
+    // Pro Kandidat eine eigene Groesse, damit jedes Protein den Rahmen fuellt.
+    const r = Math.max(...aktiv.apo.map(p => Math.hypot(p[0], p[1], p[2])));
+    aktiv._r = r || 1;
+    aktiv._patchSet = new Set(aktiv.patches.flatMap(p => p.reste));
+    // Kernreste, die in keinem Patch landen, weil ihre Gruppe zu klein ist.
+    // Sie werden als offener Ring gezeichnet, damit sie nicht verschwinden.
+    aktiv._ohneSet = new Set(aktiv.ohne_patch);
+    stopp();
+    sicht.t = 1; sicht.zoom = 1; sicht.rotX = 0.35; sicht.rotY = 0.6;
+    sicht.auflage = 0;
+    document.getElementById("morph").value = "100";
+    document.getElementById("morph-wert").textContent = "holo";
+
+    // Auswahl der Auflage neu fuellen.
+    const sel = document.getElementById("auflage");
+    sel.textContent = "";
+    aktiv.auflagen.forEach((a, i) => {
+      const o = document.createElement("option");
+      o.value = String(i);
+      o.textContent = a.koerper
+        ? `Körper ${a.koerper} · ${a.n} Reste`
+        : `alle ${a.n} Reste`;
+      sel.append(o);
+    });
+    sel.value = "0";
+    sel.disabled = aktiv.auflagen.length < 2;
+
+    baueFit();
+    kopfzeile(); legende(); merke(); tabellen(); profil(); zeichne();
+  }
+
+  function kopfzeile() {
+    const k = aktiv;
+    document.getElementById("k-name").textContent = k.name;
+    document.getElementById("k-paar").textContent =
+      `${k.paar.apo} (${k.paar.apo_zustand}) → ${k.paar.holo} (${k.paar.holo_zustand}) · ` +
+      `${k.reste.length} gemeinsame Reste`;
+    const box = document.getElementById("k-chips");
+    box.textContent = "";
+    const chips = [];
+    chips.push(k.schublade === "hits"
+      ? { t: "weiterverfolgt", c: "gut" }
+      : k.schublade === "miss" ? { t: "verworfen", c: "kritisch" } : { t: k.schublade, c: "" });
+    chips.push({ t: "Modus " + k.modus, c: "" });
+    if (k.ligandcode) chips.push({ t: "Ligand " + k.ligandcode, c: "" });
+    if (k.verkettet) chips.push({ t: "Patch verkettet", c: "warn" });
+    for (const c of chips) {
+      const s = document.createElement("span");
+      s.className = "chip " + c.c;
+      s.textContent = c.t;
+      box.append(s);
+    }
+  }
+
+  /* ---------- Legende ---------- */
+  function legende() {
+    const el = document.getElementById("legende");
+    el.textContent = "";
+    const add = (kind, label, farbe) => {
+      const w = document.createElement("span");
+      w.className = "lg";
+      const s = document.createElement("span");
+      if (kind === "rampe") s.className = "rampe";
+      else if (kind === "ring") s.className = "sw ring";
+      else { s.className = "sw" + (kind === "raute" ? " raute" : ""); if (farbe) s.style.background = farbe; }
+      const t = document.createElement("span");
+      t.textContent = label;
+      w.append(s, t);
+      el.append(w);
+    };
+
+    if (GROESSEN[sicht.modus]) {
+      const g = GROESSEN[sicht.modus];
+      add("rampe", `${g.kurz} 0 – ${skala().max.toFixed(1)} Å`);
+    } else if (sicht.modus === "koerper") {
+      const ki = aktiv.koerper_info;
+      if (!ki.length) add("punkt", "keine Zerlegung möglich", "var(--linie-2)");
+      if (ki[0]) add("punkt", `Körper 1 · Reste ${ki[0].von}–${ki[0].bis}`, "var(--akzent)");
+      if (ki[1]) add("punkt", `Körper 2 · Reste ${ki[1].von}–${ki[1].bis}`, "var(--koerper2)");
+      if (ki.length > 2) add("punkt", `${ki.length - 2} weitere Körper + Scharnier`, "var(--linie-2)");
+    } else {
+      add("punkt", "Rückgrat", "var(--linie-2)");
+    }
+    if (sicht.patch && aktiv._patchSet.size)
+      add("punkt", `Patch · ${aktiv._patchSet.size} Reste`, "var(--patch)");
+    if (sicht.patch && aktiv._ohneSet.size)
+      add("ring", `Kernrest ohne Patch · ${aktiv._ohneSet.size}`);
+    if (sicht.lig && aktiv.ligand_roh.length)
+      add("raute", "Ligand " + (aktiv.ligandcode || ""));
+    if (sicht.apo) add("punkt", "apo-Spur", "var(--text-3)");
+  }
+
+  /* Die aktuell gefaerbte Groesse samt Maximum. Bei "Starrkoerper" und
+     "nur Patch" bleibt das Profil auf der Umgebungsaenderung. */
+  function skala() {
+    const g = GROESSEN[sicht.modus] || GROESSEN.ddm;
+    const w = g.werte(aktiv);
+    return { g, w, max: Math.max(...w) };
+  }
+
+  /* ---------- Merksatz unter der Buehne ---------- */
+  function merke() {
+    const el = document.getElementById("merke");
+    const k = aktiv, a = k._auflage;
+    const starre = k.patches.filter(p => p.starr);
+    el.className = "merke" + (starre.length ? " achtung" : "");
+    el.textContent = "";
+
+    const satz = (txt, fett) => {
+      const s = document.createElement(fett ? "b" : "span");
+      s.textContent = txt;
+      el.append(s);
+    };
+
+    if (starre.length) {
+      satz(starre.length === k.patches.length
+        ? "Jeder Patch hier liegt in einem einzigen Starrkörper: "
+        : `${starre.length} von ${k.patches.length} Patches liegen in einem einzigen Starrkörper: `, true);
+      satz("Die Eigenform ändert sich um höchstens " +
+        Math.max(...starre.map(p => p.eigen_max)).toFixed(2) +
+        " Å, also weniger als das Rauschband von 0,5 Å. An so einer Stelle sind apo und holo gleich geformt — ein Binder kann die Zustände dort nicht unterscheiden, wie groß das Signal im übrigen Protein auch ist. ");
+    }
+    satz("Festgehalten ist " + (a.koerper ? `Körper ${a.koerper}` : "das ganze Protein") +
+      `, darum stehen dessen ${a.n} Reste im Bild still. ` +
+      "Die Färbung „Umgebung“ ist davon unabhängig, „Eigenbewegung“ nicht.");
+  }
+
+  /* ---------- 3D ---------- */
+  const cv = document.getElementById("szene");
+  const ctx = cv.getContext("2d");
+  let W = 0, H = 0;
+
+  function groesse() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const r = cv.getBoundingClientRect();
+    W = r.width; H = r.height;
+    cv.width = Math.round(W * dpr);
+    cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  new ResizeObserver(() => { groesse(); if (aktiv) zeichne(); }).observe(cv);
+
+  function punkte() {
+    // Morph, Drehung, orthografische Projektion. Orthografisch, weil
+    // Perspektive bei einem Molekuel Abstaende verfaelscht.
+    const k = aktiv, t = sicht.t;
+    const cx = Math.cos(sicht.rotX), sx = Math.sin(sicht.rotX);
+    const cy = Math.cos(sicht.rotY), sy = Math.sin(sicht.rotY);
+    const s = Math.min(W, H) / (2.35 * k._r) * sicht.zoom;
+    const dreh = (p) => {
+      const x1 = p[0] * cy + p[2] * sy;
+      const z1 = -p[0] * sy + p[2] * cy;
+      const y1 = p[1] * cx - z1 * sx;
+      const z2 = p[1] * sx + z1 * cx;
+      return [W / 2 + x1 * s, H / 2 - y1 * s, z2];
+    };
+    const q = new Array(k.reste.length);
+    for (let i = 0; i < q.length; i++) {
+      const a = k.apo[i], b = k._holo[i];
+      q[i] = dreh(t === 1 ? b : t === 0 ? a
+        : [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t]);
+    }
+    return { q, apo: sicht.apo ? k.apo.map(dreh) : null,
+             lig: k._lig.map(dreh), s };
+  }
+
+  let letzte = null;
+
+  // getComputedStyle ist teuer -- einmal pro Bild auslesen, nicht pro Rest.
+  function farben() {
+    const p = {
+      rampe: RAMPE(), akzent: css("--akzent"), koerper2: css("--koerper2"),
+      linie2: css("--linie-2"), flaeche: css("--flaeche"),
+      patch: css("--patch"), text2: css("--text-2"), text3: css("--text-3"),
+    };
+    const k = aktiv;
+    const sk = GROESSEN[sicht.modus] ? skala() : null;
+    p.rest = new Array(k.reste.length);
+    for (let i = 0; i < p.rest.length; i++) {
+      if (sk) {
+        const v = sk.max > 0 ? sk.w[i] / sk.max : 0;
+        p.rest[i] = p.rampe[Math.max(0, Math.min(9, Math.round(v * 9)))];
+      } else if (sicht.modus === "koerper") {
+        const b = k.koerper[i];
+        p.rest[i] = b === 0 ? p.akzent : b === 1 ? p.koerper2 : p.linie2;
+      } else {
+        p.rest[i] = p.linie2;
+      }
+    }
+    return p;
+  }
+
+  function zeichne() {
+    if (!aktiv || !W) return;
+    const k = aktiv, P = punkte(), F = farben();
+    letzte = P;
+    ctx.clearRect(0, 0, W, H);
+
+    // apo-Geisterspur zuerst, ganz hinten.
+    if (P.apo) {
+      ctx.strokeStyle = F.text3;
+      ctx.globalAlpha = 0.5; ctx.lineWidth = 1; ctx.lineCap = "round";
+      ctx.beginPath();
+      for (let i = 0; i < P.apo.length - 1; i++) {
+        if (k.reste[i + 1] - k.reste[i] !== 1) continue;
+        ctx.moveTo(P.apo[i][0], P.apo[i][1]);
+        ctx.lineTo(P.apo[i + 1][0], P.apo[i + 1][1]);
+      }
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+    }
+
+    // Rueckgrat als Segmente, von hinten nach vorn -- das gibt die Tiefe,
+    // ohne dass ein 3D-Framework nötig wäre.
+    const seg = [];
+    for (let i = 0; i < P.q.length - 1; i++) {
+      if (k.reste[i + 1] - k.reste[i] !== 1) continue;
+      seg.push([i, (P.q[i][2] + P.q[i + 1][2]) / 2]);
+    }
+    seg.sort((a, b) => a[1] - b[1]);
+    const zmin = Math.min(...P.q.map(p => p[2])), zmax = Math.max(...P.q.map(p => p[2]));
+    const sp = zmax - zmin || 1;
+    ctx.lineCap = "round";
+    for (const [i, z] of seg) {
+      const tief = (z - zmin) / sp;                 // 0 hinten, 1 vorn
+      ctx.globalAlpha = 0.3 + 0.7 * tief;
+      ctx.lineWidth = (1.4 + 2.0 * tief) * Math.min(1.8, sicht.zoom);
+      ctx.strokeStyle = F.rest[i];
+      ctx.beginPath();
+      ctx.moveTo(P.q[i][0], P.q[i][1]);
+      ctx.lineTo(P.q[i + 1][0], P.q[i + 1][1]);
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+
+    // Ligand: eigene Form statt vierter Farbe.
+    if (sicht.lig && P.lig.length) {
+      ctx.strokeStyle = F.text2;
+      ctx.lineWidth = 1.5;
+      ctx.fillStyle = F.flaeche;
+      for (const p of P.lig) {
+        const r = 3.1 * Math.min(1.8, sicht.zoom);
+        ctx.beginPath();
+        ctx.moveTo(p[0], p[1] - r); ctx.lineTo(p[0] + r, p[1]);
+        ctx.lineTo(p[0], p[1] + r); ctx.lineTo(p[0] - r, p[1]);
+        ctx.closePath();
+        ctx.fill(); ctx.stroke();
+      }
+    }
+
+    // Patch zuletzt, mit 2px-Ring in Flaechenfarbe, damit sich ueberlappende
+    // Kugeln nicht zu einem Fleck verschmelzen.
+    if (sicht.patch && (aktiv._patchSet.size || aktiv._ohneSet.size)) {
+      const idx = [];
+      for (let i = 0; i < k.reste.length; i++)
+        if (aktiv._patchSet.has(k.reste[i]) || aktiv._ohneSet.has(k.reste[i])) idx.push(i);
+      idx.sort((a, b) => P.q[a][2] - P.q[b][2]);
+      for (const i of idx) {
+        const p = P.q[i];
+        const r = (3.6 + 1.6 * ((p[2] - zmin) / sp)) * Math.min(1.8, sicht.zoom);
+        ctx.beginPath(); ctx.arc(p[0], p[1], r + 2, 0, 6.2832);
+        ctx.fillStyle = F.flaeche; ctx.fill();
+        ctx.beginPath(); ctx.arc(p[0], p[1], r, 0, 6.2832);
+        if (aktiv._patchSet.has(k.reste[i])) {
+          ctx.fillStyle = F.patch; ctx.fill();
+        } else {
+          // Offener Ring: im Kern, aber die Gruppe blieb unter patch_min.
+          ctx.fillStyle = F.flaeche; ctx.fill();
+          ctx.strokeStyle = F.patch; ctx.lineWidth = 2; ctx.stroke();
+        }
+      }
+    }
+  }
+
+  /* ---------- Maus / Finger ---------- */
+  let zieht = false, lx = 0, ly = 0;
+  cv.addEventListener("pointerdown", (e) => {
+    zieht = true; lx = e.clientX; ly = e.clientY;
+    cv.classList.add("greift"); cv.setPointerCapture(e.pointerId);
+  });
+  cv.addEventListener("pointerup", (e) => {
+    zieht = false; cv.classList.remove("greift");
+    try { cv.releasePointerCapture(e.pointerId); } catch (_) {}
+  });
+  cv.addEventListener("pointermove", (e) => {
+    if (zieht) {
+      sicht.rotY += (e.clientX - lx) * 0.008;
+      sicht.rotX += (e.clientY - ly) * 0.008;
+      sicht.rotX = Math.max(-1.5, Math.min(1.5, sicht.rotX));
+      lx = e.clientX; ly = e.clientY;
+      zeichne();
+      document.getElementById("tip3d").hidden = true;
+      return;
+    }
+    schweben(e);
+  });
+  cv.addEventListener("pointerleave", () => {
+    document.getElementById("tip3d").hidden = true;
+  });
+  cv.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    sicht.zoom = Math.max(0.45, Math.min(4, sicht.zoom * (e.deltaY < 0 ? 1.12 : 0.893)));
+    zeichne();
+  }, { passive: false });
+
+  function schweben(e) {
+    if (!letzte || !aktiv) return;
+    const r = cv.getBoundingClientRect();
+    const mx = e.clientX - r.left, my = e.clientY - r.top;
+    let best = -1, bd = 169;                     // 13px Radius
+    for (let i = 0; i < letzte.q.length; i++) {
+      const d = (letzte.q[i][0] - mx) ** 2 + (letzte.q[i][1] - my) ** 2;
+      if (d < bd) { bd = d; best = i; }
+    }
+    const tip = document.getElementById("tip3d");
+    if (best < 0) { tip.hidden = true; return; }
+    zeigeTip(tip, best, mx, my, r.width);
+  }
+
+  function zeigeTip(tip, i, mx, my, breite) {
+    const k = aktiv, n = k.reste[i];
+    // Beide Groessen immer zusammen, damit der Unterschied sichtbar ist.
+    const teile = [
+      `Rest ${n}`,
+      `Umgebung ${k.ddm[i].toFixed(2)} Å`,
+      `Eigenbewegung ${k._weg[i].toFixed(2)} Å`,
+      `SASA ${k.sasa[i].toFixed(0)} Å²`,
+    ];
+    if (k._patchSet.has(n)) teile.push("im Patch");
+    else if (k._ohneSet.has(n)) teile.push("Kernrest, Gruppe zu klein");
+    const b = k.koerper[i];
+    if (b >= 0) teile.push(`Starrkörper ${b + 1}`);
+    tip.textContent = "";
+    teile.forEach((t, j) => {
+      const d = document.createElement("div");
+      d.textContent = t;
+      if (j === 0) d.style.fontWeight = "600";
+      if (t === "im Patch" || t.startsWith("Kernrest")) d.style.color = "var(--patch)";
+      tip.append(d);
+    });
+    tip.hidden = false;
+    const w = tip.offsetWidth;
+    tip.style.left = Math.max(4, Math.min(breite - w - 4, mx + 14)) + "px";
+    tip.style.top = Math.max(4, my - 10) + "px";
+  }
+
+  /* ---------- Profil (Flaeche je Rest) ---------- */
+  function profil() {
+    const k = aktiv, svg = document.getElementById("profil");
+    svg.textContent = "";
+    // In CSS-Pixeln zeichnen: ein gestreckter viewBox wuerde die Schrift
+    // mitziehen. Dafuer bei jeder Breitenaenderung neu zeichnen.
+    const h = 108, pl = 42, pr = 8, pt = 8, pb = 22;
+    const w = Math.max(240, Math.round(svg.clientWidth || svg.getBoundingClientRect().width || 640));
+    svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+    const n = k.reste.length;
+    const sk = skala();
+    const werte = sk.w;
+    const max = Math.max(sk.max, 0.6);
+    document.getElementById("profil-titel").textContent =
+      sk.g.titel + " — " + sk.g.hilfe;
+    const X = (i) => pl + (w - pl - pr) * (n === 1 ? 0 : i / (n - 1));
+    const Y = (v) => h - pb - (h - pb - pt) * (v / max);
+    const el = (t, a) => {
+      const e = document.createElementNS("http://www.w3.org/2000/svg", t);
+      for (const [key, val] of Object.entries(a)) e.setAttribute(key, val);
+      return e;
+    };
+
+    // Zurueckhaltendes Gitter mit echten Werten.
+    for (const v of [0, max / 2, max]) {
+      svg.append(el("line", { class: "gitter", x1: pl, x2: w - pr, y1: Y(v), y2: Y(v) }));
+      const tx = el("text", { x: pl - 6, y: Y(v) + 3.5, "text-anchor": "end" });
+      tx.textContent = v.toFixed(1);
+      svg.append(tx);
+    }
+    // Rauschgrenze -- die Linie, unter der nichts zaehlt.
+    if (max > 0.5) {
+      svg.append(el("line", { class: "grenze", x1: pl, x2: w - pr, y1: Y(0.5), y2: Y(0.5) }));
+      const t2 = el("text", { x: w - pr, y: Y(0.5) - 4, "text-anchor": "end" });
+      t2.textContent = "Rauschen 0,5 Å";
+      svg.append(t2);
+    }
+
+    let d = `M ${X(0)} ${Y(werte[0])}`;
+    for (let i = 1; i < n; i++) d += ` L ${X(i)} ${Y(werte[i])}`;
+    svg.append(el("path", { class: "fuell",
+      d: d + ` L ${X(n - 1)} ${Y(0)} L ${X(0)} ${Y(0)} Z` }));
+    svg.append(el("path", { class: "kurve", d }));
+
+    // Patchreste als Marken auf der Grundlinie.
+    for (let i = 0; i < n; i++) {
+      if (!k._patchSet.has(k.reste[i])) continue;
+      svg.append(el("line", { class: "marke", x1: X(i), x2: X(i), y1: h - pb, y2: h - pb + 7 }));
+    }
+    const lb = el("text", { x: pl, y: h - 2 });
+    lb.textContent = `Rest ${k.reste[0]}`;
+    svg.append(lb);
+    const lb2 = el("text", { x: w - pr, y: h - 2, "text-anchor": "end" });
+    lb2.textContent = k._patchSet.size
+      ? `${k.reste[n - 1]} · orange = Patch`
+      : `${k.reste[n - 1]} · kein Patch`;
+    svg.append(lb2);
+
+    const kreuz = el("line", { class: "kreuz", x1: 0, x2: 0, y1: pt, y2: h - pb });
+    svg.append(kreuz);
+
+    const tipp = document.getElementById("tipp");
+    const feld = svg.parentElement;
+    svg.addEventListener("pointermove", (e) => {
+      const r = svg.getBoundingClientRect();
+      const frac = (e.clientX - r.left) / r.width;
+      const i = Math.max(0, Math.min(n - 1,
+        Math.round((frac * w - pl) / (w - pl - pr) * (n - 1))));
+      kreuz.setAttribute("x1", X(i)); kreuz.setAttribute("x2", X(i));
+      kreuz.style.opacity = "1";
+      const fr = feld.getBoundingClientRect();
+      zeigeTip(tipp, i, e.clientX - fr.left, e.clientY - fr.top + 14, fr.width);
+    });
+    svg.addEventListener("pointerleave", () => {
+      kreuz.style.opacity = "0";
+      tipp.hidden = true;
+    });
+  }
+
+  // Breite geaendert -> Profil neu zeichnen, damit die Schrift stimmt.
+  let pw = 0;
+  new ResizeObserver((eintraege) => {
+    const b = Math.round(eintraege[0].contentRect.width);
+    if (aktiv && b && b !== pw) { pw = b; profil(); }
+  }).observe(document.getElementById("profil"));
+
+  /* ---------- Tabellen ---------- */
+  function zeile(tb, label, wert, klasse) {
+    const tr = document.createElement("tr");
+    const th = document.createElement("th");
+    th.textContent = label;
+    const td = document.createElement("td");
+    td.className = "n " + (klasse || "");
+    td.textContent = wert;
+    tr.append(th, td);
+    tb.append(tr);
+  }
+
+  function tabellen() {
+    const k = aktiv;
+
+    const kenn = document.querySelector("#t-kenn tbody");
+    kenn.textContent = "";
+    zeile(kenn, "DDM mittel", k.ddm_mittel.toFixed(2) + " Å");
+    zeile(kenn, "DDM max", k.ddm_max.toFixed(2) + " Å");
+    zeile(kenn, "Reste im Kern", String(k.kern.length));
+    zeile(kenn, "davon exponiert", String(k.kern_exponiert.length));
+    zeile(kenn, "Patchreste", String(k._patchSet.size));
+    zeile(kenn, "Kernreste ohne Patch",
+      k.ohne_patch.length
+        ? `${k.ohne_patch.length}  (${k.ohne_patch_flaeche.toFixed(0)} Å²)`
+        : "0");
+    zeile(kenn, "Modus", k.modus);
+    zeile(kenn, "Report", (k.report || "—").replace(/^runs\//, ""));
+
+    const kb = document.querySelector("#t-koerper tbody");
+    kb.textContent = "";
+    if (!k.koerper_info.length) {
+      const tr = document.createElement("tr");
+      const td = document.createElement("td");
+      td.colSpan = 2;
+      td.textContent = "Keine Zerlegung — kein Teil bewegt sich gegen einen anderen.";
+      tr.append(td); kb.append(tr);
+    } else {
+      const kopf = document.createElement("tr");
+      for (const t of ["Körper", "Reste", "n", "intern ø", "intern max"]) {
+        const th = document.createElement("th");
+        th.textContent = t;
+        if (t !== "Körper" && t !== "Reste") th.className = "n";
+        kopf.append(th);
+      }
+      kb.append(kopf);
+      k.koerper_info.forEach((b, i) => {
+        const tr = document.createElement("tr");
+        const c = [String(i + 1), `${b.von}–${b.bis}`, String(b.n),
+                   b.intern.toFixed(2) + " Å", b.intern_max.toFixed(2) + " Å"];
+        c.forEach((v, j) => {
+          const td = document.createElement("td");
+          td.textContent = v;
+          if (j >= 2) td.className = "n";
+          if (j === 0) td.style.color = i === 0 ? "var(--akzent)"
+            : i === 1 ? "var(--koerper2)" : "var(--text-2)";
+          tr.append(td);
+        });
+        kb.append(tr);
+      });
+    }
+
+    // --- Patches ---
+    const pt = document.querySelector("#t-patch tbody");
+    pt.textContent = "";
+    const spalten = ["#", "Reste", "n", "Fläche", "Durchm.",
+                     "Eigenform Δ", "Körper", "bewegl.", "Abstand Ligand"];
+    const kopf = document.createElement("tr");
+    for (const t of spalten) {
+      const th = document.createElement("th");
+      th.textContent = t;
+      if (!["#", "Reste", "Körper"].includes(t)) th.className = "n";
+      if (t === "Eigenform Δ") th.title =
+        "Größte Änderung der Abstände innerhalb des Patches. Unter 0,5 Å ist " +
+        "die Form in apo und holo dieselbe.";
+      kopf.append(th);
+    }
+    pt.append(kopf);
+
+    if (!k.patches.length) {
+      const tr = document.createElement("tr");
+      const td = document.createElement("td");
+      td.colSpan = spalten.length;
+      td.textContent = "Kein zusammenhängendes, zugängliches Epitop.";
+      tr.append(td); pt.append(tr);
+    }
+    k.patches.forEach((p, i) => {
+      const tr = document.createElement("tr");
+      const imFenster = p.flaeche >= 700 && p.flaeche <= 900;
+      const zellen = [
+        String(i + 1),
+        p.reste.join(", "),
+        String(p.reste.length),
+        p.flaeche.toFixed(0) + " Å²",
+        p.durchmesser.toFixed(1) + " Å",
+        p.eigen_max.toFixed(2) + " Å",
+        p.koerper.length ? p.koerper.join(", ") : "—",
+        p.beweglich != null ? p.beweglich.toFixed(0) + " %" : "—",
+        p.lig_min != null ? `${p.lig_min.toFixed(1)}–${p.lig_max.toFixed(1)} Å` : "—",
+      ];
+      zellen.forEach((v, j) => {
+        const td = document.createElement("td");
+        td.textContent = v;
+        if (j === 1) td.className = "reste";
+        else if (j !== 0 && j !== 6) td.className = "n";
+        if (j === 3 && imFenster && !p.starr) {
+          td.style.color = "var(--patch)"; td.style.fontWeight = "600";
+        }
+        // Formgleich heisst: an dieser Stelle ist nichts zu unterscheiden.
+        if (j === 5 && p.starr) {
+          td.style.color = "var(--kritisch)"; td.style.fontWeight = "600";
+          td.textContent = v + "  formgleich";
+        }
+        tr.append(td);
+      });
+      pt.append(tr);
+    });
+
+    // Die Kernreste, die kein Patch geworden sind -- beim Namen nennen.
+    const rest = document.getElementById("p-rest");
+    if (k.ohne_patch.length) {
+      rest.hidden = false;
+      rest.textContent =
+        `Als offene Ringe gezeichnet: ${k.ohne_patch.join(", ")} — zusammen ` +
+        `${k.ohne_patch_flaeche.toFixed(0)} Å². Diese Reste stehen im Kern und sind ` +
+        `exponiert, bilden bei ${k.patch_max_dist} Å aber Gruppen unter ` +
+        `${k.patches.length ? "der Mindestgröße" : "drei Resten"}. Der Report listet sie ` +
+        `als Einzelreste; verschwinden sollen sie nicht.`;
+    } else {
+      rest.hidden = true;
+    }
+
+    // --- Stufenleiter ---
+    const st = document.querySelector("#t-stufen tbody");
+    st.textContent = "";
+    const skopf = document.createElement("tr");
+    for (const t of ["max_dist", "Patches", "Gruppen (Reste · Fläche · Durchmesser)"]) {
+      const th = document.createElement("th");
+      th.textContent = t;
+      if (t === "Patches") th.className = "n";
+      skopf.append(th);
+    }
+    st.append(skopf);
+    for (const s of k.stufen) {
+      const tr = document.createElement("tr");
+      const gross = s.gruppen.filter(g => !g.zu_klein);
+      const td1 = document.createElement("td");
+      td1.className = "n";
+      td1.textContent = s.md.toFixed(0) + " Å";
+      if (s.md === k.patch_max_dist) {
+        td1.style.color = "var(--akzent)"; td1.style.fontWeight = "600";
+        td1.textContent += "  ←";
+      }
+      const td2 = document.createElement("td");
+      td2.className = "n";
+      td2.textContent = String(gross.length);
+      const td3 = document.createElement("td");
+      td3.className = "reste";
+      td3.textContent = s.gruppen.map(g =>
+        `${g.n}·${g.flaeche.toFixed(0)}Å²·${g.durchmesser.toFixed(0)}Å` +
+        (g.zu_klein ? " (zu klein)" : "")).join("   ");
+      tr.append(td1, td2, td3);
+      st.append(tr);
+    }
+
+    const warn = document.getElementById("p-warn");
+    const roh = k.patches_roh[0];
+    if (k.verkettet && roh) {
+      warn.hidden = false;
+      warn.textContent =
+        `Der Report meldet hier einen Patch aus ${roh.reste.length} Resten mit ` +
+        `${roh.flaeche.toFixed(0)} Å² — der hat aber ${roh.durchmesser.toFixed(1)} Å ` +
+        `Durchmesser und ist damit kein Epitop, sondern zwei getrennte Gruppen, die ` +
+        `die Einfachverkettung über das Protein hinweg zusammengezogen hat. ` +
+        `Oben steht die Zerlegung bei ${k.patch_max_dist} Å. ` +
+        `Ein Scaffold-Paratop deckt 700–900 Å².`;
+    } else {
+      warn.hidden = false;
+      warn.textContent = roh
+        ? `Patchdurchmesser ${roh.durchmesser.toFixed(1)} Å, also nicht verkettet — ` +
+          `die Gruppe oben ist dieselbe wie im Report. Ein Scaffold-Paratop deckt 700–900 Å².`
+        : "Ein Scaffold-Paratop deckt 700–900 Å².";
+    }
+
+    ligandkarte();
+    loeslichkeit();
+
+    // --- Steckbrief ---
+    const sb = document.getElementById("t-sb");
+    sb.textContent = "";
+    const felder = [
+      ["protein", "Protein"], ["organismus", "Organismus"], ["analyt", "Analyt"],
+      ["rolle", "Sensorfunktion"], ["domaene", "Domänentyp"],
+      ["mechanismus", "Mechanismus"], ["mehrwert", "Mehrwert für R1"],
+      ["vorbehalt", "Vorbehalt"],
+    ];
+    let leer = true;
+    for (const [key, label] of felder) {
+      const v = k.steckbrief && k.steckbrief[key];
+      if (!v) continue;
+      leer = false;
+      const dt = document.createElement("dt");
+      dt.textContent = label;
+      const dd = document.createElement("dd");
+      dd.textContent = v;
+      if (key === "vorbehalt") dd.style.color = "var(--text-2)";
+      sb.append(dt, dd);
+    }
+    if (leer) {
+      const dd = document.createElement("dd");
+      dd.textContent = "Kein steckbrief-Block in " + k.config + ".";
+      sb.append(dd);
+    }
+  }
+
+  /* ---------- Ligand ---------- */
+  function ligandkarte() {
+    const k = aktiv;
+    const karte = document.getElementById("lig-karte");
+    const bild = document.getElementById("lig-bild");
+    const chip = document.getElementById("lig-chip");
+    const link = document.getElementById("lig-link");
+    const tb = document.querySelector("#t-lig tbody");
+    const warn = document.getElementById("lig-warn");
+    tb.textContent = "";
+
+    if (!k.ligandcode) {
+      karte.hidden = true;
+      return;
+    }
+    karte.hidden = false;
+    chip.textContent = k.ligandcode;
+    link.href = "https://www.ebi.ac.uk/pdbe-srv/pdbechem/chemicalCompound/show/" + k.ligandcode;
+    link.textContent = "PDBeChem " + k.ligandcode;
+
+    // Das SVG als <img> aus den eigenen Dateien -- ein externer Abruf waere
+    // im Artifact gesperrt, deshalb liegt es neben der Seite.
+    bild.textContent = "";
+    if (k.ligand_svg) {
+      const im = document.createElement("img");
+      im.src = k.ligand_svg;
+      im.alt = "Strukturformel " + k.ligandcode;
+      im.width = 200; im.height = 200;
+      im.style.display = "block";
+      bild.append(im);
+    } else {
+      const p = document.createElement("p");
+      p.style.cssText = "padding:12px;font-size:12px;color:#555";
+      p.textContent = "Keine Strukturformel geladen.";
+      bild.append(p);
+    }
+
+    const z = (a, b) => {
+      const tr = document.createElement("tr");
+      const th = document.createElement("th");
+      th.textContent = a;
+      const td = document.createElement("td");
+      td.textContent = b;
+      tr.append(th, td);
+      tb.append(tr);
+    };
+    z("Code", k.ligandcode);
+    z("Kopien in " + k.paar.holo.split(" ")[0],
+      k.ligand_kopien + (k.ligand_kopien > 1 ? " Reste" : " Rest"));
+    if (k.ligand_begleiter.length)
+      z("daneben in der Datei",
+        k.ligand_begleiter.map(b => `${b.code}×${b.n}`).join(", "));
+
+    // HETATM pro Kette -- Regel 3. Bei DctB ist genau hier zu sehen, dass
+    // das Succinat nicht in jeder Kette sitzt.
+    const kopf = document.createElement("tr");
+    const th = document.createElement("th");
+    th.colSpan = 2;
+    th.style.paddingTop = "10px";
+    th.textContent = "HETATM je Kette (ohne Wasser)";
+    kopf.append(th); tb.append(kopf);
+    for (const e of k.het_je_kette) {
+      const hat = e.reste.some(r => r.code === k.ligandcode);
+      const tr = document.createElement("tr");
+      const a = document.createElement("th");
+      a.textContent = "Kette " + e.kette;
+      if (!hat) a.style.color = "var(--patch)";
+      const b = document.createElement("td");
+      b.textContent = e.reste.map(r => `${r.code}×${r.n}`).join(", ") || "—";
+      if (!hat) b.style.color = "var(--patch)";
+      tr.append(a, b); tb.append(tr);
+    }
+
+    const ohne = k.het_je_kette.filter(e => !e.reste.some(r => r.code === k.ligandcode));
+    const teile = [];
+    if (k.ligand_kopien > 1)
+      teile.push(`Der Code ${k.ligandcode} kommt ${k.ligand_kopien}× vor — die Formel links ` +
+                 "zeigt eine Einheit, der gebundene Ligand ist entsprechend größer.");
+    if (k.ligand_begleiter.length)
+      teile.push("Gemischte Oligosaccharide und Ionen stehen unter eigenen Codes; " +
+                 "`ligandenabstand` filtert nur über einen davon.");
+    if (ohne.length) {
+      const mit = k.het_je_kette.filter(e => e.reste.some(r => r.code === k.ligandcode))
+        .map(e => e.kette);
+      teile.push(`${k.ligandcode} sitzt nur in Kette ${mit.join(", ") || "keiner"}, nicht in ` +
+                 `${ohne.map(e => e.kette).join(", ")}. Bei verzweigten Liganden ist das normal: ` +
+                 "Zucker stehen unter einer eigenen auth-Kette ohne Cα, so wie hier. " +
+                 "Zu prüfen ist, ob jede Kette in `holo` den Liganden wirklich gebunden hat — " +
+                 "bei DctB war sie es nicht (Regel 3).");
+    }
+    warn.textContent = teile.join(" ");
+  }
+
+  /* ---------- Loeslichkeit ---------- */
+  function loeslichkeit() {
+    const k = aktiv, L = k.loeslichkeit;
+    const leib = document.getElementById("loes-leib");
+    const tb = document.querySelector("#t-loes tbody");
+    const hb = document.querySelector("#t-loes-hinweis tbody");
+    const vor = document.getElementById("loes-vorwort");
+    tb.textContent = ""; hb.textContent = "";
+
+    if (!L) {
+      leib.querySelectorAll(".tabellen, #fasta-box").forEach(e => e.hidden = true);
+      vor.textContent = "Keine Sequenz in der Datei gefunden.";
+      return;
+    }
+    leib.querySelectorAll(".tabellen, #fasta-box").forEach(e => e.hidden = false);
+
+    vor.textContent =
+      `Berechnet aus der ${L.herkunft} der Kette ${k.paar.holo} ` +
+      `(${L.laenge} Reste, davon ${L.geloest} im Modell aufgelöst). ` +
+      "Alle Werte folgen exakt aus der Sequenz; ein Gesamturteil steht " +
+      "bewusst nicht dabei. Dieser Kandidat hat eine Kristallstruktur, ist " +
+      "also ohnehin exprimierbar — die Zahlen taugen zum Vergleich und für " +
+      "verkürzte Konstrukte. Der pI steht in zwei pKa-Sätzen da: ein " +
+      "anderes Werkzeug nennt einen anderen Wert, wenn es einen anderen Satz " +
+      "benutzt, und dieselbe Sequenz unterscheidet sich hier um bis zu " +
+      "0,6 Einheiten.";
+
+    const z = (label, wert, note) => {
+      const tr = document.createElement("tr");
+      const th = document.createElement("th");
+      th.textContent = label;
+      const td = document.createElement("td");
+      td.className = "n";
+      td.textContent = wert;
+      const td2 = document.createElement("td");
+      td2.style.color = "var(--text-3)";
+      td2.style.fontSize = "11.5px";
+      td2.textContent = note || "";
+      tr.append(th, td, td2);
+      tb.append(tr);
+    };
+    z("Länge", L.laenge + " Reste", L.unbekannt ? L.unbekannt + " unbekannt" : "");
+    z("GRAVY", (L.gravy >= 0 ? "+" : "") + L.gravy.toFixed(3),
+      L.gravy < 0 ? "hydrophil" : "im Mittel hydrophob");
+    z("max KD im 19er-Fenster", (L.fenster19_max >= 0 ? "+" : "") + L.fenster19_max.toFixed(2),
+      "ab Rest " + L.fenster19_ab);
+    z("Nettoladung pH 7", (L.nettoladung >= 0 ? "+" : "") + L.nettoladung.toFixed(1),
+      L.ladung_pro_rest.toFixed(4) + " je Rest");
+    z("pI (EMBOSS)", L.pi.toFixed(2), "EMBOSS-pKa-Satz");
+    z("pI (Bjellqvist)", L.pi_bjellqvist.toFixed(2),
+      "Satz hinter Expasy ProtParam — vergleichbar mit Protein-Sol");
+    z("Turn N/G/P/S", (L.turn_anteil * 100).toFixed(1) + " %");
+    z("hydrophob", (L.hydrophob_anteil * 100).toFixed(1) + " %",
+      "längste Folge " + L.longest_hydrophob);
+    z("geladen D/E/K/R", (L.geladen_anteil * 100).toFixed(1) + " %");
+    z("Cysteine", String(L.cys));
+    z("max KD im N-Terminus", (L.nterm_kd15 >= 0 ? "+" : "") + L.nterm_kd15.toFixed(2),
+      "15er ab Rest " + L.nterm_kd15_ab);
+
+    // Erkannte Vektor-Motive und dieselbe Rechnung ohne sie. Das ist der
+    // Unterschied zwischen "Protein bewertet" und "Vektor bewertet".
+    if (L.tags.length) {
+      const tr = document.createElement("tr");
+      const th = document.createElement("th");
+      th.colSpan = 3;
+      th.style.paddingTop = "10px";
+      th.style.color = "var(--patch)";
+      th.textContent = "Vektor-Motive am N-Terminus";
+      tr.append(th); tb.append(tr);
+      for (const t of L.tags) z(t.name, `Rest ${t.von}–${t.bis}`);
+      if (L.ohne_tag) {
+        const o = L.ohne_tag;
+        const tr2 = document.createElement("tr");
+        const th2 = document.createElement("th");
+        th2.colSpan = 3;
+        th2.style.paddingTop = "10px";
+        th2.textContent = `ohne die ersten ${L.tag_bis} Reste`;
+        tr2.append(th2); tb.append(tr2);
+        z("Länge", o.laenge + " Reste");
+        z("GRAVY", (o.gravy >= 0 ? "+" : "") + o.gravy.toFixed(3));
+        z("Nettoladung pH 7", (o.nettoladung >= 0 ? "+" : "") + o.nettoladung.toFixed(1));
+        z("pI (EMBOSS)", o.pi.toFixed(2));
+        z("pI (Bjellqvist)", o.pi_bjellqvist.toFixed(2));
+        z("Cysteine", String(o.cys));
+      }
+    }
+
+    if (!L.hinweise.length) {
+      const tr = document.createElement("tr");
+      const td = document.createElement("td");
+      td.textContent = "Keiner der ausgewerteten Punkte fällt auf.";
+      td.style.color = "var(--text-2)";
+      tr.append(td); hb.append(tr);
+    }
+    for (const h of L.hinweise) {
+      const tr = document.createElement("tr");
+      const td = document.createElement("td");
+      td.textContent = h;
+      tr.append(td); hb.append(tr);
+    }
+
+    document.getElementById("fasta").value = L.fasta;
+    document.getElementById("fasta-status").textContent = "";
+  }
+
+  document.getElementById("fasta-kopie").addEventListener("click", () => {
+    const ta = document.getElementById("fasta");
+    const st = document.getElementById("fasta-status");
+    // Kopieren kann abgelehnt werden -- dann wenigstens markieren.
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(ta.value)
+        .then(() => { st.textContent = "kopiert"; })
+        .catch(() => { ta.select(); st.textContent = "markiert — mit Strg+C kopieren"; });
+    } else {
+      ta.select();
+      st.textContent = "markiert — mit Strg+C kopieren";
+    }
+  });
+
+  /* ---------- Regler ---------- */
+  for (const id of ["m-ddm", "m-weg", "m-koerper", "m-patch"]) {
+    document.getElementById(id).addEventListener("change", (e) => {
+      sicht.modus = e.target.value;
+      legende(); profil(); zeichne();
+    });
+  }
+  document.getElementById("auflage").addEventListener("change", (e) => {
+    sicht.auflage = +e.target.value;
+    baueFit();
+    legende(); merke(); profil(); zeichne();
+  });
+  const mr = document.getElementById("morph");
+  mr.addEventListener("input", () => {
+    stopp();
+    sicht.t = +mr.value / 100;
+    document.getElementById("morph-wert").textContent =
+      sicht.t === 0 ? "apo" : sicht.t === 1 ? "holo" : sicht.t.toFixed(2);
+    zeichne();
+  });
+  for (const [id, feld] of [["s-patch", "patch"], ["s-lig", "lig"], ["s-apo", "apo"]]) {
+    document.getElementById(id).addEventListener("change", (e) => {
+      sicht[feld] = e.target.checked;
+      legende(); zeichne();
+    });
+  }
+
+  function stopp() {
+    if (animation) { cancelAnimationFrame(animation); animation = null; }
+    document.getElementById("spielen").textContent = "Bewegung zeigen";
+  }
+  document.getElementById("spielen").addEventListener("click", () => {
+    if (animation) { stopp(); return; }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      sicht.t = sicht.t > 0.5 ? 0 : 1;
+      mr.value = String(sicht.t * 100);
+      document.getElementById("morph-wert").textContent = sicht.t ? "holo" : "apo";
+      zeichne();
+      return;
+    }
+    document.getElementById("spielen").textContent = "anhalten";
+    const t0 = performance.now();
+    const lauf = (jetzt) => {
+      const ph = ((jetzt - t0) / 2600) % 1;
+      sicht.t = 0.5 - 0.5 * Math.cos(ph * 6.2832);
+      mr.value = String(Math.round(sicht.t * 100));
+      document.getElementById("morph-wert").textContent = sicht.t.toFixed(2);
+      zeichne();
+      animation = requestAnimationFrame(lauf);
+    };
+    animation = requestAnimationFrame(lauf);
+  });
+
+  // Theme-Wechsel: die Farben kommen aus CSS-Variablen, also neu zeichnen.
+  const mq = window.matchMedia("(prefers-color-scheme: dark)");
+  mq.addEventListener("change", () => { if (aktiv) { legende(); profil(); zeichne(); } });
+  new MutationObserver(() => { if (aktiv) { legende(); profil(); zeichne(); } })
+    .observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+  groesse();
+})();
+</script>

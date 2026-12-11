@@ -1,8 +1,18 @@
 {
   "name": "DctB Gegenprobe / Succinat gegen leere Kette im selben Kristall (3E4O)",
+  "steckbrief": {
+    "protein": "DctB, periplasmatische Sensordomaene einer Sensor-Histidinkinase",
+    "organismus": "Sinorhizobium meliloti",
+    "analyt": "Succinat (bzw. Malonat)",
+    "rolle": "Zweikomponenten-System fuer C4-Dicarboxylate: misst draussen und schaltet die Kinase drinnen. Anders als die uebrigen Kandidaten ein echter Sensor, kein Transportprotein.",
+    "domaene": "PAS-Doppeldomaene mit N-terminaler helikaler Dimerisierungsdomaene. Deposition: PAS DOMAIN, TRANSFERASE. Kein SBP.",
+    "mechanismus": "Kolben- bzw. Scherbewegung der PAS-Domaenen, keine Venusfliegenfalle.",
+    "mehrwert": "Die saubere Messung: beladene gegen unbeladene Kette in derselben Elementarzelle. Gleicher Puffer, gleiche Messung, gleiches SeMet-Protein -- der einzige Unterschied ist der Ligand. So muss eine Kontrolle aussehen.",
+    "vorbehalt": "Ergebnis: 0 Reste. Der Ligandeneffekt betraegt 0,23 A und liegt damit unter dem Rauschen zwischen den zwei apo-Ketten von 3E4Q (0,41 A)."
+  },
   "mode": "shift",
   "ordner": "ApoHolo/DctB_coords",
-  "ausgabe": "runs/dctb_gegenprobe.txt",
+  "ausgabe": "runs/miss/dctb_gegenprobe.txt",
   "strukturen": {
     "3e4q A": {
       "datei": "3e4q.cif",

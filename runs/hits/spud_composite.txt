@@ -91,3 +91,45 @@ Kriterien: > 15.0 A in 3ttk A, < 10.0 A in allen holo-Ketten
 
 === Epitop-Kandidaten ===
 Patch 1: 36, 37, 61, 64, 179, 222, 224, 225  (8 Reste, 441 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          346 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.353   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.97   ab Rest 268
+  Nettoladung pH 7 -2.9   (-0.0083 je Rest)
+  pI               6.07 (EMBOSS)   5.85 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.1 %
+  hydrophob        42.5 %   laengste Folge 5
+  geladen D/E/K/R  24.3 %
+  Cysteine         2
+  max KD N-Term    -0.07   15er-Fenster ab Rest 31
+  --- ohne die ersten 5 Reste (erkannte Vektor-Motive) ---
+  Laenge           341
+  GRAVY            -0.360
+  Nettoladung pH 7 -2.9
+  pI               6.07 (EMBOSS)   5.85 (Bjellqvist)
+  Cysteine         2
+  Hinweise:
+    - Vektor-Motive am N-Terminus: PreScission-/GST-Rest (1-5). Die Werte oben gelten fuer das Konstrukt MIT diesen 5 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          SpuD, Putrescin-Bindeprotein eines
+                   Polyamin-ABC-Importers
+  Organismus       Pseudomonas aeruginosa
+  Analyt           Putrescin
+  Sensorfunktion   Polyamin-Aufnahme. Deposition: 'polyamine receptor',
+                   TRANSPORT PROTEIN.
+  Domaenentyp      SBP der PotD/PotF-Verwandtschaft, zweilappig.
+  Mechanismus      Venusfliegenfalle.
+  Mehrwert fuer R1 Putrescin-Melder, und methodisch der bestbegruendete
+                   Kandidat: 1,95 A Signal gegen eine echte apo-seitige
+                   Nullverteilung aus drei Ketten (0,28-0,33 A). Das ist
+                   die ehrlichste Rauschzahl der Serie, S/N 11 -- klein
+                   aussehend, aber im Gegensatz zu XylFs 74,8 oder BxlEs
+                   178,8 belastbar.
+  Vorbehalt        Patch nur 441 A^2, unter dem Paratop-Fenster. sasa_min
+                   10 wuerde ihn vergroessern, ist aber ungetestet.

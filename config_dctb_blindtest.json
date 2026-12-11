@@ -1,8 +1,18 @@
 {
   "name": "DctB BLINDTEST / die UNBELADENE Kette 3E4O B als holo",
+  "steckbrief": {
+    "protein": "DctB, periplasmatische Sensordomaene einer Sensor-Histidinkinase",
+    "organismus": "Sinorhizobium meliloti",
+    "analyt": "Succinat (bzw. Malonat)",
+    "rolle": "Zweikomponenten-System fuer C4-Dicarboxylate: misst draussen und schaltet die Kinase drinnen. Anders als die uebrigen Kandidaten ein echter Sensor, kein Transportprotein.",
+    "domaene": "PAS-Doppeldomaene mit N-terminaler helikaler Dimerisierungsdomaene. Deposition: PAS DOMAIN, TRANSFERASE. Kein SBP.",
+    "mechanismus": "Kolben- bzw. Scherbewegung der PAS-Domaenen, keine Venusfliegenfalle.",
+    "mehrwert": "Methodenprobe, kein Kandidat: hier steht die UNBELADENE Kette 3E4O B als holo. Findet dieser Lauf ein Signal, dann misst der Test nicht den Liganden.",
+    "vorbehalt": "Ergebnis: 19 Reste mit z bis 48,8 -- mehr als mit der beladenen Kette A (16 Reste, z bis 47,6) und an denselben Positionen. Der Test war blind."
+  },
   "mode": "shift",
   "ordner": "ApoHolo/DctB_coords",
-  "ausgabe": "runs/dctb_blindtest.txt",
+  "ausgabe": "runs/miss/dctb_blindtest.txt",
   "strukturen": {
     "3e4q A": {
       "datei": "3e4q.cif",

@@ -376,7 +376,101 @@ class _Tee:
         self.datei.flush()
 
 
+def steckbrief(cfg):
+    """Den "steckbrief"-Block der Config unter den Report schreiben.
+
+    Reine Textausgabe, keine Rechnung. Zweck: der Report soll allein lesbar
+    sein. Die Zahlen sagen, *wie stark* sich etwas bewegt -- nicht, was das
+    Protein misst, welche Faltungsklasse es hat und warum uns das nuetzt. Das
+    stand bisher nur in NOTES.md und fehlte dem, der eine einzelne Datei aus
+    runs/ in die Hand bekommt.
+
+    Gedruckt wird, was da ist -- fehlt der Block, bleibt es still. Erfunden
+    wird nichts: die Felder kommen aus der Config, nicht aus dem Skript.
+    """
+    sb = cfg.get("steckbrief")
+    if not sb:
+        return
+
+    # Reihenfolge fest, damit alle Reports gleich aussehen. Was nicht in
+    # dieser Liste steht, kommt hinten dran, statt verschluckt zu werden.
+    bekannt = [
+        ("protein", "Protein"),
+        ("organismus", "Organismus"),
+        ("analyt", "Analyt"),
+        ("rolle", "Sensorfunktion"),
+        ("domaene", "Domaenentyp"),
+        ("mechanismus", "Mechanismus"),
+        ("mehrwert", "Mehrwert fuer R1"),
+        ("vorbehalt", "Vorbehalt"),
+    ]
+    rest = [(k, k.capitalize()) for k in sb if k not in dict(bekannt)]
+
+    print("\n" + "=" * 72)
+    print("=== Steckbrief ===")
+    for key, label in bekannt + rest:
+        wert = sb.get(key)
+        if not wert:
+            continue
+        # Weicher Umbruch bei 72 Zeichen, eingerueckt unter das Label --
+        # die Reports werden im Terminal und im Editor gelesen.
+        breite, zeile, zeilen = 54, "", []
+        for wort in str(wert).split():
+            if zeile and len(zeile) + 1 + len(wort) > breite:
+                zeilen.append(zeile)
+                zeile = wort
+            else:
+                zeile = f"{zeile} {wort}".strip()
+        zeilen.append(zeile)
+        print(f"  {label:<16s} {zeilen[0]}")
+        for z in zeilen[1:]:
+            print(f"  {'':<16s} {z}")
+
+
 def main(cfg):
+    """Analyse laufen lassen, dann den Steckbrief anhaengen.
+
+    Der Steckbrief gehoert unter *jeden* Report, auch unter einen, der kein
+    Epitop findet -- bei den verworfenen Kandidaten ist die Einordnung sogar
+    das Wertvollste, was in der Datei steht. _analyse() kehrt an mehreren
+    Stellen frueh zurueck; deshalb die Trennung, statt den Druck an jedes
+    return anzuhaengen.
+    """
+    _analyse(cfg)
+    loeslichkeit(cfg)
+    steckbrief(cfg)
+
+
+def loeslichkeit(cfg):
+    """Sequenzdeskriptoren der holo-Kette unter den Report schreiben.
+
+    Liegt in sequenz.py, damit build_site.py dieselben Zahlen benutzt. Fehlt
+    das Modul, bleibt es still -- die Analyse haengt nicht davon ab.
+    """
+    if not cfg.get("loeslichkeit", True):
+        return
+    try:
+        from sequenz import bericht, hole_sequenz
+    except ImportError:
+        return
+    label = cfg["holo"][0]
+    s = cfg["strukturen"][label]
+    pfad = os.path.join(cfg.get("ordner", "."), s["datei"])
+    if not os.path.exists(pfad):
+        return
+    try:
+        seq, herkunft = hole_sequenz(pfad, s["kette"])
+    except (ValueError, KeyError, OSError) as e:
+        print(f"\n[!] Loeslichkeits-Screen uebersprungen: {e}")
+        return
+    if len(seq) < 30:
+        print(f"\n[!] Loeslichkeits-Screen uebersprungen: Sequenz zu kurz ({len(seq)})")
+        return
+    print()
+    print(bericht(seq, herkunft, label, cfg.get("arbeits_ph", 7.4)))
+
+
+def _analyse(cfg):
     ordner = cfg.get("ordner", ".")
     strukturen = cfg["strukturen"]
     ref = cfg["referenz"]

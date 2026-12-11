@@ -1,21 +1,79 @@
 {
   "name": "AlgQ1 / Alginat-Oligosaccharide (Sphingomonas sp. A1)",
+  "steckbrief": {
+    "protein": "AlgQ1, Alginat-Oligosaccharid-Bindeprotein",
+    "organismus": "Sphingomonas sp.",
+    "analyt": "Alginat-Oligosaccharide, Dimer bis Tetramer (BEM/LGU/MAV/MAW)",
+    "rolle": "Bindet Alginatbruchstuecke im Periplasma fuer die Aufnahme.",
+    "domaene": "SBP, zweilappig, 490 Reste. Deposition: SUGAR BINDING PROTEIN, alginate.",
+    "mechanismus": "Venusfliegenfalle.",
+    "mehrwert": "Breitband-Zuckermelder: 2,11-2,20 A ueber alle sieben holo-Ketten bei nur 0,09 A Streuung, und das mit vier verschiedenen Oligosacchariden. Die geschlossene Form ist ligandenunabhaengig dieselbe -- ein Binder dagegen meldet die Klasse, nicht das einzelne Molekuel. Reproduzierbarster Kandidat der Serie.",
+    "vorbehalt": "Der gemeldete Patch (15 Reste, 962 A^2) ist ein Verkettungsartefakt mit 45,7 A Durchmesser. Der echte Kern hat nur 517 A^2. Patch immer auf Durchmesser pruefen."
+  },
   "mode": "composite",
   "ordner": "ApoHolo/AlgQ1_coords",
-  "ausgabe": "runs/algq1_composite.txt",
+  "ausgabe": "runs/hits/algq1_composite.txt",
   "strukturen": {
-    "1y3q A": {"datei": "1y3q.cif", "kette": "A", "zustand": "apo"},
-    "1y3n A": {"datei": "1y3n.cif", "kette": "A", "zustand": "dimer"},
-    "1y3p A": {"datei": "1y3p.cif", "kette": "A", "zustand": "tetramer"},
-    "3vlu A": {"datei": "3vlu.cif", "kette": "A", "zustand": "trimer_ges"},
-    "3vlv A": {"datei": "3vlv.cif", "kette": "A", "zustand": "trimer_unges"},
-    "3vlw A": {"datei": "3vlw.cif", "kette": "A", "zustand": "man_gul"},
-    "3vlw B": {"datei": "3vlw.cif", "kette": "B", "zustand": "man_gul"},
-    "3a09 A": {"datei": "3a09.cif", "kette": "A", "zustand": "trimannuronat"}
+    "1y3q A": {
+      "datei": "1y3q.cif",
+      "kette": "A",
+      "zustand": "apo"
+    },
+    "1y3n A": {
+      "datei": "1y3n.cif",
+      "kette": "A",
+      "zustand": "dimer"
+    },
+    "1y3p A": {
+      "datei": "1y3p.cif",
+      "kette": "A",
+      "zustand": "tetramer"
+    },
+    "3vlu A": {
+      "datei": "3vlu.cif",
+      "kette": "A",
+      "zustand": "trimer_ges"
+    },
+    "3vlv A": {
+      "datei": "3vlv.cif",
+      "kette": "A",
+      "zustand": "trimer_unges"
+    },
+    "3vlw A": {
+      "datei": "3vlw.cif",
+      "kette": "A",
+      "zustand": "man_gul"
+    },
+    "3vlw B": {
+      "datei": "3vlw.cif",
+      "kette": "B",
+      "zustand": "man_gul"
+    },
+    "3a09 A": {
+      "datei": "3a09.cif",
+      "kette": "A",
+      "zustand": "trimannuronat"
+    }
   },
   "referenz": "1y3q A",
-  "holo": ["1y3n A", "1y3p A", "3vlu A", "3vlv A", "3vlw A", "3vlw B", "3a09 A"],
-  "null": ["1y3n A", "1y3p A", "3vlu A", "3vlv A", "3vlw A", "3vlw B", "3a09 A"],
+  "holo": [
+    "1y3n A",
+    "1y3p A",
+    "3vlu A",
+    "3vlv A",
+    "3vlw A",
+    "3vlw B",
+    "3a09 A"
+  ],
+  "null": [
+    "1y3n A",
+    "1y3p A",
+    "3vlu A",
+    "3vlv A",
+    "3vlw A",
+    "3vlw B",
+    "3a09 A"
+  ],
   "ligand": "BEM",
   "z_min": 3.0,
   "shift_min": 1.0,

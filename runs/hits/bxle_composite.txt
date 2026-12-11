@@ -72,3 +72,43 @@ Kriterien: > 15.0 A in 3vxb A, < 10.0 A in allen holo-Ketten
 
 === Epitop-Kandidaten ===
 Patch 1: 46, 47, 48, 78, 80, 81, 201, 202, 265, 266, 293, 294  (12 Reste, 814 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          436 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.214   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.35   ab Rest 9
+  Nettoladung pH 7 -1.4   (-0.0032 je Rest)
+  pI               6.31 (EMBOSS)   6.06 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     28.2 %
+  hydrophob        42.4 %   laengste Folge 5
+  geladen D/E/K/R  20.2 %
+  Cysteine         4
+  max KD N-Term    +1.50   15er-Fenster ab Rest 9
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.50 im 15er-Fenster ab Rest 9 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          BxlE, Substratbindeprotein eines ABC-Importers fuer
+                   Xylooligosaccharide
+  Organismus       Streptomyces thermoviolaceus OPC-520
+  Analyt           Xylobiose
+  Sensorfunktion   Faengt Xylobiose aus dem Xylan-Abbau im Periplasma ab
+                   und uebergibt sie dem ABC-Transporter.
+  Domaenentyp      Periplasmatisches Substratbindeprotein (SBP),
+                   zweilappige Alpha/Beta-Faltung. Deposition: SUGAR
+                   BINDING PROTEIN, ABC Transporter.
+  Mechanismus      Venusfliegenfalle -- beide Lappen klappen um den
+                   Zucker zu.
+  Mehrwert fuer R1 Xylobiose-Melder. 1,45 A Formaenderung mit dem
+                   saubersten Patch der Serie (12 Reste, 814 A^2, mitten
+                   im 700-900-Fenster eines Scaffold-Paratops, 5,6-13,3 A
+                   vom Zucker). Ein Binder, der nur die geschlossene Form
+                   erkennt, meldet damit den Zucker.
+  Vorbehalt        Keine Kontrolle im selben Kristall, Kristallform nicht
+                   ausgeschlossen -- dieselbe Konstellation wie beim
+                   gescheiterten DctB. Siehe NOTES.md.

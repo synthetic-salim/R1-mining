@@ -90,3 +90,48 @@ Kriterien: z > 3.0 UND > 1.0 A in allen holo-Ketten
 === Epitop-Kandidaten ===
 Patch 1: 141, 150, 151, 172, 173, 241, 245, 246, 248, 249, 250, 251, 252, 254, 255, 257  (16 Reste, 1242 A^2)
 Einzelreste (verworfen): 119, 187
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          305 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.144   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.13   ab Rest 110
+  Nettoladung pH 7 +3.9   (+0.0129 je Rest)
+  pI               9.35 (EMBOSS)   8.93 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.9 %
+  hydrophob        43.0 %   laengste Folge 7
+  geladen D/E/K/R  22.3 %
+  Cysteine         0
+  max KD N-Term    +0.16   15er-Fenster ab Rest 24
+  --- ohne die ersten 21 Reste (erkannte Vektor-Motive) ---
+  Laenge           284
+  GRAVY            -0.077
+  Nettoladung pH 7 +1.2
+  pI               8.82 (EMBOSS)   8.16 (Bjellqvist)
+  Cysteine         0
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (5-10), Thrombin-Stelle (pET-28a) (14-19), Klonierungsnarbe GSHM (18-21). Die Werte oben gelten fuer das Konstrukt MIT diesen 21 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          DctB, periplasmatische Sensordomaene einer
+                   Sensor-Histidinkinase
+  Organismus       Sinorhizobium meliloti
+  Analyt           Succinat (bzw. Malonat)
+  Sensorfunktion   Zweikomponenten-System fuer C4-Dicarboxylate: misst
+                   draussen und schaltet die Kinase drinnen. Anders als
+                   die uebrigen Kandidaten ein echter Sensor, kein
+                   Transportprotein.
+  Domaenentyp      PAS-Doppeldomaene mit N-terminaler helikaler
+                   Dimerisierungsdomaene. Deposition: PAS DOMAIN,
+                   TRANSFERASE. Kein SBP.
+  Mechanismus      Kolben- bzw. Scherbewegung der PAS-Domaenen, keine
+                   Venusfliegenfalle.
+  Mehrwert fuer R1 Methodenprobe, kein Kandidat: hier steht die
+                   UNBELADENE Kette 3E4O B als holo. Findet dieser Lauf
+                   ein Signal, dann misst der Test nicht den Liganden.
+  Vorbehalt        Ergebnis: 19 Reste mit z bis 48,8 -- mehr als mit der
+                   beladenen Kette A (16 Reste, z bis 47,6) und an
+                   denselben Positionen. Der Test war blind.

@@ -1,17 +1,49 @@
 {
   "name": "CmpA / Bicarbonat (Synechocystis sp. PCC 6803)",
+  "steckbrief": {
+    "protein": "CmpA, Bicarbonat-Bindeprotein des Cmp-ABC-Transporters",
+    "organismus": "Synechocystis sp. PCC 6803",
+    "analyt": "Bicarbonat (Gegenkontrolle: Carbonat)",
+    "rolle": "CO2-Konzentrierungsmechanismus des Cyanobakteriums: schafft Bicarbonat herein.",
+    "domaene": "SBP. Deposition: 'C-clamp', alpha-beta protein, periplasmic solute-binding protein.",
+    "mechanismus": "C-Klammer -- angelegt wie eine Venusfliegenfalle, bleibt aber praktisch starr.",
+    "mehrwert": "Keiner. Ein Bicarbonat-Sensor waere attraktiv gewesen, aber die Form aendert sich nicht: 0,11-0,24 A, eine Groessenordnung unter den anderen Kandidaten und unter dem apo-internen Rauschen von SpuD.",
+    "vorbehalt": "Verworfen. Die Carbonat-Gegenkontrolle traegt nicht, weil ueberhaupt nichts schaltet -- eine Kontrolle braucht ein Signal, gegen das sie kontrolliert. Je eine Kette pro Datei, also keine Nullverteilung moeglich."
+  },
   "mode": "composite",
   "ordner": "ApoHolo/CmpA_coords",
-  "ausgabe": "runs/cmpa_composite.txt",
+  "ausgabe": "runs/miss/cmpa_composite.txt",
   "strukturen": {
-    "2i49 A": {"datei": "2i49.cif", "kette": "A", "zustand": "apo"},
-    "2i48 A": {"datei": "2i48.cif", "kette": "A", "zustand": "carbonat"},
-    "2i4b A": {"datei": "2i4b.cif", "kette": "A", "zustand": "bicarbonat"},
-    "2i4c A": {"datei": "2i4c.cif", "kette": "A", "zustand": "bicarbonat"}
+    "2i49 A": {
+      "datei": "2i49.cif",
+      "kette": "A",
+      "zustand": "apo"
+    },
+    "2i48 A": {
+      "datei": "2i48.cif",
+      "kette": "A",
+      "zustand": "carbonat"
+    },
+    "2i4b A": {
+      "datei": "2i4b.cif",
+      "kette": "A",
+      "zustand": "bicarbonat"
+    },
+    "2i4c A": {
+      "datei": "2i4c.cif",
+      "kette": "A",
+      "zustand": "bicarbonat"
+    }
   },
   "referenz": "2i49 A",
-  "holo": ["2i4b A", "2i4c A"],
-  "null": ["2i4b A", "2i4c A"],
+  "holo": [
+    "2i4b A",
+    "2i4c A"
+  ],
+  "null": [
+    "2i4b A",
+    "2i4c A"
+  ],
   "ligand": "BCT",
   "z_min": 3.0,
   "shift_min": 1.0,

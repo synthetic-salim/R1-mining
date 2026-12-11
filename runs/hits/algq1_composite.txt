@@ -89,3 +89,40 @@ Kriterien: > 15.0 A in 1y3q A, < 10.0 A in allen holo-Ketten
 
 === Epitop-Kandidaten ===
 Patch 1: 20, 22, 75, 78, 208, 252, 279, 280, 369, 370, 371, 372, 376, 435, 439  (15 Reste, 962 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          490 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.596   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.55   ab Rest 29
+  Nettoladung pH 7 +2.7   (+0.0055 je Rest)
+  pI               8.44 (EMBOSS)   7.84 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.8 %
+  hydrophob        41.0 %   laengste Folge 5
+  geladen D/E/K/R  25.1 %
+  Cysteine         0
+  max KD N-Term    +0.47   15er-Fenster ab Rest 31
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          AlgQ1, Alginat-Oligosaccharid-Bindeprotein
+  Organismus       Sphingomonas sp.
+  Analyt           Alginat-Oligosaccharide, Dimer bis Tetramer
+                   (BEM/LGU/MAV/MAW)
+  Sensorfunktion   Bindet Alginatbruchstuecke im Periplasma fuer die
+                   Aufnahme.
+  Domaenentyp      SBP, zweilappig, 490 Reste. Deposition: SUGAR BINDING
+                   PROTEIN, alginate.
+  Mechanismus      Venusfliegenfalle.
+  Mehrwert fuer R1 Breitband-Zuckermelder: 2,11-2,20 A ueber alle sieben
+                   holo-Ketten bei nur 0,09 A Streuung, und das mit vier
+                   verschiedenen Oligosacchariden. Die geschlossene Form
+                   ist ligandenunabhaengig dieselbe -- ein Binder dagegen
+                   meldet die Klasse, nicht das einzelne Molekuel.
+                   Reproduzierbarster Kandidat der Serie.
+  Vorbehalt        Der gemeldete Patch (15 Reste, 962 A^2) ist ein
+                   Verkettungsartefakt mit 45,7 A Durchmesser. Der echte
+                   Kern hat nur 517 A^2. Patch immer auf Durchmesser
+                   pruefen.

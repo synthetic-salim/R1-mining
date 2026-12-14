@@ -3,6 +3,14 @@
 # Einmal einschalten: Repo -> Settings -> Pages -> Source: "GitHub Actions".
 # Danach laeuft das bei jedem Push auf main, der site/ anfasst.
 #
+# Solange das nicht geschehen ist, SCHEITERT dieser Workflow -- das ist kein
+# Defekt, sondern die fehlende Einstellung. Die Fehlermeldung von
+# configure-pages empfiehlt dafuer den Parameter `enablement: true`; der
+# braucht laut action.yml aber ausdruecklich einen Token, der NICHT
+# GITHUB_TOKEN ist (PAT mit repo-Scope bzw. App mit administration:write).
+# Ein Dauertoken mit repo-Scope als Secret ist mehr Aufwand und mehr Risiko
+# als der eine Klick oben, deshalb steht er hier nicht drin.
+#
 # Die Seite ist statisch: index.html plus daten.json und sequenzen.fasta.
 # Kein Build, kein Node -- nur hochladen. site/daten.json wird von
 # build_site.py erzeugt und liegt im Repo, weil ApoHolo/ es nicht tut.
@@ -33,7 +41,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Pruefen, dass die Daten dabei sind
         run: |
@@ -41,9 +49,20 @@ jobs:
           test -f site/daten.json || { echo "site/daten.json fehlt -- python build_site.py laufen lassen"; exit 1; }
           python -c "import json;d=json.load(open('site/daten.json'));print(len(d['kandidaten']),'Kandidaten')"
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Vorab pruefen, ob Pages ueberhaupt eingeschaltet ist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh api "repos/$GITHUB_REPOSITORY/pages" >/dev/null 2>&1; then
+            echo "::error::GitHub Pages ist fuer dieses Repo nicht eingeschaltet."
+            echo "::error::Settings -> Pages -> Source: 'GitHub Actions' setzen, dann neu starten."
+            exit 1
+          fi
+          echo "Pages ist eingeschaltet."
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

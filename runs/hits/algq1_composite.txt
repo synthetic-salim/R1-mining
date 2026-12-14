@@ -82,7 +82,7 @@ Kriterien: > 15.0 A in 1y3q A, < 10.0 A in allen holo-Ketten
 
 --- Patches (Footprint-Radius 9.0 A) ---
   Patch 1: 15 Reste  [20, 22, 75, 78, 208, 252, 279, 280, 369, 370, 371, 372, 376, 435, 439]
-      Patchflaeche: 962 A^2
+      Patchflaeche: 962 A^2   (Durchmesser 45.7 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
       Footprint: 97 Reste, davon 15 % beweglich
       Footprintflaeche: 4211 A^2   (Scaffold-Paratop deckt typisch 700-900)
       Abstand zu BEM: 7.8 - 28.0 A

@@ -5,7 +5,7 @@ Die Zahlen stehen in [`runs/hits/`](runs/hits/) und
 [`runs/miss/`](runs/miss/); hier steht, was sie bedeuten, und in
 [`runs/README.md`](runs/README.md), warum welcher Report wo liegt.
 
-Stand: 11.12.2026
+Stand: 14.12.2026
 
 ## Wie gerechnet wird
 
@@ -30,11 +30,12 @@ bricht ab. Ein `py`-Launcher existiert nicht auf jedem Rechner.
 
 | Kandidat | Analyt | holo-DDM (Å) | n holo | Patch | Fläche | % bewegl. | Urteil |
 |---|---|---|---|---|---|---|---|
-| AlgQ1 | Alginat-Oligos | 2,11–2,20 | 7 | 7 Reste¹ | 517 Å² | 23 % | Signal top, Patch zu klein |
-| BxlE | Xylobiose | 1,45–1,46 | 2 | 12 Reste | 814 Å² | 20 % | **bester Gesamttreffer** |
-| XylF | Xylose | 1,74–1,78 | 3 | 11 Reste⁴ | 504 Å² | 17 % | Kontrolle top, Patch zu klein |
-| SpuD | Putrescin | 1,95–1,96 | 2 | 8 Reste | 441 Å² | 18 % | Patch zu klein |
-| CBP | Chitobiose | 2,97 | 1 | 14 Reste³ | 860 Å² | 25 % | stärkstes Signal, Kontrolle fehlt |
+| LAO | Histidin | 2,15 | 2 | 16 Reste | 703 Å² | 24 % | nur Pipeline-Test, Sensor existiert |
+| AlgQ1 | Alginat-Oligos | 2,11–2,20 | 7 | 7 Reste¹ | 517 Å² | 23 % | **bestbelegter Kandidat, Patch reicht** |
+| BxlE | Xylobiose | 1,45–1,46 | 2 | 12 Reste | 814 Å² | 20 % | bester Patch, Kristallform offen |
+| XylF | Xylose | 1,74–1,78 | 3 | 11 Reste⁴ | 504 Å² | 17 % | **Treffer**, Kontrolle top |
+| SpuD | Putrescin | 1,95–1,96 | 2 | 8 Reste | 441 Å² | 18 % | Patch knapp unter 500 Å² |
+| CBP | Chitobiose | 2,97 | 1 | 14 Reste³ | 860 Å² | 25 % | stärkstes Signal, **kein Nenner** |
 | CmpA | Bicarbonat | 0,11–0,24 | 2 | 0 | — | — | verworfen: kein Signal |
 | DctB | Succinat | 0,23² | 1 | 0 | — | — | verworfen: Kristallartefakt |
 
@@ -46,7 +47,231 @@ bricht ab. Ein `py`-Launcher existiert nicht auf jedem Rechner.
 ⁴ Das Skript meldet 14 Reste / 800 Å², die haben aber 32,7 Å Durchmesser.
   Bei 8 Å bleiben 11 Reste / 504 Å² bei 25,1 Å. Siehe unten.
 
+## Kristallform-Test (14.12.2026) — für die ganze Serie durchgerechnet
+
+Der LAO-Test aus Regel 5 wurde auf alle verbliebenen Kandidaten angewandt:
+für jede UniProt-ID alle PDB-Einträge auflisten, dann das Rauschen *gleichen
+Zustands* über möglichst verschiedene Kristalle messen.
+
+**Ergebnis vorweg: der Zustand lässt sich bei keinem dieser Proteine von der
+Kristallform trennen** — warum das bei einer Fliegenfalle trotzdem kein
+gleichrangiger Alternativvorschlag ist, steht unter
+„Die Raumgruppen-Flanke“ im XylF-Abschnitt. Bei allen fünf liegt apo in einer anderen Raumgruppe
+als holo — was kein Zufall ist, sondern die Sache selbst: ein Protein, das
+seine Form ändert, kristallisiert anders. Ein apo/holo-Paar in derselben
+Kristallform gibt es in der PDB für keinen von ihnen.
+
+Was stattdessen geht: die Packungswirkung **eingrenzen**, indem man sie
+innerhalb *eines* Zustands über so viele verschiedene Kristalle, Zellen und
+Gitterumgebungen wie möglich misst. Das ist keine Trennung, aber eine obere
+Schranke, und die ist nachrechenbar.
+
+| Kandidat | Schranke | woraus gewonnen | Signal | Faktor |
+|---|---|---|---|---|
+| **AlgQ1** | **≤ 0,26 Å** | 21 Paare, 6 Kristalle, 2 Zelltypen, 2 Gitterumgebungen | 2,12–2,20 Å | **≥ 8** |
+| LAO | ≤ 0,53 Å | 3 Kristalle (Punktmutanten) | 1,85–2,26 Å | 4–9 |
+| XylF | ≤ 0,19 Å | 2 Kristalle *derselben* Form + 2 Ketten | 1,69–1,78 Å | ~9, Packung ungetestet |
+| BxlE | ≤ 0,11 Å | nur 2 Ketten eines Kristalls | 1,45–1,46 Å | Packung ungetestet |
+| CBP | — | nichts verfügbar | 2,97 Å | kein Nenner |
+
+Die Spalte „Faktor" ist nur so viel wert wie die Spalte daneben. AlgQ1s
+Schranke ist die breitest geprüfte der Serie, BxlEs die schmalste.
+
+### Wie viele Einträge es überhaupt gibt
+
+| Protein | UniProt | Einträge | davon unabhängige Kristalle |
+|---|---|---|---|
+| LAO | P02911 | 23 | viele |
+| AlgQ1 | Q9KWT6 | **7** | 7 (Messdaten 2001–2011) |
+| CmpA | Q55460 | 4 | — (verworfen) |
+| CBP | Q9KUA3 | 4 | **2** |
+| XylF | P37387 | 3 | 3, aber nur 2 Kristall*formen* |
+| BxlE | Q76BU9 | **2** | 2 |
+| SpuD | Q9I6J1 | 2 | 2 |
+
+**Falle bei der Abfrage:** die Suche über
+`...reference_sequence_identifiers.database_accession` unterzählt. AlgQ1s
+1Y3N und 1Y3P führen ihre Referenz nicht als `UNP`, tauchen also nicht auf —
+die API meldete 5 statt 7. Wer die Einträge zählt, muss gegen die lokal
+vorhandenen Dateien und gegen den Titel gegenprüfen.
+
+### BxlE — Test nicht durchführbar
+
+Die gesamte PDB enthält **zwei** Einträge, 3VXB und 3VXC. Es gibt keinen
+zweiten Eintrag eines der beiden Zustände, also ist kein Paar gleichen
+Zustands aus verschiedenen Kristallen bildbar. Beide Ketten von 3VXC tragen
+Xylobiose (auth-Ketten C und D, je 19 Atome) — auch der Goldstandard aus
+Regel 6 fällt damit aus.
+
+Das einzige messbare Rauschen bleibt 3VXC A gegen B: **0,114 Å**, zwei Ketten
+*eines* Kristalls. Das ist genau der DctB-Nenner. Der apo/holo-Vergleich
+überquert P 1 2₁ 1 (eine Kette) gegen P 2₁ 2₁ 2 (zwei Ketten).
+
+Zwei Dinge sprechen trotzdem für BxlE und gehören festgehalten:
+
+1. **Das Paar ist deutlich besser gematcht als DctBs.** Gleiches
+   Hinterlegungsdatum (beide 2012-09-11, also dieselbe Studie und sehr
+   wahrscheinlich dieselbe Präparation), gleiches Konstrukt, gleicher Puffer
+   (25 % PEG 3350, 0,1 M Citrat, pH 3,2), gleiche Temperatur 293 K, gleiche
+   Auflösung 1,85 Å. DctBs holo war ein SeMet-Kristall, chemisch ein anderes
+   Protein. Bei BxlE bleibt als Störgröße ausschließlich Packung.
+2. **Die Packung pro Molekül ist eingegrenzt.** A und B sitzen in P 2₁ 2₁ 2
+   in verschiedenen Gitterumgebungen und stimmen auf 0,114 Å überein, während
+   beide von apo um 1,458 bzw. 1,446 Å abweichen. Damit Packung die 1,45 Å
+   erklärt, müsste es ein Effekt sein, den *beide* Ketten gemeinsam tragen.
+   Möglich, aber ein engeres Schlupfloch als bei DctB, wo die leere Kette im
+   selben Kristall bereits die volle apo-Differenz zeigte.
+
+**Nicht als Kontrolle verbuchen:** 3VXB trägt vier Glycerinmoleküle, zwei
+davon am Rand der Zuckertasche (GOL A503 3,5 Å, A504 5,9 Å zum nächsten
+Taschenrest). Das stammt aus dem Kryo-/Kristallisationspuffer und ist ein
+Lösungsmittelmolekül, kein Ligand — es taugt *nicht* als
+„bindet ohne zu schalten"-Kontrolle im Sinne von Regel 6. Dasselbe gilt für
+das Mn²⁺ in 1ZU0 (MnSO₄ in der Bedingung) und das Sulfat in 4GF8
+(Ammoniumsulfat). Festgehalten, damit es später niemand dafür hält.
+
+### CBP — Test nicht durchführbar, und schlechter als bisher notiert
+
+Vier Einträge, die **zwei Datensätze** sind. Der Beleg ist lückenlos:
+
+| Paar | Raumgruppe | Zelle | Auflösung | Messdatum | DDM |
+|---|---|---|---|---|---|
+| 1ZU0 / 4GFR | beide P 2₁2₁2₁ | auf 0,02 Å gleich | beide 2,2 | **beide 2004-07-31** | 0,013 Å |
+| 1ZTY / 4GF8 | beide P 3₂ 2 1 | auf 0,18 Å gleich | beide 2,3 | — | 0,042 Å |
+
+Gleiche Kristallisationsbedingung, gleicher HET-Inhalt. Neuverfeinerungen,
+keine unabhängigen Kristalle.
+
+Gravierender: **jeder der vier Einträge hat genau eine Kette.** CBP hat damit
+überhaupt keine Rauschschätzung — nicht einmal eine innerhalb eines
+Kristalls. Das bisherige „Kontrolle fehlt" untertreibt: es gibt keinen Nenner
+irgendeiner Art. Dazu überquert apo/holo P 3₂ 2 1 → P 2₁2₁2₁ **und** die
+Fällungsmittel unterscheiden sich (Ammoniumsulfat/PEG400/HEPES gegen
+PEG3500/Acetat/MnSO₄). Das Paar ist schlechter gematcht als BxlEs.
+
+Immerhin ist eine Störgröße ausgeschlossen: das Mn²⁺ sitzt **32,8 Å** vom
+Zucker entfernt an einer Oberflächenstelle (nächste Cα 337, 343, 341, 339),
+außerhalb des Patches. Es erklärt die Scharnierbewegung nicht.
+
+### AlgQ1 — besteht den Test, als einziger echter Kandidat
+
+Sieben Einträge, **sieben verschiedene Messdaten** von 2001-04-21 bis
+2011-07-18 — echte unabhängige Kristalle, keine Neuverfeinerungen. Die
+paarweise Matrix über alle acht Ketten (489 gemeinsame Reste):
+
+    Rauschen gleicher Zustand (21 Paare, alle ligandengebunden):
+      3VLU gegen 3VLV (gesaettigt/ungesaettigt)   0,069 A   <-- kleinster
+      1Y3N gegen 3A09                             0,097 A
+      1Y3N gegen 1Y3P                             0,139 A
+      3VLW-A gegen 3VLW-B (ein Kristall!)         0,199 A
+      3VLV gegen 3VLW-B                           0,255 A   <-- groesster
+
+    Signal (1Y3Q apo gegen jede holo-Kette):      2,115 - 2,201 A
+
+**Der entscheidende Vergleich ist 3VLW A gegen B mit 0,199 Å.** Zwei Ketten
+*eines* Kristalls — und dieser Wert liegt mitten im Bereich der
+Zwischen-Kristall-Werte (0,069–0,255 Å). Bei DctB war das
+Zwischen-Kristall-Rauschen (0,67 Å) dreimal so groß wie das innerhalb
+(0,23–0,48 Å); genau diese Lücke war der Artefakt. Hier gibt es keine Lücke:
+ob zwei Ketten im selben Kristall liegen oder in Kristallen zehn Jahre
+auseinander, macht keinen Unterschied. Die Kristallidentität trägt bei diesem
+Protein nichts bei.
+
+Zusätzlich deckt die Schranke **unterschiedliche Packung** ab: 3VLW hat eine
+deutlich andere Zelle (79,8 × 67,5 × 90,7 gegen 58,4 × 67,5 × 62,8 der
+übrigen) und zwei Moleküle pro Asymmetrieeinheit. Das ist die einzige Stelle
+der Serie, an der verschiedene Packung innerhalb eines Zustands gemessen
+wurde — und sie bewegt das Protein um 0,20–0,26 Å, nicht um 2,2 Å.
+
+**Konfundierung bleibt:** 1Y3Q (apo) ist als einziger Eintrag P 2₁2₁2₁, alle
+sieben holo-Ketten sind P 1 2₁ 1. Zustand und Raumgruppe sind also auch hier
+nicht getrennt. Die Schranke sagt nur, dass *dieses* Protein auf Packung
+schwach reagiert; sie schließt nicht aus, dass die dritte Raumgruppe etwas
+täte, was die anderen sechs Kristalle nicht tun. Das ist der ehrliche Rest.
+
+**Nebenbefund für die Sensoridee:** 3VLU (gesättigtes Oligo) gegen 3VLV
+(ungesättigtes) ergibt 0,069 Å — andere Ligandenchemie, praktisch identische
+Konformation. Über Di-, Tetra-, gesättigte, ungesättigte und
+Mannuronat-Oligos schließt das Protein in **denselben** Zustand. Ein Binder
+gegen die geschlossene Form meldet damit die Substratklasse, nicht ein
+einzelnes Molekül. Das ist dieselbe Eigenschaft, die LAOs
+„multiple ligand specificity" ausmacht.
+
 ## Was bei jedem Kandidaten zu beachten ist
+
+### LAO (2LAO apo / 1LAG Histidin) — Pipeline-Test, kein Zielkandidat
+
+**Für LAO gibt es bereits einen Sensor.** Der Lauf war ein Test der
+Pipeline, kein Kandidatenvorschlag — sein Wert ist rein methodisch: der
+Beweis, dass diese Pipeline überhaupt eine belastbare S/N-Zahl liefern
+kann, wenn die Datenlage es hergibt. Als Ziel fällt er raus; die Zahlen
+bleiben als Maßstab für die anderen stehen.
+
+Periplasmatisches Lysin-/Arginin-/Ornithin-Bindeprotein (ArgT) aus
+*Salmonella typhimurium*, 238 Reste, UniProt P02911. Der 1LAG-Titel nennt
+„multiple ligand specificity" — das Protein bindet mehrere basische
+Aminosäuren, ein Binder dagegen meldet also die Klasse.
+
+**Der erste Kandidat, dessen gemeldeter Patch alle Prüfungen ohne
+Nachbesserung besteht:** 16 Reste, 703 Å² im Paratop-Fenster, **21,2 Å
+Durchmesser** (nicht verkettet, Regel 8), **Eigenform-Änderung 16,6 Å**
+(nicht formgleich, Regel 10), 6,3–12,7 Å vom Liganden, 24 % beweglicher
+Footprint. Bei AlgQ1, CBP und XylF musste jedes Mal nachgeclustert werden,
+hier nicht.
+
+Die Zerlegung ist lehrbuchmäßig: zwei Starrkörper mit 99 und 80 Resten,
+intern 0,14 und 0,23 Å, also unter dem Rauschband der Serie. Die ganze
+Änderung sitzt dazwischen.
+
+#### Warum das Signal den DctB-Einwand übersteht
+
+Das ist der eigentliche Fortschritt. Für P02911 gibt es **23 PDB-Einträge**,
+darunter mehrere ligandenfreie und mehrere histidingebundene aus
+*verschiedenen* Kristallen. Damit lässt sich die Varianzquelle direkt messen,
+die bei DctB im Nenner fehlte:
+
+| Vergleich | Δ | was darin steckt |
+|---|---|---|
+| 6MLJ A gegen 6MLJ B (beide Arg, ein Kristall) | **0,10 Å** | Rauschen *innerhalb* eines Kristalls |
+| 2LAO gegen 6MLV (beide ligandenfrei) | 0,25 Å | Kristall + Mutation |
+| 1LAG gegen 6MLP (beide His-gebunden) | 0,23 Å | Kristall + Mutation |
+| 6MKX gegen 6MLV (beide ligandenfrei) | 0,41 Å | Kristall + Mutation |
+| 2LAO gegen 6MKX (beide ligandenfrei) | **0,53 Å** | Kristall + Mutation |
+| | | |
+| 2LAO → 1LAG | **2,15 Å** | das Signal |
+| 2LAO → 6MLP | 2,26 Å | dasselbe, anderes holo |
+| 6MKX → 1LAG | 1,85 Å | dasselbe, anderes apo |
+
+Die obere Hälfte ist das Rauschen **zwischen** Kristallen bei gleichem
+Zustand: 0,25–0,53 Å. Die untere ist das Signal, über zwei unabhängige apo-
+und zwei unabhängige holo-Einträge reproduziert: 1,85–2,26 Å. Faktor 4 bis 9.
+
+Genau diese Zeile fehlte DctB. Dort waren Rauschen zwischen Kristallen
+(0,67 Å) und „Signal" (0,68 Å) gleich groß, und der Nenner kam aus *einem*
+Kristall und kannte die Variationsquelle gar nicht. Hier ist der Nenner aus
+derselben Quelle gebildet wie der Zähler.
+
+`null` enthält deshalb bewusst **drei ligandenfreie Ketten aus drei
+verschiedenen Kristallen**, nicht aus einem. Regel 4 ist damit erfüllt (drei
+Ketten), Regel 5 dem Sinn nach ebenfalls — siehe die Präzisierung in
+CLAUDE.md. Das ergibt **S/N 8,4**, und anders als XylFs 74,8 oder BxlEs 178,8
+misst diese Zahl etwas.
+
+`holo` enthält zwei Ketten, Wildtyp (1LAG) und Y14A-Mutante (6MLP). Der Kern
+muss damit in beiden geschlossenen Formen zusammenkommen — ein schärferes
+Kriterium. Der Patch bleibt unverändert bei 16 Resten und 703 Å².
+
+**Vorbehalte.** Der Goldstandard fehlt auch hier: keine beladene und
+unbeladene Kette in derselben Elementarzelle. 6MLJ hätte zwei Ketten, trägt
+aber in beiden Arginin. Und die null-Ketten sind Punktmutanten (R77A, Y14A) —
+im Nenner vergrößert das die Streuung, macht die S/N-Zahl also konservativ,
+aber es ist nicht dasselbe wie Wildtyp gegen Wildtyp.
+
+Nebenbei eine Falle: der **Ligandencode ist `HIS`**, derselbe wie die
+Histidinreste des Proteins. Die freie Aminosäure steht als HETATM mit OXT;
+die Pipeline filtert auf `group_PDB == HETATM` und erwischt die Proteinreste
+darum nicht — nachgeprüft, es sind genau die 11 Atome. Die Ketten heißen
+außerdem unterschiedlich: A in 2LAO/6MKX/6MLV, **E** in 1LAG/6MLP.
 
 ### BxlE (3VXB apo / 3VXC Xylobiose)
 Sauberster Patch der Serie: 12 Reste, 814 Å², mitten im 700–900-Å²-Fenster
@@ -68,6 +293,105 @@ Kette — die Abstandsangabe misst also zum nächstgelegenen von beiden
 Zuckern. Untergrenze, kein Fehler.
 
 ### XylF (3M9W apo / 3M9X Xylose offen / 3MA0 Xylose geschlossen)
+
+#### Die DctB-Kontrolle, nachgeholt (14.12.2026)
+
+[`config_xylf_gegenprobe.json`](config_xylf_gegenprobe.json) — Referenz
+3MA0 A, holo 3MA0 B und C: drei Ketten im **gleichen Zustand** und in
+**derselben Elementarzelle** gegeneinander. Kein Ligandenunterschied, kein
+Kristallunterschied, also darf nichts gefunden werden.
+
+**Ergebnis: 0 Restpaare in `composite`, 0 Reste in `shift`.** Beide Modi
+geprüft, weil DctB in `shift` entgleist ist und eine Kontrolle nur im
+composite-Pfad den fehleranfälligen Pfad gar nicht testet.
+
+Dazu ein Befund aus der Starrkörper-Zerlegung: die drei Ketten zerfallen in
+**einen einzigen** Starrkörper — über alle 305 gemeinsamen Reste bleibt
+jeder Paarabstand unter der 1,0-Å-Toleranz. Der echte XylF-Lauf ergibt
+vier Starrkörper. Zwischen gleichartigen Ketten gibt es also nicht nur kein
+Epitop, sondern überhaupt keine Binnenbewegung.
+
+Die paarweise Streuung (305 gemeinsame Reste), und daneben DctB zum
+Vergleich:
+
+| | XylF | DctB |
+|---|---|---|
+| gleicher Zustand, **ein Kristall** | **0,110–0,193 Å** (3 Ketten) | 0,41 Å (2 apo-Ketten) |
+| gleicher Zustand, verschiedene Kristalle | 0,156 Å | 0,67 Å |
+| Signal | **1,688–1,779 Å** | 0,23 Å |
+| Verhältnis | **9–16** | **0,6 — Signal unter dem Rauschen** |
+
+Das ist der Kern: bei DctB hat die Streuung *innerhalb* eines Kristalls das
+Signal erschlagen. Bei XylF ist diese Streuung mit 0,11–0,19 Å sogar kleiner
+als DctBs 0,41 Å, und das Signal ist 7,5-mal größer. Dass die
+Zwischen-Kristall-Zahl (3M9W gegen 3M9X, 0,156 Å) mit der
+Inner-Kristall-Zahl übereinstimmt, sagt zusätzlich: innerhalb dieser
+Kristallform trägt die Kristallidentität nichts bei.
+
+**Was dieser Test nicht leistet:**
+
+1. Er misst die **holo-seitige** Streuung. Alle drei Ketten von 3MA0 tragen
+   Xylose (XYP, je 10 Atome, auth A/B/C unter label D/E/F; Titel „Closed
+   liganded"). Apo-seitig geht dieselbe Kontrolle bei XylF nicht: 3M9W hat
+   genau **eine** Kette.
+2. Die S/N-Zahl im Report (1,7) ist nicht lesbar, weil `null` und `holo`
+   dieselben Ketten sind. Maßgeblich ist allein die Zahl der gefundenen
+   Reste, und die ist 0.
+
+#### Die Raumgruppen-Flanke: nicht ausgeräumt, aber unwahrscheinlich
+
+Offen ist immer P 1 2₁ 1, geschlossen immer P 3₂ 2 1. Experimentell ist damit
+nicht ausgeschlossen, dass ein Teil der 1,74 Å vom Gitterwechsel kommt. Das
+ist aber kein gleichrangiger Alternativvorschlag, sondern aus drei Gründen
+unwahrscheinlich. Wer nur die Selbstkritik hinschreibt, lässt den Leser das
+Ergebnis verfehlen.
+
+**Erstens, teilweise vermessen.** 3M9W gegen 3M9X, gleicher Zustand in
+verschiedenen Kristallen: **0,156 Å**. Bei DctB war genau diese Größe 0,67 Å
+und machte damit das ganze „Signal" aus — bei XylF ist sie ein Elftel davon.
+Einschränkung, die dazugehört: beide liegen in derselben Raumgruppe
+(P 1 2₁ 1, Zelle auf 0,5 Å gleich), der Wert testet also Kristall-zu-Kristall-
+Streuung und keinen Gitterwechsel. Er zeigt aber, dass dieses Protein auf
+Kristallunterschiede schwach reagiert.
+
+**Zweitens, die Kausalrichtung.** Die geschlossene Form kristallisiert in
+einer anderen Raumgruppe, *weil* sie eine andere Form hat: Ligand →
+Konformation → Packung. Die Konfundierung ist nicht zufällig, sie ist die
+**Folge** des gemessenen Effekts und nicht seine Alternative. Bei DctB lief
+es andersherum — dort kam das „Signal" aus einer Kette **ohne** Liganden, und
+die Packung konnte die Konformation nicht verursacht haben, weil sich die
+Konformation nicht geändert hatte.
+
+**Drittens, die Starrkörper-Zerlegung.** Ein Gitterartefakt erzeugt keine
+kohärente Vier-Körper-Struktur. Der Kontrolllauf findet **einen** Starrkörper,
+der echte Lauf **vier**, mit intern 0,1–0,2 Å und der gesamten Änderung
+dazwischen. Das ist schwer als Packungseffekt zu erklären und der stärkste
+Einzelbefund dieses Abschnitts — stärker als das Verhältnis 9–16, weil er
+nicht von einer Rauschschätzung abhängt.
+
+**Und die Beweislast.** Der Flytrap-Schluss von Typ-I- und Typ-II-PBPs ist
+für mehrere Familienmitglieder in Lösung belegt — SAXS, NMR (einschließlich
+PRE), FRET und DEER/PELDOR. Dass Schließen in Lösung real ist, steht für
+diese Proteinklasse nicht zur Debatte; die offene Frage der Literatur ist
+eine andere, nämlich ob die geschlossene Form auch **ohne** Liganden schon
+gering populiert ist (PRE-NMR findet an MBP und GlnBP eine Minderheitsspezies
+um 5 %, SAXS- und RDC-Daten sehen sie nicht). Diese Frage betrifft das
+apo-Ensemble, nicht die Frage, ob Schließen ein Kristalleigenschaft ist. Die
+Beweislast liegt also nicht bei uns, zu zeigen, dass Schließen kein
+Gitterartefakt ist — sondern nur, dass sich *dieses* Protein wie seine Klasse
+verhält. Das tut es.
+
+*Belegstand:* die Literaturaussage ist über Suchauszüge abgesichert, nicht
+über gelesene Volltexte, und es sind keine Zitate im Repo hinterlegt. Wer
+sie in einem Bericht verwendet, muss sie selbst belegen.
+
+Die Inventurzeile des Reports meldet `HET: XYP*30` für jede Kette — das ist
+`heteroatome()`, das über die ganze Datei zählt (3 × 10 Atome), nicht pro
+Kette. Hier harmlos, weil alle drei Ketten beladen sind, aber es ist genau
+die Zeile, die bei DctB den leeren Kettenzustand verdeckt hat. Steht als
+Punkt 3 unter den offenen Baustellen.
+
+#### Befund
 Der einzige Kandidat mit funktionierender Gegenkontrolle: **3M9X ist
 xylose-gebunden, bleibt aber offen** und liegt mit 0,16 Å praktisch auf
 apo-Niveau, während die geschlossenen Ketten bei 1,74–1,78 Å stehen. Damit
@@ -120,7 +444,15 @@ Zwei Lehren, die bleiben:
    die Frage, ob ein Binder zwei Zustände unterscheiden kann, zählt die
    Änderung der Abstände **innerhalb des Patches** — siehe Regel 10.
 
-### AlgQ1 (1Y3Q apo / sechs holo)
+### AlgQ1 (1Y3Q apo / sechs holo) — bestbelegter echter Kandidat
+
+**Seit dem Kristallform-Test vom 14.12.2026 der am breitesten belegte
+Kandidat der Serie** — siehe den Abschnitt oben: Rauschschranke ≤ 0,26 Å
+aus 21 Paaren, sechs Kristallen, zwei Zelltypen und zwei
+Gitterumgebungen, gegen 2,12–2,20 Å Signal. Als einziger der Serie wurde
+die Packungswirkung innerhalb eines Zustands über *verschiedene* Packung
+gemessen, nicht nur über verschiedene Kristalle derselben Form.
+
 Stärkstes und reproduzierbarstes Signal: 2,11–2,20 Å über **alle sieben**
 holo-Ketten bei nur 0,09 Å Streuung, und das über vier verschiedene
 Oligosaccharide von Dimer bis Tetramer. Die geschlossene Form ist
@@ -133,7 +465,16 @@ getrennte Gruppen zusammen. Bei 10 Å fällt es in zwei Teile:
 
 - **Kern 279, 280, 369, 370, 371, 372, 376** — 517 Å², hält bis 6 Å
   Verkettung, 7,8–15,3 Å vom Zucker, 23 % beweglich. Qualitativ der beste
-  Scharnier-Kontakt der Serie, nur zu klein.
+  Scharnier-Kontakt der Serie, kompakt bei **15,7 Å** Durchmesser und mit
+  **Eigenform-Änderung 10,4 Å** (Regel 10 klar bestanden).
+
+  **„Zu klein“ war das falsche Fenster — entschieden am 14.12.2026.** Die
+  700–900 Å² sind, was ein Scaffold-Paratop insgesamt *bedeckt*; daraus
+  folgt keine Untergrenze für die Fläche, die ihre Form ändern muss.
+  Maßgeblich ist die bewegliche Fläche, und **~500 Å² genügen** — sie
+  passen mit Rand in ein Paratop. AlgQ1s 517 Å² erfüllen das Kriterium
+  damit; der Patch ist kein Mangel mehr. Dasselbe gilt für XylF (504 Å²).
+  Siehe die Größenordnungen-Tabelle in CLAUDE.md.
 - Gruppe 20, 22, 75, 78, 208, 252, 435, 439 — 445 Å², 12 % beweglich, bis
   28 Å Ligandenabstand. Peripher, würde ich fallen lassen.
 
@@ -368,6 +709,21 @@ unbeladene Kette daneben. Dass BxlE mit 1,45 Å sechsmal stärker ausschlägt
 als DctBs 0,23 Å spricht dafür, dass dort echtes Signal ist. Bewiesen ist es
 nicht.
 
+## Selbsttest
+
+`python selbsttest.py` prüft neun Configs gegen die Zahlen, die in diesem
+Dokument stehen — drei davon Kontrollen, die 0 liefern müssen. Nach jeder
+Änderung an der Pipeline laufen lassen. Schlägt etwas fehl, laufen Ergebnis
+und NOTES.md auseinander; welches von beiden falsch ist, entscheidet der
+Mensch.
+
+Für `config_dctb.json` und `config_dctb_blindtest.json` steht dort **keine**
+Erwartung. Ihre Ergebnisse (16 Reste mit z bis 47,6 bzw. 19 Reste mit z bis
+48,8) sind die widerlegten Artefakte aus dem DctB-Abschnitt. Ein Test, der
+sie erzwingt, würde die Pipeline auf einen Fehler festnageln, der im selben
+Repo als Fehler dokumentiert ist. Getestet wird die Gegenprobe, die denselben
+Kristall sauber vergleicht und 0 liefern muss.
+
 ## Offene Baustellen an der Pipeline
 
 1. `max_dist` in `patches()` ist mit 12,0 fest verdrahtet und nicht über die
@@ -398,18 +754,50 @@ nicht.
 
 ## Nächste Schritte
 
-- CBP härten: Struktur mit beladener und unbeladener Kette in derselben
-  Elementarzelle suchen, oder eine ligandengebundene offene Form. Das Signal
-  ist das stärkste der Serie, die Kontrolle fehlt komplett.
-- BxlE härten: weitere Strukturen oder Homologe mit mehreren Ketten pro
-  Asymmetrieeinheit suchen, um Kristallform auszuschließen.
+- **AlgQ1 ist der Kandidat, an dem weitergearbeitet wird — alle Kriterien
+  erfüllt.** Signal 2,12–2,20 Å, Rauschschranke ≤ 0,26 Å aus sechs Kristallen,
+  Patch 517 Å² bei 15,7 Å Durchmesser und 10,4 Å Eigenform-Änderung. Mit der
+  Flächen-Entscheidung vom 14.12.2026 (bewegliche Fläche ≥ ~500 Å²) steht
+  dem nichts mehr entgegen. Nächster Schritt ist nicht mehr Absicherung,
+  sondern Konstruktion: welcher Scaffold, welche Epitopdefinition.
+- `sasa_min` von 20 auf ~10 senken und sehen, welche Reste in AlgQ1s Kern
+  (279/280, 369–376) dazukommen — nicht mehr nötig, aber es würde den Patch
+  vergrößern. Derselbe Schritt steht bei SpuD offen, der mit 441 Å² als
+  einziger knapp unter der 500er-Grenze liegt.
+- **XylF ist damit ebenfalls ein Treffer** (504 Å²) und hat als einziger
+  Kandidat eine funktionierende „bindet ohne zu schalten"-Kontrolle. Sein
+  Kristallform-Test ist schwächer als AlgQ1s (zwei Kristalle derselben Form),
+  aber die Kontrolle wiegt das teilweise auf. Zweite Wahl nach AlgQ1.
+- **BxlE und CBP sind rechnerisch am Ende.** Der Kristallform-Test ist für
+  beide nicht durchführbar: BxlE hat zwei PDB-Einträge, CBP vier, die zwei
+  Datensätze sind, und jeder CBP-Eintrag hat nur eine Kette. Weiter kommt man
+  dort nur mit neuen Daten — eine zweite Kristallform, oder ein
+  Soaking-Experiment mit beladener und unbeladener Kette in einer
+  Elementarzelle. Das ist Laborarbeit, keine Rechnung. Bis dahin bleibt CBPs
+  2,97 Å ein Signal ohne Nenner (Regel 7).
+- Neue Kandidaten **vor** der Config auf Datenlage prüfen, nicht danach: wie
+  viele PDB-Einträge für die UniProt-ID, wie viele davon unabhängige
+  Kristalle (Messdatum vergleichen!), wie viele Ketten pro Eintrag. Unter drei
+  unabhängigen Kristallen desselben Zustands lässt sich das Ergebnis
+  hinterher nicht absichern — dann lieber gar nicht anfangen. Dabei die
+  Unterzählung der Search-API beachten (siehe oben, AlgQ1 5 statt 7).
 - SpuD mit `sasa_min` 10 nachrechnen.
 - Punkte 1 und 3 oben einbauen, dann AlgQ1, XylF und DctB neu laufen lassen.
 - Nach dem XylF-Befund: **jeden** bestehenden Patch auf Durchmesser *und*
-  Eigenform prüfen, bevor eine Zahl weiterverwendet wird. Im Paratop-Fenster
-  bleiben damit CBP (860 Å², 22,2 Å, Eigenform 21,9 Å) und BxlE (814 Å²,
-  22,4 Å, Eigenform 9,9 Å); XylF (504 Å²), AlgQ1 (517 Å²) und SpuD (441 Å²)
-  liegen darunter, sind aber echte Konformationspatches.
+  Eigenform prüfen, bevor eine Zahl weiterverwendet wird. Das ist von der
+  Flächenfrage unberührt. Stand nach der 500-Å²-Entscheidung:
+
+  | Kandidat | Fläche | Durchmesser | Eigenform | Fläche reicht |
+  |---|---|---|---|---|
+  | CBP | 860 Å² | 22,2 Å | 21,9 Å | ja |
+  | BxlE | 814 Å² | 22,4 Å | 9,9 Å | ja |
+  | LAO | 703 Å² | 21,2 Å | 16,6 Å | ja |
+  | AlgQ1 | 517 Å² | 15,7 Å | 10,4 Å | ja |
+  | XylF | 504 Å² | 25,1 Å | 11,4 Å | ja |
+  | SpuD | 441 Å² | — | — | knapp darunter |
+
+  Die Flächenspalte entscheidet damit bei keinem Kandidaten mehr etwas außer
+  bei SpuD. Was die Serie trennt, ist die Belegqualität, nicht die Fläche.
 
 ## Interaktive Übersicht
 

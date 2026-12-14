@@ -1,0 +1,162 @@
+=== LAO / Histidin (2LAO apo offen -> 1LAG Histidin geschlossen) ===
+Modus: composite   Referenz: 2lao A
+
+--- Inventur ---
+2lao A       apo_offen_wt 1-238 (238 CA)  HET: -
+6mkx A       ligandenfrei_r77a 1-238 (238 CA)  HET: -
+6mlv A       ligandenfrei_y14a 1-238 (238 CA)  HET: -
+1lag E       histidin_zu_wt 1-238 (238 CA)  HET: HIS*11
+6mlp E       histidin_zu_y14a 1-238 (238 CA)  HET: ACT*4, GOL*12, HIS*11
+
+gemeinsame Reste: 238  (1-238)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+6mlp E       histidin_zu_y14a     2.26    17.10
+1lag E       histidin_zu_wt     2.15    16.55
+6mkx A       ligandenfrei_r77a     0.53     4.36
+6mlv A       ligandenfrei_y14a     0.25     1.70
+2lao A       apo_offen_wt     0.00     0.00
+
+Signal/Rauschen: 8.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2lao A, < 10.0 A in allen holo-Ketten
+
+42 Paare:
+     51 <->   141    23.2 ->   6.6 A   (-16.5)
+     50 <->   142    25.4 ->   9.8 A   (-15.6)
+     51 <->   142    22.1 ->   6.6 A   (-15.5)
+     54 <->   141    25.3 ->   9.9 A   (-15.4)
+     11 <->   142    22.4 ->   8.1 A   (-14.4)
+     52 <->   141    21.8 ->   7.5 A   (-14.3)
+     54 <->   118    23.7 ->   9.8 A   (-13.9)
+     53 <->   141    21.6 ->   7.8 A   (-13.9)
+     52 <->   142    21.0 ->   7.1 A   (-13.8)
+     53 <->   118    19.9 ->   6.2 A   (-13.7)
+     12 <->   142    22.6 ->   8.9 A   (-13.7)
+     51 <->   118    22.5 ->   9.1 A   (-13.3)
+     13 <->   145    22.6 ->   9.2 A   (-13.3)
+     12 <->   144    22.9 ->   9.7 A   (-13.2)
+     13 <->   144    19.2 ->   6.0 A   (-13.2)
+     52 <->   118    20.3 ->   7.4 A   (-12.9)
+     13 <->   142    19.0 ->   6.4 A   (-12.6)
+     54 <->   119    20.8 ->   8.3 A   (-12.5)
+     51 <->   117    22.3 ->   9.9 A   (-12.4)
+     53 <->   119    17.0 ->   4.7 A   (-12.4)
+     53 <->   142    21.4 ->   9.1 A   (-12.3)
+     55 <->   119    21.7 ->   9.4 A   (-12.3)
+     51 <->   143    22.0 ->   9.8 A   (-12.2)
+     52 <->   117    20.1 ->   8.1 A   (-12.0)
+     56 <->   119    21.6 ->   9.6 A   (-12.0)
+     11 <->   143    21.4 ->   9.4 A   (-12.0)
+     53 <->   117    20.4 ->   8.6 A   (-11.8)
+     12 <->   143    21.2 ->   9.4 A   (-11.8)
+     13 <->   143    17.7 ->   5.9 A   (-11.8)
+     52 <->   143    20.6 ->   9.4 A   (-11.3)
+     52 <->   119    17.9 ->   6.6 A   (-11.3)
+     51 <->   119    20.3 ->   9.4 A   (-10.9)
+     14 <->   144    18.3 ->   8.3 A   (-9.9)
+     14 <->   143    16.5 ->   7.0 A   (-9.5)
+     14 <->   142    18.4 ->   8.9 A   (-9.5)
+     53 <->   120    16.1 ->   7.5 A   (-8.6)
+     52 <->   120    16.3 ->   7.8 A   (-8.5)
+     15 <->   143    17.5 ->   9.8 A   (-7.7)
+     71 <->   120    15.4 ->   8.6 A   (-6.8)
+     14 <->   160    16.1 ->   9.9 A   (-6.2)
+     19 <->   168    15.2 ->   9.7 A   (-5.5)
+     14 <->   169    15.3 ->   9.7 A   (-5.5)
+
+--- SASA (in 1lag E, Schwelle 20.0 A^2) ---
+     11      5.9 A^2   <- verworfen
+     12     23.0 A^2
+     13     24.6 A^2
+     14     19.2 A^2   <- verworfen
+     15     36.2 A^2
+     19     21.5 A^2
+     50     28.7 A^2
+     51     76.3 A^2
+     52     20.5 A^2
+     53     69.7 A^2
+     54     36.2 A^2
+     55      0.6 A^2   <- verworfen
+     56     26.5 A^2
+     71      3.6 A^2   <- verworfen
+    117      9.6 A^2   <- verworfen
+    118     75.2 A^2
+    119     31.0 A^2
+    120     12.0 A^2   <- verworfen
+    141     40.4 A^2
+    142     32.9 A^2
+    143      1.7 A^2   <- verworfen
+    144     79.7 A^2
+    145     80.7 A^2
+    160      0.6 A^2   <- verworfen
+    168     20.0 A^2   <- verworfen
+    169      7.2 A^2   <- verworfen
+
+16 exponierte Reste, 703 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 16 Reste  [12, 13, 15, 19, 50, 51, 52, 53, 54, 56, 118, 119, 141, 142, 144, 145]
+      Patchflaeche: 703 A^2   (Durchmesser 21.2 A, Flaeche reicht)
+      Footprint: 68 Reste, davon 24 % beweglich
+      Footprintflaeche: 2066 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu HIS: 6.3 - 12.7 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 12, 13, 15, 19, 50, 51, 52, 53, 54, 56, 118, 119, 141, 142, 144, 145  (16 Reste, 703 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          238 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.413   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.92   ab Rest 55
+  Nettoladung pH 7 -2.8   (-0.0119 je Rest)
+  pI               5.18 (EMBOSS)   5.37 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.3 %
+  hydrophob        41.6 %   laengste Folge 5
+  geladen D/E/K/R  28.2 %
+  Cysteine         2
+  max KD N-Term    +0.27   15er-Fenster ab Rest 24
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          LAO (ArgT), periplasmatisches
+                   Lysin-/Arginin-/Ornithin-Bindeprotein eines
+                   ABC-Importers
+  Organismus       Salmonella typhimurium
+  Analyt           Histidin, freie Aminosaeure (HETATM-Code HIS, mit OXT)
+  Sensorfunktion   Faengt basische Aminosaeuren im Periplasma ab und
+                   uebergibt sie dem ABC-Transporter. Deposition:
+                   AMINO-ACID BINDING PROTEIN bzw. AMINO ACID TRANSPORT;
+                   der 1LAG-Titel nennt ausdruecklich 'multiple ligand
+                   specificity', das Protein bindet also mehrere
+                   Aminosaeuren -- ein Binder dagegen meldet die Klasse,
+                   nicht das einzelne Molekuel.
+  Domaenentyp      Periplasmatisches Substratbindeprotein (SBP),
+                   zweilappig, 238 Reste. UniProt ARGT_SALTY / P02911.
+  Mechanismus      Venusfliegenfalle. Zwei Starrkoerper mit 99 und 80
+                   Resten, intern 0,14 und 0,23 A -- unter dem Rauschband
+                   der Serie, die Bewegung sitzt ausschliesslich
+                   dazwischen.
+  Mehrwert fuer R1 Der erste Kandidat der Serie, dessen Signal den
+                   DctB-Einwand nachweislich uebersteht. Der gemeldete
+                   Patch besteht zudem alle Pruefungen ohne
+                   Nachbesserung: 16 Reste, 703 A^2 im Paratop-Fenster,
+                   21,2 A Durchmesser (nicht verkettet, Regel 8),
+                   Eigenform-Aenderung 16,6 A (nicht formgleich, Regel
+                   10), 6,3-12,7 A vom Liganden, 24 Prozent beweglicher
+                   Footprint. Das Signal ist ueber zwei unabhaengige apo-
+                   und zwei unabhaengige holo-Eintraege reproduziert:
+                   1,85 bis 2,26 A in allen vier Kombinationen.
+  Vorbehalt        Keine Kette mit und ohne Liganden in derselben
+                   Elementarzelle -- der Goldstandard fehlt auch hier.
+                   6MLJ haette zwei Ketten, traegt aber in beiden
+                   Arginin. Ersatzweise misst null die Streuung zwischen
+                   drei ligandenfreien Eintraegen aus drei Kristallen
+                   (0,25-0,53 A) gegen ein Signal von 2,15 A. Die
+                   null-Ketten sind Punktmutanten (R77A, Y14A), was den
+                   Nenner eher vergroessert.

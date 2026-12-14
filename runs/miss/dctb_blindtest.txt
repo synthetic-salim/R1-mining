@@ -80,7 +80,7 @@ Kriterien: z > 3.0 UND > 1.0 A in allen holo-Ketten
 
 --- Patches (Footprint-Radius 9.0 A) ---
   Patch 1: 16 Reste  [141, 150, 151, 172, 173, 241, 245, 246, 248, 249, 250, 251, 252, 254, 255, 257]
-      Patchflaeche: 1242 A^2
+      Patchflaeche: 1242 A^2   (Durchmesser 36.8 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
       Footprint: 54 Reste, davon 30 % beweglich
       Footprintflaeche: 3320 A^2   (Scaffold-Paratop deckt typisch 700-900)
       Abstand zu SIN: 3.6 - 24.0 A

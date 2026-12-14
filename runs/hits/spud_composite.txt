@@ -84,7 +84,7 @@ Kriterien: > 15.0 A in 3ttk A, < 10.0 A in allen holo-Ketten
 
 --- Patches (Footprint-Radius 9.0 A) ---
   Patch 1: 8 Reste  [36, 37, 61, 64, 179, 222, 224, 225]
-      Patchflaeche: 441 A^2
+      Patchflaeche: 441 A^2   (Durchmesser 17.3 A, Flaeche unter ~500, zu klein)
       Footprint: 45 Reste, davon 18 % beweglich
       Footprintflaeche: 1244 A^2   (Scaffold-Paratop deckt typisch 700-900)
       Abstand zu PUT: 4.3 - 11.9 A

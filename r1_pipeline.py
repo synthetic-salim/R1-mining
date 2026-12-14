@@ -590,7 +590,21 @@ def _analyse(cfg):
             continue
         print(kopf)
         if sasa is not None:
-            print(f"      Patchflaeche: {sum(sasa.get(n, 0.0) for n in g):.0f} A^2")
+            pf = sum(sasa.get(n, 0.0) for n in g)
+            # Massgeblich ist die bewegliche Flaeche, nicht das 700-900-Fenster:
+            # das ist, was ein Paratop insgesamt bedeckt. Siehe CLAUDE.md.
+            # Das Urteil haengt am Durchmesser: eine verkettete Gruppe ist
+            # kein Epitop, ihre Flaeche also keine Patchflaeche (Regel 8).
+            P = np.array([kh[n] for n in g])
+            dm = float(np.linalg.norm(P[:, None, :] - P[None, :, :], axis=2).max())
+            if dm > 25.0 * 1.08:
+                urteil = (f"Durchmesser {dm:.1f} A > ~25, verkettet - "
+                          "Flaeche erst nach Neuclustern gueltig")
+            elif pf >= 500:
+                urteil = f"Durchmesser {dm:.1f} A, Flaeche reicht"
+            else:
+                urteil = f"Durchmesser {dm:.1f} A, Flaeche unter ~500, zu klein"
+            print(f"      Patchflaeche: {pf:.0f} A^2   ({urteil})")
         fp = footprint(g, kh, radius)
         print(f"      Footprint: {len(fp)} Reste, davon {100.0 * len(g) / len(fp):.0f} % beweglich")
         if sasa is not None:

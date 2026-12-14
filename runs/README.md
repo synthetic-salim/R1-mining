@@ -36,6 +36,13 @@ offene Baustelle, ein fehlendes Signal ist das Ende.
 | `miss/dctb_shift.txt` | DctB | scheinbar 0,68 Å, davon 0,67 Å Kristallunterschied. |
 | `miss/dctb_blindtest.txt` | DctB | die **unbeladene** Kette liefert ein stärkeres „Signal" als die beladene. |
 | `miss/dctb_gegenprobe.txt` | DctB | beladen gegen unbeladen im selben Kristall: 0 Reste. |
+| `miss/xylf_gegenprobe.txt` | XylF | **Kontrolle, kein Fehlschlag:** drei holo-Ketten desselben Kristalls gegeneinander, 0 Reste in beiden Modi. |
+
+Zwei Einträge in `miss/` sind **Kontrollen, keine Fehlschläge**:
+`dctb_gegenprobe.txt` und `xylf_gegenprobe.txt`. Sie stehen hier, weil sie
+kein Signal zeigen — und genau das ist bei einer Kontrolle das gewollte
+Ergebnis. Wer `miss/` überfliegt, darf daraus nicht schließen, XylF sei
+verworfen; XylF ist ein Treffer und liegt in `hits/`.
 
 Die drei DctB-Reports bleiben liegen, obwohl der Kandidat verworfen ist. Sie
 sind zusammen der Beweis, wie die Pipeline in die Irre führt, wenn `null` aus

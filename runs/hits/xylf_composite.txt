@@ -93,7 +93,7 @@ Kriterien: > 15.0 A in 3m9w A, < 10.0 A in allen holo-Ketten
 
 --- Patches (Footprint-Radius 9.0 A) ---
   Patch 1: 14 Reste  [13, 15, 42, 67, 70, 71, 133, 134, 136, 168, 170, 171, 198, 226]
-      Patchflaeche: 800 A^2
+      Patchflaeche: 800 A^2   (Durchmesser 32.7 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
       Footprint: 81 Reste, davon 17 % beweglich
       Footprintflaeche: 2683 A^2   (Scaffold-Paratop deckt typisch 700-900)
       Abstand zu XYP: 7.0 - 16.1 A
@@ -134,6 +134,12 @@ Patch 1: 13, 15, 42, 67, 70, 71, 133, 134, 136, 168, 170, 171, 198, 226  (14 Res
                    Konformationssensor ist das das entscheidende Argument
                    -- das Signal kommt vom Schliessen, nicht vom
                    Liganden. Patch 800 A^2.
-  Vorbehalt        null ist identisch zu holo, weil apo-seitig nur zwei
-                   Ketten existieren. Die S/N-Zahl ist deshalb nicht
-                   lesbar.
+  Vorbehalt        null ist identisch zu holo, weil es keine vierte Kette
+                   gleichen Zustands gibt; apo-seitig hat XylF genau EINE
+                   Kette (3M9W), 3M9X ist xylose-gebunden und nur
+                   konformationell offen. Die S/N-Zahl ist deshalb nicht
+                   lesbar. Die fehlende Kontrolle ist in
+                   config_xylf_gegenprobe.json nachgeholt: drei
+                   holo-Ketten desselben Kristalls gegeneinander ergeben
+                   0 Reste, Streuung 0,11-0,19 A gegen 1,69-1,78 A
+                   Signal.

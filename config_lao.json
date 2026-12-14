@@ -1,0 +1,60 @@
+{
+  "name": "LAO / Histidin (2LAO apo offen -> 1LAG Histidin geschlossen)",
+  "notiz": "Drei Dinge zum Aufbau. (1) Ligandencode ist HIS -- derselbe Code wie die Histidinreste des Proteins; die freie Aminosaeure steht als HETATM mit OXT, die Pipeline filtert auf group_PDB == HETATM und erwischt die Proteinreste darum nicht (geprueft: 11 Atome). (2) Die Ketten heissen verschieden: A in 2LAO/6MKX/6MLV, E in 1LAG/6MLP. (3) null enthaelt bewusst drei LIGANDENFREIE Ketten aus DREI VERSCHIEDENEN Kristallen, nicht aus einem -- weil das Signal selbst ein Vergleich zwischen Kristallen ist und der Nenner dieselbe Variationsquelle enthalten muss wie der Zaehler. Das ist die Lehre aus DctB, hier richtig herum angewandt. 6MKX (R77A), 6MLV (Y14A) und 6MLP (Y14A) sind Punktmutanten; im Nenner vergroessert das die Streuung und macht die S/N-Zahl konservativ, 6MLP in holo verschaerft das Kernkriterium.",
+  "steckbrief": {
+    "protein": "LAO (ArgT), periplasmatisches Lysin-/Arginin-/Ornithin-Bindeprotein eines ABC-Importers",
+    "organismus": "Salmonella typhimurium",
+    "analyt": "Histidin, freie Aminosaeure (HETATM-Code HIS, mit OXT)",
+    "rolle": "Faengt basische Aminosaeuren im Periplasma ab und uebergibt sie dem ABC-Transporter. Deposition: AMINO-ACID BINDING PROTEIN bzw. AMINO ACID TRANSPORT; der 1LAG-Titel nennt ausdruecklich 'multiple ligand specificity', das Protein bindet also mehrere Aminosaeuren -- ein Binder dagegen meldet die Klasse, nicht das einzelne Molekuel.",
+    "domaene": "Periplasmatisches Substratbindeprotein (SBP), zweilappig, 238 Reste. UniProt ARGT_SALTY / P02911.",
+    "mechanismus": "Venusfliegenfalle. Zwei Starrkoerper mit 99 und 80 Resten, intern 0,14 und 0,23 A -- unter dem Rauschband der Serie, die Bewegung sitzt ausschliesslich dazwischen.",
+    "mehrwert": "Der erste Kandidat der Serie, dessen Signal den DctB-Einwand nachweislich uebersteht. Der gemeldete Patch besteht zudem alle Pruefungen ohne Nachbesserung: 16 Reste, 703 A^2 im Paratop-Fenster, 21,2 A Durchmesser (nicht verkettet, Regel 8), Eigenform-Aenderung 16,6 A (nicht formgleich, Regel 10), 6,3-12,7 A vom Liganden, 24 Prozent beweglicher Footprint. Das Signal ist ueber zwei unabhaengige apo- und zwei unabhaengige holo-Eintraege reproduziert: 1,85 bis 2,26 A in allen vier Kombinationen.",
+    "vorbehalt": "Keine Kette mit und ohne Liganden in derselben Elementarzelle -- der Goldstandard fehlt auch hier. 6MLJ haette zwei Ketten, traegt aber in beiden Arginin. Ersatzweise misst null die Streuung zwischen drei ligandenfreien Eintraegen aus drei Kristallen (0,25-0,53 A) gegen ein Signal von 2,15 A. Die null-Ketten sind Punktmutanten (R77A, Y14A), was den Nenner eher vergroessert."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/LAO_coords",
+  "ausgabe": "runs/hits/lao_composite.txt",
+  "strukturen": {
+    "2lao A": {
+      "datei": "2lao.cif",
+      "kette": "A",
+      "zustand": "apo_offen_wt"
+    },
+    "6mkx A": {
+      "datei": "6mkx.cif",
+      "kette": "A",
+      "zustand": "ligandenfrei_r77a"
+    },
+    "6mlv A": {
+      "datei": "6mlv.cif",
+      "kette": "A",
+      "zustand": "ligandenfrei_y14a"
+    },
+    "1lag E": {
+      "datei": "1lag.cif",
+      "kette": "E",
+      "zustand": "histidin_zu_wt"
+    },
+    "6mlp E": {
+      "datei": "6mlp.cif",
+      "kette": "E",
+      "zustand": "histidin_zu_y14a"
+    }
+  },
+  "referenz": "2lao A",
+  "holo": [
+    "1lag E",
+    "6mlp E"
+  ],
+  "null": [
+    "2lao A",
+    "6mkx A",
+    "6mlv A"
+  ],
+  "ligand": "HIS",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

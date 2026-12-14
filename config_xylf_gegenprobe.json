@@ -1,0 +1,40 @@
+{
+  "name": "XylF Gegenprobe / drei holo-Ketten desselben Kristalls gegeneinander (3MA0)",
+  "notiz": "Die Kontrolle, deren Fehlen DctB umgebracht hat, fuer XylF nachgeholt: drei Ketten im GLEICHEN Zustand und in DERSELBEN Elementarzelle gegeneinander. Findet die Pipeline hier etwas, ist sie kaputt. Drei Punkte zur Datenlage, alle nachgeprueft: (1) Die drei Ketten von 3MA0 sind NICHT apo -- jede traegt eine Xylose (XYP, 10 Atome, auth A/B/C unter label D/E/F), der Hinterlegungstitel sagt 'Closed liganded'. Dies ist also die holo-seitige Streuung innerhalb eines Kristalls. (2) Apo-seitig geht dieselbe Kontrolle bei XylF nicht: 3M9W hat genau eine Kette. (3) null ueberschneidet sich absichtlich mit holo, weil es keine vierte Kette gleichen Zustands gibt; in composite wird null ohnehin nicht zur Kernfindung benutzt, nur fuer die S/N-Zahl, und die ist hier folglich nicht lesbar. Massgeblich ist allein die Zahl der gefundenen Reste.",
+  "steckbrief": {
+    "protein": "XylF, periplasmatisches D-Xylose-Bindeprotein des XylFGH-Importers",
+    "organismus": "Escherichia coli",
+    "analyt": "D-Xylose (Ligandencode XYP, nicht XYS)",
+    "rolle": "Erstkontakt fuer Xylose im Periplasma, liefert sie an den ABC-Transporter.",
+    "domaene": "SBP, zweilappig. Deposition nennt ausdruecklich 'conformational changes'.",
+    "mechanismus": "Venusfliegenfalle.",
+    "mehrwert": "Die Kontrolle, die DctB gefehlt hat: gleicher Zustand, gleiche Elementarzelle, gleiche Messung -- es gibt zwischen diesen Ketten keinen Ligandenunterschied und keinen Kristallunterschied, also darf nichts gefunden werden. Was hier herauskommt, ist die Untergrenze dessen, was die Pipeline an gleichartigen Ketten faelschlich meldet. Gegenstueck zu config_dctb_gegenprobe.json.",
+    "vorbehalt": "Misst die holo-seitige Streuung, nicht die apo-seitige: alle drei Ketten tragen Xylose. Apo-seitig hat XylF nur eine Kette (3M9W), die apo-apo-Kontrolle ist damit nicht moeglich. Die S/N-Zahl ist nicht lesbar, weil null und holo dieselben Ketten sind."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/XylF_coords",
+  "ausgabe": "runs/miss/xylf_gegenprobe.txt",
+  "strukturen": {
+    "3ma0 A": { "datei": "3ma0.cif", "kette": "A", "zustand": "xyp_zu" },
+    "3ma0 B": { "datei": "3ma0.cif", "kette": "B", "zustand": "xyp_zu" },
+    "3ma0 C": { "datei": "3ma0.cif", "kette": "C", "zustand": "xyp_zu" }
+  },
+  "referenz": "3ma0 A",
+  "holo": [
+    "3ma0 B",
+    "3ma0 C"
+  ],
+  "null": [
+    "3ma0 A",
+    "3ma0 B",
+    "3ma0 C"
+  ],
+  "ligand": "XYP",
+  "z_min": 3.0,
+  "shift_min": 1.0,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

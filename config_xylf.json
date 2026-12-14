@@ -8,7 +8,7 @@
     "domaene": "SBP, zweilappig. Deposition nennt ausdruecklich 'conformational changes'.",
     "mechanismus": "Venusfliegenfalle.",
     "mehrwert": "Der einzige Kandidat mit bewiesener Ligandenabhaengigkeit: 3M9X ist xylose-gebunden, bleibt aber offen und liegt bei 0,16 A, waehrend die geschlossenen Ketten 1,74-1,78 A zeigen. Fuer einen Konformationssensor ist das das entscheidende Argument -- das Signal kommt vom Schliessen, nicht vom Liganden. Patch 800 A^2.",
-    "vorbehalt": "null ist identisch zu holo, weil apo-seitig nur zwei Ketten existieren. Die S/N-Zahl ist deshalb nicht lesbar."
+    "vorbehalt": "null ist identisch zu holo, weil es keine vierte Kette gleichen Zustands gibt; apo-seitig hat XylF genau EINE Kette (3M9W), 3M9X ist xylose-gebunden und nur konformationell offen. Die S/N-Zahl ist deshalb nicht lesbar. Die fehlende Kontrolle ist in config_xylf_gegenprobe.json nachgeholt: drei holo-Ketten desselben Kristalls gegeneinander ergeben 0 Reste, Streuung 0,11-0,19 A gegen 1,69-1,78 A Signal."
   },
   "mode": "composite",
   "ordner": "ApoHolo/XylF_coords",

@@ -1,0 +1,65 @@
+=== XylF Gegenprobe / drei holo-Ketten desselben Kristalls gegeneinander (3MA0) ===
+Modus: composite   Referenz: 3ma0 A
+
+--- Inventur ---
+3ma0 A       xyp_zu       1-313 (313 CA)  HET: XYP*30
+3ma0 B       xyp_zu       2-307 (306 CA)  HET: XYP*30
+3ma0 C       xyp_zu       2-307 (306 CA)  HET: XYP*30
+
+gemeinsame Reste: 306  (2-307)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3ma0 B       xyp_zu           0.19     3.14
+3ma0 C       xyp_zu           0.19     3.47
+3ma0 A       xyp_zu           0.00     0.00
+
+Signal/Rauschen: 1.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3ma0 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          313 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.275   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.23   ab Rest 58
+  Nettoladung pH 7 -4.3   (-0.0138 je Rest)
+  pI               5.93 (EMBOSS)   5.70 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.7 %
+  hydrophob        42.2 %   laengste Folge 5
+  geladen D/E/K/R  24.3 %
+  Cysteine         0
+  max KD N-Term    +0.91   15er-Fenster ab Rest 23
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          XylF, periplasmatisches D-Xylose-Bindeprotein des
+                   XylFGH-Importers
+  Organismus       Escherichia coli
+  Analyt           D-Xylose (Ligandencode XYP, nicht XYS)
+  Sensorfunktion   Erstkontakt fuer Xylose im Periplasma, liefert sie an
+                   den ABC-Transporter.
+  Domaenentyp      SBP, zweilappig. Deposition nennt ausdruecklich
+                   'conformational changes'.
+  Mechanismus      Venusfliegenfalle.
+  Mehrwert fuer R1 Die Kontrolle, die DctB gefehlt hat: gleicher Zustand,
+                   gleiche Elementarzelle, gleiche Messung -- es gibt
+                   zwischen diesen Ketten keinen Ligandenunterschied und
+                   keinen Kristallunterschied, also darf nichts gefunden
+                   werden. Was hier herauskommt, ist die Untergrenze
+                   dessen, was die Pipeline an gleichartigen Ketten
+                   faelschlich meldet. Gegenstueck zu
+                   config_dctb_gegenprobe.json.
+  Vorbehalt        Misst die holo-seitige Streuung, nicht die
+                   apo-seitige: alle drei Ketten tragen Xylose.
+                   Apo-seitig hat XylF nur eine Kette (3M9W), die
+                   apo-apo-Kontrolle ist damit nicht moeglich. Die
+                   S/N-Zahl ist nicht lesbar, weil null und holo
+                   dieselben Ketten sind.

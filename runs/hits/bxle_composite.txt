@@ -65,7 +65,7 @@ Kriterien: > 15.0 A in 3vxb A, < 10.0 A in allen holo-Ketten
 
 --- Patches (Footprint-Radius 9.0 A) ---
   Patch 1: 12 Reste  [46, 47, 48, 78, 80, 81, 201, 202, 265, 266, 293, 294]
-      Patchflaeche: 814 A^2
+      Patchflaeche: 814 A^2   (Durchmesser 22.4 A, Flaeche reicht)
       Footprint: 60 Reste, davon 20 % beweglich
       Footprintflaeche: 2063 A^2   (Scaffold-Paratop deckt typisch 700-900)
       Abstand zu XYP: 5.6 - 13.3 A

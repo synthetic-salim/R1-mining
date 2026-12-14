@@ -1046,7 +1046,9 @@
     }
     k.patches.forEach((p, i) => {
       const tr = document.createElement("tr");
-      const imFenster = p.flaeche >= 700 && p.flaeche <= 900;
+      // 700-900 A^2 ist, was ein Paratop insgesamt *bedeckt*. Massgeblich
+      // ist die bewegliche Flaeche, und ~500 A^2 genuegen (14.12.2026).
+      const flaecheReicht = p.flaeche >= 500;
       const zellen = [
         String(i + 1),
         p.reste.join(", "),
@@ -1063,7 +1065,7 @@
         td.textContent = v;
         if (j === 1) td.className = "reste";
         else if (j !== 0 && j !== 6) td.className = "n";
-        if (j === 3 && imFenster && !p.starr) {
+        if (j === 3 && flaecheReicht && !p.starr) {
           td.style.color = "var(--patch)"; td.style.fontWeight = "600";
         }
         // Formgleich heisst: an dieser Stelle ist nichts zu unterscheiden.
@@ -1133,13 +1135,13 @@
         `Durchmesser und ist damit kein Epitop, sondern zwei getrennte Gruppen, die ` +
         `die Einfachverkettung über das Protein hinweg zusammengezogen hat. ` +
         `Oben steht die Zerlegung bei ${k.patch_max_dist} Å. ` +
-        `Ein Scaffold-Paratop deckt 700–900 Å².`;
+        `Die bewegliche Fläche muss ≥ ~500 Å² sein; ein Paratop bedeckt insgesamt 700–900 Å².`;
     } else {
       warn.hidden = false;
       warn.textContent = roh
         ? `Patchdurchmesser ${roh.durchmesser.toFixed(1)} Å, also nicht verkettet — ` +
-          `die Gruppe oben ist dieselbe wie im Report. Ein Scaffold-Paratop deckt 700–900 Å².`
-        : "Ein Scaffold-Paratop deckt 700–900 Å².";
+          `die Gruppe oben ist dieselbe wie im Report. Die bewegliche Fläche muss ≥ ~500 Å² sein.`
+        : "Die bewegliche Fläche muss ≥ ~500 Å² sein; ein Paratop bedeckt insgesamt 700–900 Å².";
     }
 
     ligandkarte();

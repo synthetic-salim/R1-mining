@@ -41,7 +41,22 @@ Nach einem frischen Clone:
     python r1_pipeline.py config_bxle.json
 
 Der letzte Befehl ist die Gegenprobe und muss
-`Patch 1: ... (12 Reste, 814 A^2)` liefern.
+`Patch 1: ... (12 Reste, 814 A^2)` liefern. Dieselbe Pruefung und acht
+weitere macht
+
+    python selbsttest.py
+
+auf einen Schlag -- **nach jeder Aenderung an der Pipeline laufen lassen.**
+Drei der neun Erwartungen sind Kontrollen, die 0 liefern muessen; das sind
+die wichtigeren. Eine Pipeline, die zwischen gleichartigen Ketten etwas
+findet, ist kaputt, egal wie gut ihre Treffer aussehen.
+
+Eine Abweichung heisst nicht automatisch, dass die Pipeline kaputt ist -- sie
+heisst, dass Ergebnis und NOTES.md auseinanderlaufen. Was von beiden falsch
+ist, entscheidet der Mensch. **Erwartungen fuer `config_dctb.json` und
+`config_dctb_blindtest.json` stehen bewusst nicht drin:** deren Ergebnisse
+sind widerlegte Artefakte, ein Test darauf wuerde die Pipeline auf einen
+Fehler festnageln. Getestet wird stattdessen die Gegenprobe.
 
 **Welcher Interpreter, ist pro Rechner verschieden** — erst prüfen, nicht
 annehmen:
@@ -104,6 +119,41 @@ der schon passiert ist.
    mit Zahlen und drei nachrechenbaren Configs.** Das ist das Lehrstück zu
    dieser Pipeline; wer verstehen will, wie sie in die Irre führt, liest
    dort.
+
+   → **Präzisierung (LAO).** Der eigentliche Satz ist allgemeiner: *der
+   Nenner muss dieselbe Variationsquelle enthalten wie der Zähler.* „Aus
+   demselben Kristall" ist der Spezialfall für ein Signal innerhalb eines
+   Kristalls. Ist das Signal ein Vergleich **zwischen** Kristallen — und das
+   ist es bei fast jedem apo/holo-Paar —, dann gehören auch **mehrere
+   Einträge desselben Zustands aus verschiedenen Kristallen** in `null`.
+   Bei LAO sind das drei ligandenfreie Ketten aus drei Kristallen: Streuung
+   0,25–0,53 Å gegen 2,15 Å Signal, S/N 8,4. Das ist die erste S/N-Zahl der
+   Serie, die etwas misst. **Bei einem neuen Kandidaten zuerst nachsehen, wie
+   viele Einträge es für dieselbe UniProt-ID gibt** — bei LAO waren es 23.
+   Unter drei unabhängigen Kristallen desselben Zustands lässt sich ein
+   Befund hinterher nicht absichern; dann lieber gar nicht anfangen. Zwei
+   Fallen dabei, beide am 14.12.2026 aufgelaufen:
+
+   - **Die Search-API unterzählt.** Einträge, die ihre Referenz nicht als
+     `UNP` führen, fehlen in der Abfrage über
+     `...reference_sequence_identifiers.database_accession` — bei AlgQ1
+     meldete sie 5 statt 7 (1Y3N und 1Y3P fehlten). Gegen die Titel und
+     die vorhandenen Dateien gegenprüfen.
+   - **Mehrere Einträge sind nicht mehrere Kristalle.** Bei CBP sind vier
+     Einträge zwei Datensätze: 1ZU0 und 4GFR teilen Messdatum
+     (2004-07-31), Raumgruppe und Zelle auf 0,02 Å. **Das Messdatum
+     (`diffrn_detector.pdbx_collection_date`) vergleichen**, nicht das
+     Hinterlegungsdatum — Neuverfeinerungen werden Jahre später
+     hinterlegt.
+
+   Und die Grenze des Tests: **Zustand und Raumgruppe sind bei apo/holo
+   praktisch nie getrennt** — ein Protein, das seine Form ändert,
+   kristallisiert anders. Der Test trennt das nicht, er *begrenzt* die
+   Packungswirkung, indem er sie innerhalb eines Zustands über möglichst
+   verschiedene Kristalle, Zellen und Gitterumgebungen misst. Eine
+   Schranke ist nur so viel wert wie die Bandbreite, aus der sie stammt:
+   AlgQ1s 0,26 Å aus sechs Kristallen und zwei Zelltypen sagt etwas,
+   BxlEs 0,11 Å aus zwei Ketten eines Kristalls fast nichts.
 
 6. **Liganden, die binden ohne zu schalten, gehören in `null`,** nicht in
    `holo`. Das ist die wertvollste Kontrolle. Zwei Formen, nach Qualität:
@@ -211,12 +261,26 @@ der schon passiert ist.
 |---|---|
 | echtes Scharniersignal | 1,4–2,2 Å mittlere DDM-Änderung |
 | Rauschen zwischen Ketten gleichen Zustands | 0,2–0,5 Å |
-| Scaffold-Paratop deckt | 700–900 Å² |
+| Scaffold-Paratop **bedeckt** insgesamt | 700–900 Å² |
+| Patchfläche, die sich **bewegen** muss | ≥ ~500 Å² |
 | SASA-Schwelle exponiert | 20 Å² |
 | Patchdurchmesser, darüber neu clustern | ~25 Å |
 | Eigenform-Änderung im Patch, darunter wertlos | 0,5 Å |
 
 Alles unter ~0,5 Å ist Rauschen. CmpA lag bei 0,11–0,24 und wurde verworfen.
+
+**Die beiden Flächenzahlen sind zwei verschiedene Dinge und wurden in der
+Serie lange verwechselt.** 700–900 Å² ist, was ein Paratop überhaupt
+*bedeckt* — daraus folgt keine Untergrenze dafür, wie viel davon seine
+Form ändern muss. Maßgeblich für einen Sensor ist die bewegliche Fläche,
+und **~500 Å² genügen** (Entscheidung vom 14.12.2026): sie passen mit Rand
+in ein Paratop. Bis dahin waren AlgQ1 (517 Å²) und XylF (504 Å²) als
+„Patch zu klein“ geführt, weil ihre Fläche gegen das falsche Fenster
+gehalten wurde. Darunter liegt weiterhin SpuD mit 441 Å².
+
+Die Fläche allein entscheidet aber nach wie vor nichts: Durchmesser
+(Regel 8) und Eigenform-Änderung (Regel 10) sind davon unberührt und
+müssen weiter geprüft werden.
 
 ## Git
 

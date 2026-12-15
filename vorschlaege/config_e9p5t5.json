@@ -1,0 +1,78 @@
+{
+  "name": "E9P5T5 / GLU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4io2 A, 4io2 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 10 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLU (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4io2 A, 4io2 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 10 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/E9P5T5_coords",
+  "ausgabe": "runs/sieb/e9p5t5_composite.txt",
+  "strukturen": {
+    "4io2 A": {
+      "datei": "4io2.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "4io2 B": {
+      "datei": "4io2.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "4io3 A": {
+      "datei": "4io3.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4io3 B": {
+      "datei": "4io3.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4io5 A": {
+      "datei": "4io5.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4io5 B": {
+      "datei": "4io5.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4io6 A": {
+      "datei": "4io6.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4io6 B": {
+      "datei": "4io6.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "4io6 A",
+  "holo": [
+    "4io2 A",
+    "4io2 B"
+  ],
+  "null": [
+    "4io6 A",
+    "4io6 B",
+    "4io3 A",
+    "4io3 B",
+    "4io5 A",
+    "4io5 B"
+  ],
+  "ligand": "GLU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

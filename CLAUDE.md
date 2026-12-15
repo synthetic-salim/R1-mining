@@ -22,9 +22,23 @@ ergibt, gehört es dorthin, nicht nur in die Antwort.
     sequenz.py            Löslichkeits-Screen aus der Sequenz
     build_site.py         baut site/daten.json aus den Configs
     site/                 interaktive Übersicht (3D-Cα-Spur, Patch, Ligand)
-    config_*.json         ein Kandidat pro Datei
+    config_*.json         ein Kandidat pro Datei, von Hand gepflegt
     runs/hits/            Reports der Kandidaten, die weiterverfolgt werden
     runs/miss/            Reports der verworfenen — als Lehrstück behalten
+
+  Das Sieb: maschinelle Vorsortierung, Reihenfolge wie aufgeführt
+
+    warteschlange.py      arbeitet warteschlange.txt unbeaufsichtigt ab
+    familie.py            füllt die Warteschlange aus einer CATH/Pfam-Familie
+    suche.py              alle PDB-Einträge zu einer UniProt-ID (braucht Netz)
+    triage.py             stuft ein, wie stark die Kontrollen sind
+    config_bauen.py       schreibt einen Config-VORSCHLAG nach vorschlaege/
+    durchlauf.py          rechnet die Vorschläge, sammelt kandidaten/ergebnisse.tsv
+    pruefung.py           Regel 8 und 10 auf die im Band, -> geprueft.tsv/.md
+    morgen.py             eine Tabelle, nach der sich entscheiden lässt
+    kandidaten/           PDB-Metadaten (nicht im Repo) + die Tabellen (schon)
+    vorschlaege/          die erzeugten Configs
+    runs/sieb/            ihre Reports — ungeprüft, siehe runs/README.md
     ApoHolo/              Strukturdaten, NICHT im Repo (.gitignore)
     NOTES.md              Befunde und Vorbehalte
 
@@ -103,6 +117,16 @@ der schon passiert ist.
    die ganze Datei. Genau das hat bei DctB verdeckt, dass das Succinat in
    3E4O nur in Kette A sitzt und Kette B leer ist — und eine leere Kette
    stand dadurch in `holo`.
+
+   → **Und „anderer Ligand" ist nicht „unbeladen".** Wer den Kettenliganden
+   gegen *einen* Hauptcode vergleicht, erklärt alles andere zu apo. Das
+   hat am 14.12.2026 AlgQ1 und LAO durch ihr eigenes Sieb fallen lassen:
+   bei AlgQ1 steckt die Oligolänge im Code (`BEM*2` ≠ `BEM*3`), bei LAO
+   ist es die Mehrfachspezifität (Lys, Arg **und** His). Beide Male stand
+   die geschlossene Kette im Nenner und eine davon als Referenz. Drei
+   Töpfe statt zwei: beladen, anders beladen, frei — und was anders
+   beladen ist, geht nie nach `null`. Der Sieblauf-Abschnitt in
+   [`NOTES.md`](NOTES.md) hat die Zahlen.
 
 4. **`null` braucht mindestens 3 Ketten im gleichen Zustand.** Gibt es die
    nicht, sagen statt mit weniger rechnen. Die S/N-Zahl, die das Skript bei
@@ -254,6 +278,38 @@ der schon passiert ist.
     398 Reste), und **jeder Kandidat dieser Serie hat eine Kristallstruktur**,
     ist also ohnehin exprimierbar. Der Screen taugt zum Vergleich und für
     verkürzte Konstrukte, nicht als Urteil über die bestehenden.
+
+13. **Ketten müssen untereinander vergleichbar sein, nicht bloß dasselbe
+    Protein sein.** Die Pipeline rechnet über die **gemeinsamen** Reste;
+    eine Kette, die aus der Reihe fällt, schneidet sie für alle anderen
+    mit weg. Drei Formen, alle am 14./15.12.2026 aufgelaufen:
+
+    - **Verkürztes Konstrukt** — LAOs 6XKS mit 145 von 238 Resten drückte
+      die gemeinsamen Reste von 236 auf 144, und das „Signal" von 2,2 auf
+      7,1 Å.
+    - **Fusion** — Q63226s 5L2E mit 688 statt 265 Resten. Maßgeblich ist
+      die Länge, die sich **wiederholt**, nicht der Median: bei MBP sind
+      die Fusionen in der Mehrheit, der Median liegt bei 464 Resten und
+      hätte die 370 des echten Proteins aussortiert.
+    - **Nummerierungsversatz** — MBPs `1ez9 B` ist mit 1001–1370
+      durchnummeriert, Lactoferrins `1cb6 A` mit 1001–1691, Q9CES5 hat
+      zwei Konventionen nebeneinander. Der gemeinsame Restbereich wird
+      leer, der Lauf bricht mit „kein gemeinsamer Restbereich" ab. **Das
+      ist noch nicht behoben.**
+
+    Die **UniProt-Länge ist dabei Obergrenze, nicht Anker**: ein Konstrukt
+    kann nicht länger sein als das Protein plus Tag, aber sehr wohl
+    kürzer. Als Anker wäre sie der größere Fehler — die
+    Glutamatrezeptoren der Serie sind durchweg als isolierte
+    Ligandenbindedomäne kristallisiert (P19493: 257 von 902 Resten),
+    DctBs 2ZBB ist die Sensordomäne (305 von 621).
+
+14. **Was als „Signal" gemeldet wird, muss aus den holo-Ketten kommen.**
+    `durchlauf.report_lesen` nahm das Maximum über die ganze DDM-Rangfolge,
+    also auch über Ketten in `null`. Von 165 Siebläufen waren dadurch 18
+    zu hoch gemeldet, keiner zu niedrig — bis zu 12,9 Å, wo die beladenen
+    Ketten bei 1,5 Å standen. Die Spalte misst sonst „größte Abweichung
+    irgendeiner Kette", und das ist keine Signalzahl.
 
 ## Größenordnungen
 

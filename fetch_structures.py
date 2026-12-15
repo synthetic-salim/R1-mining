@@ -24,6 +24,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -51,12 +52,24 @@ def sammle(configs):
     return holbar, fremd
 
 
-def lade(pdb_id, ziel):
+def lade(pdb_id, ziel, versuche=3):
+    """Mit Wiederholung: files.rcsb.org drosselt bei Stapellaeufen.
+
+    Am 14.12.2026 scheiterten 165 Configs hintereinander restlos, einzeln
+    lief derselbe Download sofort. Nicht das Netz, sondern die Frequenz.
+    """
     req = urllib.request.Request(
         URL.format(pdb_id), headers={"User-Agent": "r1-pipeline-fetch/1.0"}
     )
-    with urllib.request.urlopen(req, timeout=60) as r:
-        daten = r.read()
+    for versuch in range(versuche):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                daten = r.read()
+            break
+        except (urllib.error.URLError, OSError):
+            if versuch == versuche - 1:
+                raise
+            time.sleep(3 * (versuch + 1))
     # Erst vollstaendig lesen, dann schreiben -- so bleibt bei einem Abbruch
     # keine halbe Datei liegen, die das naechste Mal als "vorhanden" gilt.
     with open(ziel, "wb") as f:
@@ -90,6 +103,7 @@ def main(argv):
             fehler += 1
         else:
             print(f"  + {ziel}  ({n} bytes)")
+            time.sleep(0.4)      # hoeflich bleiben, siehe lade()
 
     if fremd:
         print("\nNicht von der PDB holbar -- muessen aus einem AHoJ-Lauf kommen:")

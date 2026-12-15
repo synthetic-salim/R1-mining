@@ -1,0 +1,86 @@
+{
+  "name": "A0ABF7PG02 / G9Z (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6hly A, 6hlz A, 6hlz B, 6hm2 A, 6hm2 B, 6hm2 C, 6hm2 D, 6hm2 E. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode G9Z (8x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6hly A, 6hlz A, 6hlz B, 6hm2 A, 6hm2 B, 6hm2 C, 6hm2 D, 6hm2 E. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A0ABF7PG02_coords",
+  "ausgabe": "runs/sieb/a0abf7pg02_composite.txt",
+  "strukturen": {
+    "6hly A": {
+      "datei": "6hly.cif",
+      "kette": "A",
+      "zustand": "g9z_unklar"
+    },
+    "6hlz A": {
+      "datei": "6hlz.cif",
+      "kette": "A",
+      "zustand": "g9z_unklar"
+    },
+    "6hlz B": {
+      "datei": "6hlz.cif",
+      "kette": "B",
+      "zustand": "g9z_unklar"
+    },
+    "6hm2 A": {
+      "datei": "6hm2.cif",
+      "kette": "A",
+      "zustand": "g9z_unklar"
+    },
+    "6hm2 B": {
+      "datei": "6hm2.cif",
+      "kette": "B",
+      "zustand": "g9z_unklar"
+    },
+    "6hm2 C": {
+      "datei": "6hm2.cif",
+      "kette": "C",
+      "zustand": "g9z_unklar"
+    },
+    "6hm2 D": {
+      "datei": "6hm2.cif",
+      "kette": "D",
+      "zustand": "g9z_unklar"
+    },
+    "6hm2 E": {
+      "datei": "6hm2.cif",
+      "kette": "E",
+      "zustand": "g9z_unklar"
+    }
+  },
+  "referenz": "6hly A",
+  "holo": [
+    "6hly A",
+    "6hlz A",
+    "6hlz B",
+    "6hm2 A",
+    "6hm2 B",
+    "6hm2 C",
+    "6hm2 D",
+    "6hm2 E"
+  ],
+  "null": [
+    "6hly A",
+    "6hlz A",
+    "6hlz B",
+    "6hm2 A",
+    "6hm2 B",
+    "6hm2 C",
+    "6hm2 D",
+    "6hm2 E"
+  ],
+  "ligand": "G9Z",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

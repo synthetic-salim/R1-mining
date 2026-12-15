@@ -1,0 +1,59 @@
+{
+  "name": "Q9WXN8 / BGC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2o7i A, 4jsd A, 4jso A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Laut Titel beladen UND offen: 3i5o A, 3i5o B. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 2 Ketten, Regel 4 will 3. 0 ligandenfreie + 2 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode BGC (5x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2o7i A, 4jsd A, 4jso A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Laut Titel beladen UND offen: 3i5o A, 3i5o B. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 2 Ketten, Regel 4 will 3. 0 ligandenfreie + 2 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9WXN8_coords",
+  "ausgabe": "runs/sieb/q9wxn8_composite.txt",
+  "strukturen": {
+    "2o7i A": {
+      "datei": "2o7i.cif",
+      "kette": "A",
+      "zustand": "bgc_unklar"
+    },
+    "3i5o A": {
+      "datei": "3i5o.cif",
+      "kette": "A",
+      "zustand": "bgc_offen"
+    },
+    "3i5o B": {
+      "datei": "3i5o.cif",
+      "kette": "B",
+      "zustand": "bgc_offen"
+    },
+    "4jsd A": {
+      "datei": "4jsd.cif",
+      "kette": "A",
+      "zustand": "bgc_unklar"
+    },
+    "4jso A": {
+      "datei": "4jso.cif",
+      "kette": "A",
+      "zustand": "bgc_unklar"
+    }
+  },
+  "referenz": "3i5o A",
+  "holo": [
+    "4jso A",
+    "4jsd A"
+  ],
+  "null": [
+    "3i5o A",
+    "3i5o B"
+  ],
+  "ligand": "BGC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

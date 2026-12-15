@@ -1,0 +1,76 @@
+=== D2V4Z5 / 0YN (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4hcw A
+
+--- Inventur ---
+4hcw A       frei_unklar  5-356 (352 CA)  HET: -
+4hcw B       frei_unklar  5-356 (352 CA)  HET: -
+4hcw C       frei_unklar  5-356 (352 CA)  HET: -
+4hcw D       frei_unklar  5-356 (352 CA)  HET: -
+4hcw E       frei_unklar  5-356 (352 CA)  HET: -
+4hcw F       frei_unklar  5-356 (352 CA)  HET: -
+4hcy A       0yn_unklar   5-356 (352 CA)  HET: 0YN*108
+4hcy B       0yn_unklar   5-356 (352 CA)  HET: 0YN*108
+4hcy C       0yn_unklar   5-356 (352 CA)  HET: 0YN*108
+4hcy D       0yn_unklar   5-356 (352 CA)  HET: 0YN*108
+4hcy E       0yn_unklar   5-356 (352 CA)  HET: 0YN*108
+4hcy F       0yn_unklar   5-356 (352 CA)  HET: 0YN*108
+
+gemeinsame Reste: 352  (5-356)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4hcw E       frei_unklar      0.22     2.43
+4hcy F       0yn_unklar       0.21     3.60
+4hcy B       0yn_unklar       0.21     2.77
+4hcw B       frei_unklar      0.20     2.06
+4hcw D       frei_unklar      0.19     6.52
+4hcy E       0yn_unklar       0.19     1.60
+4hcy D       0yn_unklar       0.18     1.71
+4hcw F       frei_unklar      0.18     3.14
+4hcy C       0yn_unklar       0.18     1.70
+4hcw C       frei_unklar      0.17     1.81
+4hcy A       0yn_unklar       0.15     1.14
+4hcw A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.3
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4hcw A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          357 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.096   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.51   ab Rest 286
+  Nettoladung pH 7 -8.5   (-0.0237 je Rest)
+  pI               4.69 (EMBOSS)   4.93 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     27.5 %
+  hydrophob        42.9 %   laengste Folge 4
+  geladen D/E/K/R  17.6 %
+  Cysteine         6
+  max KD N-Term    +0.83   15er-Fenster ab Rest 27
+  Hinweise:
+    - 6 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 0YN (6x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4hcy A, 4hcy B, 4hcy C, 4hcy D, 4hcy E, 4hcy
+                   F. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

@@ -1,0 +1,72 @@
+=== P0AG82 / 2HP (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1ixh A
+
+--- Inventur ---
+1a40 A       frei_unklar  1-321 (321 CA)  HET: PO4*5
+1a54 A       2hp_unklar   1-321 (321 CA)  HET: 2HP*5, MDC*36
+1a55 A       2hp_unklar   1-321 (321 CA)  HET: 2HP*5
+1ixg A       frei_unklar  1-321 (321 CA)  HET: PO4*5
+1ixh A       frei_unklar  1-321 (321 CA)  HET: PO4*5
+1ixi A       2hp_unklar   1-321 (321 CA)  HET: 2HP*5
+1quk A       frei_unklar  1-321 (321 CA)  HET: PO4*5
+1qul A       frei_unklar  1-321 (321 CA)  HET: CL*1, PO4*5
+2abh A       frei_unklar  1-321 (321 CA)  HET: PO4*5
+
+gemeinsame Reste: 321  (1-321)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1qul A       frei_unklar      0.31     1.91
+1a55 A       2hp_unklar       0.28     1.44
+1quk A       frei_unklar      0.25     1.21
+2abh A       frei_unklar      0.22     1.30
+1ixg A       frei_unklar      0.19     0.76
+1ixi A       2hp_unklar       0.14     1.13
+1a54 A       2hp_unklar       0.13     1.75
+1a40 A       frei_unklar      0.10     1.22
+1ixh A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.6
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1ixh A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          321 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.330   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.51   ab Rest 68
+  Nettoladung pH 7 +0.2   (+0.0006 je Rest)
+  pI               7.33 (EMBOSS)   6.84 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     26.5 %
+  hydrophob        40.5 %   laengste Folge 5
+  geladen D/E/K/R  21.8 %
+  Cysteine         1
+  max KD N-Term    +0.70   15er-Fenster ab Rest 3
+  Hinweise:
+    - pI 7.3 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 2HP (3x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1a54 A, 1a55 A, 1ixi A. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 11 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

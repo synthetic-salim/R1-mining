@@ -1,0 +1,73 @@
+=== P07774 / CCU (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2f7b A
+
+--- Inventur ---
+2f7b A       frei_unklar  90-303 (214 CA)  HET: CL*1, SO4*20
+2f7c A       ccu_unklar   89-304 (216 CA)  HET: CCU*10, SO4*5
+3glb A       ccu_unklar   89-303 (215 CA)  HET: CCU*40, GOL*30, SO4*15
+3glb B       ccu_unklar   90-301 (212 CA)  HET: CCU*40, GOL*30, SO4*15
+3glb C       ccu_unklar   89-300 (212 CA)  HET: CCU*40, GOL*30, SO4*15
+3glb D       ccu_unklar   89-307 (219 CA)  HET: CCU*40, GOL*30, SO4*15
+
+gemeinsame Reste: 211  (90-300)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3glb B       ccu_unklar       0.64    17.01
+3glb A       ccu_unklar       0.60     6.79
+3glb C       ccu_unklar       0.58     7.15
+3glb D       ccu_unklar       0.53     7.15
+2f7c A       ccu_unklar       0.33     2.46
+2f7b A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 4.9
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2f7b A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          225 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            +0.128   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.73   ab Rest 139
+  Nettoladung pH 7 -0.0   (-0.0001 je Rest)
+  pI               7.00 (EMBOSS)   6.50 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.1 %
+  hydrophob        46.7 %   laengste Folge 5
+  geladen D/E/K/R  17.8 %
+  Cysteine         3
+  max KD N-Term    +1.50   15er-Fenster ab Rest 9
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.50 im 15er-Fenster ab Rest 9 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - GRAVY +0.13 > 0: im Mittel hydrophob
+    - pI 7.0 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode CCU (5x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 225
+                   Resten ab (haeufigste Laenge; Konstrukt deckt 225 von
+                   303 UniProt-Resten, ist also eine Domaene -- der Lauf
+                   vergleicht nur sie (Regel 9)), deshalb NICHT in der
+                   Config: 2h98 A (313 Reste), 2h98 B (313 Reste).
+                   Verkuerzte Konstrukte und Fusionen schneiden die
+                   gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   2f7c A, 3glb A, 3glb B, 3glb C, 3glb D. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

@@ -1,0 +1,60 @@
+{
+  "name": "Q62645 / ASP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3oek A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode ASP (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3oek A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q62645_coords",
+  "ausgabe": "runs/sieb/q62645_composite.txt",
+  "strukturen": {
+    "3oek A": {
+      "datei": "3oek.cif",
+      "kette": "A",
+      "zustand": "asp_unklar"
+    },
+    "3oel A": {
+      "datei": "3oel.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3oem A": {
+      "datei": "3oem.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3oen A": {
+      "datei": "3oen.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4jwy A": {
+      "datei": "4jwy.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3oen A",
+  "holo": [
+    "3oek A"
+  ],
+  "null": [
+    "3oen A",
+    "3oel A",
+    "3oem A",
+    "4jwy A"
+  ],
+  "ligand": "ASP",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

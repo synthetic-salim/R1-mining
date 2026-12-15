@@ -1,0 +1,133 @@
+=== Q2FVE7 / 8UX (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5yh5 A
+
+--- Inventur ---
+5yh5 A       frei_offen   1-506 (503 CA)  HET: EDO*12, PEG*7
+5yh8 A       8ux_unklar   -2-507 (510 CA)  HET: 8UX*23, GOL*54, NI*1, PEG*14
+5yhe A       8ux_unklar   0-507 (506 CA)  HET: 8UX*46, ACT*12, CL*1, CO*2
+5yhe B       8ux_unklar   1-507 (507 CA)  HET: 8UX*46, ACT*12, CL*1, CO*2
+5yhg A       8ux_unklar   1-507 (507 CA)  HET: 8UX*23, ACT*4, CL*1, GOL*30, PEG*7, ZN*1
+
+gemeinsame Reste: 502  (1-506)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5yh8 A       8ux_unklar       1.93    13.81
+5yhe B       8ux_unklar       1.92    13.56
+5yhe A       8ux_unklar       1.88    13.66
+5yhg A       8ux_unklar       1.87    13.15
+5yh5 A       frei_offen       0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 5yh5 A, < 10.0 A in allen holo-Ketten
+
+30 Paare:
+     20 <->   387    21.1 ->   9.5 A   (-11.6)
+     17 <->   385    19.5 ->   8.1 A   (-11.4)
+     17 <->   387    19.7 ->   8.6 A   (-11.1)
+     16 <->   385    19.2 ->   8.6 A   (-10.5)
+     28 <->   390    19.6 ->   9.5 A   (-10.1)
+    203 <->   356    19.2 ->   9.2 A   (-10.0)
+     17 <->   386    18.3 ->   8.3 A   (-10.0)
+     28 <->   387    18.0 ->   8.4 A   (-9.6)
+     16 <->   356    19.0 ->   9.4 A   (-9.6)
+     27 <->   423    18.4 ->   9.1 A   (-9.3)
+    202 <->   357    18.8 ->   9.7 A   (-9.1)
+     15 <->   357    18.1 ->   9.1 A   (-9.0)
+     16 <->   357    15.3 ->   6.4 A   (-8.9)
+    204 <->   356    17.5 ->   8.7 A   (-8.8)
+     16 <->   386    18.1 ->   9.3 A   (-8.8)
+    203 <->   357    15.6 ->   6.9 A   (-8.7)
+     17 <->   357    16.9 ->   8.9 A   (-8.0)
+    205 <->   357    15.1 ->   8.0 A   (-7.1)
+    100 <->   422    15.6 ->   8.6 A   (-7.0)
+    100 <->   421    15.7 ->   9.1 A   (-6.6)
+     16 <->   358    15.9 ->   9.3 A   (-6.5)
+    230 <->   357    16.2 ->   9.8 A   (-6.3)
+     99 <->   421    16.2 ->   9.9 A   (-6.3)
+     99 <->   422    16.0 ->   9.8 A   (-6.2)
+    225 <->   389    15.9 ->   9.8 A   (-6.1)
+    224 <->   386    15.4 ->   9.5 A   (-5.9)
+    101 <->   421    15.0 ->   9.1 A   (-5.9)
+    229 <->   360    15.7 ->   9.9 A   (-5.7)
+    102 <->   420    15.2 ->   9.7 A   (-5.4)
+    230 <->   360    15.2 ->   9.9 A   (-5.3)
+
+--- SASA (in 5yh8 A, Schwelle 20.0 A^2) ---
+     15     14.3 A^2   <- verworfen
+     16     40.6 A^2
+     17     32.3 A^2
+     20     38.6 A^2
+     27     50.0 A^2
+     28     42.3 A^2
+     99    160.7 A^2
+    100     56.0 A^2
+    101      0.6 A^2   <- verworfen
+    102     64.0 A^2
+    202     23.6 A^2
+    203     87.4 A^2
+    204     23.2 A^2
+    205     41.1 A^2
+    224     24.9 A^2
+    225     80.6 A^2
+    229     16.3 A^2   <- verworfen
+    230     12.6 A^2   <- verworfen
+    356    129.4 A^2
+    357      6.9 A^2   <- verworfen
+    358      2.7 A^2   <- verworfen
+    360     36.9 A^2
+    385     67.2 A^2
+    386     10.2 A^2   <- verworfen
+    387     87.5 A^2
+    389     10.9 A^2   <- verworfen
+    390     18.0 A^2   <- verworfen
+    420     62.3 A^2
+    421      6.0 A^2   <- verworfen
+    422    116.5 A^2
+    423     43.0 A^2
+
+21 exponierte Reste, 1308 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 21 Reste  [16, 17, 20, 27, 28, 99, 100, 102, 202, 203, 204, 205, 224, 225, 356, 360, 385, 387, 420, 422, 423]
+      Patchflaeche: 1308 A^2   (Durchmesser 38.5 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 110 Reste, davon 19 % beweglich
+      Footprintflaeche: 3950 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu 8UX: 4.4 - 21.3 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 16, 17, 20, 27, 28, 99, 100, 102, 202, 203, 204, 205, 224, 225, 356, 360, 385, 387, 420, 422, 423  (21 Reste, 1308 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          510 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.872   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.81   ab Rest 472
+  Nettoladung pH 7 +3.9   (+0.0077 je Rest)
+  pI               8.74 (EMBOSS)   8.14 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.6 %
+  hydrophob        34.7 %   laengste Folge 5
+  geladen D/E/K/R  32.2 %
+  Cysteine         0
+  max KD N-Term    +0.33   15er-Fenster ab Rest 31
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 8UX (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 5yh8 A, 5yhe A, 5yhe B, 5yhg A. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). null hat nur 1 Ketten, Regel 4 will 3. 1
+                   ligandenfreie + 0 beladen-offene Ketten -- zweite
+                   Sorte ist die Regel-6-Kontrolle

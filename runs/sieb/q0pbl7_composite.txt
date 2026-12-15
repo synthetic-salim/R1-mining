@@ -1,0 +1,95 @@
+=== Q0PBL7 / FLC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3fjm A
+
+--- Inventur ---
+2hxw A       flc_unklar   21-251 (228 CA)  HET: FLC*26, MSE*16
+2hxw B       flc_unklar   22-251 (229 CA)  HET: FLC*26, MSE*16
+3fir A       flc_unklar   21-251 (231 CA)  HET: B6D*32, FLC*26, NGZ*26
+3fir B       flc_unklar   21-251 (231 CA)  HET: B6D*32, FLC*26, NGZ*26
+3fj7 A       frei_unklar  21-251 (231 CA)  HET: PEQ*20
+3fj7 B       frei_unklar  21-251 (231 CA)  HET: PEQ*20
+3fjg A       frei_unklar  21-251 (231 CA)  HET: 3PG*44
+3fjg B       frei_unklar  21-251 (231 CA)  HET: 3PG*44
+3fjm A       frei_unklar  21-251 (231 CA)  HET: PO4*10
+3fjm B       frei_unklar  21-251 (231 CA)  HET: PO4*10
+
+gemeinsame Reste: 227  (22-251)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3fir B       flc_unklar       0.50     9.02
+3fir A       flc_unklar       0.48     8.89
+2hxw B       flc_unklar       0.48     8.91
+2hxw A       flc_unklar       0.45     8.69
+3fjg B       frei_unklar      0.19     1.50
+3fj7 B       frei_unklar      0.17     1.37
+3fjg A       frei_unklar      0.15     1.28
+3fjm B       frei_unklar      0.11     1.42
+3fj7 A       frei_unklar      0.08     0.66
+3fjm A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 7.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3fjm A, < 10.0 A in allen holo-Ketten
+
+4 Paare:
+     32 <->   173    16.7 ->   8.3 A   (-8.4)
+     31 <->   173    15.6 ->   7.6 A   (-8.0)
+     30 <->   173    15.6 ->   8.5 A   (-7.1)
+    173 <->   195    15.7 ->   9.5 A   (-6.3)
+
+--- SASA (in 3fir B, Schwelle 20.0 A^2) ---
+     30      1.2 A^2   <- verworfen
+     31     18.3 A^2   <- verworfen
+     32     33.5 A^2
+    173     22.1 A^2
+    195     35.0 A^2
+
+3 exponierte Reste, 91 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 3 Reste  [32, 173, 195]
+      Patchflaeche: 91 A^2   (Durchmesser 9.5 A, Flaeche unter ~500, zu klein)
+      Footprint: 31 Reste, davon 10 % beweglich
+      Footprintflaeche: 1332 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu FLC: 4.1 - 12.8 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 32, 173, 195  (3 Reste, 91 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          251 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.286   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.63   ab Rest 4
+  Nettoladung pH 7 +7.4   (+0.0297 je Rest)
+  pI               9.86 (EMBOSS)   9.27 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.7 %
+  hydrophob        43.0 %   laengste Folge 6
+  geladen D/E/K/R  25.1 %
+  Cysteine         1
+  max KD N-Term    +2.13   15er-Fenster ab Rest 4
+  Hinweise:
+    - N-Terminus hydrophob: KD +2.13 im 15er-Fenster ab Rest 4 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode FLC (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2hxw A, 2hxw B, 3fir A, 3fir B. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 8 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

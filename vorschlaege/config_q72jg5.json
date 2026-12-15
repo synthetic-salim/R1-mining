@@ -1,0 +1,78 @@
+{
+  "name": "Q72JG5 / SLZ (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3vv5 A, 3vv5 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode SLZ (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3vv5 A, 3vv5 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q72JG5_coords",
+  "ausgabe": "runs/sieb/q72jg5_composite.txt",
+  "strukturen": {
+    "3vv5 A": {
+      "datei": "3vv5.cif",
+      "kette": "A",
+      "zustand": "slz_unklar"
+    },
+    "3vv5 B": {
+      "datei": "3vv5.cif",
+      "kette": "B",
+      "zustand": "slz_unklar"
+    },
+    "3vvd A": {
+      "datei": "3vvd.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3vvd B": {
+      "datei": "3vvd.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3vve A": {
+      "datei": "3vve.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3vve B": {
+      "datei": "3vve.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3vvf A": {
+      "datei": "3vvf.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3vvf B": {
+      "datei": "3vvf.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3vvf A",
+  "holo": [
+    "3vv5 A",
+    "3vv5 B"
+  ],
+  "null": [
+    "3vvf A",
+    "3vvf B",
+    "3vve A",
+    "3vve B",
+    "3vvd A",
+    "3vvd B"
+  ],
+  "ligand": "SLZ",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

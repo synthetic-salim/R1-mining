@@ -1,0 +1,109 @@
+{
+  "name": "Q7WT50 / SAL (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 218 Resten ab (haeufigste Laenge; Konstrukt deckt 218 von 301 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 1utb A (315 Reste), 1utb B (315 Reste), 1uth A (315 Reste), 1uth B (315 Reste), 5ae4 A (308 Reste), 5ae4 B (308 Reste), 5ae5 A (308 Reste), 5ae5 B (308 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 2y7k A, 2y7k B, 2y7k C, 2y7k D, 2y7p A, 2y7w A, 2y7w B, 2y7w C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 17 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode SAL (8x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 218 Resten ab (haeufigste Laenge; Konstrukt deckt 218 von 301 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 1utb A (315 Reste), 1utb B (315 Reste), 1uth A (315 Reste), 1uth B (315 Reste), 5ae4 A (308 Reste), 5ae4 B (308 Reste), 5ae5 A (308 Reste), 5ae5 B (308 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 2y7k A, 2y7k B, 2y7k C, 2y7k D, 2y7p A, 2y7w A, 2y7w B, 2y7w C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 17 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q7WT50_coords",
+  "ausgabe": "runs/sieb/q7wt50_composite.txt",
+  "strukturen": {
+    "2y7k A": {
+      "datei": "2y7k.cif",
+      "kette": "A",
+      "zustand": "sal_unklar"
+    },
+    "2y7k B": {
+      "datei": "2y7k.cif",
+      "kette": "B",
+      "zustand": "sal_unklar"
+    },
+    "2y7k C": {
+      "datei": "2y7k.cif",
+      "kette": "C",
+      "zustand": "sal_unklar"
+    },
+    "2y7k D": {
+      "datei": "2y7k.cif",
+      "kette": "D",
+      "zustand": "sal_unklar"
+    },
+    "2y7p A": {
+      "datei": "2y7p.cif",
+      "kette": "A",
+      "zustand": "sal_unklar"
+    },
+    "2y7w A": {
+      "datei": "2y7w.cif",
+      "kette": "A",
+      "zustand": "sal_unklar"
+    },
+    "2y7w B": {
+      "datei": "2y7w.cif",
+      "kette": "B",
+      "zustand": "sal_unklar"
+    },
+    "2y7w C": {
+      "datei": "2y7w.cif",
+      "kette": "C",
+      "zustand": "sal_unklar"
+    },
+    "2y84 A": {
+      "datei": "2y84.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2y84 B": {
+      "datei": "2y84.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2y84 C": {
+      "datei": "2y84.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "2y84 D": {
+      "datei": "2y84.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "2y84 E": {
+      "datei": "2y84.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "2y84 F": {
+      "datei": "2y84.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "2y84 A",
+  "holo": [
+    "2y7p A",
+    "2y7k A",
+    "2y7k B"
+  ],
+  "null": [
+    "2y84 A",
+    "2y84 B",
+    "2y84 C",
+    "2y84 D",
+    "2y84 E",
+    "2y84 F"
+  ],
+  "ligand": "SAL",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

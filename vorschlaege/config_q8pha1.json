@@ -1,0 +1,72 @@
+{
+  "name": "Q8PHA1 / MOO (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2h5y A, 2h5y B, 2h5y C, 3gzg A, 3gzg B, 3gzg C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode MOO (6x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2h5y A, 2h5y B, 2h5y C, 3gzg A, 3gzg B, 3gzg C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q8PHA1_coords",
+  "ausgabe": "runs/sieb/q8pha1_composite.txt",
+  "strukturen": {
+    "2h5y A": {
+      "datei": "2h5y.cif",
+      "kette": "A",
+      "zustand": "moo_unklar"
+    },
+    "2h5y B": {
+      "datei": "2h5y.cif",
+      "kette": "B",
+      "zustand": "moo_unklar"
+    },
+    "2h5y C": {
+      "datei": "2h5y.cif",
+      "kette": "C",
+      "zustand": "moo_unklar"
+    },
+    "3gzg A": {
+      "datei": "3gzg.cif",
+      "kette": "A",
+      "zustand": "moo_unklar"
+    },
+    "3gzg B": {
+      "datei": "3gzg.cif",
+      "kette": "B",
+      "zustand": "moo_unklar"
+    },
+    "3gzg C": {
+      "datei": "3gzg.cif",
+      "kette": "C",
+      "zustand": "moo_unklar"
+    }
+  },
+  "referenz": "2h5y A",
+  "holo": [
+    "2h5y A",
+    "2h5y B",
+    "2h5y C",
+    "3gzg A",
+    "3gzg B",
+    "3gzg C"
+  ],
+  "null": [
+    "2h5y A",
+    "2h5y B",
+    "2h5y C",
+    "3gzg A",
+    "3gzg B",
+    "3gzg C"
+  ],
+  "ligand": "MOO",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

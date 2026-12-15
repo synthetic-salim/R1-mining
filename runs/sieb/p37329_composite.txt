@@ -1,0 +1,76 @@
+=== P37329 / REO (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4xxu A
+
+--- Inventur ---
+1amf A       frei_unklar  3-233 (231 CA)  HET: MOO*5
+1wod A       frei_unklar  3-233 (231 CA)  HET: WO4*5
+3axf A       reo_unklar   3-233 (231 CA)  HET: REO*15
+3axf B       reo_unklar   3-233 (231 CA)  HET: REO*15
+3axf C       reo_unklar   3-233 (231 CA)  HET: REO*15
+3r26 A       reo_unklar   3-233 (231 CA)  HET: REO*5
+4xxu A       frei_unklar  3-233 (231 CA)  HET: CQ4*10
+4xxu B       frei_unklar  3-233 (231 CA)  HET: CQ4*10
+
+gemeinsame Reste: 231  (3-233)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3axf C       reo_unklar       0.36     3.50
+3axf B       reo_unklar       0.33     4.32
+3axf A       reo_unklar       0.26     3.92
+1wod A       frei_unklar      0.21     3.27
+1amf A       frei_unklar      0.20     3.21
+3r26 A       reo_unklar       0.18     2.79
+4xxu B       frei_unklar      0.02     0.20
+4xxu A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4xxu A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          237 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.099   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.02   ab Rest 170
+  Nettoladung pH 7 -1.1   (-0.0047 je Rest)
+  pI               6.52 (EMBOSS)   6.13 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.1 %
+  hydrophob        45.1 %   laengste Folge 5
+  geladen D/E/K/R  22.8 %
+  Cysteine         2
+  max KD N-Term    +1.01   15er-Fenster ab Rest 7
+  --- ohne die ersten 4 Reste (erkannte Vektor-Motive) ---
+  Laenge           233
+  GRAVY            -0.090
+  Nettoladung pH 7 -1.3
+  pI               6.28 (EMBOSS)   5.98 (Bjellqvist)
+  Cysteine         2
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.01 im 15er-Fenster ab Rest 7 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - Vektor-Motive am N-Terminus: Klonierungsnarbe GSHM (1-4). Die Werte oben gelten fuer das Konstrukt MIT diesen 4 Resten.
+    - pI 6.5 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode REO (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3axf A, 3axf B, 3axf C, 3r26 A. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

@@ -1,0 +1,85 @@
+=== Q62645 / ASP (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3oen A
+
+--- Inventur ---
+3oek A       asp_unklar   5-285 (270 CA)  HET: ASP*9
+3oel A       frei_unklar  5-284 (264 CA)  HET: DGL*10
+3oem A       frei_unklar  5-285 (268 CA)  HET: OEM*10
+3oen A       frei_unklar  4-285 (250 CA)  HET: GLU*10
+4jwy A       frei_unklar  5-285 (269 CA)  HET: 1N4*14
+
+gemeinsame Reste: 244  (5-284)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4jwy A       frei_unklar      0.29    10.26
+3oem A       frei_unklar      0.27    10.27
+3oek A       asp_unklar       0.26    10.13
+3oel A       frei_unklar      0.24     9.88
+3oen A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.9
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3oen A, < 10.0 A in allen holo-Ketten
+
+4 Paare:
+    236 <->   241    15.8 ->   8.2 A   (-7.6)
+    182 <->   239    16.5 ->   9.4 A   (-7.1)
+    181 <->   239    15.8 ->   9.1 A   (-6.7)
+    236 <->   242    15.5 ->   9.2 A   (-6.3)
+
+--- SASA (in 3oek A, Schwelle 20.0 A^2) ---
+    181     96.1 A^2
+    182     54.8 A^2
+    236     13.6 A^2   <- verworfen
+    239     18.7 A^2   <- verworfen
+    241     74.0 A^2
+    242     97.2 A^2
+
+4 exponierte Reste, 322 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 4 Reste  [181, 182, 241, 242]
+      Patchflaeche: 322 A^2   (Durchmesser 16.3 A, Flaeche unter ~500, zu klein)
+      Footprint: 26 Reste, davon 15 % beweglich
+      Footprintflaeche: 1486 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu ASP: 11.9 - 15.0 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 181, 182, 241, 242  (4 Reste, 322 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          286 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.329   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.29   ab Rest 123
+  Nettoladung pH 7 +1.5   (+0.0051 je Rest)
+  pI               7.47 (EMBOSS)   7.18 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.8 %
+  hydrophob        40.2 %   laengste Folge 4
+  geladen D/E/K/R  24.5 %
+  Cysteine         7
+  max KD N-Term    +1.13   15er-Fenster ab Rest 17
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.13 im 15er-Fenster ab Rest 17 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - pI 7.5 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 7 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode ASP (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3oek A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das).

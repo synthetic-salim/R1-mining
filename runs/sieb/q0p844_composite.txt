@@ -1,0 +1,63 @@
+=== Q0P844 / HIS (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4oev A
+
+--- Inventur ---
+4oet A       frei_unklar  1-494 (494 CA)  HET: GOL*48
+4oet B       frei_unklar  1-494 (494 CA)  HET: GOL*48
+4oeu A       his_unklar   2-494 (493 CA)  HET: GOL*18, HIS*22, MG*2, NI*3, PEG*21
+4oeu B       his_unklar   2-494 (493 CA)  HET: GOL*18, HIS*22, MG*2, NI*3, PEG*21
+4oev A       frei_unklar  1-494 (494 CA)  HET: GOL*36, NI*2, OXL*12
+4oev B       frei_unklar  1-494 (494 CA)  HET: GOL*36, NI*2, OXL*12
+
+gemeinsame Reste: 493  (2-494)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4oet A       frei_unklar      1.02     9.72
+4oet B       frei_unklar      0.97     9.63
+4oeu B       his_unklar       0.41     5.08
+4oeu A       his_unklar       0.23     2.83
+4oev B       frei_unklar      0.10     1.25
+4oev A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.6
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4oev A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          494 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.380   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.13   ab Rest 120
+  Nettoladung pH 7 -0.9   (-0.0017 je Rest)
+  pI               6.86 (EMBOSS)   6.40 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.1 %
+  hydrophob        43.1 %   laengste Folge 7
+  geladen D/E/K/R  27.9 %
+  Cysteine         0
+  max KD N-Term    +0.75   15er-Fenster ab Rest 7
+  Hinweise:
+    - pI 6.9 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode HIS (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4oeu A, 4oeu B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

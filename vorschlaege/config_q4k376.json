@@ -1,0 +1,51 @@
+{
+  "name": "Q4K376 / ZTP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3tel A, 3tep A, 3tfl A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode ZTP (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3tel A, 3tep A, 3tfl A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q4K376_coords",
+  "ausgabe": "runs/sieb/q4k376_composite.txt",
+  "strukturen": {
+    "3tel A": {
+      "datei": "3tel.cif",
+      "kette": "A",
+      "zustand": "ztp_unklar"
+    },
+    "3tep A": {
+      "datei": "3tep.cif",
+      "kette": "A",
+      "zustand": "ztp_unklar"
+    },
+    "3tfl A": {
+      "datei": "3tfl.cif",
+      "kette": "A",
+      "zustand": "ztp_unklar"
+    }
+  },
+  "referenz": "3tel A",
+  "holo": [
+    "3tel A",
+    "3tep A",
+    "3tfl A"
+  ],
+  "null": [
+    "3tel A",
+    "3tep A",
+    "3tfl A"
+  ],
+  "ligand": "ZTP",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,89 @@
+=== Q9AJF5 / GLC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2zyk A
+
+--- Inventur ---
+2zyk A       glc_unklar   17-397 (381 CA)  HET: GLC*352
+2zyk B       glc_unklar   17-397 (381 CA)  HET: GLC*352
+2zyk C       glc_unklar   17-397 (381 CA)  HET: GLC*352
+2zyk D       glc_unklar   17-397 (381 CA)  HET: GLC*352
+2zym A       glc_unklar   17-397 (381 CA)  HET: GLC*66
+2zyn A       glc_unklar   15-397 (383 CA)  HET: GLC*77
+2zyo A       glc_unklar   13-397 (385 CA)  HET: GLC*23
+
+gemeinsame Reste: 381  (17-397)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2zyo A       glc_unklar       1.32    13.50
+2zym A       glc_unklar       0.41     7.09
+2zyn A       glc_unklar       0.38     4.18
+2zyk C       glc_unklar       0.27     4.03
+2zyk B       glc_unklar       0.23     2.81
+2zyk D       glc_unklar       0.22     2.04
+2zyk A       glc_unklar       0.00     0.00
+
+Signal/Rauschen: 3.1
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2zyk A, < 10.0 A in allen holo-Ketten
+
+4 Paare:
+     17 <->   294    17.7 ->   9.6 A   (-8.0)
+     17 <->   295    15.3 ->   7.5 A   (-7.9)
+    119 <->   193    15.6 ->   9.1 A   (-6.5)
+     18 <->   296    15.5 ->   9.1 A   (-6.3)
+
+--- SASA (in 2zyo A, Schwelle 20.0 A^2) ---
+     17    136.7 A^2
+     18      3.8 A^2   <- verworfen
+    119     76.4 A^2
+    193    144.0 A^2
+    294    137.4 A^2
+    295     51.3 A^2
+    296      0.0 A^2   <- verworfen
+
+5 exponierte Reste, 546 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 3 Reste  [17, 294, 295]
+      Patchflaeche: 325 A^2   (Durchmesser 9.6 A, Flaeche unter ~500, zu klein)
+      Footprint: 19 Reste, davon 16 % beweglich
+      Footprintflaeche: 972 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu GLC: 30.9 - 37.2 A
+  Patch 2: 2 Reste  [119, 193]   <- zu klein fuer ein Epitop
+
+=== Epitop-Kandidaten ===
+Patch 1: 17, 294, 295  (3 Reste, 325 A^2)
+Einzelreste (verworfen): 119, 193
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          397 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.424   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.65   ab Rest 171
+  Nettoladung pH 7 +5.5   (+0.0137 je Rest)
+  pI               9.28 (EMBOSS)   8.81 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.7 %
+  hydrophob        41.6 %   laengste Folge 6
+  geladen D/E/K/R  23.4 %
+  Cysteine         1
+  max KD N-Term    -0.25   15er-Fenster ab Rest 21
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLC (7x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2zyk A, 2zyk B, 2zyk C, 2zyk D, 2zym A, 2zyn
+                   A, 2zyo A. Von Hand entscheiden: geschlossen -> holo,
+                   offen -> null (Regel 6). Kein Titel nennt 'closed' --
+                   holo enthaelt vorlaeufig alle beladenen Ketten. Nach
+                   dem ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

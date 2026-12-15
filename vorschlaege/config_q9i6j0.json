@@ -1,0 +1,90 @@
+{
+  "name": "Q9I6J0 / SPD (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ttn A, 3ttn B, 6ikm A, 6ikm B, 6ikm C, 6ikm D, 6ikm E, 6ikm F, 6ikm G, 6ikm H, 6ikm I, 6ikm J, 6ikm K, 6ikm L, 6ikm M, 6ikm N, 6ikm O, 6ikm P, 6ikm Q, 6ikm R. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 20 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen. | null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode SPD (20x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ttn A, 3ttn B, 6ikm A, 6ikm B, 6ikm C, 6ikm D, 6ikm E, 6ikm F, 6ikm G, 6ikm H, 6ikm I, 6ikm J, 6ikm K, 6ikm L, 6ikm M, 6ikm N, 6ikm O, 6ikm P, 6ikm Q, 6ikm R. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 20 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen. null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9I6J0_coords",
+  "ausgabe": "runs/sieb/q9i6j0_composite.txt",
+  "strukturen": {
+    "3ttl A": {
+      "datei": "3ttl.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3ttl B": {
+      "datei": "3ttl.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3ttn A": {
+      "datei": "3ttn.cif",
+      "kette": "A",
+      "zustand": "spd_unklar"
+    },
+    "3ttn B": {
+      "datei": "3ttn.cif",
+      "kette": "B",
+      "zustand": "spd_unklar"
+    },
+    "6ikm A": {
+      "datei": "6ikm.cif",
+      "kette": "A",
+      "zustand": "spd_unklar"
+    },
+    "6ikm B": {
+      "datei": "6ikm.cif",
+      "kette": "B",
+      "zustand": "spd_unklar"
+    },
+    "6ikm C": {
+      "datei": "6ikm.cif",
+      "kette": "C",
+      "zustand": "spd_unklar"
+    },
+    "6ikm D": {
+      "datei": "6ikm.cif",
+      "kette": "D",
+      "zustand": "spd_unklar"
+    },
+    "6ikm E": {
+      "datei": "6ikm.cif",
+      "kette": "E",
+      "zustand": "spd_unklar"
+    },
+    "6ikm F": {
+      "datei": "6ikm.cif",
+      "kette": "F",
+      "zustand": "spd_unklar"
+    }
+  },
+  "referenz": "3ttl A",
+  "holo": [
+    "3ttn A",
+    "3ttn B",
+    "6ikm A",
+    "6ikm B",
+    "6ikm C",
+    "6ikm D",
+    "6ikm E",
+    "6ikm F"
+  ],
+  "null": [
+    "3ttl A",
+    "3ttl B"
+  ],
+  "ligand": "SPD",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

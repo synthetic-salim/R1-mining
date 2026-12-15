@@ -1,0 +1,197 @@
+# Warteschlange fuer warteschlange.py
+# Eine Zeile je Protein: Accession-oder-PDB-ID  Kurzname
+# Alles ab # ist Kommentar. Erledigte bleiben stehen,
+# sie werden uebersprungen (--neu erzwingt neu).
+
+# --- Bekannte Kandidaten, als Gegenprobe der Einstufung ---
+1Y3Q       ALGQ1    # Referenz-PDB 1Y3Q
+3VXB       BXLE     # Referenz-PDB 3VXB
+1ZTY       CBP      # Referenz-PDB 1ZTY
+2I49       CMPA     # Referenz-PDB 2I49
+3E4Q       DCTB     # Referenz-PDB 3E4Q
+P02911     LAO      # UniProt aus Steckbrief
+3TTK       SPUD     # Referenz-PDB 3TTK
+3M9W       XYLF     # Referenz-PDB 3M9W
+
+# --- Neue Kandidaten hier anhaengen ---
+# Tipp: PDB-ID reicht, die UniProt wird aufgeloest.
+
+# --- CATH 3.40.190.10, 2026-12-14 ---
+P0AEX9     P0AEX9   # 197 Eintraege, Escherichia coli K-12
+P19491     P19491   # 181 Eintraege, Rattus norvegicus
+P24627     P24627   # 76 Eintraege, Bos taurus
+P02787     P02787   # 46 Eintraege, Homo sapiens
+P22756     P22756   # 34 Eintraege, Rattus norvegicus
+P35439     P35439   # 33 Eintraege, Rattus norvegicus
+P06202     P06202   # 32 Eintraege, Salmonella enterica subsp. enterica sero
+P42260     P42260   # 30 Eintraege, Rattus norvegicus
+P33590     P33590   # 27 Eintraege, Escherichia coli
+P02788     P02788   # 24 Eintraege, Homo sapiens
+Q00959     Q00959   # 21 Eintraege, Rattus norvegicus
+Q5SLD7     Q5SLD7   # 19 Eintraege, Thermus thermophilus HB8
+P19492     P19492   # 17 Eintraege, Rattus norvegicus
+P42264     P42264   # 15 Eintraege, Rattus norvegicus
+P0AG82     P0AG82   # 13 Eintraege, Escherichia coli
+P42262     P42262   # 13 Eintraege, Homo sapiens
+P35755     P35755   # 12 Eintraege, Haemophilus influenzae
+Q4FQF7     Q4FQF7   # 12 Eintraege, Psychrobacter arcticus 273-4
+O68014     O68014   # 11 Eintraege, Acinetobacter baylyi
+P0AEY0     P0AEY0   # 11 Eintraege, Escherichia coli O157:H7
+P39086     P39086   # 11 Eintraege, Homo sapiens
+P02789     P02789   # 10 Eintraege, Gallus gallus
+P35120     P35120   # 10 Eintraege, Agrobacterium fabrum str. C58
+Q05586     Q05586   # 10 Eintraege, Homo sapiens
+Q12879     Q12879   # 10 Eintraege, Homo sapiens
+Q52012     Q52012   # 9 Eintraege, Agrobacterium tumefaciens
+Q7WT50     Q7WT50   # 9 Eintraege, Burkholderia sp. DNT
+Q9HXN1     Q9HXN1   # 9 Eintraege, Pseudomonas aeruginosa PAO1
+A0A0H2URJ7 A0A0H2URJ7 # 7 Eintraege, Streptococcus pneumoniae
+O77811     O77811   # 7 Eintraege, Equus caballus
+P06614     P06614   # 7 Eintraege, Salmonella enterica subsp. enterica sero
+Q4QLH0     Q4QLH0   # 7 Eintraege, Haemophilus influenzae 86-028NP
+Q5HSJ4     Q5HSJ4   # 7 Eintraege, Campylobacter jejuni RM1221
+Q9KWT5     Q9KWT5   # 7 Eintraege, Sphingomonas sp. A1
+A0A0R4I973 A0A0R4I973 # 6 Eintraege, Mnemiopsis leidyi
+D1AWE0     D1AWE0   # 6 Eintraege, Streptobacillus moniliformis DSM 12112
+E9P5T5     E9P5T5   # 6 Eintraege, Adineta vaga
+P19493     P19493   # 6 Eintraege, Rattus norvegicus
+Q07820     Q07820   # 6 Eintraege, Serratia sp. FS14
+Q2G2P5     Q2G2P5   # 6 Eintraege, Staphylococcus aureus subsp. aureus NCTC
+Q45462     Q45462   # 6 Eintraege, Bacillus subtilis subsp. subtilis str. J
+Q5SHV2     Q5SHV2   # 6 Eintraege, Thermus thermophilus HB8
+Q9CES5     Q9CES5   # 6 Eintraege, Lactococcus lactis subsp. lactis Il1403
+X5DVD1     X5DVD1   # 6 Eintraege, Staphylococcus aureus
+A0A087I947 A0A087I947 # 5 Eintraege, Vibrio vulnificus
+A0ABM6N567 A0ABM6N567 # 5 Eintraege, Pseudoalteromonas sp. SM9913
+A9CGI0     A9CGI0   # 5 Eintraege, Agrobacterium fabrum str. C58
+O29280     O29280   # 5 Eintraege, Archaeoglobus fulgidus DSM 4304
+O32243     O32243   # 5 Eintraege, Bacillus subtilis
+P06983     P06983   # 5 Eintraege, Escherichia coli
+P37329     P37329   # 5 Eintraege, Escherichia coli
+P56410     P56410   # 5 Eintraege, Anas platyrhynchos
+P94678     P94678   # 5 Eintraege, Comamonas testosteroni
+P9WMN1     P9WMN1   # 5 Eintraege, Mycobacterium tuberculosis H37Rv
+Q0PBL7     Q0PBL7   # 5 Eintraege, Campylobacter jejuni
+Q27GR2     Q27GR2   # 5 Eintraege, Actinoplanes sp. SE50/110
+Q62645     Q62645   # 5 Eintraege, Rattus norvegicus
+Q8GCA8     Q8GCA8   # 5 Eintraege, Priestia megaterium
+Q8TTZ5     Q8TTZ5   # 5 Eintraege, Methanosarcina acetivorans
+Q92N37     Q92N37   # 5 Eintraege, Ensifer meliloti
+A0A0A7IB14 A0A0A7IB14 # 4 Eintraege, Bifidobacterium animalis subsp. lactis B
+A3N294     A3N294   # 4 Eintraege, Actinobacillus pleuropneumoniae
+B0B0V1     B0B0V1   # 4 Eintraege, Streptomyces glaucescens
+C3K8K1     C3K8K1   # 4 Eintraege, Pseudomonas [fluorescens] SBW25
+C6XGT2     C6XGT2   # 4 Eintraege, Candidatus Liberibacter asiaticus str. p
+H7BRJ8     H7BRJ8   # 4 Eintraege, Pseudomonas bharatica CSV86
+O30142     O30142   # 4 Eintraege, Archaeoglobus fulgidus DSM 4304
+P07774     P07774   # 4 Eintraege, Acinetobacter baylyi
+P08397     P08397   # 4 Eintraege, Homo sapiens
+P0AEQ3     P0AEQ3   # 4 Eintraege, Escherichia coli
+P85173     P85173   # 4 Eintraege, Homo sapiens
+Q1R3F7     Q1R3F7   # 4 Eintraege, Escherichia coli UTI89
+Q2FVE7     Q2FVE7   # 4 Eintraege, Staphylococcus aureus
+Q72JG5     Q72JG5   # 4 Eintraege, Thermus thermophilus HB27
+Q92AS8     Q92AS8   # 4 Eintraege, Listeria innocua Clip11262
+Q9AJF5     Q9AJF5   # 4 Eintraege, Thermoactinomyces vulgaris
+Q9R1M7     Q9R1M7   # 4 Eintraege, Rattus norvegicus
+Q9WXN8     Q9WXN8   # 4 Eintraege, Thermotoga maritima
+A0A1L8F5J9 A0A1L8F5J9 # 3 Eintraege, Xenopus laevis
+A0A5P8YI66 A0A5P8YI66 # 3 Eintraege, Yersinia pestis CO92
+A0ABF7PG02 A0ABF7PG02 # 3 Eintraege, Agrobacterium tumefaciens LBA4213 (Ach5)
+A0ABF7PKC5 A0ABF7PKC5 # 3 Eintraege, Acinetobacter baumannii
+A7XY94     A7XY94   # 3 Eintraege, Xenopus laevis
+A8W790     A8W790   # 3 Eintraege, Bifidobacterium longum
+D0VWX8     D0VWX8   # 3 Eintraege, Geobacillus stearothermophilus
+O31518     O31518   # 3 Eintraege, Bacillus subtilis subsp. subtilis str. 1
+O69052     O69052   # 3 Eintraege, Stutzerimonas stutzeri
+P12529     P12529   # 3 Eintraege, Citrobacter freundii
+P16575     P16575   # 3 Eintraege, Bordetella pertussis Tohama I
+P17259     P17259   # 3 Eintraege, Neisseria gonorrhoeae
+P23843     P23843   # 3 Eintraege, Escherichia coli K-12
+P37902     P37902   # 3 Eintraege, Escherichia coli
+P43534     P43534   # 3 Eintraege, Saccharomyces cerevisiae
+P45741     P45741   # 3 Eintraege, Paenibacillus thiaminolyticus
+P52679     P52679   # 3 Eintraege, Sphingobium chlorophenolicum
+P54997     P54997   # 3 Eintraege, Rhodococcus qingshengii
+P72827     P72827   # 3 Eintraege, Synechocystis sp. PCC 6803
+P73797     P73797   # 3 Eintraege, Synechocystis sp. PCC 6803 substr. Kazus
+Q01269     Q01269   # 3 Eintraege, Pseudomonas aeruginosa
+Q0P844     Q0P844   # 3 Eintraege, Campylobacter jejuni subsp. jejuni NCTC 
+Q10Z45     Q10Z45   # 3 Eintraege, Trichodesmium erythraeum IMS101
+Q4K376     Q4K376   # 3 Eintraege, Streptococcus pneumoniae
+Q63226     Q63226   # 3 Eintraege, Rattus norvegicus
+Q7VXW9     Q7VXW9   # 3 Eintraege, Bordetella pertussis Tohama I
+Q8KRB4     Q8KRB4   # 3 Eintraege, Streptomyces clavuligerus
+Q8NP91     Q8NP91   # 3 Eintraege, Corynebacterium glutamicum
+Q9HTL4     Q9HTL4   # 3 Eintraege, Pseudomonas aeruginosa PAO1
+Q9HVA8     Q9HVA8   # 3 Eintraege, Pseudomonas aeruginosa
+Q9I6J0     Q9I6J0   # 3 Eintraege, Pseudomonas aeruginosa
+Q9RHZ6     Q9RHZ6   # 3 Eintraege, Alicyclobacillus acidocaldarius
+Q9S5Y1     Q9S5Y1   # 3 Eintraege, Thermotoga maritima MSB8
+Q9X0D2     Q9X0D2   # 3 Eintraege, Thermotoga maritima
+Q9X0T1     Q9X0T1   # 3 Eintraege, Thermotoga maritima MSB8
+Q9X0V0     Q9X0V0   # 3 Eintraege, Thermotoga maritima MSB8
+Q9X0V3     Q9X0V3   # 3 Eintraege, Thermotoga maritima MSB8
+Q9Z4N6     Q9Z4N6   # 3 Eintraege, Mannheimia haemolytica
+Q9ZII9     Q9ZII9   # 3 Eintraege, Streptococcus pneumoniae D39
+A0A0H2UXX1 A0A0H2UXX1 # 2 Eintraege, Shigella flexneri 2a str. 301
+A0A0H2YSI2 A0A0H2YSI2 # 2 Eintraege, Clostridium perfringens ATCC 13124
+A0A1A9TAB8 A0A1A9TAB8 # 2 Eintraege, Bifidobacterium animalis subsp. lactis B
+A0A822VA67 A0A822VA67 # 2 Eintraege, Agrobacterium tumefaciens str. B6
+A0ACD6BAW2 A0ACD6BAW2 # 2 Eintraege, Escherichia coli K-12
+A9CGA5     A9CGA5   # 2 Eintraege, Agrobacterium fabrum str. C58
+A9CKK7     A9CKK7   # 2 Eintraege, Agrobacterium fabrum str. C58
+B4SL31     B4SL31   # 2 Eintraege, Stenotrophomonas maltophilia R551-3
+C4YMW2     C4YMW2   # 2 Eintraege, Candida albicans WO-1
+D2V4Z5     D2V4Z5   # 2 Eintraege, Naegleria gruberi
+G4FGN8     G4FGN8   # 2 Eintraege, Thermotoga maritima MSB8
+L0E2M2     L0E2M2   # 2 Eintraege, Caldanaerobius polysaccharolyticus
+O60894     O60894   # 2 Eintraege, Escherichia coli K-12
+O60895     O60895   # 2 Eintraege, Escherichia coli K-12
+O75787     O75787   # 2 Eintraege, Escherichia coli
+O77698     O77698   # 2 Eintraege, Bubalus bubalis
+P0A4F8     P0A4F8   # 2 Eintraege, Agrobacterium tumefaciens str. B6
+P0ACQ4     P0ACQ4   # 2 Eintraege, Escherichia coli
+P0AFK9     P0AFK9   # 2 Eintraege, Escherichia coli
+P0AFM2     P0AFM2   # 2 Eintraege, Escherichia coli
+P19134     P19134   # 2 Eintraege, Oryctolagus cuniculus
+P23847     P23847   # 2 Eintraege, Escherichia coli
+P28635     P28635   # 2 Eintraege, Escherichia coli K-12
+P59213     P59213   # 2 Eintraege, Streptococcus pneumoniae TIGR4
+P60757     P60757   # 2 Eintraege, Escherichia coli K-12
+P71894     P71894   # 2 Eintraege, Mycobacterium tuberculosis
+P77348     P77348   # 2 Eintraege, Escherichia coli
+P83817     P83817   # 2 Eintraege, Thermus thermophilus HB8
+Q02129     Q02129   # 2 Eintraege, Lactococcus lactis
+Q03445     Q03445   # 2 Eintraege, Drosophila melanogaster
+Q0PBW4     Q0PBW4   # 2 Eintraege, Campylobacter jejuni
+Q119I9     Q119I9   # 2 Eintraege, Trichodesmium erythraeum IMS101
+Q2G1E9     Q2G1E9   # 2 Eintraege, Staphylococcus aureus subsp. aureus NCTC
+Q2YP76     Q2YP76   # 2 Eintraege, Brucella abortus 2308
+Q3J1R2     Q3J1R2   # 2 Eintraege, Cereibacter sphaeroides 2.4.1
+Q4FLR5     Q4FLR5   # 2 Eintraege, Candidatus Pelagibacter ubique HTCC1062
+Q50964     Q50964   # 2 Eintraege, Neisseria gonorrhoeae
+Q55835     Q55835   # 2 Eintraege, Synechocystis sp. PCC 6803
+Q59X88     Q59X88   # 2 Eintraege, Candida albicans
+Q5F9M1     Q5F9M1   # 2 Eintraege, Neisseria gonorrhoeae
+Q5SI12     Q5SI12   # 2 Eintraege, Thermus thermophilus HB8
+Q72KX2     Q72KX2   # 2 Eintraege, Thermus thermophilus HB27
+Q7BMQ8     Q7BMQ8   # 2 Eintraege, Neisseria meningitidis
+Q7D447     Q7D447   # 2 Eintraege, Agrobacterium fabrum str. C58
+Q7DAU8     Q7DAU8   # 2 Eintraege, Lactococcus lactis
+Q831K8     Q831K8   # 2 Eintraege, Enterococcus faecalis V583
+Q837S0     Q837S0   # 2 Eintraege, Enterococcus faecalis V583
+Q8PHA1     Q8PHA1   # 2 Eintraege, Xanthomonas citri subsp. citri 306
+Q8PHQ1     Q8PHQ1   # 2 Eintraege, Xanthomonas citri subsp. citri 306
+Q8VHN2     Q8VHN2   # 2 Eintraege, Rattus norvegicus
+Q8VUD7     Q8VUD7   # 2 Eintraege, Burkholderia cepacia
+Q92WC8     Q92WC8   # 2 Eintraege, Ensifer meliloti
+Q9AL82     Q9AL82   # 2 Eintraege, Brucella suis
+Q9JPG4     Q9JPG4   # 2 Eintraege, Neisseria meningitidis
+Q9JXG8     Q9JXG8   # 2 Eintraege, Neisseria meningitidis serogroup B
+Q9JXW7     Q9JXW7   # 2 Eintraege, Neisseria meningitidis serogroup B
+Q9RXE3     Q9RXE3   # 2 Eintraege, Deinococcus radiodurans
+Q9TUM0     Q9TUM0   # 2 Eintraege, Camelus dromedarius
+Q9VDH5     Q9VDH5   # 2 Eintraege, Drosophila melanogaster
+Q9WXC7     Q9WXC7   # 2 Eintraege, Cupriavidus necator
+Q9Z869     Q9Z869   # 2 Eintraege, Chlamydia pneumoniae

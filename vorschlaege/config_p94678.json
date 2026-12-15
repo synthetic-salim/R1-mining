@@ -1,0 +1,82 @@
+{
+  "name": "P94678 / TSU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 305 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 3n6t A (205 Reste), 3n6u A (205 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3fxr A ASC. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3fxu A, 3fxu B, 3fxr A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 13 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode TSU (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 305 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 3n6t A (205 Reste), 3n6u A (205 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3fxr A ASC. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3fxu A, 3fxu B, 3fxr A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 13 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P94678_coords",
+  "ausgabe": "runs/sieb/p94678_composite.txt",
+  "strukturen": {
+    "3fxq A": {
+      "datei": "3fxq.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3fxq B": {
+      "datei": "3fxq.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3fxr A": {
+      "datei": "3fxr.cif",
+      "kette": "A",
+      "zustand": "asc_unklar"
+    },
+    "3fxr B": {
+      "datei": "3fxr.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3fxu A": {
+      "datei": "3fxu.cif",
+      "kette": "A",
+      "zustand": "tsu_unklar"
+    },
+    "3fxu B": {
+      "datei": "3fxu.cif",
+      "kette": "B",
+      "zustand": "tsu_unklar"
+    },
+    "3fzj A": {
+      "datei": "3fzj.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3fzj B": {
+      "datei": "3fzj.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3fzj C": {
+      "datei": "3fzj.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3fxq A",
+  "holo": [
+    "3fxu B"
+  ],
+  "null": [
+    "3fxq A",
+    "3fxq B",
+    "3fxr B",
+    "3fzj A",
+    "3fzj B",
+    "3fzj C"
+  ],
+  "ligand": "TSU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

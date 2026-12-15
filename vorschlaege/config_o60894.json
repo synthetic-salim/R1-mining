@@ -1,0 +1,84 @@
+{
+  "name": "O60894 / GLC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 96 Resten ab (haeufigste Laenge unter 162 (UniProt 148 + Tag-Spielraum) -- was darueber liegt, ist Fusion; Konstrukt deckt 96 von 148 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4rwg A (593 Reste), 4rwg B (593 Reste), 4rwg C (593 Reste), 5v6y A (593 Reste), 5v6y B (593 Reste), 5v6y C (593 Reste), 5v6y D (593 Reste), 6d1u A (593 Reste), 6d1u B (593 Reste), 6d1u C (593 Reste), 6umg R (120 Reste), 6umg r (120 Reste) ... und 6 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3n7r C 3N6,N7R, 3n7r D 3N6,N7R, 3n7s C 3N6,3N7, 3n7s D 3N6,3N7. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3n7r C, 3n7r D, 3n7s C, 3n7s D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLC (16x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 96 Resten ab (haeufigste Laenge unter 162 (UniProt 148 + Tag-Spielraum) -- was darueber liegt, ist Fusion; Konstrukt deckt 96 von 148 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4rwg A (593 Reste), 4rwg B (593 Reste), 4rwg C (593 Reste), 5v6y A (593 Reste), 5v6y B (593 Reste), 5v6y C (593 Reste), 5v6y D (593 Reste), 6d1u A (593 Reste), 6d1u B (593 Reste), 6d1u C (593 Reste), 6umg R (120 Reste), 6umg r (120 Reste) ... und 6 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3n7r C 3N6,N7R, 3n7r D 3N6,N7R, 3n7s C 3N6,3N7, 3n7s D 3N6,3N7. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3n7r C, 3n7r D, 3n7s C, 3n7s D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/O60894_coords",
+  "ausgabe": "runs/sieb/o60894_composite.txt",
+  "strukturen": {
+    "2yx8 A": {
+      "datei": "2yx8.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3n7p D": {
+      "datei": "3n7p.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "3n7p E": {
+      "datei": "3n7p.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "3n7p F": {
+      "datei": "3n7p.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    },
+    "3n7p R": {
+      "datei": "3n7p.cif",
+      "kette": "R",
+      "zustand": "frei_unklar"
+    },
+    "3n7r C": {
+      "datei": "3n7r.cif",
+      "kette": "C",
+      "zustand": "3n6_unklar"
+    },
+    "3n7r D": {
+      "datei": "3n7r.cif",
+      "kette": "D",
+      "zustand": "3n6_unklar"
+    },
+    "3n7s C": {
+      "datei": "3n7s.cif",
+      "kette": "C",
+      "zustand": "3n6_unklar"
+    },
+    "3n7s D": {
+      "datei": "3n7s.cif",
+      "kette": "D",
+      "zustand": "3n6_unklar"
+    }
+  },
+  "referenz": "2yx8 A",
+  "holo": [
+    "3n7r C",
+    "3n7r D",
+    "3n7s C",
+    "3n7s D"
+  ],
+  "null": [
+    "2yx8 A",
+    "3n7p D",
+    "3n7p E",
+    "3n7p F",
+    "3n7p R"
+  ],
+  "ligand": "GLC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

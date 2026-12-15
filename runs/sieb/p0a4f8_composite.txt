@@ -1,0 +1,100 @@
+=== P0A4F8 / 6DB (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5ore A
+
+--- Inventur ---
+5ore A       frei_unklar  21-281 (261 CA)  HET: CL*3, EDO*4
+5org A       6db_unklar   20-276 (257 CA)  HET: 6DB*34, ACT*24, CL*14, EDO*28, GOL*12, NA*9
+5org B       6db_unklar   23-275 (253 CA)  HET: 6DB*34, ACT*24, CL*14, EDO*28, GOL*12, NA*9
+
+gemeinsame Reste: 253  (23-275)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5org A       6db_unklar       2.08    15.22
+5org B       6db_unklar       2.05    15.01
+5ore A       frei_unklar      0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 5ore A, < 10.0 A in allen holo-Ketten
+
+18 Paare:
+     72 <->   160    22.7 ->   8.3 A   (-14.5)
+     72 <->   182    21.3 ->   7.1 A   (-14.3)
+     72 <->   159    23.3 ->  10.0 A   (-13.3)
+     70 <->   182    21.4 ->   8.5 A   (-12.9)
+     71 <->   182    20.1 ->   7.3 A   (-12.8)
+     72 <->   161    20.5 ->   7.7 A   (-12.8)
+     71 <->   160    21.5 ->   9.0 A   (-12.5)
+     71 <->   159    21.5 ->   9.3 A   (-12.2)
+     72 <->   183    21.2 ->   9.1 A   (-12.1)
+     71 <->   183    19.4 ->   7.6 A   (-11.8)
+     70 <->   183    20.3 ->   8.6 A   (-11.8)
+     71 <->   161    19.5 ->   8.5 A   (-11.0)
+     71 <->   162    19.2 ->   9.3 A   (-9.9)
+     30 <->   183    18.6 ->   9.5 A   (-9.2)
+     32 <->   186    18.6 ->  10.0 A   (-8.7)
+     32 <->   185    15.8 ->   7.1 A   (-8.6)
+     32 <->   184    15.4 ->   6.9 A   (-8.4)
+     32 <->   183    15.0 ->   6.9 A   (-8.1)
+
+--- SASA (in 5org A, Schwelle 20.0 A^2) ---
+     30     30.1 A^2
+     32     32.4 A^2
+     70     78.8 A^2
+     71     28.9 A^2
+     72     87.0 A^2
+    159     10.7 A^2   <- verworfen
+    160     13.9 A^2   <- verworfen
+    161     85.3 A^2
+    162     16.2 A^2   <- verworfen
+    182    123.7 A^2
+    183     20.2 A^2
+    184      7.2 A^2   <- verworfen
+    185    122.0 A^2
+    186     82.9 A^2
+
+10 exponierte Reste, 691 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 10 Reste  [30, 32, 70, 71, 72, 161, 182, 183, 185, 186]
+      Patchflaeche: 691 A^2   (Durchmesser 15.2 A, Flaeche reicht)
+      Footprint: 47 Reste, davon 21 % beweglich
+      Footprintflaeche: 1632 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu 6DB: 4.9 - 11.1 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 30, 32, 70, 71, 72, 161, 182, 183, 185, 186  (10 Reste, 691 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          263 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.115   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.37   ab Rest 80
+  Nettoladung pH 7 -3.4   (-0.0129 je Rest)
+  pI               6.16 (EMBOSS)   5.82 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.8 %
+  hydrophob        43.3 %   laengste Folge 6
+  geladen D/E/K/R  22.4 %
+  Cysteine         2
+  max KD N-Term    +0.41   15er-Fenster ab Rest 24
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 6DB (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 5org A, 5org B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 1 Ketten, Regel 4 will 3. 1 ligandenfreie + 0
+                   beladen-offene Ketten -- zweite Sorte ist die
+                   Regel-6-Kontrolle

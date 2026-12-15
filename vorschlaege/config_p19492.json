@@ -1,0 +1,81 @@
+{
+  "name": "P19492 / NAG (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 258 Resten ab (haeufigste Laenge; Konstrukt deckt 258 von 888 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3o21 A (389 Reste), 3o21 B (389 Reste), 3o21 C (389 Reste), 3o21 D (389 Reste), 3p3w A (389 Reste), 3p3w B (389 Reste), 3p3w C (389 Reste), 3p3w D (389 Reste), 5fwy B (390 Reste), 5fwy D (390 Reste), 6flr A (389 Reste), 6flr B (389 Reste) ... und 3 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3dln A GLU, 3dp4 A AMQ, 3lsw A 4MP,GLU, 3lsx A GLU,PZI, 3m3f A GLU,P99, 3m3k A GLU, 3m3k C GLU, 3m3k E GLU, 3rt6 B FWD, 3rt8 A CWD, 4f1y A CNI, 4f1y C CNI, 4f22 A KAI, 4f29 A QUS, 4f2o A QUS, 4f2q A QUS, 4f31 B KAI, 4f31 D KAI, 4f39 A KAI, 4f3b A GLU, 4f3g A KAI. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3dln A, 3dp4 A, 3lsw A, 3lsx A, 3m3f A, 3m3k A, 3m3k C, 3m3k E, 3rt6 B, 3rt8 A, 4f1y A, 4f1y C, 4f22 A, 4f29 A, 4f2o A, 4f2q A, 4f31 B, 4f31 D, 4f39 A, 4f3b A, 4f3g A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 21 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode NAG (11x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 258 Resten ab (haeufigste Laenge; Konstrukt deckt 258 von 888 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3o21 A (389 Reste), 3o21 B (389 Reste), 3o21 C (389 Reste), 3o21 D (389 Reste), 3p3w A (389 Reste), 3p3w B (389 Reste), 3p3w C (389 Reste), 3p3w D (389 Reste), 5fwy B (390 Reste), 5fwy D (390 Reste), 6flr A (389 Reste), 6flr B (389 Reste) ... und 3 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3dln A GLU, 3dp4 A AMQ, 3lsw A 4MP,GLU, 3lsx A GLU,PZI, 3m3f A GLU,P99, 3m3k A GLU, 3m3k C GLU, 3m3k E GLU, 3rt6 B FWD, 3rt8 A CWD, 4f1y A CNI, 4f1y C CNI, 4f22 A KAI, 4f29 A QUS, 4f2o A QUS, 4f2q A QUS, 4f31 B KAI, 4f31 D KAI, 4f39 A KAI, 4f3b A GLU, 4f3g A KAI. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3dln A, 3dp4 A, 3lsw A, 3lsx A, 3m3f A, 3m3k A, 3m3k C, 3m3k E, 3rt6 B, 3rt8 A, 4f1y A, 4f1y C, 4f22 A, 4f29 A, 4f2o A, 4f2q A, 4f31 B, 4f31 D, 4f39 A, 4f3b A, 4f3g A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 21 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P19492_coords",
+  "ausgabe": "runs/sieb/p19492_composite.txt",
+  "strukturen": {
+    "3dln A": {
+      "datei": "3dln.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3dp4 A": {
+      "datei": "3dp4.cif",
+      "kette": "A",
+      "zustand": "amq_unklar"
+    },
+    "3lsw A": {
+      "datei": "3lsw.cif",
+      "kette": "A",
+      "zustand": "4mp_unklar"
+    },
+    "3lsx A": {
+      "datei": "3lsx.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3m3f A": {
+      "datei": "3m3f.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3m3k A": {
+      "datei": "3m3k.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3m3k C": {
+      "datei": "3m3k.cif",
+      "kette": "C",
+      "zustand": "glu_unklar"
+    },
+    "3m3k E": {
+      "datei": "3m3k.cif",
+      "kette": "E",
+      "zustand": "glu_unklar"
+    }
+  },
+  "referenz": "3dln A",
+  "holo": [
+    "3m3k E",
+    "3m3k C",
+    "3m3k A"
+  ],
+  "null": [
+    "3dln A",
+    "3dp4 A",
+    "3lsw A",
+    "3lsx A",
+    "3m3f A",
+    "3m3k A",
+    "3m3k C",
+    "3m3k E"
+  ],
+  "ligand": "NAG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

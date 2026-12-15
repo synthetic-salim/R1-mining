@@ -1,0 +1,90 @@
+{
+  "name": "P23843 / A1JHR (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 9rd1 A, 9rd1 B, 9rd1 C, 9rd1 D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 17 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode A1JHR (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 9rd1 A, 9rd1 B, 9rd1 C, 9rd1 D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 17 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P23843_coords",
+  "ausgabe": "runs/sieb/p23843_composite.txt",
+  "strukturen": {
+    "3tcf A": {
+      "datei": "3tcf.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3tcf B": {
+      "datei": "3tcf.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3tcf C": {
+      "datei": "3tcf.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "3tcf D": {
+      "datei": "3tcf.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "3tcf E": {
+      "datei": "3tcf.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "3tch A": {
+      "datei": "3tch.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "9rd1 A": {
+      "datei": "9rd1.cif",
+      "kette": "A",
+      "zustand": "a1jhr_unklar"
+    },
+    "9rd1 B": {
+      "datei": "9rd1.cif",
+      "kette": "B",
+      "zustand": "a1jhr_unklar"
+    },
+    "9rd1 C": {
+      "datei": "9rd1.cif",
+      "kette": "C",
+      "zustand": "a1jhr_unklar"
+    },
+    "9rd1 D": {
+      "datei": "9rd1.cif",
+      "kette": "D",
+      "zustand": "a1jhr_unklar"
+    }
+  },
+  "referenz": "3tch A",
+  "holo": [
+    "9rd1 A",
+    "9rd1 B",
+    "9rd1 C",
+    "9rd1 D"
+  ],
+  "null": [
+    "3tch A",
+    "3tcf A",
+    "3tcf B",
+    "3tcf C",
+    "3tcf D",
+    "3tcf E"
+  ],
+  "ligand": "A1JHR",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

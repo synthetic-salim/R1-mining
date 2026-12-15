@@ -1,0 +1,68 @@
+=== A7XY94 / NAG (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5un1 B
+
+--- Inventur ---
+5un1 B       nag_unklar   396-828 (397 CA)  HET: BMK*34, GLU*50, GLY*10, MG*1, NAG*90, TRS*8, Y01*35
+5un1 D       nag_unklar   397-829 (405 CA)  HET: BMK*34, GLU*50, GLY*10, MG*1, NAG*90, TRS*8, Y01*35
+5un1 F       nag_unklar   397-828 (416 CA)  HET: BMK*34, GLU*50, GLY*10, MG*1, NAG*90, TRS*8, Y01*35
+5un1 H       nag_unklar   396-823 (409 CA)  HET: BMK*34, GLU*50, GLY*10, MG*1, NAG*90, TRS*8, Y01*35
+
+gemeinsame Reste: 371  (397-823)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5un1 D       nag_unklar       1.79    14.60
+5un1 F       nag_unklar       1.57    17.94
+5un1 H       nag_unklar       1.38    12.92
+5un1 B       nag_unklar       0.00     0.00
+
+Signal/Rauschen: 2.0
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 5un1 B, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          451 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.046   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +2.66   ab Rest 412
+  Nettoladung pH 7 +0.5   (+0.0011 je Rest)
+  pI               7.14 (EMBOSS)   6.75 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.3 %
+  hydrophob        46.6 %   laengste Folge 9
+  geladen D/E/K/R  22.0 %
+  Cysteine         7
+  max KD N-Term    +0.40   15er-Fenster ab Rest 5
+  Hinweise:
+    - pI 7.1 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 7 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode NAG (8x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 448
+                   Resten ab (haeufigste Laenge; Konstrukt deckt 448 von
+                   1448 UniProt-Resten, ist also eine Domaene -- der Lauf
+                   vergleicht nur sie (Regel 9)), deshalb NICHT in der
+                   Config: 4tll B (824 Reste), 4tll D (824 Reste), 4tlm B
+                   (824 Reste), 4tlm D (824 Reste). Verkuerzte Konstrukte
+                   und Fusionen schneiden die gemeinsamen Reste fuer alle
+                   anderen mit weg (Regel 2). Beladen, Konformation nicht
+                   aus dem Titel ablesbar: 5un1 B, 5un1 D, 5un1 F, 5un1
+                   H. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

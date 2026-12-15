@@ -1,0 +1,166 @@
+=== Q07820 / GLC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 9ugp A
+
+--- Inventur ---
+2nl9 A       frei_unklar  172-322 (140 CA)  HET: CL*1, MSE*21, ZN*7
+3wix A       lc3_unklar   172-321 (150 CA)  HET: LC3*140
+3wix B       lc3_unklar   172-321 (150 CA)  HET: LC3*140
+3wix C       lc3_unklar   172-321 (144 CA)  HET: LC3*140
+3wix D       lc3_unklar   172-321 (143 CA)  HET: LC3*140
+3wiy A       lc6_unklar   172-323 (152 CA)  HET: LC6*378
+3wiy B       lc6_unklar   172-322 (151 CA)  HET: LC6*378
+3wiy C       lc6_unklar   172-321 (150 CA)  HET: LC6*378
+3wiy D       lc6_unklar   172-321 (150 CA)  HET: LC6*378
+4hw4 A       frei_unklar  171-324 (154 CA)  HET: ACE*6, NH2*2
+4hw4 B       frei_unklar  171-321 (141 CA)  HET: ACE*6, NH2*2
+5c3f A       frei_unklar  172-322 (151 CA)  HET: ACE*3, GOL*14, NLE*50
+5w89 A       frei_unklar  171-321 (141 CA)  HET: ACE*3, MK8*38, NLE*18, ZN*2
+9ugp A       frei_unklar  169-322 (147 CA)  HET: -
+
+gemeinsame Reste: 137  (172-321)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5w89 A       frei_unklar      0.73     5.00
+3wix C       lc3_unklar       0.70     5.16
+3wix B       lc3_unklar       0.66     6.83
+3wix A       lc3_unklar       0.65     6.93
+3wiy A       lc6_unklar       0.64     6.04
+3wix D       lc3_unklar       0.63     5.46
+3wiy D       lc6_unklar       0.62     7.26
+3wiy C       lc6_unklar       0.61     5.14
+3wiy B       lc6_unklar       0.61     4.84
+2nl9 A       frei_unklar      0.54     7.35
+4hw4 A       frei_unklar      0.41     2.67
+5c3f A       frei_unklar      0.34     2.85
+4hw4 B       frei_unklar      0.28     2.11
+9ugp A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.6
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 9ugp A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          161 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.422   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.17   ab Rest 91
+  Nettoladung pH 7 +1.9   (+0.0120 je Rest)
+  pI               8.50 (EMBOSS)   8.07 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     20.5 %
+  hydrophob        37.9 %   laengste Folge 4
+  geladen D/E/K/R  29.2 %
+  Cysteine         1
+  max KD N-Term    -0.15   15er-Fenster ab Rest 3
+  --- ohne die ersten 5 Reste (erkannte Vektor-Motive) ---
+  Laenge           156
+  GRAVY            -0.439
+  Nettoladung pH 7 +1.9
+  pI               8.50 (EMBOSS)   8.07 (Bjellqvist)
+  Cysteine         1
+  Hinweise:
+    - Vektor-Motive am N-Terminus: PreScission-/GST-Rest (1-5). Die Werte oben gelten fuer das Konstrukt MIT diesen 5 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLC (41x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 157
+                   Resten ab (haeufigste Laenge unter 385 (UniProt 350 +
+                   Tag-Spielraum) -- was darueber liegt, ist Fusion;
+                   Konstrukt deckt 157 von 350 UniProt-Resten, ist also
+                   eine Domaene -- der Lauf vergleicht nur sie (Regel
+                   9)), deshalb NICHT in der Config: 3mk8 B (21 Reste),
+                   3pk1 A (189 Reste), 3pk1 C (189 Reste), 3twu B (16
+                   Reste), 4wgi A (518 Reste), 4wms A (518 Reste), 4wmt A
+                   (518 Reste), 4wmu A (518 Reste), 4wmv A (518 Reste),
+                   4wmw A (518 Reste), 4wmx A (518 Reste), 5lof A (518
+                   Reste) ... und 33 weitere. Verkuerzte Konstrukte und
+                   Fusionen schneiden die gemeinsamen Reste fuer alle
+                   anderen mit weg (Regel 2). Mit einem ANDEREN
+                   Nicht-Puffer-Liganden beladen: 3wix A LC3, 3wix B LC3,
+                   3wix C LC3, 3wix D LC3, 3wiy A LC6, 3wiy B LC6, 3wiy C
+                   LC6, 3wiy D LC6, 3wiy E LC6, 3wiy F LC6, 4hw2 A 19H,
+                   4hw2 B 19H, 4hw2 C 19H, 4hw2 D 19H, 4hw2 E 19H, 4hw2 F
+                   19H, 4hw3 A 19G, 4hw3 B 19G, 4hw3 C 19G, 4hw3 D 19G,
+                   4hw3 E 19G, 4hw3 F 19G, 4hw3 G 19G, 4hw3 H 19G, 4hw3 I
+                   19G, 4hw3 J 19G, 4hw3 K 19G, 4hw3 L 19G, 4oq5 A 2UU,
+                   4oq5 B 2UU, 4oq5 C 2UU, 4oq5 D 2UU, 4oq5 E 2UU, 4oq5 F
+                   2UU, 4oq6 A 2UV, 4oq6 B 2UV, 4wmr A 865,POP, 4zbf A
+                   4M7, 4zbf B 4M7, 4zbf C 4M7, 4zbf D 4M7, 4zbf E 4M7,
+                   4zbf F 4M7, 4zbf G 4M7, 4zbf H 4M7, 4zbf I 4M7, 4zbf J
+                   4M7, 4zbf K 4M7, 4zbf L 4M7, 4zbi A 4M6, 4zbi B 4M6,
+                   4zbi C 4M6, 4zbi D 4M6, 4zbi E 4M6, 4zbi F 4M6, 4zbi G
+                   4M6, 4zbi H 4M6, 4zbi I 4M6, 4zbi J 4M6, 4zbi K 4M6,
+                   4zbi L 4M6, 5fc4 A 5WK,5WL, 5fdo A 5X2, 5fdo B 5X2,
+                   5fdo C 5X2, 5fdo D 5X2, 5fdr A 5X3, 5fdr B 5X3, 5fdr C
+                   5X3, 5fdr D 5X3, 5iez A 6AL, 5iez B 6AL, 5iez C 6AL,
+                   5iez D 6AL, 5if4 A 6AK, 5if4 B 6AK, 5ku9 A 6XJ, 5ku9 B
+                   6XJ, 5mes A 7LT, 5mev A 7LW, 5vkc A 9EA, 5vkc B 9EA,
+                   6b4l A CJY, 6b4l B CJY, 6b4u A CN7, 6bw2 A ECY, 6bw2 B
+                   ECY, 6bw2 C ECY, 6bw2 D ECY, 6bw8 A ECM, 6bw8 B ECM,
+                   6bw8 C ECM, 6bw8 D ECM, 6fs0 A E4W, 6fs1 A E4Q, 6fs1 B
+                   E4Q, 6fs2 A E4K, 6fs2 B E4K, 6ne5 A KJP, 6ne5 B KJP,
+                   6ne5 C KJP, 6ne5 D KJP, 6o4u A LMV, 6o4u B LMV, 6o6f A
+                   LOD, 6o6f B LOD, 6o6g A LOJ, 6oqb A N0J, 6oqc A N0S,
+                   6oqc B N0S, 6oqd A N0M, 6oqn A N0P, 6oqn B N0P, 6p3p A
+                   NQJ, 6qb4 A HVN, 6qfq A J3E, 6qyp A JL5, 6qz5 A JLE,
+                   6qz6 A JLE, 6qz8 A JL8, 6qzb A JLK, 6u63 A Q0D, 6u63 B
+                   Q0D, 6u63 C Q0D, 6u63 D Q0D, 6u64 A Q0G, 6u65 A Q0A,
+                   6u65 B Q0A, 6u65 C Q0A, 6u65 D Q0A, 6u67 A BNL,Q01,
+                   6u67 B BNL,Q01, 6u6f A PZY, 6u6f B PZY, 6u6f C PZY,
+                   6uab A ADM, 6ud2 A Q4D, 6udi A Q4S, 6udt A Q4V, 6udu A
+                   Q4Y, 6udv A Q51, 6udx A Q57, 6udx B Q57, 6udy A Q54,
+                   6udy B Q54, 6ybg A OJT, 6ybg B OJT, 7nb4 A PG6,U6Q,
+                   7nb7 A U6N, 7nb7 B U6N, 7nb7 C U6N, 7nb7 D U6N, 8av9 A
+                   VF8, 8h7b A QHR, 8h7b B QHR, 8vjp A A1AJD,A1AJE, 8x62
+                   A YO0, 9efj A A1BI3, 9i84 A A1I06, 9i85 A 12P,A1I07,
+                   9pw6 A A1CL3, 9pw6 B A1CL3. Nach Regel 3 nicht in null
+                   -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand
+                   entscheiden: Analytvariante (holo) oder Fremdstoff
+                   (ganz raus). Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3wix A, 3wix B, 3wix C, 3wix D, 3wiy A, 3wiy
+                   B, 3wiy C, 3wiy D, 3wiy E, 3wiy F, 4hw2 A, 4hw2 B,
+                   4hw2 C, 4hw2 D, 4hw2 E, 4hw2 F, 4hw3 A, 4hw3 B, 4hw3
+                   C, 4hw3 D, 4hw3 E, 4hw3 F, 4hw3 G, 4hw3 H, 4hw3 I,
+                   4hw3 J, 4hw3 K, 4hw3 L, 4oq5 A, 4oq5 B, 4oq5 C, 4oq5
+                   D, 4oq5 E, 4oq5 F, 4oq6 A, 4oq6 B, 4wmr A, 4zbf A,
+                   4zbf B, 4zbf C, 4zbf D, 4zbf E, 4zbf F, 4zbf G, 4zbf
+                   H, 4zbf I, 4zbf J, 4zbf K, 4zbf L, 4zbi A, 4zbi B,
+                   4zbi C, 4zbi D, 4zbi E, 4zbi F, 4zbi G, 4zbi H, 4zbi
+                   I, 4zbi J, 4zbi K, 4zbi L, 5fc4 A, 5fdo A, 5fdo B,
+                   5fdo C, 5fdo D, 5fdr A, 5fdr B, 5fdr C, 5fdr D, 5iez
+                   A, 5iez B, 5iez C, 5iez D, 5if4 A, 5if4 B, 5ku9 A,
+                   5ku9 B, 5mes A, 5mev A, 5vkc A, 5vkc B, 6b4l A, 6b4l
+                   B, 6b4u A, 6bw2 A, 6bw2 B, 6bw2 C, 6bw2 D, 6bw8 A,
+                   6bw8 B, 6bw8 C, 6bw8 D, 6fs0 A, 6fs1 A, 6fs1 B, 6fs2
+                   A, 6fs2 B, 6ne5 A, 6ne5 B, 6ne5 C, 6ne5 D, 6o4u A,
+                   6o4u B, 6o6f A, 6o6f B, 6o6g A, 6oqb A, 6oqc A, 6oqc
+                   B, 6oqd A, 6oqn A, 6oqn B, 6p3p A, 6qb4 A, 6qfq A,
+                   6qyp A, 6qz5 A, 6qz6 A, 6qz8 A, 6qzb A, 6u63 A, 6u63
+                   B, 6u63 C, 6u63 D, 6u64 A, 6u65 A, 6u65 B, 6u65 C,
+                   6u65 D, 6u67 A, 6u67 B, 6u6f A, 6u6f B, 6u6f C, 6uab
+                   A, 6ud2 A, 6udi A, 6udt A, 6udu A, 6udv A, 6udx A,
+                   6udx B, 6udy A, 6udy B, 6ybg A, 6ybg B, 7nb4 A, 7nb7
+                   A, 7nb7 B, 7nb7 C, 7nb7 D, 8av9 A, 8h7b A, 8h7b B,
+                   8vjp A, 8x62 A, 9efj A, 9i84 A, 9i85 A, 9pw6 A, 9pw6
+                   B. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das). Siebfassung: 71 leere Ketten
+                   auf 6 gekuerzt, 162 beladene Ketten auf 8 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

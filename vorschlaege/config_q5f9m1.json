@@ -1,0 +1,72 @@
+{
+  "name": "Q5F9M1 / CYS (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode CYS (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q5F9M1_coords",
+  "ausgabe": "runs/sieb/q5f9m1_composite.txt",
+  "strukturen": {
+    "2yln A": {
+      "datei": "2yln.cif",
+      "kette": "A",
+      "zustand": "cys_zu"
+    },
+    "3zsf A": {
+      "datei": "3zsf.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "3zsf B": {
+      "datei": "3zsf.cif",
+      "kette": "B",
+      "zustand": "frei_offen"
+    },
+    "3zsf C": {
+      "datei": "3zsf.cif",
+      "kette": "C",
+      "zustand": "frei_offen"
+    },
+    "3zsf D": {
+      "datei": "3zsf.cif",
+      "kette": "D",
+      "zustand": "frei_offen"
+    },
+    "3zsf E": {
+      "datei": "3zsf.cif",
+      "kette": "E",
+      "zustand": "frei_offen"
+    },
+    "3zsf F": {
+      "datei": "3zsf.cif",
+      "kette": "F",
+      "zustand": "frei_offen"
+    }
+  },
+  "referenz": "3zsf A",
+  "holo": [
+    "2yln A"
+  ],
+  "null": [
+    "3zsf A",
+    "3zsf B",
+    "3zsf C",
+    "3zsf D",
+    "3zsf E",
+    "3zsf F"
+  ],
+  "ligand": "CYS",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,116 @@
+{
+  "name": "ALGQ1 / BEM*2 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1y3n B, 3vlw C, 3vlw D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | KEIN Eintrag traegt 'closed' im Titel. holo ist deshalb leer und muss von Hand gefuellt werden -- aus den unklaren oben.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode BEM*2 (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1y3n B, 3vlw C, 3vlw D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). KEIN Eintrag traegt 'closed' im Titel. holo ist deshalb leer und muss von Hand gefuellt werden -- aus den unklaren oben."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/ALGQ1_coords",
+  "ausgabe": "runs/miss/algq1_composite.txt",
+  "strukturen": {
+    "1y3n A": {
+      "datei": "1y3n.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1y3n B": {
+      "datei": "1y3n.cif",
+      "kette": "B",
+      "zustand": "bem*2_unklar"
+    },
+    "1y3p A": {
+      "datei": "1y3p.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1y3p B": {
+      "datei": "1y3p.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "1y3q A": {
+      "datei": "1y3q.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3a09 A": {
+      "datei": "3a09.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3a09 B": {
+      "datei": "3a09.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3vlu A": {
+      "datei": "3vlu.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3vlu B": {
+      "datei": "3vlu.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3vlv A": {
+      "datei": "3vlv.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3vlv B": {
+      "datei": "3vlv.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3vlw A": {
+      "datei": "3vlw.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3vlw B": {
+      "datei": "3vlw.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3vlw C": {
+      "datei": "3vlw.cif",
+      "kette": "C",
+      "zustand": "bem*2_unklar"
+    },
+    "3vlw D": {
+      "datei": "3vlw.cif",
+      "kette": "D",
+      "zustand": "bem*2_unklar"
+    }
+  },
+  "referenz": "3a09 A",
+  "holo": [],
+  "null": [
+    "3a09 A",
+    "3a09 B",
+    "3vlv A",
+    "3vlv B",
+    "3vlu A",
+    "3vlu B",
+    "1y3n A",
+    "1y3q A",
+    "1y3p A",
+    "1y3p B",
+    "3vlw A",
+    "3vlw B"
+  ],
+  "ligand": "BEM*2",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

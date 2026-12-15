@@ -1,0 +1,72 @@
+=== P39086 / GLU (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3fv1 A
+
+--- Inventur ---
+2zns A       glu_unklar   415-789 (255 CA)  HET: GLU*10
+3fuz A       glu_unklar   415-790 (256 CA)  HET: GLU*20, SO4*15
+3fuz B       glu_unklar   415-790 (256 CA)  HET: GLU*20, SO4*15
+3fv1 A       frei_unklar  415-790 (256 CA)  HET: DYH*42, GOL*18, SO4*25
+3fv1 B       frei_unklar  415-790 (256 CA)  HET: DYH*42, GOL*18, SO4*25
+3fv2 A       frei_unklar  415-790 (256 CA)  HET: GOL*60, NDZ*40, SO4*15
+3fv2 B       frei_unklar  415-790 (256 CA)  HET: GOL*60, NDZ*40, SO4*15
+3fvg A       frei_unklar  415-790 (256 CA)  HET: GOL*48, MS8*36, SO4*20
+3fvg B       frei_unklar  415-790 (256 CA)  HET: GOL*48, MS8*36, SO4*20
+
+gemeinsame Reste: 255  (415-789)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2zns A       glu_unklar       0.45    18.63
+3fuz B       glu_unklar       0.22     4.38
+3fvg B       frei_unklar      0.19     4.03
+3fv2 A       frei_unklar      0.18     4.36
+3fv1 B       frei_unklar      0.14     4.28
+3fvg A       frei_unklar      0.14     4.03
+3fuz A       glu_unklar       0.12     3.85
+3fv2 B       frei_unklar      0.09     2.79
+3fv1 A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 3.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3fv1 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          256 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.352   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.88   ab Rest 38
+  Nettoladung pH 7 +2.4   (+0.0093 je Rest)
+  pI               8.38 (EMBOSS)   8.29 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.1 %
+  hydrophob        41.4 %   laengste Folge 5
+  geladen D/E/K/R  25.8 %
+  Cysteine         3
+  max KD N-Term    +0.91   15er-Fenster ab Rest 4
+  Hinweise:
+    - pI 8.4 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLU (3x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2zns A, 3fuz A, 3fuz B. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 16 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

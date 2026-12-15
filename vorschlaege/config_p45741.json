@@ -1,0 +1,54 @@
+{
+  "name": "P45741 / PYD (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4thi A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode PYD (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4thi A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P45741_coords",
+  "ausgabe": "runs/sieb/p45741_composite.txt",
+  "strukturen": {
+    "2thi A": {
+      "datei": "2thi.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2thi B": {
+      "datei": "2thi.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3thi A": {
+      "datei": "3thi.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4thi A": {
+      "datei": "4thi.cif",
+      "kette": "A",
+      "zustand": "pyd_unklar"
+    }
+  },
+  "referenz": "3thi A",
+  "holo": [
+    "4thi A"
+  ],
+  "null": [
+    "3thi A",
+    "2thi A",
+    "2thi B"
+  ],
+  "ligand": "PYD",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

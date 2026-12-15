@@ -1,0 +1,70 @@
+{
+  "name": "Q9KWT6 / BEM*2 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3a09 A BEM*3, 3vlu A BEM, 3vlv A LGU*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3vlw A, 3vlw B, 3a09 A, 3vlu A, 3vlv A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode BEM*2 (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3a09 A BEM*3, 3vlu A BEM, 3vlv A LGU*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3vlw A, 3vlw B, 3a09 A, 3vlu A, 3vlv A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9KWT6_coords",
+  "ausgabe": "runs/sieb/q9kwt6_composite.txt",
+  "strukturen": {
+    "1y3q A": {
+      "datei": "1y3q.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3a09 A": {
+      "datei": "3a09.cif",
+      "kette": "A",
+      "zustand": "bem_unklar"
+    },
+    "3vlu A": {
+      "datei": "3vlu.cif",
+      "kette": "A",
+      "zustand": "bem_unklar"
+    },
+    "3vlv A": {
+      "datei": "3vlv.cif",
+      "kette": "A",
+      "zustand": "lgu_unklar"
+    },
+    "3vlw A": {
+      "datei": "3vlw.cif",
+      "kette": "A",
+      "zustand": "bem_unklar"
+    },
+    "3vlw B": {
+      "datei": "3vlw.cif",
+      "kette": "B",
+      "zustand": "bem_unklar"
+    }
+  },
+  "referenz": "1y3q A",
+  "holo": [
+    "3vlw A",
+    "3vlw B",
+    "3a09 A",
+    "3vlu A",
+    "3vlv A"
+  ],
+  "null": [
+    "3vlw A",
+    "3vlw B",
+    "3a09 A",
+    "3vlu A",
+    "3vlv A"
+  ],
+  "ligand": "BEM",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

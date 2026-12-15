@@ -19,9 +19,11 @@ Einsortiert wird nach **Signal**, nicht nach Vollständigkeit.
   weiterverfolgt. Dass an jedem noch etwas offen ist — zu kleiner Patch,
   fehlende Kontrolle — steht in NOTES.md und ändert die Einordnung nicht.
 - [`miss/`](miss/) — es gibt keine Formänderung, die der Ligand erklärt.
+- [`sieb/`](sieb/) — **weder noch:** Vorsortierung aus dem Stapellauf, nicht
+  von Hand geprüft. Siehe unten.
 
-Der Unterschied ist bewusst hart gezogen: ein zu kleiner Patch ist eine
-offene Baustelle, ein fehlendes Signal ist das Ende.
+Der Unterschied zwischen `hits/` und `miss/` ist bewusst hart gezogen: ein zu
+kleiner Patch ist eine offene Baustelle, ein fehlendes Signal ist das Ende.
 
 ## Was wo liegt
 
@@ -48,3 +50,26 @@ Die drei DctB-Reports bleiben liegen, obwohl der Kandidat verworfen ist. Sie
 sind zusammen der Beweis, wie die Pipeline in die Irre führt, wenn `null` aus
 einem anderen Kristall kommt als `holo` — nachzulesen im DctB-Abschnitt von
 [`NOTES.md`](../NOTES.md). `miss/` ist deshalb kein Papierkorb.
+
+## `sieb/` — Vorsortierung, keine Befunde
+
+Die Reports in [`sieb/`](sieb/) stammen aus `warteschlange.py` → `suche.py` →
+`triage.py` → `config_bauen.py` → `durchlauf.py`, also aus automatisch
+erzeugten Configs. Ihre Kopfzeile sagt das (`Vorschlag aus config_bauen.py`),
+und ihnen fehlt, was Regel 2 und Regel 9 verlangen: niemand hat die Dateien
+inventarisiert und niemand hat den Steckbrief belegt. **Eine Zahl von dort
+gehört nicht nach NOTES.md**, bevor der Kandidat von Hand nachgebaut ist.
+
+Was man den Zahlen trotzdem entnehmen darf, steht im Modulkopf von
+`durchlauf.py`. Kurz: ein großes Signal ist ein Hinweis, ein kleines kann ein
+Zuordnungsfehler sein — der Fehler geht nach unten, nicht nach oben.
+
+Sie liegen getrennt, weil `miss/` etwas anderes bedeutet: dort steht, was
+geprüft und verworfen wurde. 163 ungeprüfte Siebläufe dazwischen hätten
+genau die Aussage kaputtgemacht, für die der Ordner da ist.
+
+Die Übersicht über den Stapellauf steht in
+[`../kandidaten/morgen.md`](../kandidaten/morgen.md) (alle, nach Signal) und
+[`../kandidaten/geprueft.md`](../kandidaten/geprueft.md) (die im Band, nach
+Regel 8 und 10 nachgerechnet). Beide auch auf der Seite unter
+`sieb.html`.

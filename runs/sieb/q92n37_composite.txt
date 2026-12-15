@@ -1,0 +1,76 @@
+=== Q92N37 / CHT (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2rf1 A
+
+--- Inventur ---
+2reg A       cht_unklar   29-318 (290 CA)  HET: CHT*14
+2reg B       cht_unklar   29-317 (289 CA)  HET: CHT*14
+2rej A       frei_zu      31-318 (288 CA)  HET: -
+2rej B       frei_zu      31-318 (288 CA)  HET: -
+2rf1 A       frei_zu      29-318 (290 CA)  HET: -
+2rf1 B       frei_zu      29-317 (289 CA)  HET: -
+2rin A       ach_unklar   31-318 (288 CA)  HET: ACH*20
+2rin B       ach_unklar   31-318 (288 CA)  HET: ACH*20
+3hcq A       frei_zu      31-318 (288 CA)  HET: -
+3hcq B       frei_zu      31-318 (288 CA)  HET: -
+
+gemeinsame Reste: 287  (31-317)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2rej A       frei_zu          2.49     8.64
+3hcq B       frei_zu          2.48     7.64
+3hcq A       frei_zu          2.47     8.51
+2rej B       frei_zu          2.46     7.66
+2rin A       ach_unklar       0.30     2.57
+2rin B       ach_unklar       0.30     3.10
+2rf1 B       frei_zu          0.29     2.18
+2reg B       cht_unklar       0.26     2.22
+2reg A       cht_unklar       0.25     2.28
+2rf1 A       frei_zu          0.00     0.00
+
+Signal/Rauschen: 0.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2rf1 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          298 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.348   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.77   ab Rest 28
+  Nettoladung pH 7 -18.9   (-0.0634 je Rest)
+  pI               4.47 (EMBOSS)   4.72 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.5 %
+  hydrophob        39.9 %   laengste Folge 6
+  geladen D/E/K/R  24.5 %
+  Cysteine         2
+  max KD N-Term    +1.07   15er-Fenster ab Rest 19
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.07 im 15er-Fenster ab Rest 19 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode CHT (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 2rin A ACH, 2rin B ACH. Nach Regel 3 nicht in
+                   null -- vorlaeufig als holo-Kandidat gefuehrt. Von
+                   Hand entscheiden: Analytvariante (holo) oder
+                   Fremdstoff (ganz raus). Beladen, Konformation nicht
+                   aus dem Titel ablesbar: 2reg A, 2reg B, 2rin A, 2rin
+                   B. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

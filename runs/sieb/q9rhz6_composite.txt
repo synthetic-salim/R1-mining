@@ -1,0 +1,62 @@
+=== Q9RHZ6 / GLC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1urd A
+
+--- Inventur ---
+1urd A       glc_unklar   30-399 (370 CA)  HET: GLC*68
+1urd B       glc_unklar   31-399 (369 CA)  HET: GLC*68
+1urg A       glc_unklar   30-402 (373 CA)  HET: GLC*23
+1urs A       glc_unklar   30-395 (366 CA)  HET: GLC*68
+1urs B       glc_unklar   31-395 (365 CA)  HET: GLC*68
+
+gemeinsame Reste: 365  (31-395)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1urg A       glc_unklar       0.25     2.80
+1urs B       glc_unklar       0.17     1.97
+1urs A       glc_unklar       0.11     1.48
+1urd B       glc_unklar       0.11     1.81
+1urd A       glc_unklar       0.00     0.00
+
+Signal/Rauschen: 1.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1urd A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          370 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.165   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.00   ab Rest 98
+  Nettoladung pH 7 +0.2   (+0.0005 je Rest)
+  pI               7.09 (EMBOSS)   6.58 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.4 %
+  hydrophob        44.6 %   laengste Folge 6
+  geladen D/E/K/R  14.9 %
+  Cysteine         0
+  max KD N-Term    +0.35   15er-Fenster ab Rest 20
+  Hinweise:
+    - pI 7.1 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLC (5x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1urd A, 1urd B, 1urg A, 1urs A, 1urs B. Von
+                   Hand entscheiden: geschlossen -> holo, offen -> null
+                   (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

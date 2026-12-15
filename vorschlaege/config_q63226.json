@@ -1,0 +1,53 @@
+{
+  "name": "Q63226 / DSN (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 265 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 5l2e A (688 Reste), 5l2e B (688 Reste), 5l2e C (688 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5cc2 A CKA. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2v3u A, 5cc2 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 2 Ketten, Regel 4 will 3. nur 2 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode DSN (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 265 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 5l2e A (688 Reste), 5l2e B (688 Reste), 5l2e C (688 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5cc2 A CKA. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2v3u A, 5cc2 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 2 Ketten, Regel 4 will 3. nur 2 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q63226_coords",
+  "ausgabe": "runs/sieb/q63226_composite.txt",
+  "strukturen": {
+    "2v3t A": {
+      "datei": "2v3t.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "2v3t B": {
+      "datei": "2v3t.cif",
+      "kette": "B",
+      "zustand": "frei_offen"
+    },
+    "2v3u A": {
+      "datei": "2v3u.cif",
+      "kette": "A",
+      "zustand": "dsn_unklar"
+    },
+    "5cc2 A": {
+      "datei": "5cc2.cif",
+      "kette": "A",
+      "zustand": "cka_unklar"
+    }
+  },
+  "referenz": "2v3t A",
+  "holo": [
+    "2v3u A"
+  ],
+  "null": [
+    "2v3t A",
+    "2v3t B"
+  ],
+  "ligand": "DSN",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

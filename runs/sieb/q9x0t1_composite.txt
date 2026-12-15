@@ -1,0 +1,94 @@
+=== Q9X0T1 / GLC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2ghb A
+
+--- Inventur ---
+2gha A       glc_unklar   3-376 (374 CA)  HET: GLC*68
+2gha B       glc_unklar   3-375 (373 CA)  HET: GLC*68
+2ghb A       frei_unklar  4-376 (373 CA)  HET: -
+2ghb B       frei_unklar  5-376 (372 CA)  HET: -
+2ghb C       frei_unklar  5-376 (372 CA)  HET: -
+6dtu A       glc_unklar   3-377 (375 CA)  HET: GLC*90
+6dtu B       glc_unklar   3-376 (374 CA)  HET: GLC*90
+
+gemeinsame Reste: 371  (5-375)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+6dtu A       glc_unklar       2.21    16.09
+2gha A       glc_unklar       2.17    15.89
+6dtu B       glc_unklar       2.04    15.48
+2gha B       glc_unklar       2.02    15.45
+2ghb B       frei_unklar      0.21     2.08
+2ghb C       frei_unklar      0.19     2.30
+2ghb A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 18.5
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2ghb A, < 10.0 A in allen holo-Ketten
+
+9 Paare:
+     14 <->   237    20.8 ->   9.6 A   (-11.2)
+     14 <->   234    19.6 ->   8.6 A   (-11.0)
+     14 <->   233    16.4 ->   7.0 A   (-9.4)
+     15 <->   233    18.8 ->   9.6 A   (-9.3)
+     14 <->   236    17.9 ->   9.2 A   (-8.8)
+    236 <->   300    16.7 ->   8.2 A   (-8.5)
+    236 <->   299    16.8 ->   9.1 A   (-7.6)
+    237 <->   301    17.3 ->   9.9 A   (-7.5)
+    234 <->   301    15.7 ->   8.9 A   (-6.8)
+
+--- SASA (in 2gha A, Schwelle 20.0 A^2) ---
+     14     49.5 A^2
+     15      8.7 A^2   <- verworfen
+    233     35.2 A^2
+    234      0.0 A^2   <- verworfen
+    236     82.2 A^2
+    237     36.0 A^2
+    299     94.9 A^2
+    300     27.3 A^2
+    301      6.2 A^2   <- verworfen
+
+6 exponierte Reste, 325 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 6 Reste  [14, 233, 236, 237, 299, 300]
+      Patchflaeche: 325 A^2   (Durchmesser 12.4 A, Flaeche unter ~500, zu klein)
+      Footprint: 36 Reste, davon 17 % beweglich
+      Footprintflaeche: 1410 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu GLC: 5.1 - 14.0 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 14, 233, 236, 237, 299, 300  (6 Reste, 325 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          382 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.096   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.09   ab Rest 334
+  Nettoladung pH 7 -12.3   (-0.0323 je Rest)
+  pI               4.80 (EMBOSS)   5.04 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.8 %
+  hydrophob        46.6 %   laengste Folge 8
+  geladen D/E/K/R  22.5 %
+  Cysteine         1
+  max KD N-Term    +0.07   15er-Fenster ab Rest 3
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLC (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2gha A, 2gha B, 6dtu A, 6dtu B. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

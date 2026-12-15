@@ -1,0 +1,72 @@
+=== C6XGT2 / CYS (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 6aa1 A
+
+--- Inventur ---
+6a80 A       cys_unklar   8-241 (234 CA)  HET: ACT*24, CYS*56, EDO*72, GOL*24, TRS*8
+6a80 B       cys_unklar   8-241 (234 CA)  HET: ACT*24, CYS*56, EDO*72, GOL*24, TRS*8
+6a8s A       cys_unklar   8-241 (234 CA)  HET: ACT*12, CYS*14, EDO*88, GOL*12, SO4*15, TRS*8
+6a8s B       cys_unklar   8-241 (234 CA)  HET: ACT*12, CYS*14, EDO*88, GOL*12, SO4*15, TRS*8
+6aa1 A       frei_unklar  8-241 (234 CA)  HET: CIT*26, EDO*144, GOL*42, PEG*7
+6aa1 B       frei_unklar  8-241 (234 CA)  HET: CIT*26, EDO*144, GOL*42, PEG*7
+6aal A       frei_unklar  8-241 (234 CA)  HET: ACT*20, ARG*12, EDO*44, SO4*20
+6aal B       frei_unklar  8-241 (234 CA)  HET: ACT*20, ARG*12, EDO*44, SO4*20
+8gtu A       frei_unklar  6-241 (236 CA)  HET: KG2*52
+8gtu B       frei_unklar  8-241 (234 CA)  HET: KG2*52
+
+gemeinsame Reste: 234  (8-241)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+6aal B       frei_unklar      0.89     9.94
+6a80 B       cys_unklar       0.31     3.50
+6a8s B       cys_unklar       0.30     2.44
+6aal A       frei_unklar      0.26     2.07
+6aa1 B       frei_unklar      0.25     3.29
+8gtu B       frei_unklar      0.24     1.80
+6a8s A       cys_unklar       0.18     1.12
+8gtu A       frei_unklar      0.18     1.66
+6a80 A       cys_unklar       0.16     1.14
+6aa1 A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 6aa1 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          241 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.298   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.95   ab Rest 47
+  Nettoladung pH 7 +3.9   (+0.0160 je Rest)
+  pI               8.66 (EMBOSS)   8.48 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.9 %
+  hydrophob        41.1 %   laengste Folge 6
+  geladen D/E/K/R  26.6 %
+  Cysteine         2
+  max KD N-Term    +0.40   15er-Fenster ab Rest 30
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode CYS (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 6a80 A, 6a80 B, 6a8s A, 6a8s B. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 8 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

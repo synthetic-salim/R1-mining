@@ -1,0 +1,66 @@
+{
+  "name": "Q10Z45 / DAL (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6g7n A, 6g7n B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode DAL (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6g7n A, 6g7n B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q10Z45_coords",
+  "ausgabe": "runs/sieb/q10z45_composite.txt",
+  "strukturen": {
+    "6g7n A": {
+      "datei": "6g7n.cif",
+      "kette": "A",
+      "zustand": "dal_unklar"
+    },
+    "6g7n B": {
+      "datei": "6g7n.cif",
+      "kette": "B",
+      "zustand": "dal_unklar"
+    },
+    "6g7p A": {
+      "datei": "6g7p.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6g7p B": {
+      "datei": "6g7p.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "6g7q A": {
+      "datei": "6g7q.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6g7q B": {
+      "datei": "6g7q.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6g7q A",
+  "holo": [
+    "6g7n A",
+    "6g7n B"
+  ],
+  "null": [
+    "6g7q A",
+    "6g7q B",
+    "6g7p A",
+    "6g7p B"
+  ],
+  "ligand": "DAL",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

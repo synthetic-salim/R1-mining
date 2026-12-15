@@ -1,0 +1,92 @@
+=== P19492 / NAG (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3dln A
+
+--- Inventur ---
+3dln A       glu_unklar   4-261 (258 CA)  HET: GLU*10, ZN*1
+3dp4 A       amq_unklar   4-261 (258 CA)  HET: AMQ*13, ZN*2
+3lsw A       4mp_unklar   4-261 (258 CA)  HET: 4MP*32, GLU*10, ZN*2
+3lsx A       glu_unklar   4-261 (258 CA)  HET: GLU*10, PZI*20, ZN*1
+3m3f A       glu_unklar   4-261 (258 CA)  HET: GLU*10, P99*52, ZN*2
+3m3k A       glu_unklar   4-261 (258 CA)  HET: GLU*30, ZN*4
+3m3k C       glu_unklar   4-261 (258 CA)  HET: GLU*30, ZN*4
+3m3k E       glu_unklar   4-261 (258 CA)  HET: GLU*30, ZN*4
+
+gemeinsame Reste: 258  (4-261)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3m3k E       glu_unklar       0.59     4.75
+3m3k C       glu_unklar       0.57     2.28
+3m3k A       glu_unklar       0.52     1.52
+3m3f A       glu_unklar       0.23     2.22
+3dp4 A       amq_unklar       0.17     1.69
+3lsw A       4mp_unklar       0.12     1.03
+3lsx A       glu_unklar       0.07     1.24
+3dln A       glu_unklar       0.00     0.00
+
+Signal/Rauschen: 2.3
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3dln A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          258 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.353   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.17   ab Rest 74
+  Nettoladung pH 7 +6.4   (+0.0247 je Rest)
+  pI               9.27 (EMBOSS)   8.97 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.3 %
+  hydrophob        42.2 %   laengste Folge 5
+  geladen D/E/K/R  27.9 %
+  Cysteine         3
+  max KD N-Term    +1.11   15er-Fenster ab Rest 2
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.11 im 15er-Fenster ab Rest 2 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode NAG (11x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 258
+                   Resten ab (haeufigste Laenge; Konstrukt deckt 258 von
+                   888 UniProt-Resten, ist also eine Domaene -- der Lauf
+                   vergleicht nur sie (Regel 9)), deshalb NICHT in der
+                   Config: 3o21 A (389 Reste), 3o21 B (389 Reste), 3o21 C
+                   (389 Reste), 3o21 D (389 Reste), 3p3w A (389 Reste),
+                   3p3w B (389 Reste), 3p3w C (389 Reste), 3p3w D (389
+                   Reste), 5fwy B (390 Reste), 5fwy D (390 Reste), 6flr A
+                   (389 Reste), 6flr B (389 Reste) ... und 3 weitere.
+                   Verkuerzte Konstrukte und Fusionen schneiden die
+                   gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
+                   Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3dln
+                   A GLU, 3dp4 A AMQ, 3lsw A 4MP,GLU, 3lsx A GLU,PZI,
+                   3m3f A GLU,P99, 3m3k A GLU, 3m3k C GLU, 3m3k E GLU,
+                   3rt6 B FWD, 3rt8 A CWD, 4f1y A CNI, 4f1y C CNI, 4f22 A
+                   KAI, 4f29 A QUS, 4f2o A QUS, 4f2q A QUS, 4f31 B KAI,
+                   4f31 D KAI, 4f39 A KAI, 4f3b A GLU, 4f3g A KAI. Nach
+                   Regel 3 nicht in null -- vorlaeufig als holo-Kandidat
+                   gefuehrt. Von Hand entscheiden: Analytvariante (holo)
+                   oder Fremdstoff (ganz raus). Beladen, Konformation
+                   nicht aus dem Titel ablesbar: 3dln A, 3dp4 A, 3lsw A,
+                   3lsx A, 3m3f A, 3m3k A, 3m3k C, 3m3k E, 3rt6 B, 3rt8
+                   A, 4f1y A, 4f1y C, 4f22 A, 4f29 A, 4f2o A, 4f2q A,
+                   4f31 B, 4f31 D, 4f39 A, 4f3b A, 4f3g A. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 21 beladene Ketten auf 8 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

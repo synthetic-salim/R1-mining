@@ -724,6 +724,125 @@ sie erzwingt, würde die Pipeline auf einen Fehler festnageln, der im selben
 Repo als Fehler dokumentiert ist. Getestet wird die Gegenprobe, die denselben
 Kristall sauber vergleicht und 0 liefern muss.
 
+## Sieblauf (14./15.12.2026) — 165 Kandidaten maschinell vorsortiert
+
+Eine zweite Werkzeugkette, entstanden auf Claude Desktop:
+`warteschlange.py` → `suche.py` → `triage.py` → `config_bauen.py` →
+`durchlauf.py` → `pruefung.py` → `morgen.py`. Sie sammelt zu einer
+UniProt-ID oder einer ganzen Faltungsfamilie alle PDB-Einträge, stuft die
+verfügbaren Kontrollen ein, schreibt einen Config-**Vorschlag** und rechnet
+ihn durch. Stand jetzt: 165 Kandidaten, 805 geladene Strukturen, Reports in
+[`runs/sieb/`](runs/sieb/), Tabellen in `kandidaten/morgen.md` (alle) und
+`kandidaten/geprueft.md` (die im Band, nach Regel 8 und 10 nachgerechnet).
+
+**Ein Befund ist davon nichts.** Den Vorschlägen fehlt, was Regel 2 und
+Regel 9 verlangen: niemand hat die Dateien inventarisiert, niemand hat den
+Steckbrief belegt, und ob eine beladene Struktur geschlossen ist, rät das
+Skript aus dem Eintragstitel. Wer einen Kandidaten behält, baut die Config
+von Hand neu. Deshalb liegen die Reports nicht in `miss/`: dort steht, was
+geprüft und verworfen wurde.
+
+### Drei Fehlerklassen, die das Sieb erfunden hat
+
+Geeicht wurde an der eigenen Serie — und genau daran sind sie aufgefallen.
+
+**1. „Nicht der häufigste Ligandencode" galt als „unbeladen".**
+`config_bauen.py` verglich den Kettenliganden mit *einem* Hauptcode; was
+etwas anderes trug, landete als frei im Nenner. Zwei Spielarten, beide
+tödlich:
+
+- Die Oligolänge steckt im Code. AlgQ1s Hauptligand wurde `BEM*2`, also
+  galten `BEM`, `BEM*3` und `LGU*25` als frei — das geschlossene 3A09 wurde
+  Referenz, der echte apo-Eintrag 1Y3Q landete in `holo`.
+- Mehrfachspezifität. LAO bindet Lysin, Arginin **und** Histidin; mit ARG
+  als Hauptligand standen die LYS- und HIS-beladenen Ketten im Nenner, eine
+  davon als Referenz.
+
+Beide Kandidaten fielen damit durch ihr eigenes Sieb — AlgQ1 mit S/N 0,2 und
+Patch 0, LAO mit S/N 0,2 und Patch 0. Nach der Reparatur (drei Töpfe:
+beladen / anders beladen / frei; anders beladen geht nie nach `null`)
+liefert AlgQ1 2,20 Å bei **S/N 67,4** gegen 68,2 der Handfassung, und LAO
+16 Reste / 710 Å² gegen 703 der Handfassung. Das ist die Eichung.
+
+**2. „Signal" war die größte Abweichung irgendeiner Kette.**
+`durchlauf.report_lesen` nahm das Maximum über die ganze DDM-Rangfolge, auch
+über Ketten in `null`. So kamen 7,10 Å bei LAO heraus (ein
+144-Reste-Fragment), 12,90 Å bei Q63226 (ein Fusionskonstrukt) und 3,95 Å
+bei H7BRJ8 (eine freie Kette in einem anderen Zustand), während die
+beladenen Ketten bei 2,2 bzw. 1,15 Å standen. Nach der Korrektur ließen sich
+alle 165 Signale aus den vorhandenen Reports neu lesen: **18 waren zu hoch**,
+keines zu niedrig.
+
+**3. Ketten, die untereinander nicht vergleichbar sind.**
+Die Pipeline rechnet über die *gemeinsamen* Reste — eine Kette, die aus der
+Reihe fällt, schneidet sie für alle anderen mit weg. Drei Formen:
+
+- **Verkürzte Konstrukte.** LAOs 6XKS hat 145 von 238 Resten und drückte die
+  gemeinsamen Reste von 236 auf 144.
+- **Fusionen.** Q63226s 5L2E hat 688 statt 265 Resten. Bei MBP sind die
+  Fusionen sogar in der Mehrheit — der Median der Konstruktlängen liegt bei
+  464, und wer dagegen prüft, sortiert das Protein aus statt der Ausreißer.
+  Maßgeblich ist die Länge, die sich **wiederholt**; die UniProt-Länge ist
+  die **Obergrenze**, nicht der Anker. Als Anker wäre sie der größere
+  Fehler: die Glutamatrezeptoren der Serie sind durchweg als isolierte
+  Ligandenbindedomäne kristallisiert (P19493: 257 von 902 Resten), DctBs
+  2ZBB ist die Sensordomäne (305 von 621) — gegen die volle Länge geprüft
+  wären das lauter „Fragmente".
+- **Nummerierungsversatz.** MBPs `1ez9 B` ist mit 1001–1370 durchnummeriert,
+  Lactoferrins `1cb6 A` mit 1001–1691, und Q9CES5 hat zwei Konventionen
+  nebeneinander (29–251 und 253–484). Der gemeinsame Restbereich ist dann
+  leer, der Lauf bricht ab. **Noch nicht behoben.**
+
+Was nach allen drei Korrekturen übrig blieb: von den zwölf Configs, die
+vorher „Signale" zwischen 6 und 15 Å meldeten, liegen zehn jetzt unter 1 Å,
+und Patchgrößen von 95 bis 116 Resten sind verschwunden — das war nie ein
+Patch, sondern der halbe Kristall.
+
+### Was das Sieb an Kandidaten ausgeworfen hat
+
+Alles ungeprüft, alles mit demselben Vorbehalt. Nach Regel 8 und 10
+nachgerechnet und über 500 Å²:
+
+| UniProt | Analyt laut Config | Signal | S/N | Patch | Ligandabstand | Vorbehalt |
+|---|---|---|---|---|---|---|
+| D1AWE0 | GCD, Uronat-Oligos | 2,86 Å | 2,0 | 534 Å², 14,7 Å | — | `null` falsch bestückt, siehe unten |
+| P02787 | **NAG** | 2,71 Å | 12,1 | 990 Å², 23,3 Å | **58–72 Å** | Ligand ist das N-Glykan, nicht der Analyt |
+| Q63226 | DSN, D-Serin | 1,48 Å | 5,0 | 591 Å², 20,6 Å | 7,8–13,2 Å | Rezeptor-LBD, nur 2 Kontrollketten |
+| A0ABM6N567 | PHE, Aminosäuren | 2,11 Å | 26,4 | 613 Å², 18,4 Å | **22–28 Å** | Patch liegt nicht an der Bindestelle |
+| Q8TTZ5 | MOO, Molybdat/Wolframat | 2,00 Å | 36,7 | 650 Å², 26,5 Å | 4,4–15,6 Å | nur 2 Kontrollketten, S/N nach Regel 4 nicht lesbar |
+| P0AEQ3 | GLN, Glutamin | 2,32 Å | 5,0 | 561 Å², 24,6 Å | 3,9–11,1 Å | GlnBP, Klassiker — Sensor prüfen |
+
+**Der Ligandabstand ist die billigste Gegenprobe der Tabelle**, und zwei
+Zeilen fallen durch. P02787 ist Serotransferrin, dessen Scharnier echt und
+lehrbuchbekannt ist — nur hat `haupt_ligand` als Ligand **NAG** gezählt, das
+angehängte N-Glykan, und der Patch liegt 58–72 Å davon entfernt. Die Zeile
+belegt also keinen Eisensensor, sie belegt nur, dass sich zwei
+Transferrin-Einträge unterscheiden. Bei A0ABM6N567 sitzt der Patch 22–28 Å
+von der gebundenen Aminosäure — als Sensorstelle erst einmal wertlos, bis
+jemand nachsieht, welche Ligandenkopie das Skript erwischt hat. Die Zahl
+fehlt dagegen zu Recht, wo die Referenz echt apo ist (D1AWE0): dort gibt es
+im Referenzeintrag keinen Liganden, zu dem sich ein Abstand messen ließe.
+
+**D1AWE0 ist der interessanteste Fund der Serie** und besser bestückt als
+AlgQ1: 6 Einträge, 4 Kristallformen, und als einziger ein **apo-Paar in
+einer Elementarzelle** (5GX8 A↔B = 0,11 Å, der Goldstandard aus Regel 6).
+Signal 2,45–2,86 Å, 37 schließende Restpaare, Patch 9 Reste / 534 Å² bei
+14,7 Å Durchmesser — der erste Kandidat, dessen Fläche ohne Neuclustern
+gilt. Sein `null` ist allerdings falsch bestückt: 5GX6 (ASG\*2) und 5XS8
+(8EX\*2) tragen *andere* Oligos und sind geschlossen (DDM 2,73–2,79), die
+gehören nach `holo`. Richtig gebaut hat er fünf geschlossene Datensätze in
+zwei Raumgruppen — also die Spannweite, aus der bei AlgQ1 die 0,26-Å-Schranke
+kam. **Das ist die nächste Handrechnung.**
+
+### Nebenbefund: CBP hat doch einen Nenner, vielleicht
+
+`suche.py` sucht zusätzlich über die Sequenz und findet zu Q9KUA3 **sechs**
+Einträge statt der vier aus dem Kristallform-Test: **8I5J** (P2₁, 1,60 Å) und
+**8I5K** (C2, 1,22 Å) sind nicht als `UNP` Q9KUA3 geführt. Genau das, was CBP
+gefehlt hat — ein Nenner und eine zweite Gitterumgebung — könnte dort liegen.
+Geladen sind sie nicht: die Accession-Prüfung in `triage.ketten_zustand`
+wirft sie weg, in der Inventur stehen sie mit `Ketten: {}`.
+
 ## Offene Baustellen an der Pipeline
 
 1. `max_dist` in `patches()` ist mit 12,0 fest verdrahtet und nicht über die

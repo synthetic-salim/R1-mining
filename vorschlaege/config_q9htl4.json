@@ -1,0 +1,65 @@
+{
+  "name": "Q9HTL4 / PEO (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 227 Resten ab (haeufigste Laenge; Konstrukt deckt 227 von 310 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4x6g A (316 Reste), 4x6g B (316 Reste), 4x6g C (316 Reste), 4x6g D (316 Reste), 4x6g E (316 Reste), 4x6g F (316 Reste), 4x6g G (316 Reste), 4x6g H (316 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Siebfassung: 16 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode PEO (8x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 227 Resten ab (haeufigste Laenge; Konstrukt deckt 227 von 310 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4x6g A (316 Reste), 4x6g B (316 Reste), 4x6g C (316 Reste), 4x6g D (316 Reste), 4x6g E (316 Reste), 4x6g F (316 Reste), 4x6g G (316 Reste), 4x6g H (316 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Siebfassung: 16 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9HTL4_coords",
+  "ausgabe": "runs/sieb/q9htl4_composite.txt",
+  "strukturen": {
+    "4y0m A": {
+      "datei": "4y0m.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4y0m B": {
+      "datei": "4y0m.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4y0m C": {
+      "datei": "4y0m.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "4y0m D": {
+      "datei": "4y0m.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "4y0m E": {
+      "datei": "4y0m.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "4y0m F": {
+      "datei": "4y0m.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "4y0m A",
+  "holo": [],
+  "null": [
+    "4y0m A",
+    "4y0m B",
+    "4y0m C",
+    "4y0m D",
+    "4y0m E",
+    "4y0m F"
+  ],
+  "ligand": "PEO",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

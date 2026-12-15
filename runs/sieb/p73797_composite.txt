@@ -1,0 +1,59 @@
+=== P73797 / GLU (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1iit A
+
+--- Inventur ---
+1ii5 A       glu_unklar   1-226 (221 CA)  HET: GLU*10
+1iit A       frei_unklar  1-226 (221 CA)  HET: SER*7
+1iiw A       frei_zu      1-226 (221 CA)  HET: -
+
+gemeinsame Reste: 221  (1-226)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1iiw A       frei_zu          0.14     0.96
+1ii5 A       glu_unklar       0.07     0.88
+1iit A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1iit A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          233 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.024   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.20   ab Rest 57
+  Nettoladung pH 7 -6.0   (-0.0258 je Rest)
+  pI               4.58 (EMBOSS)   4.89 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     24.5 %
+  hydrophob        45.1 %   laengste Folge 5
+  geladen D/E/K/R  19.7 %
+  Cysteine         0
+  max KD N-Term    +1.23   15er-Fenster ab Rest 4
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.23 im 15er-Fenster ab Rest 4 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLU (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1ii5 A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). null hat nur 2 Ketten,
+                   Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene
+                   Ketten -- zweite Sorte ist die Regel-6-Kontrolle

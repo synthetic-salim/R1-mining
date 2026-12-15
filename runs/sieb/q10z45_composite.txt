@@ -1,0 +1,61 @@
+=== Q10Z45 / DAL (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 6g7q A
+
+--- Inventur ---
+6g7n A       dal_unklar   4-321 (318 CA)  HET: DAL*12, DGL*20, FE*2
+6g7n B       dal_unklar   4-321 (318 CA)  HET: DAL*12, DGL*20, FE*2
+6g7p A       frei_unklar  4-321 (318 CA)  HET: CL*2, FE*2
+6g7p B       frei_unklar  4-321 (318 CA)  HET: CL*2, FE*2
+6g7q A       frei_unklar  4-321 (318 CA)  HET: CL*2, FE*1, FLC*26, GOL*24
+6g7q B       frei_unklar  4-319 (316 CA)  HET: CL*2, FE*1, FLC*26, GOL*24
+
+gemeinsame Reste: 316  (4-319)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+6g7n A       dal_unklar       0.17     1.57
+6g7n B       dal_unklar       0.16     1.31
+6g7p B       frei_unklar      0.14     1.34
+6g7q B       frei_unklar      0.13     1.44
+6g7p A       frei_unklar      0.11     1.17
+6g7q A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.5
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 6g7q A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          318 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.390   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.15   ab Rest 271
+  Nettoladung pH 7 +10.7   (+0.0337 je Rest)
+  pI               10.02 (EMBOSS)   9.48 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     29.6 %
+  hydrophob        40.3 %   laengste Folge 4
+  geladen D/E/K/R  23.3 %
+  Cysteine         0
+  max KD N-Term    +0.08   15er-Fenster ab Rest 26
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode DAL (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 6g7n A, 6g7n B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

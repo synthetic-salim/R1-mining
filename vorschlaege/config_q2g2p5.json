@@ -1,0 +1,71 @@
+{
+  "name": "Q2G2P5 / HIS (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3rqt A, 4ofj A, 4xkn A, 4xkp A, 4xkq A, 4xkr A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode HIS (6x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3rqt A, 4ofj A, 4xkn A, 4xkp A, 4xkq A, 4xkr A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q2G2P5_coords",
+  "ausgabe": "runs/sieb/q2g2p5_composite.txt",
+  "strukturen": {
+    "3rqt A": {
+      "datei": "3rqt.cif",
+      "kette": "A",
+      "zustand": "his_unklar"
+    },
+    "4ofj A": {
+      "datei": "4ofj.cif",
+      "kette": "A",
+      "zustand": "his_unklar"
+    },
+    "4xkn A": {
+      "datei": "4xkn.cif",
+      "kette": "A",
+      "zustand": "his_unklar"
+    },
+    "4xkp A": {
+      "datei": "4xkp.cif",
+      "kette": "A",
+      "zustand": "his_unklar"
+    },
+    "4xkq A": {
+      "datei": "4xkq.cif",
+      "kette": "A",
+      "zustand": "his_unklar"
+    },
+    "4xkr A": {
+      "datei": "4xkr.cif",
+      "kette": "A",
+      "zustand": "his_unklar"
+    }
+  },
+  "referenz": "3rqt A",
+  "holo": [
+    "4ofj A",
+    "4xkr A",
+    "4xkq A",
+    "4xkn A",
+    "4xkp A"
+  ],
+  "null": [
+    "3rqt A",
+    "4ofj A",
+    "4xkn A",
+    "4xkp A",
+    "4xkq A",
+    "4xkr A"
+  ],
+  "ligand": "HIS",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

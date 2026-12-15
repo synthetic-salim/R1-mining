@@ -1,0 +1,114 @@
+{
+  "name": "Q4FQF7 / PRP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6fca A, 6fct A, 6fcy A, 6ftt E, 6ftt F, 6ftt G, 6ftt H, 6fu2 C, 6fu2 D, 6fua C, 6fua D, 6r02 E, 6r02 F, 6r02 G, 6r02 H, 7z6r C, 7z6r D, 7z8u A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 9 leere Ketten auf 6 gekuerzt, 18 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode PRP (18x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6fca A, 6fct A, 6fcy A, 6ftt E, 6ftt F, 6ftt G, 6ftt H, 6fu2 C, 6fu2 D, 6fua C, 6fua D, 6r02 E, 6r02 F, 6r02 G, 6r02 H, 7z6r C, 7z6r D, 7z8u A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 9 leere Ketten auf 6 gekuerzt, 18 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q4FQF7_coords",
+  "ausgabe": "runs/sieb/q4fqf7_composite.txt",
+  "strukturen": {
+    "5m8h E": {
+      "datei": "5m8h.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "6fca A": {
+      "datei": "6fca.cif",
+      "kette": "A",
+      "zustand": "prp_unklar"
+    },
+    "6fcc A": {
+      "datei": "6fcc.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6fct A": {
+      "datei": "6fct.cif",
+      "kette": "A",
+      "zustand": "prp_unklar"
+    },
+    "6fcw A": {
+      "datei": "6fcw.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6fcy A": {
+      "datei": "6fcy.cif",
+      "kette": "A",
+      "zustand": "prp_unklar"
+    },
+    "6fd9 A": {
+      "datei": "6fd9.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6ftt E": {
+      "datei": "6ftt.cif",
+      "kette": "E",
+      "zustand": "prp_unklar"
+    },
+    "6ftt F": {
+      "datei": "6ftt.cif",
+      "kette": "F",
+      "zustand": "prp_unklar"
+    },
+    "6ftt G": {
+      "datei": "6ftt.cif",
+      "kette": "G",
+      "zustand": "prp_unklar"
+    },
+    "6ftt H": {
+      "datei": "6ftt.cif",
+      "kette": "H",
+      "zustand": "prp_unklar"
+    },
+    "6fu2 C": {
+      "datei": "6fu2.cif",
+      "kette": "C",
+      "zustand": "prp_unklar"
+    },
+    "6fu7 C": {
+      "datei": "6fu7.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "6fu7 D": {
+      "datei": "6fu7.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6fcc A",
+  "holo": [
+    "6fca A",
+    "6fct A",
+    "6fcy A",
+    "6ftt E",
+    "6ftt F",
+    "6ftt G",
+    "6ftt H",
+    "6fu2 C"
+  ],
+  "null": [
+    "6fcc A",
+    "6fcw A",
+    "6fd9 A",
+    "6fu7 C",
+    "6fu7 D",
+    "5m8h E"
+  ],
+  "ligand": "PRP",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

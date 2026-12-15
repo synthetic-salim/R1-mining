@@ -1,0 +1,74 @@
+=== Q1R3F7 / P7I (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3quj A
+
+--- Inventur ---
+3p7i A       p7i_unklar   5-304 (300 CA)  HET: GOL*18, P7I*7
+3qk6 A       frei_unklar  5-312 (298 CA)  HET: MSE*96, UNL*10
+3qk6 B       frei_unklar  5-312 (302 CA)  HET: MSE*96, UNL*10
+3quj A       frei_unklar  5-312 (295 CA)  HET: MSE*197, UNL*20
+3quj B       frei_unklar  5-312 (298 CA)  HET: MSE*197, UNL*20
+3quj C       frei_unklar  5-303 (278 CA)  HET: MSE*197, UNL*20
+3quj D       frei_unklar  5-312 (281 CA)  HET: MSE*197, UNL*20
+
+gemeinsame Reste: 273  (5-303)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3quj D       frei_unklar      0.32     4.53
+3quj C       frei_unklar      0.31     4.46
+3p7i A       p7i_unklar       0.21     2.00
+3qk6 A       frei_unklar      0.21     1.88
+3qk6 B       frei_unklar      0.21     1.36
+3quj B       frei_unklar      0.20     1.64
+3quj A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3quj A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          321 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.474   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.80   ab Rest 89
+  Nettoladung pH 7 +2.7   (+0.0084 je Rest)
+  pI               8.69 (EMBOSS)   7.97 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     24.6 %
+  hydrophob        40.2 %   laengste Folge 5
+  geladen D/E/K/R  23.4 %
+  Cysteine         0
+  max KD N-Term    +0.07   15er-Fenster ab Rest 15
+  --- ohne die ersten 7 Reste (erkannte Vektor-Motive) ---
+  Laenge           314
+  GRAVY            -0.430
+  Nettoladung pH 7 +1.2
+  pI               8.67 (EMBOSS)   7.92 (Bjellqvist)
+  Cysteine         0
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (2-7). Die Werte oben gelten fuer das Konstrukt MIT diesen 7 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode P7I (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3p7i A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). Siebfassung: 7 leere
+                   Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer
+                   einen Befund die Config von Hand mit allen Eintraegen
+                   neu bauen.

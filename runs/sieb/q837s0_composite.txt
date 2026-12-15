@@ -1,0 +1,6 @@
+=== Q837S0 / GLN (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4g4p A
+
+--- Inventur ---
+4g4p A       gln_unklar   10-244 (235 CA)  HET: GLN*10, MES*12
+4zef A       gln_unklar   245-483 (239 CA)  HET: GLN*10

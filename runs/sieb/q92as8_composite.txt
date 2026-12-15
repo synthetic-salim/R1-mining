@@ -1,0 +1,66 @@
+=== Q92AS8 / BGC*2 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5ysf A
+
+--- Inventur ---
+5ysb A       frei_unklar  35-420 (386 CA)  HET: PEG*14, ZN*24
+5ysb B       frei_unklar  36-420 (385 CA)  HET: PEG*14, ZN*24
+5ysd A       bgc*2_unklar 34-420 (387 CA)  HET: BGC*44, GLC*24, MG*1, MPD*40
+5ysd B       bgc*2_unklar 34-422 (389 CA)  HET: BGC*44, GLC*24, MG*1, MPD*40
+5yse A       bgc*2_unklar 35-421 (387 CA)  HET: BGC*66, GLC*24, MG*1, MPD*24
+5yse B       bgc*2_unklar 36-422 (387 CA)  HET: BGC*66, GLC*24, MG*1, MPD*24
+5ysf A       frei_offen   34-421 (388 CA)  HET: BGC*112, MG*1, MPD*16
+5ysf B       frei_offen   34-422 (389 CA)  HET: BGC*112, MG*1, MPD*16
+
+gemeinsame Reste: 385  (36-420)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5ysb B       frei_unklar      1.27    14.51
+5ysb A       frei_unklar      1.27    14.33
+5yse B       bgc*2_unklar     0.25     2.87
+5yse A       bgc*2_unklar     0.21     2.34
+5ysd B       bgc*2_unklar     0.16     2.09
+5ysf B       frei_offen       0.13     1.89
+5ysd A       bgc*2_unklar     0.13     2.31
+5ysf A       frei_offen       0.00     0.00
+
+Signal/Rauschen: 0.3
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 5ysf A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          397 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.551   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.80   ab Rest 65
+  Nettoladung pH 7 -13.3   (-0.0335 je Rest)
+  pI               4.78 (EMBOSS)   4.98 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.2 %
+  hydrophob        38.8 %   laengste Folge 4
+  geladen D/E/K/R  25.9 %
+  Cysteine         0
+  max KD N-Term    +0.18   15er-Fenster ab Rest 31
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BGC*2 (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 5ysd A, 5ysd B, 5yse A, 5yse B. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

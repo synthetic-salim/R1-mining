@@ -1,0 +1,114 @@
+{
+  "name": "P17259 / ZRC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1xc1 A, 1xc1 B, 1xc1 C, 1xc1 D, 1xc1 E, 1xc1 F, 1xc1 G, 1xc1 H, 1xc1 I. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 18 leere Ketten auf 6 gekuerzt, 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode ZRC (9x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1xc1 A, 1xc1 B, 1xc1 C, 1xc1 D, 1xc1 E, 1xc1 F, 1xc1 G, 1xc1 H, 1xc1 I. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 18 leere Ketten auf 6 gekuerzt, 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P17259_coords",
+  "ausgabe": "runs/sieb/p17259_composite.txt",
+  "strukturen": {
+    "1r1n A": {
+      "datei": "1r1n.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1r1n B": {
+      "datei": "1r1n.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "1r1n C": {
+      "datei": "1r1n.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "1r1n D": {
+      "datei": "1r1n.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "1r1n E": {
+      "datei": "1r1n.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "1r1n F": {
+      "datei": "1r1n.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    },
+    "1xc1 A": {
+      "datei": "1xc1.cif",
+      "kette": "A",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 B": {
+      "datei": "1xc1.cif",
+      "kette": "B",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 C": {
+      "datei": "1xc1.cif",
+      "kette": "C",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 D": {
+      "datei": "1xc1.cif",
+      "kette": "D",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 E": {
+      "datei": "1xc1.cif",
+      "kette": "E",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 F": {
+      "datei": "1xc1.cif",
+      "kette": "F",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 G": {
+      "datei": "1xc1.cif",
+      "kette": "G",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 H": {
+      "datei": "1xc1.cif",
+      "kette": "H",
+      "zustand": "zrc_unklar"
+    }
+  },
+  "referenz": "1r1n A",
+  "holo": [
+    "1xc1 A",
+    "1xc1 B",
+    "1xc1 C",
+    "1xc1 D",
+    "1xc1 E",
+    "1xc1 F",
+    "1xc1 G",
+    "1xc1 H"
+  ],
+  "null": [
+    "1r1n A",
+    "1r1n B",
+    "1r1n C",
+    "1r1n D",
+    "1r1n E",
+    "1r1n F"
+  ],
+  "ligand": "ZRC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

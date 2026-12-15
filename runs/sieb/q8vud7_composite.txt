@@ -1,0 +1,81 @@
+=== Q8VUD7 / SAL (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1uth A
+
+--- Inventur ---
+1uth A       frei_unklar  86-304 (219 CA)  HET: SCN*51
+1uth B       frei_unklar  76-301 (226 CA)  HET: SCN*51
+2uye A       frei_unklar  88-302 (215 CA)  HET: GOL*18, SCN*36
+2uye B       frei_unklar  76-301 (225 CA)  HET: GOL*18, SCN*36
+2uyf A       frei_unklar  89-303 (215 CA)  HET: ACT*4, GOL*24, SCN*36
+2uyf B       frei_unklar  76-301 (226 CA)  HET: ACT*4, GOL*24, SCN*36
+2y7k A       sal_unklar   91-301 (211 CA)  HET: SAL*60
+2y7k B       sal_unklar   91-303 (213 CA)  HET: SAL*60
+2y7k C       sal_unklar   90-301 (212 CA)  HET: SAL*60
+2y7k D       sal_unklar   91-299 (209 CA)  HET: SAL*60
+2y7p A       sal_unklar   90-304 (215 CA)  HET: PEU*23, SAL*20
+2y7w A       sal_unklar   89-300 (207 CA)  HET: PG4*39, SAL*30
+2y7w B       sal_unklar   90-299 (207 CA)  HET: PG4*39, SAL*30
+2y7w C       sal_unklar   89-299 (207 CA)  HET: PG4*39, SAL*30
+
+gemeinsame Reste: 202  (91-299)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2y7p A       sal_unklar       0.94     6.05
+2y7k A       sal_unklar       0.87     7.88
+2y7k B       sal_unklar       0.74     8.14
+2y7k D       sal_unklar       0.46     4.93
+2y7k C       sal_unklar       0.45     6.36
+2y7w A       sal_unklar       0.33     3.85
+2y7w C       sal_unklar       0.32     3.03
+2y7w B       sal_unklar       0.32     4.98
+2uyf B       frei_unklar      0.28     2.09
+2uye B       frei_unklar      0.26     1.91
+1uth B       frei_unklar      0.22     1.35
+2uyf A       frei_unklar      0.21     1.41
+2uye A       frei_unklar      0.16     1.95
+1uth A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 8.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1uth A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          218 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.161   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.44   ab Rest 135
+  Nettoladung pH 7 +5.5   (+0.0254 je Rest)
+  pI               8.76 (EMBOSS)   8.67 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     20.6 %
+  hydrophob        44.0 %   laengste Folge 5
+  geladen D/E/K/R  20.2 %
+  Cysteine         2
+  max KD N-Term    +0.82   15er-Fenster ab Rest 17
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode SAL (8x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2y7k A, 2y7k B, 2y7k C, 2y7k D, 2y7p A, 2y7w
+                   A, 2y7w B, 2y7w C. Von Hand entscheiden: geschlossen
+                   -> holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). Siebfassung: 29 leere
+                   Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer
+                   einen Befund die Config von Hand mit allen Eintraegen
+                   neu bauen.

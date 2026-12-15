@@ -1,0 +1,82 @@
+=== P17259 / ZRC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1r1n A
+
+--- Inventur ---
+1r1n A       frei_unklar  1-309 (309 CA)  HET: CN1*60, CNB*56, CNF*15
+1r1n B       frei_unklar  1-309 (309 CA)  HET: CN1*60, CNB*56, CNF*15
+1r1n C       frei_unklar  1-309 (309 CA)  HET: CN1*60, CNB*56, CNF*15
+1r1n D       frei_unklar  1-309 (309 CA)  HET: CN1*60, CNB*56, CNF*15
+1r1n E       frei_unklar  1-309 (309 CA)  HET: CN1*60, CNB*56, CNF*15
+1r1n F       frei_unklar  1-309 (309 CA)  HET: CN1*60, CNB*56, CNF*15
+1xc1 A       zrc_unklar   1-309 (309 CA)  HET: ZRC*171
+1xc1 B       zrc_unklar   1-309 (309 CA)  HET: ZRC*171
+1xc1 C       zrc_unklar   1-309 (309 CA)  HET: ZRC*171
+1xc1 D       zrc_unklar   1-309 (309 CA)  HET: ZRC*171
+1xc1 E       zrc_unklar   1-309 (309 CA)  HET: ZRC*171
+1xc1 F       zrc_unklar   1-309 (309 CA)  HET: ZRC*171
+1xc1 G       zrc_unklar   1-309 (309 CA)  HET: ZRC*171
+1xc1 H       zrc_unklar   1-309 (309 CA)  HET: ZRC*171
+
+gemeinsame Reste: 309  (1-309)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1xc1 F       zrc_unklar       0.31     2.44
+1r1n B       frei_unklar      0.31     2.52
+1xc1 D       zrc_unklar       0.31     2.02
+1xc1 B       zrc_unklar       0.30     2.19
+1r1n D       frei_unklar      0.30     1.86
+1xc1 G       zrc_unklar       0.29     2.17
+1xc1 E       zrc_unklar       0.28     2.21
+1r1n F       frei_unklar      0.27     1.94
+1xc1 C       zrc_unklar       0.27     3.13
+1xc1 H       zrc_unklar       0.27     2.82
+1r1n C       frei_unklar      0.25     2.05
+1xc1 A       zrc_unklar       0.25     1.98
+1r1n E       frei_unklar      0.23     1.53
+1r1n A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.5
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1r1n A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          309 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.328   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.15   ab Rest 141
+  Nettoladung pH 7 +12.4   (+0.0403 je Rest)
+  pI               10.08 (EMBOSS)   9.52 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.4 %
+  hydrophob        43.4 %   laengste Folge 6
+  geladen D/E/K/R  24.3 %
+  Cysteine         0
+  max KD N-Term    +0.60   15er-Fenster ab Rest 12
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode ZRC (9x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1xc1 A, 1xc1 B, 1xc1 C, 1xc1 D, 1xc1 E, 1xc1
+                   F, 1xc1 G, 1xc1 H, 1xc1 I. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).
+                   Siebfassung: 18 leere Ketten auf 6 gekuerzt, 9
+                   beladene Ketten auf 8 gekuerzt (bestaufgeloeste
+                   zuerst). Fuer einen Befund die Config von Hand mit
+                   allen Eintraegen neu bauen.

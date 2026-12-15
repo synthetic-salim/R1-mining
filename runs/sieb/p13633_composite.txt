@@ -1,0 +1,89 @@
+=== P13633 / MLA (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3e4o B
+
+--- Inventur ---
+2zbb A       mla_unklar   54-308 (255 CA)  HET: MLA*28
+2zbb B       mla_unklar   54-308 (255 CA)  HET: MLA*28
+2zbb C       mla_unklar   54-308 (255 CA)  HET: MLA*28
+2zbb D       mla_unklar   54-308 (255 CA)  HET: MLA*28
+3e4o A       sin_unklar   55-308 (250 CA)  HET: MG*2, MSE*64, SIN*16
+3e4o B       frei_unklar  55-308 (250 CA)  HET: MG*2, MSE*64, SIN*16
+3e4p A       mla_unklar   55-308 (254 CA)  HET: MLA*14, SR*3
+3e4p B       mla_unklar   56-308 (253 CA)  HET: MLA*14, SR*3
+3e4q A       frei_unklar  55-308 (254 CA)  HET: CA*2
+3e4q B       frei_unklar  55-308 (254 CA)  HET: CA*2
+
+gemeinsame Reste: 249  (56-308)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3e4p B       mla_unklar       0.74     6.00
+2zbb B       mla_unklar       0.70     5.93
+3e4q B       frei_unklar      0.68     5.66
+3e4q A       frei_unklar      0.67     7.71
+2zbb C       mla_unklar       0.67     5.34
+3e4p A       mla_unklar       0.67     8.35
+2zbb A       mla_unklar       0.65     5.71
+2zbb D       mla_unklar       0.63     6.24
+3e4o A       sin_unklar       0.23     2.69
+3e4o B       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3e4o B, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          305 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.144   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.13   ab Rest 110
+  Nettoladung pH 7 +3.9   (+0.0129 je Rest)
+  pI               9.35 (EMBOSS)   8.93 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.9 %
+  hydrophob        43.0 %   laengste Folge 7
+  geladen D/E/K/R  22.3 %
+  Cysteine         0
+  max KD N-Term    +0.16   15er-Fenster ab Rest 24
+  --- ohne die ersten 21 Reste (erkannte Vektor-Motive) ---
+  Laenge           284
+  GRAVY            -0.077
+  Nettoladung pH 7 +1.2
+  pI               8.82 (EMBOSS)   8.16 (Bjellqvist)
+  Cysteine         0
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (5-10), Thrombin-Stelle (pET-28a) (14-19), Klonierungsnarbe GSHM (18-21). Die Werte oben gelten fuer das Konstrukt MIT diesen 21 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode MLA (6x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 305
+                   Resten ab (haeufigste Laenge; Konstrukt deckt 305 von
+                   621 UniProt-Resten, ist also eine Domaene -- der Lauf
+                   vergleicht nur sie (Regel 9)), deshalb NICHT in der
+                   Config: 4gkg A (67 Reste), 4gkg F (67 Reste).
+                   Verkuerzte Konstrukte und Fusionen schneiden die
+                   gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
+                   Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3e4o
+                   A SIN. Nach Regel 3 nicht in null -- vorlaeufig als
+                   holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   2zbb A, 2zbb B, 2zbb C, 2zbb D, 3e4p A, 3e4p B, 3e4o
+                   A. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

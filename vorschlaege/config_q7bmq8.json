@@ -1,0 +1,86 @@
+{
+  "name": "Q7BMQ8 / MET (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3gxa A, 3gxa B, 3gxa C, 3gxa D, 3gxa E, 3gxa F, 3ir1 A, 3ir1 B, 3ir1 C, 3ir1 D, 3ir1 E, 3ir1 F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode MET (12x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3gxa A, 3gxa B, 3gxa C, 3gxa D, 3gxa E, 3gxa F, 3ir1 A, 3ir1 B, 3ir1 C, 3ir1 D, 3ir1 E, 3ir1 F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q7BMQ8_coords",
+  "ausgabe": "runs/sieb/q7bmq8_composite.txt",
+  "strukturen": {
+    "3gxa A": {
+      "datei": "3gxa.cif",
+      "kette": "A",
+      "zustand": "met_unklar"
+    },
+    "3gxa B": {
+      "datei": "3gxa.cif",
+      "kette": "B",
+      "zustand": "met_unklar"
+    },
+    "3gxa C": {
+      "datei": "3gxa.cif",
+      "kette": "C",
+      "zustand": "met_unklar"
+    },
+    "3gxa D": {
+      "datei": "3gxa.cif",
+      "kette": "D",
+      "zustand": "met_unklar"
+    },
+    "3gxa E": {
+      "datei": "3gxa.cif",
+      "kette": "E",
+      "zustand": "met_unklar"
+    },
+    "3gxa F": {
+      "datei": "3gxa.cif",
+      "kette": "F",
+      "zustand": "met_unklar"
+    },
+    "3ir1 A": {
+      "datei": "3ir1.cif",
+      "kette": "A",
+      "zustand": "met_unklar"
+    },
+    "3ir1 B": {
+      "datei": "3ir1.cif",
+      "kette": "B",
+      "zustand": "met_unklar"
+    }
+  },
+  "referenz": "3gxa A",
+  "holo": [
+    "3gxa A",
+    "3gxa B",
+    "3gxa C",
+    "3gxa D",
+    "3gxa E",
+    "3gxa F",
+    "3ir1 A",
+    "3ir1 B"
+  ],
+  "null": [
+    "3gxa A",
+    "3gxa B",
+    "3gxa C",
+    "3gxa D",
+    "3gxa E",
+    "3gxa F",
+    "3ir1 A",
+    "3ir1 B"
+  ],
+  "ligand": "MET",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

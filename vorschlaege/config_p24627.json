@@ -1,0 +1,86 @@
+{
+  "name": "P24627 / NAG (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 345 Resten ab (haeufigste Laenge; Konstrukt deckt 345 von 708 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 1blf A (689 Reste), 1sdx E (5 Reste), 3tod B (6 Reste), 3u72 B (6 Reste), 3u8q B (6 Reste), 3ugw B (6 Reste), 3uk4 B (6 Reste), 3usd B (6 Reste), 3v5a B (6 Reste), 3vdf B (6 Reste), 4dig B (6 Reste), 4dxu B (6 Reste) ... und 8 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1sdx A BMA*4,MAN*2,NAG*2, 5cry A BCT,BMA*2, 5hbc A BCT,BMA*2, 7fdw A BMA*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1nkx A, 2alu A, 2ays A, 2b65 A, 2doj A, 2dp8 A, 2dqv A, 2ds9 A, 2dsf A, 2dvc A, 2dwa A, 2dwh A, 2dwi A, 2dwj A, 2dxr A, 2dxy A, 2dyx A, 2e0s A, 2e1s A, 2fa7 A, 2g93 A, 2h4i A, 2hca A, 2nuv A, 2nwj A, 2o1l A, 2o51 A, 2ocu A, 2p1s A, 2px1 A, 2q8j A, 2qje A, 2r71 A, 2r9j A, 2zmb A, 3cfl A, 3ci8 A, 3crb A, 3e9x A, 3iaz A, 3ib0 A, 3ib1 A, 3ib2 A, 3k0v A, 3kj7 A, 3mjn A, 3o97 A, 3rgy A, 3sdf A, 3taj A, 3tod A, 3ttr A, 3tus A, 3u72 A, 3u8q A, 3ugw A, 3uk4 A, 3usd A, 3v5a A, 3vdf A, 4dig A, 4dxu A, 4fim A, 4fjp A, 4for A, 4g2z A, 4g77 A, 4g8h A, 4grk A, 4n6p A, 4ned A, 4oqo A, 4oqo B, 5cry B, 5hbc B, 7enu A, 7enu B, 7equ A, 7equ B, 7ev0 A, 7ev0 P, 7evq A, 7evq B, 7fdw B, 9xxu A, 9xxu B, 1sdx A, 5cry A, 5hbc A, 7fdw A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 90 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode NAG (103x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 345 Resten ab (haeufigste Laenge; Konstrukt deckt 345 von 708 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 1blf A (689 Reste), 1sdx E (5 Reste), 3tod B (6 Reste), 3u72 B (6 Reste), 3u8q B (6 Reste), 3ugw B (6 Reste), 3uk4 B (6 Reste), 3usd B (6 Reste), 3v5a B (6 Reste), 3vdf B (6 Reste), 4dig B (6 Reste), 4dxu B (6 Reste) ... und 8 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1sdx A BMA*4,MAN*2,NAG*2, 5cry A BCT,BMA*2, 5hbc A BCT,BMA*2, 7fdw A BMA*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1nkx A, 2alu A, 2ays A, 2b65 A, 2doj A, 2dp8 A, 2dqv A, 2ds9 A, 2dsf A, 2dvc A, 2dwa A, 2dwh A, 2dwi A, 2dwj A, 2dxr A, 2dxy A, 2dyx A, 2e0s A, 2e1s A, 2fa7 A, 2g93 A, 2h4i A, 2hca A, 2nuv A, 2nwj A, 2o1l A, 2o51 A, 2ocu A, 2p1s A, 2px1 A, 2q8j A, 2qje A, 2r71 A, 2r9j A, 2zmb A, 3cfl A, 3ci8 A, 3crb A, 3e9x A, 3iaz A, 3ib0 A, 3ib1 A, 3ib2 A, 3k0v A, 3kj7 A, 3mjn A, 3o97 A, 3rgy A, 3sdf A, 3taj A, 3tod A, 3ttr A, 3tus A, 3u72 A, 3u8q A, 3ugw A, 3uk4 A, 3usd A, 3v5a A, 3vdf A, 4dig A, 4dxu A, 4fim A, 4fjp A, 4for A, 4g2z A, 4g77 A, 4g8h A, 4grk A, 4n6p A, 4ned A, 4oqo A, 4oqo B, 5cry B, 5hbc B, 7enu A, 7enu B, 7equ A, 7equ B, 7ev0 A, 7ev0 P, 7evq A, 7evq B, 7fdw B, 9xxu A, 9xxu B, 1sdx A, 5cry A, 5hbc A, 7fdw A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 90 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P24627_coords",
+  "ausgabe": "runs/sieb/p24627_composite.txt",
+  "strukturen": {
+    "1nkx A": {
+      "datei": "1nkx.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "2alu A": {
+      "datei": "2alu.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "2ays A": {
+      "datei": "2ays.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "2b65 A": {
+      "datei": "2b65.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "2doj A": {
+      "datei": "2doj.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "2dp8 A": {
+      "datei": "2dp8.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "2dqv A": {
+      "datei": "2dqv.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "2ds9 A": {
+      "datei": "2ds9.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    }
+  },
+  "referenz": "1nkx A",
+  "holo": [
+    "1nkx A",
+    "2alu A",
+    "2ays A",
+    "2b65 A",
+    "2doj A",
+    "2dp8 A",
+    "2dqv A",
+    "2ds9 A"
+  ],
+  "null": [
+    "1nkx A",
+    "2alu A",
+    "2ays A",
+    "2b65 A",
+    "2doj A",
+    "2dp8 A",
+    "2dqv A",
+    "2ds9 A"
+  ],
+  "ligand": "NAG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

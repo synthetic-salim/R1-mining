@@ -1,0 +1,72 @@
+{
+  "name": "Q9JPG4 / MET (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6oja A, 6oja B, 6oja C, 6oja D, 6oja E, 6oja F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 1 Ketten, Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode MET (6x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6oja A, 6oja B, 6oja C, 6oja D, 6oja E, 6oja F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 1 Ketten, Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9JPG4_coords",
+  "ausgabe": "runs/sieb/q9jpg4_composite.txt",
+  "strukturen": {
+    "6cva A": {
+      "datei": "6cva.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6oja A": {
+      "datei": "6oja.cif",
+      "kette": "A",
+      "zustand": "met_unklar"
+    },
+    "6oja B": {
+      "datei": "6oja.cif",
+      "kette": "B",
+      "zustand": "met_unklar"
+    },
+    "6oja C": {
+      "datei": "6oja.cif",
+      "kette": "C",
+      "zustand": "met_unklar"
+    },
+    "6oja D": {
+      "datei": "6oja.cif",
+      "kette": "D",
+      "zustand": "met_unklar"
+    },
+    "6oja E": {
+      "datei": "6oja.cif",
+      "kette": "E",
+      "zustand": "met_unklar"
+    },
+    "6oja F": {
+      "datei": "6oja.cif",
+      "kette": "F",
+      "zustand": "met_unklar"
+    }
+  },
+  "referenz": "6cva A",
+  "holo": [
+    "6oja A",
+    "6oja B",
+    "6oja C",
+    "6oja D",
+    "6oja E",
+    "6oja F"
+  ],
+  "null": [
+    "6cva A"
+  ],
+  "ligand": "MET",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

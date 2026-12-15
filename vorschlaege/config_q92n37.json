@@ -1,0 +1,90 @@
+{
+  "name": "Q92N37 / CHT (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2rin A ACH, 2rin B ACH. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2reg A, 2reg B, 2rin A, 2rin B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode CHT (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2rin A ACH, 2rin B ACH. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2reg A, 2reg B, 2rin A, 2rin B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q92N37_coords",
+  "ausgabe": "runs/sieb/q92n37_composite.txt",
+  "strukturen": {
+    "2reg A": {
+      "datei": "2reg.cif",
+      "kette": "A",
+      "zustand": "cht_unklar"
+    },
+    "2reg B": {
+      "datei": "2reg.cif",
+      "kette": "B",
+      "zustand": "cht_unklar"
+    },
+    "2rej A": {
+      "datei": "2rej.cif",
+      "kette": "A",
+      "zustand": "frei_zu"
+    },
+    "2rej B": {
+      "datei": "2rej.cif",
+      "kette": "B",
+      "zustand": "frei_zu"
+    },
+    "2rf1 A": {
+      "datei": "2rf1.cif",
+      "kette": "A",
+      "zustand": "frei_zu"
+    },
+    "2rf1 B": {
+      "datei": "2rf1.cif",
+      "kette": "B",
+      "zustand": "frei_zu"
+    },
+    "2rin A": {
+      "datei": "2rin.cif",
+      "kette": "A",
+      "zustand": "ach_unklar"
+    },
+    "2rin B": {
+      "datei": "2rin.cif",
+      "kette": "B",
+      "zustand": "ach_unklar"
+    },
+    "3hcq A": {
+      "datei": "3hcq.cif",
+      "kette": "A",
+      "zustand": "frei_zu"
+    },
+    "3hcq B": {
+      "datei": "3hcq.cif",
+      "kette": "B",
+      "zustand": "frei_zu"
+    }
+  },
+  "referenz": "2rf1 A",
+  "holo": [
+    "2reg A",
+    "2reg B",
+    "2rin A",
+    "2rin B"
+  ],
+  "null": [
+    "2rf1 A",
+    "2rf1 B",
+    "2rej A",
+    "2rej B",
+    "3hcq A",
+    "3hcq B"
+  ],
+  "ligand": "CHT",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

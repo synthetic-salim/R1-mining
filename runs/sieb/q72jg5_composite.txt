@@ -1,0 +1,73 @@
+=== Q72JG5 / SLZ (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3vvf A
+
+--- Inventur ---
+3vv5 A       slz_unklar   0-236 (237 CA)  HET: SLZ*27, SO4*5
+3vv5 B       slz_unklar   -1-236 (238 CA)  HET: SLZ*27, SO4*5
+3vvd A       frei_unklar  -4-236 (241 CA)  HET: ORN*18
+3vvd B       frei_unklar  -4-236 (241 CA)  HET: ORN*18
+3vve A       frei_unklar  -4-236 (241 CA)  HET: LYS*20, SO4*5
+3vve B       frei_unklar  -4-236 (241 CA)  HET: LYS*20, SO4*5
+3vvf A       frei_unklar  -4-236 (241 CA)  HET: ARG*24, SO4*20
+3vvf B       frei_unklar  -4-236 (241 CA)  HET: ARG*24, SO4*20
+
+gemeinsame Reste: 237  (0-236)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3vv5 A       slz_unklar       0.19     2.66
+3vve A       frei_unklar      0.18     2.43
+3vvd B       frei_unklar      0.18     2.42
+3vvf B       frei_unklar      0.17     2.62
+3vve B       frei_unklar      0.16     2.17
+3vvd A       frei_unklar      0.14     1.75
+3vv5 B       slz_unklar       0.12     1.26
+3vvf A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.3
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3vvf A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          260 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.478   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.69   ab Rest 87
+  Nettoladung pH 7 +5.6   (+0.0215 je Rest)
+  pI               9.07 (EMBOSS)   8.82 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.6 %
+  hydrophob        38.8 %   laengste Folge 6
+  geladen D/E/K/R  26.5 %
+  Cysteine         2
+  max KD N-Term    -0.30   15er-Fenster ab Rest 12
+  --- ohne die ersten 18 Reste (erkannte Vektor-Motive) ---
+  Laenge           242
+  GRAVY            -0.399
+  Nettoladung pH 7 +1.7
+  pI               8.21 (EMBOSS)   7.92 (Bjellqvist)
+  Cysteine         2
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (3-8), Histidin-Lauf (8) (3-10), Thrombin-Stelle (pET-28a) (13-18). Die Werte oben gelten fuer das Konstrukt MIT diesen 18 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode SLZ (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3vv5 A, 3vv5 B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

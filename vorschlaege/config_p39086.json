@@ -1,0 +1,84 @@
+{
+  "name": "P39086 / GLU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2zns A, 3fuz A, 3fuz B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 16 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLU (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2zns A, 3fuz A, 3fuz B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 16 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P39086_coords",
+  "ausgabe": "runs/sieb/p39086_composite.txt",
+  "strukturen": {
+    "2zns A": {
+      "datei": "2zns.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3fuz A": {
+      "datei": "3fuz.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3fuz B": {
+      "datei": "3fuz.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "3fv1 A": {
+      "datei": "3fv1.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3fv1 B": {
+      "datei": "3fv1.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3fv2 A": {
+      "datei": "3fv2.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3fv2 B": {
+      "datei": "3fv2.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3fvg A": {
+      "datei": "3fvg.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3fvg B": {
+      "datei": "3fvg.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3fv1 A",
+  "holo": [
+    "2zns A",
+    "3fuz A",
+    "3fuz B"
+  ],
+  "null": [
+    "3fv1 A",
+    "3fv1 B",
+    "3fv2 A",
+    "3fv2 B",
+    "3fvg A",
+    "3fvg B"
+  ],
+  "ligand": "GLU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

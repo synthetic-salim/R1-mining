@@ -1,0 +1,70 @@
+=== Q8PHA1 / MOO (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2h5y A
+
+--- Inventur ---
+2h5y A       moo_unklar   2-233 (232 CA)  HET: MOO*15, SO4*20
+2h5y B       moo_unklar   1-233 (233 CA)  HET: MOO*15, SO4*20
+2h5y C       moo_unklar   2-233 (232 CA)  HET: MOO*15, SO4*20
+3gzg A       moo_unklar   2-233 (232 CA)  HET: MOO*15, SO4*15
+3gzg B       moo_unklar   2-233 (232 CA)  HET: MOO*15, SO4*15
+3gzg C       moo_unklar   2-233 (232 CA)  HET: MOO*15, SO4*15
+
+gemeinsame Reste: 232  (2-233)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3gzg B       moo_unklar       0.27     1.94
+3gzg A       moo_unklar       0.26     1.10
+3gzg C       moo_unklar       0.26     1.49
+2h5y B       moo_unklar       0.15     1.92
+2h5y C       moo_unklar       0.12     1.77
+2h5y A       moo_unklar       0.00     0.00
+
+Signal/Rauschen: 1.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2h5y A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          254 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.085   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.02   ab Rest 171
+  Nettoladung pH 7 +7.4   (+0.0291 je Rest)
+  pI               9.97 (EMBOSS)   9.48 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.2 %
+  hydrophob        45.7 %   laengste Folge 6
+  geladen D/E/K/R  18.5 %
+  Cysteine         0
+  max KD N-Term    +0.85   15er-Fenster ab Rest 23
+  --- ohne die ersten 19 Reste (erkannte Vektor-Motive) ---
+  Laenge           235
+  GRAVY            -0.004
+  Nettoladung pH 7 +5.0
+  pI               9.81 (EMBOSS)   9.33 (Bjellqvist)
+  Cysteine         0
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (5-10), Thrombin-Stelle (pET-28a) (14-19). Die Werte oben gelten fuer das Konstrukt MIT diesen 19 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode MOO (6x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2h5y A, 2h5y B, 2h5y C, 3gzg A, 3gzg B, 3gzg
+                   C. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

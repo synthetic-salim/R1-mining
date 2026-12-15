@@ -1,0 +1,78 @@
+{
+  "name": "O69052 / 2PO (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5o37 A GB. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 5o2j A, 5o37 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode 2PO (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5o37 A GB. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 5o2j A, 5o37 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/O69052_coords",
+  "ausgabe": "runs/sieb/o69052_composite.txt",
+  "strukturen": {
+    "5o2j A": {
+      "datei": "5o2j.cif",
+      "kette": "A",
+      "zustand": "2po_unklar"
+    },
+    "5o2k A": {
+      "datei": "5o2k.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5o2k B": {
+      "datei": "5o2k.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5o2k C": {
+      "datei": "5o2k.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "5o2k D": {
+      "datei": "5o2k.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "5o2k E": {
+      "datei": "5o2k.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "5o2k F": {
+      "datei": "5o2k.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    },
+    "5o37 A": {
+      "datei": "5o37.cif",
+      "kette": "A",
+      "zustand": "gb_unklar"
+    }
+  },
+  "referenz": "5o2k A",
+  "holo": [
+    "5o2j A",
+    "5o37 A"
+  ],
+  "null": [
+    "5o2k A",
+    "5o2k B",
+    "5o2k C",
+    "5o2k D",
+    "5o2k E",
+    "5o2k F"
+  ],
+  "ligand": "2PO",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

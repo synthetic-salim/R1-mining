@@ -1,0 +1,76 @@
+=== D0VWX8 / ARG (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2pvu A
+
+--- Inventur ---
+2pvu A       frei_unklar  17-251 (235 CA)  HET: LYS*10, SO4*15
+2q2a A       arg_unklar   11-251 (241 CA)  HET: ARG*48, SO4*20
+2q2a B       arg_unklar   11-251 (241 CA)  HET: ARG*48, SO4*20
+2q2a C       arg_unklar   11-251 (241 CA)  HET: ARG*48, SO4*20
+2q2a D       arg_unklar   11-251 (241 CA)  HET: ARG*48, SO4*20
+2q2c A       frei_unklar  21-251 (231 CA)  HET: GOL*12, HIS*44, SO4*25
+2q2c B       frei_unklar  21-251 (231 CA)  HET: GOL*12, HIS*44, SO4*25
+2q2c C       frei_unklar  21-251 (231 CA)  HET: GOL*12, HIS*44, SO4*25
+2q2c D       frei_unklar  21-251 (231 CA)  HET: GOL*12, HIS*44, SO4*25
+
+gemeinsame Reste: 231  (21-251)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2q2c B       frei_unklar      0.17     1.48
+2q2c A       frei_unklar      0.16     1.19
+2q2c C       frei_unklar      0.16     0.97
+2q2c D       frei_unklar      0.16     1.00
+2q2a A       arg_unklar       0.14     1.53
+2q2a B       arg_unklar       0.13     1.49
+2q2a C       arg_unklar       0.12     1.00
+2q2a D       arg_unklar       0.11     0.81
+2pvu A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2pvu A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          272 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.465   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.34   ab Rest 177
+  Nettoladung pH 7 +2.9   (+0.0107 je Rest)
+  pI               8.65 (EMBOSS)   7.95 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.7 %
+  hydrophob        37.5 %   laengste Folge 5
+  geladen D/E/K/R  25.4 %
+  Cysteine         0
+  max KD N-Term    -0.47   15er-Fenster ab Rest 10
+  --- ohne die ersten 21 Reste (erkannte Vektor-Motive) ---
+  Laenge           251
+  GRAVY            -0.417
+  Nettoladung pH 7 +0.2
+  pI               7.48 (EMBOSS)   6.85 (Bjellqvist)
+  Cysteine         0
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (5-10), Thrombin-Stelle (pET-28a) (14-19), Klonierungsnarbe GSHM (18-21). Die Werte oben gelten fuer das Konstrukt MIT diesen 21 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode ARG (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2q2a A, 2q2a B, 2q2a C, 2q2a D. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

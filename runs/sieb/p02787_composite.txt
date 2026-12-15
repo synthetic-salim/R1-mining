@@ -1,0 +1,189 @@
+=== P02787 / NAG (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4x1b A
+
+--- Inventur ---
+2hau A       frei_unklar  4-679 (667 CA)  HET: CIT*52, GOL*12, MSE*144
+2hau B       frei_unklar  4-679 (667 CA)  HET: CIT*52, GOL*12, MSE*144
+2hav A       frei_unklar  4-679 (676 CA)  HET: CIT*91, GOL*24
+2hav B       frei_unklar  4-679 (676 CA)  HET: CIT*91, GOL*24
+3qyt A       nag_unklar   1-679 (679 CA)  HET: CO3*8, FE*2, NAG*28, SO4*5
+3s9l C       nag_unklar   4-677 (515 CA)  HET: CA*2, CO3*8, FE*2, NAG*28
+3s9l D       nag_unklar   4-677 (487 CA)  HET: CA*2, CO3*8, FE*2, NAG*28
+3s9m C       nag_unklar   4-677 (517 CA)  HET: CA*2, CO3*8, FE*2, NAG*28
+3s9m D       nag_unklar   4-677 (488 CA)  HET: CA*2, CO3*8, FE*2, NAG*28
+3s9n C       nag_unklar   4-677 (511 CA)  HET: CA*2, CO3*8, FE*2, NAG*28
+3s9n D       nag_unklar   4-676 (457 CA)  HET: CA*2, CO3*8, FE*2, NAG*28
+4h0w A       nag_unklar   1-679 (679 CA)  HET: BS3*1, CO3*8, FE*1, NAG*14, NTA*13
+4x1b A       frei_unklar  3-679 (650 CA)  HET: FE*1, GOL*6, MLI*7
+6jas A       frei_unklar  3-679 (656 CA)  HET: CIT*13, FE*2, MLI*7
+
+gemeinsame Reste: 416  (4-676)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3s9n D       nag_unklar       2.71    23.10
+3s9n C       nag_unklar       2.69    22.98
+3s9m C       nag_unklar       2.65    23.40
+3s9l C       nag_unklar       2.62    23.45
+3s9m D       nag_unklar       2.61    23.31
+3s9l D       nag_unklar       2.60    23.40
+3qyt A       nag_unklar       0.77     6.63
+4h0w A       nag_unklar       0.61     5.52
+2hav B       frei_unklar      0.53     5.44
+2hau B       frei_unklar      0.53     4.98
+2hau A       frei_unklar      0.44     6.14
+2hav A       frei_unklar      0.40     5.08
+6jas A       frei_unklar      0.14     2.43
+4x1b A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 12.1
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4x1b A, < 10.0 A in allen holo-Ketten
+
+32 Paare:
+     11 <->   182    31.0 ->  10.0 A   (-21.0)
+     42 <->   180    30.3 ->   9.6 A   (-20.7)
+     43 <->   178    30.3 ->   9.7 A   (-20.6)
+     11 <->   181    28.2 ->   7.6 A   (-20.6)
+     43 <->   180    27.6 ->   7.0 A   (-20.5)
+     15 <->   181    28.1 ->   8.0 A   (-20.1)
+     11 <->   180    26.2 ->   6.2 A   (-19.9)
+     44 <->   180    25.4 ->   6.1 A   (-19.3)
+     44 <->   178    28.1 ->   8.9 A   (-19.3)
+     10 <->   180    28.9 ->  10.0 A   (-18.9)
+     43 <->   179    26.7 ->   8.0 A   (-18.7)
+     44 <->   179    24.5 ->   5.9 A   (-18.6)
+     44 <->   181    27.9 ->   9.6 A   (-18.2)
+     15 <->   180    26.8 ->   9.6 A   (-17.2)
+     11 <->   179    25.9 ->   8.8 A   (-17.1)
+     45 <->   179    24.6 ->   7.7 A   (-16.9)
+     46 <->   179    26.1 ->   9.3 A   (-16.8)
+     45 <->   180    25.5 ->   8.7 A   (-16.8)
+    181 <->   293    24.6 ->   8.4 A   (-16.3)
+     44 <->   161    23.7 ->   7.9 A   (-15.8)
+     46 <->   161    24.5 ->   9.1 A   (-15.4)
+     45 <->   161    23.6 ->   8.9 A   (-14.7)
+    181 <->   292    21.3 ->   9.3 A   (-12.1)
+    209 <->   297    20.7 ->   9.8 A   (-10.9)
+    211 <->   298    19.5 ->   9.9 A   (-9.6)
+    208 <->   298    16.3 ->   7.0 A   (-9.2)
+    209 <->   298    17.6 ->   8.4 A   (-9.2)
+    206 <->   298    17.3 ->   9.9 A   (-7.4)
+     69 <->   123    16.4 ->   9.5 A   (-6.9)
+     68 <->   123    16.2 ->   9.8 A   (-6.4)
+     67 <->   124    15.8 ->   9.6 A   (-6.2)
+     62 <->   124    15.4 ->   9.6 A   (-5.7)
+
+--- SASA (in 3s9n D, Schwelle 20.0 A^2) ---
+     10     12.3 A^2   <- verworfen
+     11     47.2 A^2
+     15     36.5 A^2
+     42     29.3 A^2
+     43     69.6 A^2
+     44     17.5 A^2   <- verworfen
+     45     80.8 A^2
+     46     52.4 A^2
+     62     26.4 A^2
+     67     35.4 A^2
+     68     46.4 A^2
+     69     68.7 A^2
+    123     57.7 A^2
+    124    153.0 A^2
+    161     64.2 A^2
+    178     35.0 A^2
+    179     38.0 A^2
+    180     49.0 A^2
+    181     85.4 A^2
+    182     96.6 A^2
+    206     72.5 A^2
+    208     67.7 A^2
+    209     60.1 A^2
+    211    132.1 A^2
+    292    109.8 A^2
+    293     50.9 A^2
+    297     87.6 A^2
+    298     57.8 A^2
+
+26 exponierte Reste, 1710 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 26 Reste  [11, 15, 42, 43, 45, 46, 62, 67, 68, 69, 123, 124, 161, 178, 179, 180, 181, 182, 206, 208, 209, 211, 292, 293, 297, 298]
+      Patchflaeche: 1710 A^2   (Durchmesser 30.2 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 102 Reste, davon 25 % beweglich
+      Footprintflaeche: 5354 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu NAG: 57.0 - 71.8 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 11, 15, 42, 43, 45, 46, 62, 67, 68, 69, 123, 124, 161, 178, 179, 180, 181, 182, 206, 208, 209, 211, 292, 293, 297, 298  (26 Reste, 1710 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          693 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.431   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.34   ab Rest 405
+  Nettoladung pH 7 -0.1   (-0.0002 je Rest)
+  pI               6.99 (EMBOSS)   6.60 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.7 %
+  hydrophob        41.4 %   laengste Folge 8
+  geladen D/E/K/R  25.5 %
+  Cysteine         38
+  max KD N-Term    -0.14   15er-Fenster ab Rest 11
+  --- ohne die ersten 10 Reste (erkannte Vektor-Motive) ---
+  Laenge           683
+  GRAVY            -0.402
+  Nettoladung pH 7 -1.6
+  pI               6.86 (EMBOSS)   6.47 (Bjellqvist)
+  Cysteine         38
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (5-10). Die Werte oben gelten fuer das Konstrukt MIT diesen 10 Resten.
+    - pI 7.0 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 38 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode NAG (16x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 679
+                   Resten ab (haeufigste Laenge), deshalb NICHT in der
+                   Config: 1a8e A (329 Reste), 1a8f A (329 Reste), 1b3e A
+                   (330 Reste), 1bp5 A (337 Reste), 1bp5 B (337 Reste),
+                   1bp5 C (337 Reste), 1bp5 D (337 Reste), 1btj A (337
+                   Reste), 1btj B (337 Reste), 1d3k A (329 Reste), 1d4n A
+                   (329 Reste), 1dtg A (334 Reste) ... und 22 weitere.
+                   Verkuerzte Konstrukte und Fusionen schneiden die
+                   gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
+                   Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 28mr
+                   A RU, 28ms A A1JZ3, 3v83 A BCT, 3v83 B BCT, 3v83 C
+                   BCT, 3v83 D BCT, 3v83 E BCT, 3v83 F BCT, 3v8x B
+                   BMA*5,C8E, 4x1d A YB, 4x1d B YB, 5dyh A 4TI, 5dyh B
+                   4TI, 5h52 A 4TI, 5wtd A RU, 5x5p A NTA,RU, 5y6k A 8R6,
+                   6ctc A POP, 6uj6 A BCT,CR, 7ffm A 4TI,NTA,OS, 7ffu A
+                   OS, 9h49 A NH3, 9h49 B NH3, 9rtb AAA A1JJT,BCT, 9rth
+                   AAA BCT, 9tho AAA A1JJT,BCT,MLA, 9thr AAA BCT,MLA.
+                   Nach Regel 3 nicht in null -- vorlaeufig als
+                   holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   3qyt A, 3s9l C, 3s9l D, 3s9m C, 3s9m D, 3s9n C, 3s9n
+                   D, 4h0w A, 6soy C, 6soz C, 7q1l A, 7q1l B, 8brc A,
+                   9h4v B, 9rtf AAA, 9thq AAA, 28mr A, 28ms A, 3v83 A,
+                   3v83 B, 3v83 C, 3v83 D, 3v83 E, 3v83 F, 3v8x B, 4x1d
+                   A, 4x1d B, 5dyh A, 5dyh B, 5h52 A, 5wtd A, 5x5p A,
+                   5y6k A, 6ctc A, 6uj6 A, 7ffm A, 7ffu A, 9h49 A, 9h49
+                   B, 9rtb AAA, 9rth AAA, 9tho AAA, 9thr AAA. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 9 leere Ketten auf 6 gekuerzt, 43
+                   beladene Ketten auf 8 gekuerzt (bestaufgeloeste
+                   zuerst). Fuer einen Befund die Config von Hand mit
+                   allen Eintraegen neu bauen.

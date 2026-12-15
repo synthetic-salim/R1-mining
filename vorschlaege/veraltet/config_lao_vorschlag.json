@@ -1,0 +1,174 @@
+{
+  "name": "LAO / ARG (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1laf E, 6ft2 A, 6mku E, 6ml9 E, 6mla E, 6mle E, 6mlg E, 6mlj A, 6mlj B, 6mln E, 6mlo E. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | KEIN Eintrag traegt 'closed' im Titel. holo ist deshalb leer und muss von Hand gefuellt werden -- aus den unklaren oben.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode ARG (11x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1laf E, 6ft2 A, 6mku E, 6ml9 E, 6mla E, 6mle E, 6mlg E, 6mlj A, 6mlj B, 6mln E, 6mlo E. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). KEIN Eintrag traegt 'closed' im Titel. holo ist deshalb leer und muss von Hand gefuellt werden -- aus den unklaren oben."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/LAO_coords",
+  "ausgabe": "runs/miss/lao_composite.txt",
+  "strukturen": {
+    "1laf E": {
+      "datei": "1laf.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "1lag E": {
+      "datei": "1lag.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "1lah E": {
+      "datei": "1lah.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "1lst A": {
+      "datei": "1lst.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2lao A": {
+      "datei": "2lao.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5owf A": {
+      "datei": "5owf.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6ft2 A": {
+      "datei": "6ft2.cif",
+      "kette": "A",
+      "zustand": "arg_unklar"
+    },
+    "6mku E": {
+      "datei": "6mku.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mkw A": {
+      "datei": "6mkw.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6mkx A": {
+      "datei": "6mkx.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6ml0 A": {
+      "datei": "6ml0.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6ml9 E": {
+      "datei": "6ml9.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mla E": {
+      "datei": "6mla.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mld A": {
+      "datei": "6mld.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6mle E": {
+      "datei": "6mle.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mlg E": {
+      "datei": "6mlg.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mli E": {
+      "datei": "6mli.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "6mlj A": {
+      "datei": "6mlj.cif",
+      "kette": "A",
+      "zustand": "arg_unklar"
+    },
+    "6mlj B": {
+      "datei": "6mlj.cif",
+      "kette": "B",
+      "zustand": "arg_unklar"
+    },
+    "6mln E": {
+      "datei": "6mln.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mlo E": {
+      "datei": "6mlo.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mlp E": {
+      "datei": "6mlp.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "6mlv A": {
+      "datei": "6mlv.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6xks A": {
+      "datei": "6xks.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6xks B": {
+      "datei": "6xks.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "6xks C": {
+      "datei": "6xks.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6mlp E",
+  "holo": [],
+  "null": [
+    "6mlp E",
+    "6mld A",
+    "6ml0 A",
+    "1lst A",
+    "6mli E",
+    "2lao A",
+    "5owf A",
+    "1lag E",
+    "1lah E",
+    "6mlv A",
+    "6mkx A",
+    "6mkw A",
+    "6xks A",
+    "6xks B",
+    "6xks C"
+  ],
+  "ligand": "ARG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

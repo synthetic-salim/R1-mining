@@ -1,0 +1,41 @@
+{
+  "name": "Q7DAU8 / B3P (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Laut Titel beladen UND offen: 3l6g A. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. | null hat nur 2 Ketten, Regel 4 will 3. 1 ligandenfreie + 1 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode B3P (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Laut Titel beladen UND offen: 3l6g A. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. null hat nur 2 Ketten, Regel 4 will 3. 1 ligandenfreie + 1 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q7DAU8_coords",
+  "ausgabe": "runs/sieb/q7dau8_composite.txt",
+  "strukturen": {
+    "3l6g A": {
+      "datei": "3l6g.cif",
+      "kette": "A",
+      "zustand": "b3p_offen"
+    },
+    "3l6h A": {
+      "datei": "3l6h.cif",
+      "kette": "A",
+      "zustand": "frei_zu"
+    }
+  },
+  "referenz": "3l6h A",
+  "holo": [],
+  "null": [
+    "3l6h A",
+    "3l6g A"
+  ],
+  "ligand": "B3P",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

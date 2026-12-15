@@ -1,0 +1,57 @@
+{
+  "name": "A7XY94 / NAG (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 448 Resten ab (haeufigste Laenge; Konstrukt deckt 448 von 1448 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4tll B (824 Reste), 4tll D (824 Reste), 4tlm B (824 Reste), 4tlm D (824 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 5un1 B, 5un1 D, 5un1 F, 5un1 H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode NAG (8x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 448 Resten ab (haeufigste Laenge; Konstrukt deckt 448 von 1448 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4tll B (824 Reste), 4tll D (824 Reste), 4tlm B (824 Reste), 4tlm D (824 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 5un1 B, 5un1 D, 5un1 F, 5un1 H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A7XY94_coords",
+  "ausgabe": "runs/sieb/a7xy94_composite.txt",
+  "strukturen": {
+    "5un1 B": {
+      "datei": "5un1.cif",
+      "kette": "B",
+      "zustand": "nag_unklar"
+    },
+    "5un1 D": {
+      "datei": "5un1.cif",
+      "kette": "D",
+      "zustand": "nag_unklar"
+    },
+    "5un1 F": {
+      "datei": "5un1.cif",
+      "kette": "F",
+      "zustand": "nag_unklar"
+    },
+    "5un1 H": {
+      "datei": "5un1.cif",
+      "kette": "H",
+      "zustand": "nag_unklar"
+    }
+  },
+  "referenz": "5un1 B",
+  "holo": [
+    "5un1 D",
+    "5un1 F",
+    "5un1 H"
+  ],
+  "null": [
+    "5un1 B",
+    "5un1 D",
+    "5un1 F",
+    "5un1 H"
+  ],
+  "ligand": "NAG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

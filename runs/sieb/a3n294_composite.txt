@@ -1,0 +1,178 @@
+=== A3N294 / F6P (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4r72 A
+
+--- Inventur ---
+4r72 A       frei_offen   1-318 (318 CA)  HET: CL*1, GOL*30, PEG*7, TRS*8
+4r73 A       g6p_unklar   -1-319 (321 CA)  HET: CL*4, G6P*32, GOL*24, M6P*32
+4r73 B       g6p_unklar   0-318 (319 CA)  HET: CL*4, G6P*32, GOL*24, M6P*32
+4r74 A       f6p_unklar   0-318 (319 CA)  HET: F6P*128, GOL*108, MG*3, TRS*24
+4r74 B       f6p_unklar   -1-318 (320 CA)  HET: F6P*128, GOL*108, MG*3, TRS*24
+4r74 C       f6p_unklar   -1-317 (319 CA)  HET: F6P*128, GOL*108, MG*3, TRS*24
+4r74 D       f6p_unklar   0-318 (319 CA)  HET: F6P*128, GOL*108, MG*3, TRS*24
+4r75 A       s7p_unklar   1-318 (318 CA)  HET: GOL*18, PGE*10, S7P*18
+
+gemeinsame Reste: 317  (1-317)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4r74 C       f6p_unklar       1.98    14.55
+4r74 B       f6p_unklar       1.98    14.46
+4r74 A       f6p_unklar       1.97    16.17
+4r73 B       g6p_unklar       1.97    15.39
+4r73 A       g6p_unklar       1.95    15.93
+4r74 D       f6p_unklar       1.94    15.87
+4r75 A       s7p_unklar       1.86    13.82
+4r72 A       frei_offen       0.00     0.00
+
+Signal/Rauschen: 46.9
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4r72 A, < 10.0 A in allen holo-Ketten
+
+53 Paare:
+     42 <->   147    21.9 ->   9.1 A   (-12.7)
+     39 <->   183    21.9 ->   9.3 A   (-12.6)
+     39 <->   147    18.7 ->   6.6 A   (-12.1)
+     41 <->   147    21.4 ->  10.0 A   (-11.4)
+     39 <->   146    21.1 ->  10.0 A   (-11.1)
+     38 <->   147    16.4 ->   5.6 A   (-10.9)
+     35 <->   184    19.5 ->   8.7 A   (-10.8)
+     39 <->   148    17.9 ->   7.2 A   (-10.7)
+     36 <->   183    19.3 ->   8.9 A   (-10.4)
+     40 <->   148    20.1 ->   9.8 A   (-10.2)
+     38 <->   183    20.1 ->  10.0 A   (-10.1)
+     39 <->   184    19.8 ->   9.7 A   (-10.1)
+     38 <->   146    18.5 ->   8.5 A   (-10.0)
+     36 <->   184    16.6 ->   6.6 A   (-10.0)
+     38 <->   145    19.1 ->   9.1 A   (-10.0)
+     38 <->   148    15.3 ->   5.3 A   (-10.0)
+     38 <->   151    18.7 ->   9.7 A   (-9.1)
+     37 <->   148    15.7 ->   6.8 A   (-8.8)
+     70 <->   301    17.3 ->   8.6 A   (-8.7)
+     37 <->   147    17.5 ->   8.9 A   (-8.6)
+     36 <->   185    16.3 ->   7.7 A   (-8.6)
+     36 <->   148    15.5 ->   6.9 A   (-8.6)
+     37 <->   184    17.9 ->   9.3 A   (-8.6)
+     38 <->   152    17.3 ->   8.8 A   (-8.4)
+     36 <->   147    17.2 ->   8.8 A   (-8.3)
+     40 <->   149    18.1 ->   9.8 A   (-8.3)
+     38 <->   184    18.0 ->   9.9 A   (-8.2)
+     69 <->   301    16.2 ->   8.1 A   (-8.1)
+     37 <->   185    17.0 ->   9.1 A   (-7.9)
+     41 <->   149    17.8 ->   9.9 A   (-7.9)
+     66 <->   304    16.1 ->   8.3 A   (-7.9)
+     39 <->   149    16.5 ->   8.8 A   (-7.7)
+     63 <->   148    17.2 ->   9.8 A   (-7.4)
+     63 <->   152    16.4 ->   9.3 A   (-7.2)
+     64 <->   149    17.2 ->  10.0 A   (-7.2)
+     37 <->   150    15.3 ->   8.2 A   (-7.1)
+     36 <->   186    16.9 ->   9.9 A   (-7.0)
+     67 <->   301    16.0 ->   9.1 A   (-6.9)
+     11 <->   186    15.5 ->   8.6 A   (-6.9)
+     68 <->   300    15.7 ->   8.9 A   (-6.8)
+     38 <->   150    16.0 ->   9.3 A   (-6.8)
+     36 <->   150    15.8 ->   9.1 A   (-6.7)
+     66 <->   303    16.3 ->   9.6 A   (-6.6)
+      9 <->   149    16.5 ->   9.9 A   (-6.6)
+     63 <->   304    15.2 ->   8.5 A   (-6.6)
+     70 <->   300    15.7 ->   9.2 A   (-6.6)
+     10 <->   186    16.3 ->   9.9 A   (-6.5)
+     94 <->   300    15.7 ->   9.4 A   (-6.4)
+     66 <->   302    15.7 ->   9.5 A   (-6.2)
+     59 <->   185    15.8 ->   9.9 A   (-6.0)
+     68 <->   299    15.2 ->   9.2 A   (-5.9)
+     94 <->   299    15.2 ->   9.5 A   (-5.7)
+     60 <->   151    15.5 ->  10.0 A   (-5.6)
+
+--- SASA (in 4r74 A, Schwelle 20.0 A^2) ---
+      9     15.5 A^2   <- verworfen
+     10      8.5 A^2   <- verworfen
+     11     32.0 A^2
+     35     49.8 A^2
+     36     13.2 A^2   <- verworfen
+     37      9.2 A^2   <- verworfen
+     38      4.3 A^2   <- verworfen
+     39     28.5 A^2
+     40      5.0 A^2   <- verworfen
+     41     10.9 A^2   <- verworfen
+     42     53.4 A^2
+     59      3.0 A^2   <- verworfen
+     60      3.6 A^2   <- verworfen
+     63      1.2 A^2   <- verworfen
+     64      0.0 A^2   <- verworfen
+     66      1.1 A^2   <- verworfen
+     67      0.0 A^2   <- verworfen
+     68     10.0 A^2   <- verworfen
+     69     58.7 A^2
+     70     81.5 A^2
+     94     54.1 A^2
+    145      1.2 A^2   <- verworfen
+    146     96.7 A^2
+    147     12.7 A^2   <- verworfen
+    148      2.3 A^2   <- verworfen
+    149      3.3 A^2   <- verworfen
+    150     17.0 A^2   <- verworfen
+    151      4.0 A^2   <- verworfen
+    152      1.2 A^2   <- verworfen
+    183    119.2 A^2
+    184     35.5 A^2
+    185     16.7 A^2   <- verworfen
+    186     26.8 A^2
+    299      0.0 A^2   <- verworfen
+    300      3.6 A^2   <- verworfen
+    301     28.2 A^2
+    302    106.4 A^2
+    303     26.9 A^2
+    304     14.2 A^2   <- verworfen
+
+14 exponierte Reste, 798 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 14 Reste  [11, 35, 39, 42, 69, 70, 94, 146, 183, 184, 186, 301, 302, 303]
+      Patchflaeche: 798 A^2   (Durchmesser 28.3 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 95 Reste, davon 15 % beweglich
+      Footprintflaeche: 2934 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu F6P: 3.9 - 19.9 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 11, 35, 39, 42, 69, 70, 94, 146, 183, 184, 186, 301, 302, 303  (14 Reste, 798 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          321 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.429   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.08   ab Rest 96
+  Nettoladung pH 7 -0.4   (-0.0012 je Rest)
+  pI               6.78 (EMBOSS)   6.43 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.7 %
+  hydrophob        40.2 %   laengste Folge 5
+  geladen D/E/K/R  24.6 %
+  Cysteine         4
+  max KD N-Term    +0.93   15er-Fenster ab Rest 6
+  Hinweise:
+    - pI 6.8 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode F6P (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 4r73 A G6P,M6P, 4r73 B G6P,M6P, 4r75 A S7P.
+                   Nach Regel 3 nicht in null -- vorlaeufig als
+                   holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   4r74 A, 4r74 B, 4r74 C, 4r74 D, 4r73 A, 4r73 B, 4r75
+                   A. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

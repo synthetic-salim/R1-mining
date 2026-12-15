@@ -1,0 +1,101 @@
+=== P24627 / NAG (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1nkx A
+
+--- Inventur ---
+1nkx A       nag_unklar   342-685 (340 CA)  HET: BMA*22, CO3*4, FE*1, MAN*33, NAG*70, ZN*2
+2alu A       nag_unklar   342-685 (340 CA)  HET: BMA*22, CO3*4, FE*1, MAN*33, NAG*112, NDG*14, SO4*5, ZN*2
+2ays A       nag_unklar   342-685 (340 CA)  HET: A2G*15, BMA*22, CO3*4, FE*1, MAN*33, NAG*70, SO4*5, ZN*2
+2b65 A       nag_unklar   342-686 (341 CA)  HET: BMA*11, CO3*4, FE*1, GLC*23, MAN*66, NAG*84, SO4*10, ZN*3
+2doj A       nag_unklar   342-686 (341 CA)  HET: ADN*19, BMA*33, CO3*4, FE*1, MAN*22, NAG*70, NDG*14, SO4*5, ZN*2
+2dp8 A       nag_unklar   342-686 (341 CA)  HET: CO3*4, FE*1, MAN*77, NAG*126, SO4*5, ZN*2
+2dqv A       nag_unklar   342-686 (341 CA)  HET: BMA*33, CO3*4, FE*1, GAL*12, MAN*22, NAG*84, SO4*5, ZN*2
+2ds9 A       nag_unklar   342-686 (341 CA)  HET: CO3*4, FE*1, MAN*67, NAG*70, SO4*5, ZN*2
+
+gemeinsame Reste: 340  (342-685)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2b65 A       nag_unklar       0.37    12.30
+2dqv A       nag_unklar       0.24    11.71
+2ds9 A       nag_unklar       0.24    12.41
+2doj A       nag_unklar       0.21    12.67
+2dp8 A       nag_unklar       0.20    11.82
+2ays A       nag_unklar       0.08     1.31
+2alu A       nag_unklar       0.08     0.59
+1nkx A       nag_unklar       0.00     0.00
+
+Signal/Rauschen: 1.5
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1nkx A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          348 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.330   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.97   ab Rest 28
+  Nettoladung pH 7 -0.2   (-0.0005 je Rest)
+  pI               6.96 (EMBOSS)   6.65 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.1 %
+  hydrophob        42.2 %   laengste Folge 7
+  geladen D/E/K/R  23.3 %
+  Cysteine         20
+  max KD N-Term    +1.28   15er-Fenster ab Rest 30
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.28 im 15er-Fenster ab Rest 30 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - pI 7.0 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 20 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode NAG (103x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 345
+                   Resten ab (haeufigste Laenge; Konstrukt deckt 345 von
+                   708 UniProt-Resten, ist also eine Domaene -- der Lauf
+                   vergleicht nur sie (Regel 9)), deshalb NICHT in der
+                   Config: 1blf A (689 Reste), 1sdx E (5 Reste), 3tod B
+                   (6 Reste), 3u72 B (6 Reste), 3u8q B (6 Reste), 3ugw B
+                   (6 Reste), 3uk4 B (6 Reste), 3usd B (6 Reste), 3v5a B
+                   (6 Reste), 3vdf B (6 Reste), 4dig B (6 Reste), 4dxu B
+                   (6 Reste) ... und 8 weitere. Verkuerzte Konstrukte und
+                   Fusionen schneiden die gemeinsamen Reste fuer alle
+                   anderen mit weg (Regel 2). Mit einem ANDEREN
+                   Nicht-Puffer-Liganden beladen: 1sdx A
+                   BMA*4,MAN*2,NAG*2, 5cry A BCT,BMA*2, 5hbc A BCT,BMA*2,
+                   7fdw A BMA*2. Nach Regel 3 nicht in null -- vorlaeufig
+                   als holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   1nkx A, 2alu A, 2ays A, 2b65 A, 2doj A, 2dp8 A, 2dqv
+                   A, 2ds9 A, 2dsf A, 2dvc A, 2dwa A, 2dwh A, 2dwi A,
+                   2dwj A, 2dxr A, 2dxy A, 2dyx A, 2e0s A, 2e1s A, 2fa7
+                   A, 2g93 A, 2h4i A, 2hca A, 2nuv A, 2nwj A, 2o1l A,
+                   2o51 A, 2ocu A, 2p1s A, 2px1 A, 2q8j A, 2qje A, 2r71
+                   A, 2r9j A, 2zmb A, 3cfl A, 3ci8 A, 3crb A, 3e9x A,
+                   3iaz A, 3ib0 A, 3ib1 A, 3ib2 A, 3k0v A, 3kj7 A, 3mjn
+                   A, 3o97 A, 3rgy A, 3sdf A, 3taj A, 3tod A, 3ttr A,
+                   3tus A, 3u72 A, 3u8q A, 3ugw A, 3uk4 A, 3usd A, 3v5a
+                   A, 3vdf A, 4dig A, 4dxu A, 4fim A, 4fjp A, 4for A,
+                   4g2z A, 4g77 A, 4g8h A, 4grk A, 4n6p A, 4ned A, 4oqo
+                   A, 4oqo B, 5cry B, 5hbc B, 7enu A, 7enu B, 7equ A,
+                   7equ B, 7ev0 A, 7ev0 P, 7evq A, 7evq B, 7fdw B, 9xxu
+                   A, 9xxu B, 1sdx A, 5cry A, 5hbc A, 7fdw A. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 90 beladene Ketten auf 8 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

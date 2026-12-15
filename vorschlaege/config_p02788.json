@@ -1,0 +1,102 @@
+{
+  "name": "P02788 / NAG (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 691 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 1dsn A (333 Reste), 1eh3 A (334 Reste), 1h43 A (334 Reste), 1h44 A (334 Reste), 1h45 A (334 Reste), 1hse A (334 Reste), 1l5t A (332 Reste), 1l5t B (332 Reste), 1lct A (333 Reste), 1lgb C (159 Reste), 1vfd A (330 Reste), 1vfe A (333 Reste) ... und 4 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1bka A OXL, 1fck A CE, 1lfg A FUC*2, 1lfi A FUC*2,FUL*2, 7jrd B BCT. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1lcf A, 1sqy A, 2bjj X, 1bka A, 1fck A, 1lfg A, 1lfi A, 7jrd B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode NAG (5x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 691 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 1dsn A (333 Reste), 1eh3 A (334 Reste), 1h43 A (334 Reste), 1h44 A (334 Reste), 1h45 A (334 Reste), 1hse A (334 Reste), 1l5t A (332 Reste), 1l5t B (332 Reste), 1lct A (333 Reste), 1lgb C (159 Reste), 1vfd A (330 Reste), 1vfe A (333 Reste) ... und 4 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1bka A OXL, 1fck A CE, 1lfg A FUC*2, 1lfi A FUC*2,FUL*2, 7jrd B BCT. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1lcf A, 1sqy A, 2bjj X, 1bka A, 1fck A, 1lfg A, 1lfi A, 7jrd B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P02788_coords",
+  "ausgabe": "runs/sieb/p02788_composite.txt",
+  "strukturen": {
+    "1b0l A": {
+      "datei": "1b0l.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1bka A": {
+      "datei": "1bka.cif",
+      "kette": "A",
+      "zustand": "oxl_unklar"
+    },
+    "1cb6 A": {
+      "datei": "1cb6.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1fck A": {
+      "datei": "1fck.cif",
+      "kette": "A",
+      "zustand": "ce_unklar"
+    },
+    "1lcf A": {
+      "datei": "1lcf.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "1lfg A": {
+      "datei": "1lfg.cif",
+      "kette": "A",
+      "zustand": "fuc_unklar"
+    },
+    "1lfh A": {
+      "datei": "1lfh.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1lfi A": {
+      "datei": "1lfi.cif",
+      "kette": "A",
+      "zustand": "fuc_unklar"
+    },
+    "1n76 A": {
+      "datei": "1n76.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1sqy A": {
+      "datei": "1sqy.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "2bjj X": {
+      "datei": "2bjj.cif",
+      "kette": "X",
+      "zustand": "nag_unklar"
+    },
+    "7jrd B": {
+      "datei": "7jrd.cif",
+      "kette": "B",
+      "zustand": "bct_unklar"
+    }
+  },
+  "referenz": "1cb6 A",
+  "holo": [
+    "1lcf A",
+    "1sqy A",
+    "2bjj X",
+    "1bka A",
+    "1fck A",
+    "1lfg A",
+    "1lfi A",
+    "7jrd B"
+  ],
+  "null": [
+    "1cb6 A",
+    "1b0l A",
+    "1lfh A",
+    "1n76 A"
+  ],
+  "ligand": "NAG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

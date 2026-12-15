@@ -1,0 +1,70 @@
+=== Q5SHV2 / BCT (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3waf A
+
+--- Inventur ---
+3wae A       bct_unklar   22-330 (309 CA)  HET: BCT*16, FE*2
+3wae B       bct_unklar   23-330 (308 CA)  HET: BCT*16, FE*2
+3waf A       frei_unklar  22-330 (309 CA)  HET: IPA*8
+3waf B       frei_unklar  22-330 (309 CA)  HET: IPA*8
+4elo A       frei_offen   23-330 (308 CA)  HET: -
+4elo B       frei_offen   23-330 (308 CA)  HET: -
+4elq A       frei_unklar  21-330 (310 CA)  HET: CO3*8
+4elq B       frei_unklar  21-330 (310 CA)  HET: CO3*8
+
+gemeinsame Reste: 308  (23-330)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4elq B       frei_unklar      0.54     7.29
+3wae A       bct_unklar       0.46     8.26
+3wae B       bct_unklar       0.46     7.41
+4elo B       frei_offen       0.42     7.38
+4elo A       frei_offen       0.38     7.30
+4elq A       frei_unklar      0.37     7.22
+3waf B       frei_unklar      0.32     7.32
+3waf A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.5
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3waf A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          330 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.014   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.51   ab Rest 6
+  Nettoladung pH 7 +7.7   (+0.0234 je Rest)
+  pI               9.83 (EMBOSS)   9.43 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.2 %
+  hydrophob        47.6 %   laengste Folge 7
+  geladen D/E/K/R  21.5 %
+  Cysteine         0
+  max KD N-Term    +2.01   15er-Fenster ab Rest 5
+  Hinweise:
+    - N-Terminus hydrophob: KD +2.01 im 15er-Fenster ab Rest 5 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BCT (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3wae A, 3wae B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).
+                   Siebfassung: 16 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

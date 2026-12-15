@@ -1,0 +1,85 @@
+{
+  "name": "Q52012 / 4GL*2 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4ze9 A, 4zeb A, 4zeb B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 13 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode 4GL*2 (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4ze9 A, 4zeb A, 4zeb B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 13 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q52012_coords",
+  "ausgabe": "runs/sieb/q52012_composite.txt",
+  "strukturen": {
+    "4ze8 A": {
+      "datei": "4ze8.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4ze8 B": {
+      "datei": "4ze8.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4ze8 C": {
+      "datei": "4ze8.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "4ze9 A": {
+      "datei": "4ze9.cif",
+      "kette": "A",
+      "zustand": "4gl*2_unklar"
+    },
+    "4zeb A": {
+      "datei": "4zeb.cif",
+      "kette": "A",
+      "zustand": "4gl*2_unklar"
+    },
+    "4zeb B": {
+      "datei": "4zeb.cif",
+      "kette": "B",
+      "zustand": "4gl*2_unklar"
+    },
+    "8ckd A": {
+      "datei": "8ckd.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "8cke A": {
+      "datei": "8cke.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "8cko A": {
+      "datei": "8cko.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "8cke A",
+  "holo": [
+    "4ze9 A",
+    "4zeb A",
+    "4zeb B"
+  ],
+  "null": [
+    "8cke A",
+    "8cko A",
+    "8ckd A",
+    "4ze8 A",
+    "4ze8 B",
+    "4ze8 C"
+  ],
+  "ligand": "4GL",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3,
+  "ligand_oligo": "4GL*2"
+}

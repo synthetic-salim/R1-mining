@@ -1,0 +1,109 @@
+{
+  "name": "D1AWE0 / GCD*2 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5gub A, 5gub B, 5gub C, 5gx7 A, 5gx7 B, 5gx7 C, 6inz A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 9 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GCD*2 (7x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5gub A, 5gub B, 5gub C, 5gx7 A, 5gx7 B, 5gx7 C, 6inz A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 9 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/D1AWE0_coords",
+  "ausgabe": "runs/sieb/d1awe0_composite.txt",
+  "strukturen": {
+    "5gub A": {
+      "datei": "5gub.cif",
+      "kette": "A",
+      "zustand": "gcd*2_unklar"
+    },
+    "5gub B": {
+      "datei": "5gub.cif",
+      "kette": "B",
+      "zustand": "gcd*2_unklar"
+    },
+    "5gub C": {
+      "datei": "5gub.cif",
+      "kette": "C",
+      "zustand": "gcd*2_unklar"
+    },
+    "5gx6 A": {
+      "datei": "5gx6.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5gx6 B": {
+      "datei": "5gx6.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5gx6 C": {
+      "datei": "5gx6.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "5gx7 A": {
+      "datei": "5gx7.cif",
+      "kette": "A",
+      "zustand": "gcd*2_unklar"
+    },
+    "5gx7 B": {
+      "datei": "5gx7.cif",
+      "kette": "B",
+      "zustand": "gcd*2_unklar"
+    },
+    "5gx7 C": {
+      "datei": "5gx7.cif",
+      "kette": "C",
+      "zustand": "gcd*2_unklar"
+    },
+    "5gx8 A": {
+      "datei": "5gx8.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5gx8 B": {
+      "datei": "5gx8.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5xs8 A": {
+      "datei": "5xs8.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6inz A": {
+      "datei": "6inz.cif",
+      "kette": "A",
+      "zustand": "gcd*2_unklar"
+    }
+  },
+  "referenz": "5gx8 A",
+  "holo": [
+    "5gub A",
+    "5gub B",
+    "5gub C",
+    "5gx7 A",
+    "5gx7 B",
+    "5gx7 C",
+    "6inz A"
+  ],
+  "null": [
+    "5gx8 A",
+    "5gx8 B",
+    "5gx6 A",
+    "5gx6 B",
+    "5gx6 C",
+    "5xs8 A"
+  ],
+  "ligand": "GCD",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3,
+  "ligand_oligo": "GCD*2"
+}

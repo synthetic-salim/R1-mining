@@ -1,0 +1,86 @@
+{
+  "name": "Q05586 / GLU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 293 Resten ab (haeufigste Laenge; Konstrukt deckt 293 von 938 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3bya B (24 Reste), 8zh7 A (384 Reste), 8zh7 D (384 Reste), 8zh7 G (384 Reste), 8zh7 J (384 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 9gic A A1ILQ, 9gid A A1ILT, 9gie A A1ILS, 9gie B A1ILS, 9gif A A1ILR. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 5h8f B, 5h8h B, 5h8n B, 5h8q B, 5i2k B, 5i2n B, 5kcj B, 5kdt B, 5tp9 B, 5tpa B, 9gib B, 9gig B, 9gj1 B, 9mul A, 9mum A, 9gic A, 9gid A, 9gie A, 9gie B, 9gif A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 20 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLU (15x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 293 Resten ab (haeufigste Laenge; Konstrukt deckt 293 von 938 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3bya B (24 Reste), 8zh7 A (384 Reste), 8zh7 D (384 Reste), 8zh7 G (384 Reste), 8zh7 J (384 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 9gic A A1ILQ, 9gid A A1ILT, 9gie A A1ILS, 9gie B A1ILS, 9gif A A1ILR. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 5h8f B, 5h8h B, 5h8n B, 5h8q B, 5i2k B, 5i2n B, 5kcj B, 5kdt B, 5tp9 B, 5tpa B, 9gib B, 9gig B, 9gj1 B, 9mul A, 9mum A, 9gic A, 9gid A, 9gie A, 9gie B, 9gif A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 20 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q05586_coords",
+  "ausgabe": "runs/sieb/q05586_composite.txt",
+  "strukturen": {
+    "5h8f B": {
+      "datei": "5h8f.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "5h8h B": {
+      "datei": "5h8h.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "5h8n B": {
+      "datei": "5h8n.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "5h8q B": {
+      "datei": "5h8q.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "5i2k B": {
+      "datei": "5i2k.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "5i2n B": {
+      "datei": "5i2n.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "5kcj B": {
+      "datei": "5kcj.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "5kdt B": {
+      "datei": "5kdt.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    }
+  },
+  "referenz": "5h8f B",
+  "holo": [
+    "5h8f B",
+    "5h8h B",
+    "5h8n B",
+    "5h8q B",
+    "5i2k B",
+    "5i2n B",
+    "5kcj B",
+    "5kdt B"
+  ],
+  "null": [
+    "5h8f B",
+    "5h8h B",
+    "5h8n B",
+    "5h8q B",
+    "5i2k B",
+    "5i2n B",
+    "5kcj B",
+    "5kdt B"
+  ],
+  "ligand": "GLU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

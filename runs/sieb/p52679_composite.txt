@@ -1,0 +1,72 @@
+=== P52679 / PCI (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4rpo A
+
+--- Inventur ---
+4rns A       frei_unklar  89-302 (214 CA)  HET: -
+4rns B       frei_unklar  90-302 (213 CA)  HET: -
+4rpn A       pci_unklar   89-307 (219 CA)  HET: PCI*96
+4rpn B       pci_unklar   89-307 (219 CA)  HET: PCI*96
+4rpn C       pci_unklar   90-306 (217 CA)  HET: PCI*96
+4rpn D       pci_unklar   89-306 (218 CA)  HET: PCI*96
+4rpo A       frei_unklar  89-307 (219 CA)  HET: DMS*4, GOL*12, T6C*40
+4rpo B       frei_unklar  89-307 (219 CA)  HET: DMS*4, GOL*12, T6C*40
+4rpo C       frei_unklar  90-306 (217 CA)  HET: DMS*4, GOL*12, T6C*40
+4rpo D       frei_unklar  89-306 (218 CA)  HET: DMS*4, GOL*12, T6C*40
+
+gemeinsame Reste: 213  (90-302)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4rpn B       pci_unklar       0.31     3.24
+4rpo B       frei_unklar      0.27     3.35
+4rns A       frei_unklar      0.26     3.81
+4rns B       frei_unklar      0.24     1.92
+4rpn D       pci_unklar       0.21     3.15
+4rpn C       pci_unklar       0.21     1.89
+4rpo D       frei_unklar      0.20     3.00
+4rpn A       pci_unklar       0.16     1.90
+4rpo C       frei_unklar      0.15     2.59
+4rpo A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4rpo A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          223 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.171   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.32   ab Rest 147
+  Nettoladung pH 7 -3.1   (-0.0141 je Rest)
+  pI               6.31 (EMBOSS)   5.93 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.1 %
+  hydrophob        42.6 %   laengste Folge 5
+  geladen D/E/K/R  22.9 %
+  Cysteine         2
+  max KD N-Term    +0.78   15er-Fenster ab Rest 17
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode PCI (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4rpn A, 4rpn B, 4rpn C, 4rpn D. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 8 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

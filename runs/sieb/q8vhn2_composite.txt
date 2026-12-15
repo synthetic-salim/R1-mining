@@ -1,0 +1,63 @@
+=== Q8VHN2 / DSN (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2rca A
+
+--- Inventur ---
+2rca A       frei_unklar  4-285 (282 CA)  HET: GLY*10, GOL*6
+2rca B       frei_unklar  4-285 (282 CA)  HET: GLY*10, GOL*6
+2rcb A       dsn_unklar   4-285 (282 CA)  HET: DSN*14, GOL*6
+2rcb B       dsn_unklar   4-285 (282 CA)  HET: DSN*14, GOL*6
+
+gemeinsame Reste: 282  (4-285)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2rcb B       dsn_unklar       0.25     5.46
+2rca B       frei_unklar      0.24     5.29
+2rcb A       dsn_unklar       0.06     0.74
+2rca A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.9
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2rca A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          292 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.134   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.06   ab Rest 106
+  Nettoladung pH 7 -0.8   (-0.0028 je Rest)
+  pI               6.84 (EMBOSS)   6.38 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.3 %
+  hydrophob        42.5 %   laengste Folge 7
+  geladen D/E/K/R  21.6 %
+  Cysteine         7
+  max KD N-Term    +0.79   15er-Fenster ab Rest 6
+  Hinweise:
+    - pI 6.8 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 7 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode DSN (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2rcb A, 2rcb B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0
+                   beladen-offene Ketten -- zweite Sorte ist die
+                   Regel-6-Kontrolle

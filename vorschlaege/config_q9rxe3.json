@@ -1,0 +1,78 @@
+{
+  "name": "Q9RXE3 / 3HB (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6o9a A, 6o9a B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode 3HB (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6o9a A, 6o9a B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9RXE3_coords",
+  "ausgabe": "runs/sieb/q9rxe3_composite.txt",
+  "strukturen": {
+    "2i6e A": {
+      "datei": "2i6e.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2i6e B": {
+      "datei": "2i6e.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2i6e C": {
+      "datei": "2i6e.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "2i6e D": {
+      "datei": "2i6e.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "2i6e E": {
+      "datei": "2i6e.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "2i6e F": {
+      "datei": "2i6e.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    },
+    "6o9a A": {
+      "datei": "6o9a.cif",
+      "kette": "A",
+      "zustand": "3hb_unklar"
+    },
+    "6o9a B": {
+      "datei": "6o9a.cif",
+      "kette": "B",
+      "zustand": "3hb_unklar"
+    }
+  },
+  "referenz": "2i6e A",
+  "holo": [
+    "6o9a A",
+    "6o9a B"
+  ],
+  "null": [
+    "2i6e A",
+    "2i6e B",
+    "2i6e C",
+    "2i6e D",
+    "2i6e E",
+    "2i6e F"
+  ],
+  "ligand": "3HB",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

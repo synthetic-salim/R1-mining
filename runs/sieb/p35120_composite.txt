@@ -1,0 +1,79 @@
+=== P35120 / 6DB (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4pow A
+
+--- Inventur ---
+4pow A       frei_unklar  28-281 (254 CA)  HET: EDO*24, OP1*40
+4pow B       frei_unklar  28-281 (254 CA)  HET: EDO*24, OP1*40
+4pp0 A       frei_unklar  28-281 (254 CA)  HET: EDO*40, OP1*40, PEG*21
+4pp0 B       frei_unklar  28-282 (255 CA)  HET: EDO*40, OP1*40, PEG*21
+5ito A       6db_unklar   27-281 (255 CA)  HET: 1PE*16, 6DB*34, EDO*12, PEG*7, TOE*22
+5ito B       6db_unklar   28-282 (255 CA)  HET: 1PE*16, 6DB*34, EDO*12, PEG*7, TOE*22
+5itp A       6db_unklar   28-281 (254 CA)  HET: 6DB*34, EDO*28, PEG*7
+5itp B       6db_unklar   28-281 (254 CA)  HET: 6DB*34, EDO*28, PEG*7
+5ot8 A       6db_unklar   27-282 (256 CA)  HET: 6DB*34, CL*9, EDO*12, PEG*7, SO4*5
+5ot8 B       6db_unklar   28-282 (255 CA)  HET: 6DB*34, CL*9, EDO*12, PEG*7, SO4*5
+5ovz A       frei_unklar  27-285 (259 CA)  HET: 2W2*42, EDO*24, NA*7, PEG*14
+5ovz B       frei_unklar  28-283 (256 CA)  HET: 2W2*42, EDO*24, NA*7, PEG*14
+
+gemeinsame Reste: 254  (28-281)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5ot8 B       6db_unklar       0.25     1.66
+5ot8 A       6db_unklar       0.21     1.05
+5ovz B       frei_unklar      0.19     1.72
+5itp B       6db_unklar       0.18     1.67
+5ito B       6db_unklar       0.18     1.46
+5ito A       6db_unklar       0.17     1.51
+4pow B       frei_unklar      0.16     1.94
+4pp0 B       frei_unklar      0.16     1.91
+5ovz A       frei_unklar      0.14     1.26
+5itp A       6db_unklar       0.13     1.06
+4pp0 A       frei_unklar      0.10     1.14
+4pow A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4pow A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          265 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.254   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.03   ab Rest 56
+  Nettoladung pH 7 -0.4   (-0.0014 je Rest)
+  pI               6.89 (EMBOSS)   6.41 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     20.8 %
+  hydrophob        42.3 %   laengste Folge 6
+  geladen D/E/K/R  24.2 %
+  Cysteine         2
+  max KD N-Term    +0.44   15er-Fenster ab Rest 25
+  Hinweise:
+    - pI 6.9 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 6DB (6x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 5ito A, 5ito B, 5itp A, 5itp B, 5ot8 A, 5ot8
+                   B. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das). Siebfassung: 14 leere Ketten
+                   auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen
+                   Befund die Config von Hand mit allen Eintraegen neu
+                   bauen.

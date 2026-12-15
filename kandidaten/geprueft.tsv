@@ -1,0 +1,33 @@
+Config	Signal	Urteil	Reste	Flaeche	Durchm	eigen_max	Ligandabstand	beweglich	Gruende
+config_q9kua3.json	2.97	BRAUCHBAR	14	860	22.2	21.93	3.6-12.2	25.0	roh verkettet
+config_d1awe0.json	2.86	BRAUCHBAR	9	534	14.7	12.30		22.0	roh verkettet
+config_p23847.json	2.79	BRAUCHBAR	9	562	18.6	20.81	12.7-16.5	17.0	roh verkettet
+config_q5f9m1.json	2.66	BRAUCHBAR	20	1258	23.7	20.63	4.0-11.6	23.0	
+config_q9wxn8.json	2.47	VERWORFEN	7	404	21.3	6.46	4.9-17.5	14.0	roh verkettet; zu klein (404 A^2)
+config_p0aeq3.json	2.32	BRAUCHBAR	13	561	24.6	15.82	3.9-11.1	22.0	
+config_q9x0t1.json	2.21	VERWORFEN	6	325	12.4	11.63	5.1-14.0	17.0	zu klein (325 A^2)
+config_q9s5y1.json	2.18	VERWORFEN	5	233	10.8	12.71	5.0-11.7	16.0	zu klein (233 A^2)
+config_p23843.json	2.15	BRAUCHBAR	9	571	18.4	18.39	6.8-12.7	19.0	roh verkettet
+config_p0a4f8.json	2.08	BRAUCHBAR	10	691	15.2	14.56	4.9-11.1	21.0	
+config_o31518.json	1.99	VERWORFEN	5	324	12.1	12.36		14.0	zu klein (324 A^2)
+config_q9i6j1.json	1.96	VERWORFEN	8	441	17.3	12.29	4.3-11.9	18.0	zu klein (441 A^2)
+config_q2fve7.json	1.93	BRAUCHBAR	9	532	18.8	11.73	8.1-21.3	18.0	roh verkettet
+config_q9kwt5.json	1.88	VERWORFEN	5	318	12.7	8.31		12.0	zu klein (318 A^2)
+config_q5sld7.json	1.84	VERWORFEN	8	293	13.5	16.76	6.0-11.1	17.0	roh verkettet; zu klein (293 A^2)
+config_p37387.json	1.78	BRAUCHBAR	11	504	25.1	11.35	7.0-16.1	16.0	roh verkettet
+config_o75787.json	1.74	VERWORFEN	4	296	11.7	8.08	14.3-16.7	14.0	zu klein (296 A^2)
+config_g4fgn8.json	1.68	VERWORFEN	4	198	12.4	1.73	4.7-8.8	14.0	roh verkettet; zu klein (198 A^2)
+config_q9jpg4.json	1.62	BRAUCHBAR	11	568	22.9	11.50	4.6-13.1	20.0	
+config_q9i6j0.json	1.61	BRAUCHBAR	11	536	19.9	11.20	4.9-11.8	20.0	
+config_q9x0v3.json	1.53	BRAUCHBAR	13	755	24.9	11.54	3.5-13.5	18.0	roh verkettet
+config_q27gr2.json	1.48	BRAUCHBAR	11	586	25.6	10.92	5.5-20.3	17.0	roh verkettet
+config_q76bu9.json	1.46	BRAUCHBAR	12	814	22.4	9.92	5.6-13.3	20.0	
+config_p02787.json	2.71	BRAUCHBAR	16	990	23.3	22.26	58.0-71.8	28.0	roh verkettet
+config_q9kwt6.json	2.20	VERWORFEN	7	496	15.9	10.51	7.8-15.4	23.0	roh verkettet; zu klein (496 A^2)
+config_a0abm6n567.json	2.11	BRAUCHBAR	9	613	18.4	8.22	22.2-28.1	26.0	roh verkettet
+config_q8ttz5.json	2.00	BRAUCHBAR	13	650	26.5	12.00	4.4-15.6	16.0	roh verkettet
+config_o29280.json	1.99	VERWORFEN	8	467	19.3	18.54	7.9-10.8	20.0	roh verkettet; zu klein (467 A^2)
+config_a3n294.json	1.98	VERWORFEN	8	442	19.3	14.21	3.9-11.8	13.0	roh verkettet; zu klein (442 A^2)
+config_p02911.json	1.89	BRAUCHBAR	16	710	21.1	14.05	4.8-11.5	25.0	
+config_a0a822va67.json	1.84	VERWORFEN	8	412	17.6	11.14	4.9-10.5	21.0	roh verkettet; zu klein (412 A^2)
+config_q63226.json	1.48	BRAUCHBAR	11	591	20.6	11.43	7.8-13.2	17.0	

@@ -1,0 +1,217 @@
+=== P23843 / A1JHR (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3tch A
+
+--- Inventur ---
+3tcf A       frei_unklar  27-543 (517 CA)  HET: -
+3tcf B       frei_unklar  27-543 (517 CA)  HET: -
+3tcf C       frei_unklar  27-543 (517 CA)  HET: -
+3tcf D       frei_unklar  27-543 (517 CA)  HET: -
+3tcf E       frei_unklar  27-543 (517 CA)  HET: -
+3tch A       frei_offen   27-543 (517 CA)  HET: -
+9rd1 A       a1jhr_unklar 27-543 (517 CA)  HET: A1JHR*80, BU3*6, EDO*12, GOL*6
+9rd1 B       a1jhr_unklar 27-543 (517 CA)  HET: A1JHR*80, BU3*6, EDO*12, GOL*6
+9rd1 C       a1jhr_unklar 27-543 (517 CA)  HET: A1JHR*80, BU3*6, EDO*12, GOL*6
+9rd1 D       a1jhr_unklar 27-543 (517 CA)  HET: A1JHR*80, BU3*6, EDO*12, GOL*6
+
+gemeinsame Reste: 517  (27-543)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+9rd1 C       a1jhr_unklar     2.15    19.56
+9rd1 D       a1jhr_unklar     2.14    19.52
+9rd1 B       a1jhr_unklar     2.14    19.47
+9rd1 A       a1jhr_unklar     2.14    19.48
+3tcf D       frei_unklar      2.11    19.30
+3tcf A       frei_unklar      2.11    19.45
+3tcf E       frei_unklar      2.10    19.33
+3tcf C       frei_unklar      2.09    19.32
+3tcf B       frei_unklar      2.09    19.45
+3tch A       frei_offen       0.00     0.00
+
+Signal/Rauschen: 2.5
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3tch A, < 10.0 A in allen holo-Ketten
+
+78 Paare:
+     50 <->   428    28.2 ->   9.8 A   (-18.4)
+     50 <->   425    27.0 ->   9.2 A   (-17.7)
+     50 <->   424    23.2 ->   5.7 A   (-17.6)
+     48 <->   424    24.8 ->   7.4 A   (-17.3)
+     50 <->   427    25.9 ->   9.0 A   (-16.9)
+     49 <->   424    24.2 ->   7.2 A   (-16.9)
+     48 <->   422    25.1 ->   8.4 A   (-16.7)
+     48 <->   423    23.1 ->   7.0 A   (-16.2)
+    251 <->   423    25.6 ->   9.9 A   (-15.7)
+     51 <->   424    24.8 ->   9.4 A   (-15.3)
+     47 <->   422    23.4 ->   8.2 A   (-15.2)
+     47 <->   423    21.5 ->   6.3 A   (-15.2)
+     47 <->   424    23.7 ->   8.6 A   (-15.0)
+     49 <->   423    22.9 ->   7.9 A   (-15.0)
+    252 <->   393    24.6 ->   9.7 A   (-14.8)
+    253 <->   393    20.8 ->   6.1 A   (-14.7)
+     50 <->   423    22.5 ->   8.1 A   (-14.4)
+    253 <->   422    23.2 ->   8.8 A   (-14.4)
+    253 <->   392    22.3 ->   8.6 A   (-13.8)
+    254 <->   393    21.2 ->   7.5 A   (-13.7)
+     47 <->   392    23.1 ->   9.4 A   (-13.6)
+     47 <->   393    22.2 ->   8.7 A   (-13.4)
+    253 <->   423    22.0 ->   8.6 A   (-13.4)
+     46 <->   423    22.4 ->   9.2 A   (-13.2)
+    254 <->   394    18.1 ->   5.2 A   (-12.8)
+    252 <->   394    21.8 ->   9.1 A   (-12.7)
+    253 <->   394    18.0 ->   5.3 A   (-12.7)
+     46 <->   393    22.3 ->   9.8 A   (-12.5)
+    134 <->   461    17.9 ->   5.5 A   (-12.4)
+    134 <->   431    21.0 ->   8.8 A   (-12.2)
+    133 <->   461    20.0 ->   7.9 A   (-12.1)
+     61 <->   423    21.8 ->  10.0 A   (-11.9)
+    132 <->   461    20.6 ->   9.1 A   (-11.5)
+     57 <->   424    21.5 ->  10.0 A   (-11.5)
+     58 <->   462    19.5 ->   8.1 A   (-11.4)
+    134 <->   463    20.9 ->   9.5 A   (-11.4)
+    254 <->   395    16.9 ->   5.6 A   (-11.3)
+    257 <->   395    20.7 ->   9.5 A   (-11.2)
+    134 <->   460    20.2 ->   9.1 A   (-11.1)
+    255 <->   394    17.9 ->   6.8 A   (-11.1)
+    134 <->   462    17.1 ->   6.2 A   (-10.9)
+    256 <->   394    20.0 ->   9.2 A   (-10.9)
+     59 <->   427    19.5 ->   8.7 A   (-10.8)
+     58 <->   427    19.6 ->   8.8 A   (-10.8)
+    256 <->   395    17.9 ->   7.2 A   (-10.7)
+     46 <->   394    19.6 ->   8.9 A   (-10.7)
+    254 <->   397    20.6 ->  10.0 A   (-10.6)
+    135 <->   461    16.8 ->   6.3 A   (-10.5)
+     47 <->   394    19.9 ->   9.4 A   (-10.5)
+    136 <->   461    16.6 ->   6.2 A   (-10.4)
+    255 <->   395    16.3 ->   6.1 A   (-10.2)
+    136 <->   460    18.4 ->   8.3 A   (-10.1)
+    133 <->   462    19.8 ->   9.8 A   (-10.0)
+    152 <->   459    19.4 ->   9.4 A   (-10.0)
+    151 <->   459    19.5 ->   9.6 A   (-9.9)
+    134 <->   428    19.7 ->   9.9 A   (-9.8)
+    135 <->   460    18.5 ->   8.8 A   (-9.8)
+    253 <->   395    17.6 ->   7.9 A   (-9.7)
+    137 <->   459    17.7 ->   8.1 A   (-9.6)
+     59 <->   424    18.9 ->   9.5 A   (-9.4)
+    135 <->   462    16.0 ->   6.7 A   (-9.3)
+    254 <->   396    17.4 ->   8.3 A   (-9.0)
+    255 <->   396    16.0 ->   7.2 A   (-8.8)
+    256 <->   396    17.8 ->   9.1 A   (-8.7)
+     59 <->   423    17.5 ->   9.2 A   (-8.3)
+    136 <->   462    16.7 ->   8.5 A   (-8.2)
+    253 <->   396    17.9 ->   9.8 A   (-8.1)
+    273 <->   394    16.4 ->   9.1 A   (-7.3)
+    138 <->   460    15.5 ->   8.4 A   (-7.1)
+    273 <->   397    16.6 ->   9.9 A   (-6.7)
+    274 <->   332    15.7 ->   9.2 A   (-6.5)
+     60 <->   442    15.7 ->   9.2 A   (-6.4)
+    148 <->   459    16.1 ->   9.7 A   (-6.3)
+    137 <->   455    15.2 ->   9.0 A   (-6.3)
+    137 <->   454    15.3 ->   9.1 A   (-6.2)
+     59 <->   441    16.0 ->   9.9 A   (-6.1)
+    151 <->   461    15.8 ->   9.8 A   (-6.0)
+    273 <->   395    15.4 ->   9.5 A   (-6.0)
+
+--- SASA (in 9rd1 A, Schwelle 20.0 A^2) ---
+     46     12.7 A^2   <- verworfen
+     47     17.3 A^2   <- verworfen
+     48     19.7 A^2   <- verworfen
+     49      4.5 A^2   <- verworfen
+     50     51.0 A^2
+     51     21.5 A^2
+     57      4.2 A^2   <- verworfen
+     58     39.9 A^2
+     59      6.0 A^2   <- verworfen
+     60     60.0 A^2
+     61     13.3 A^2   <- verworfen
+    132     73.8 A^2
+    133      7.5 A^2   <- verworfen
+    134     21.7 A^2
+    135      4.8 A^2   <- verworfen
+    136     14.4 A^2   <- verworfen
+    137      4.3 A^2   <- verworfen
+    138      1.8 A^2   <- verworfen
+    148     78.0 A^2
+    151     41.8 A^2
+    152    112.1 A^2
+    251     28.8 A^2
+    252     23.9 A^2
+    253     24.8 A^2
+    254     32.5 A^2
+    255      9.6 A^2   <- verworfen
+    256     37.4 A^2
+    257     51.3 A^2
+    273     20.5 A^2
+    274      3.8 A^2   <- verworfen
+    332      3.6 A^2   <- verworfen
+    392     15.4 A^2   <- verworfen
+    393     45.5 A^2
+    394      9.7 A^2   <- verworfen
+    395     51.4 A^2
+    396      9.7 A^2   <- verworfen
+    397     14.0 A^2   <- verworfen
+    422    110.2 A^2
+    423     43.9 A^2
+    424     93.9 A^2
+    425     66.2 A^2
+    427     11.9 A^2   <- verworfen
+    428     75.3 A^2
+    431     63.7 A^2
+    441     33.3 A^2
+    442     35.0 A^2
+    454     10.3 A^2   <- verworfen
+    455      1.7 A^2   <- verworfen
+    459     97.0 A^2
+    460     12.5 A^2   <- verworfen
+    461     29.8 A^2
+    462     14.5 A^2   <- verworfen
+    463     17.2 A^2   <- verworfen
+
+28 exponierte Reste, 1464 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 28 Reste  [50, 51, 58, 60, 132, 134, 148, 151, 152, 251, 252, 253, 254, 256, 257, 273, 393, 395, 422, 423, 424, 425, 428, 431, 441, 442, 459, 461]
+      Patchflaeche: 1464 A^2   (Durchmesser 45.0 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 136 Reste, davon 21 % beweglich
+      Footprintflaeche: 4433 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu A1JHR: 3.7 - 22.1 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 50, 51, 58, 60, 132, 134, 148, 151, 152, 251, 252, 253, 254, 256, 257, 273, 393, 395, 422, 423, 424, 425, 428, 431, 441, 442, 459, 461  (28 Reste, 1464 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          522 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.543   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.68   ab Rest 375
+  Nettoladung pH 7 -4.2   (-0.0081 je Rest)
+  pI               6.52 (EMBOSS)   6.08 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.0 %
+  hydrophob        39.8 %   laengste Folge 5
+  geladen D/E/K/R  23.4 %
+  Cysteine         2
+  max KD N-Term    +0.40   15er-Fenster ab Rest 2
+  Hinweise:
+    - pI 6.5 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode A1JHR (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 9rd1 A, 9rd1 B, 9rd1 C, 9rd1 D. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 17 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

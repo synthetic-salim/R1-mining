@@ -1,0 +1,128 @@
+=== O31518 / GAD*3 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4r6k A
+
+--- Inventur ---
+4r6k A       frei_offen   11-406 (396 CA)  HET: NA*1
+5z6b A       gad*3_unklar 14-406 (393 CA)  HET: GAD*11, GAL*11, RAM*11
+5z6c A       frei_unklar  14-406 (376 CA)  HET: -
+
+gemeinsame Reste: 376  (14-406)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5z6b A       gad*3_unklar     1.99    16.25
+5z6c A       frei_unklar      1.17    10.01
+4r6k A       frei_offen       0.00     0.00
+
+Signal/Rauschen: 2.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4r6k A, < 10.0 A in allen holo-Ketten
+
+28 Paare:
+     23 <->   262    21.3 ->   8.9 A   (-12.4)
+     24 <->   262    19.5 ->   7.8 A   (-11.7)
+     24 <->   259    19.3 ->   8.4 A   (-10.9)
+     24 <->   261    17.3 ->   7.0 A   (-10.3)
+     24 <->   258    15.6 ->   5.4 A   (-10.2)
+     22 <->   259    19.5 ->   9.4 A   (-10.1)
+     23 <->   261    19.6 ->   9.6 A   (-10.0)
+     24 <->   260    19.5 ->   9.6 A   (-10.0)
+     23 <->   258    17.5 ->   7.9 A   (-9.6)
+     56 <->   368    18.9 ->   9.5 A   (-9.4)
+     25 <->   258    16.2 ->   7.1 A   (-9.2)
+     81 <->   369    18.1 ->   9.7 A   (-8.4)
+     22 <->   258    15.8 ->   7.4 A   (-8.4)
+     81 <->   368    15.3 ->   7.1 A   (-8.2)
+     24 <->   255    17.4 ->  10.0 A   (-7.4)
+     24 <->   257    15.7 ->   8.3 A   (-7.4)
+     21 <->   258    16.6 ->   9.2 A   (-7.4)
+     25 <->   255    16.9 ->   9.7 A   (-7.2)
+     22 <->   255    16.8 ->   9.6 A   (-7.2)
+     79 <->   368    17.0 ->   9.9 A   (-7.1)
+     21 <->   255    16.4 ->   9.5 A   (-6.9)
+     25 <->   257    16.0 ->   9.3 A   (-6.6)
+     77 <->   178    16.0 ->   9.6 A   (-6.4)
+     79 <->   367    15.7 ->   9.4 A   (-6.3)
+     77 <->   371    15.0 ->   8.8 A   (-6.2)
+     78 <->   366    15.2 ->   9.1 A   (-6.1)
+     77 <->   179    15.8 ->   9.9 A   (-5.8)
+     80 <->   368    15.2 ->   9.5 A   (-5.7)
+
+--- SASA (in 5z6b A, Schwelle 20.0 A^2) ---
+     21     15.6 A^2   <- verworfen
+     22      7.6 A^2   <- verworfen
+     23     84.2 A^2
+     24     10.7 A^2   <- verworfen
+     25     16.1 A^2   <- verworfen
+     56     22.1 A^2
+     77     11.3 A^2   <- verworfen
+     78     30.8 A^2
+     79      0.0 A^2   <- verworfen
+     80      4.8 A^2   <- verworfen
+     81     45.9 A^2
+    178     32.3 A^2
+    179     40.4 A^2
+    255     62.5 A^2
+    257      2.4 A^2   <- verworfen
+    258      1.2 A^2   <- verworfen
+    259      4.2 A^2   <- verworfen
+    260     23.7 A^2
+    261    104.8 A^2
+    262     48.6 A^2
+    366      8.5 A^2   <- verworfen
+    367      1.1 A^2   <- verworfen
+    368     26.2 A^2
+    369     78.7 A^2
+    371     26.6 A^2
+
+13 exponierte Reste, 627 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 8 Reste  [56, 78, 81, 178, 179, 368, 369, 371]
+      Patchflaeche: 303 A^2   (Durchmesser 17.2 A, Flaeche unter ~500, zu klein)
+      Footprint: 54 Reste, davon 15 % beweglich
+      Footprintflaeche: 1890 A^2   (Scaffold-Paratop deckt typisch 700-900)
+  Patch 2: 5 Reste  [23, 255, 260, 261, 262]
+      Patchflaeche: 324 A^2   (Durchmesser 12.1 A, Flaeche unter ~500, zu klein)
+      Footprint: 36 Reste, davon 14 % beweglich
+      Footprintflaeche: 1130 A^2   (Scaffold-Paratop deckt typisch 700-900)
+
+=== Epitop-Kandidaten ===
+Patch 1: 56, 78, 81, 178, 179, 368, 369, 371  (8 Reste, 303 A^2)
+Patch 2: 23, 255, 260, 261, 262  (5 Reste, 324 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          427 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.538   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +2.27   ab Rest 4
+  Nettoladung pH 7 -8.9   (-0.0208 je Rest)
+  pI               5.08 (EMBOSS)   5.31 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.2 %
+  hydrophob        40.3 %   laengste Folge 7
+  geladen D/E/K/R  27.6 %
+  Cysteine         3
+  max KD N-Term    +2.67   15er-Fenster ab Rest 4
+  Hinweise:
+    - N-Terminus hydrophob: KD +2.67 im 15er-Fenster ab Rest 4 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GAD*3 (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 5z6b A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). null hat nur 2 Ketten,
+                   Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene
+                   Ketten -- zweite Sorte ist die Regel-6-Kontrolle

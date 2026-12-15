@@ -1,0 +1,58 @@
+{
+  "name": "Q831K8 / MSE (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4ef1 A, 4ef1 B, 4ef2 A, 4ef2 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode MSE (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4ef1 A, 4ef1 B, 4ef2 A, 4ef2 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q831K8_coords",
+  "ausgabe": "runs/sieb/q831k8_composite.txt",
+  "strukturen": {
+    "4ef1 A": {
+      "datei": "4ef1.cif",
+      "kette": "A",
+      "zustand": "mse_unklar"
+    },
+    "4ef1 B": {
+      "datei": "4ef1.cif",
+      "kette": "B",
+      "zustand": "mse_unklar"
+    },
+    "4ef2 A": {
+      "datei": "4ef2.cif",
+      "kette": "A",
+      "zustand": "mse_unklar"
+    },
+    "4ef2 B": {
+      "datei": "4ef2.cif",
+      "kette": "B",
+      "zustand": "mse_unklar"
+    }
+  },
+  "referenz": "4ef1 A",
+  "holo": [
+    "4ef1 A",
+    "4ef1 B",
+    "4ef2 A",
+    "4ef2 B"
+  ],
+  "null": [
+    "4ef1 A",
+    "4ef1 B",
+    "4ef2 A",
+    "4ef2 B"
+  ],
+  "ligand": "MSE",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

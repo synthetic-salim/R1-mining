@@ -1,0 +1,41 @@
+{
+  "name": "Q837S0 / GLN (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4g4p A, 4zef A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer eine Nullverteilung.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLN (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4g4p A, 4zef A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer eine Nullverteilung."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q837S0_coords",
+  "ausgabe": "runs/sieb/q837s0_composite.txt",
+  "strukturen": {
+    "4g4p A": {
+      "datei": "4g4p.cif",
+      "kette": "A",
+      "zustand": "gln_unklar"
+    },
+    "4zef A": {
+      "datei": "4zef.cif",
+      "kette": "A",
+      "zustand": "gln_unklar"
+    }
+  },
+  "referenz": "4g4p A",
+  "holo": [
+    "4g4p A",
+    "4zef A"
+  ],
+  "null": [],
+  "ligand": "GLN",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

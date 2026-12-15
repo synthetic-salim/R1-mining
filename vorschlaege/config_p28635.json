@@ -1,0 +1,42 @@
+{
+  "name": "P28635 / MET (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4yah X. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 1 Ketten, Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode MET (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4yah X. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 1 Ketten, Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P28635_coords",
+  "ausgabe": "runs/sieb/p28635_composite.txt",
+  "strukturen": {
+    "4yah X": {
+      "datei": "4yah.cif",
+      "kette": "X",
+      "zustand": "met_unklar"
+    },
+    "6cvl E": {
+      "datei": "6cvl.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6cvl E",
+  "holo": [
+    "4yah X"
+  ],
+  "null": [
+    "6cvl E"
+  ],
+  "ligand": "MET",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

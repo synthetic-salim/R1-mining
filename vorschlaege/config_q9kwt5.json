@@ -1,0 +1,91 @@
+{
+  "name": "Q9KWT5 / BEM*2 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4tqu Q, 4xig Q, 5h71 A, 5h71 B, 6jhx A, 6jhx B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode BEM*2 (6x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4tqu Q, 4xig Q, 5h71 A, 5h71 B, 6jhx A, 6jhx B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9KWT5_coords",
+  "ausgabe": "runs/sieb/q9kwt5_composite.txt",
+  "strukturen": {
+    "1kwh A": {
+      "datei": "1kwh.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4tqu Q": {
+      "datei": "4tqu.cif",
+      "kette": "Q",
+      "zustand": "bem*2_unklar"
+    },
+    "4xig Q": {
+      "datei": "4xig.cif",
+      "kette": "Q",
+      "zustand": "bem*2_unklar"
+    },
+    "4xtc Q": {
+      "datei": "4xtc.cif",
+      "kette": "Q",
+      "zustand": "frei_unklar"
+    },
+    "5h6u A": {
+      "datei": "5h6u.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5h6u B": {
+      "datei": "5h6u.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5h71 A": {
+      "datei": "5h71.cif",
+      "kette": "A",
+      "zustand": "bem*2_unklar"
+    },
+    "5h71 B": {
+      "datei": "5h71.cif",
+      "kette": "B",
+      "zustand": "bem*2_unklar"
+    },
+    "6jhx A": {
+      "datei": "6jhx.cif",
+      "kette": "A",
+      "zustand": "bem*2_unklar"
+    },
+    "6jhx B": {
+      "datei": "6jhx.cif",
+      "kette": "B",
+      "zustand": "bem*2_unklar"
+    }
+  },
+  "referenz": "1kwh A",
+  "holo": [
+    "4tqu Q",
+    "4xig Q",
+    "5h71 A",
+    "5h71 B",
+    "6jhx A",
+    "6jhx B"
+  ],
+  "null": [
+    "1kwh A",
+    "5h6u A",
+    "5h6u B",
+    "4xtc Q"
+  ],
+  "ligand": "BEM",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3,
+  "ligand_oligo": "BEM*2"
+}

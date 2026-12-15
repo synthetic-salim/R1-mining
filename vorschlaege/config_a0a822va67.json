@@ -1,0 +1,82 @@
+{
+  "name": "A0A822VA67 / MO0 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5l9i A SNW, 5l9i B SNW, 5l9l A GOP, 5l9l B GOP. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 5l9g A, 5l9g B, 5l9i A, 5l9i B, 5l9l A, 5l9l B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode MO0 (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5l9i A SNW, 5l9i B SNW, 5l9l A GOP, 5l9l B GOP. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 5l9g A, 5l9g B, 5l9i A, 5l9i B, 5l9l A, 5l9l B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A0A822VA67_coords",
+  "ausgabe": "runs/sieb/a0a822va67_composite.txt",
+  "strukturen": {
+    "5l9g A": {
+      "datei": "5l9g.cif",
+      "kette": "A",
+      "zustand": "mo0_unklar"
+    },
+    "5l9g B": {
+      "datei": "5l9g.cif",
+      "kette": "B",
+      "zustand": "mo0_unklar"
+    },
+    "5l9i A": {
+      "datei": "5l9i.cif",
+      "kette": "A",
+      "zustand": "snw_unklar"
+    },
+    "5l9i B": {
+      "datei": "5l9i.cif",
+      "kette": "B",
+      "zustand": "snw_unklar"
+    },
+    "5l9l A": {
+      "datei": "5l9l.cif",
+      "kette": "A",
+      "zustand": "gop_unklar"
+    },
+    "5l9l B": {
+      "datei": "5l9l.cif",
+      "kette": "B",
+      "zustand": "gop_unklar"
+    },
+    "5l9p A": {
+      "datei": "5l9p.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5l9p B": {
+      "datei": "5l9p.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "5l9p A",
+  "holo": [
+    "5l9g A",
+    "5l9g B",
+    "5l9i A",
+    "5l9i B",
+    "5l9l A",
+    "5l9l B"
+  ],
+  "null": [
+    "5l9g A",
+    "5l9g B",
+    "5l9i A",
+    "5l9i B",
+    "5l9l A",
+    "5l9l B"
+  ],
+  "ligand": "MO0",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

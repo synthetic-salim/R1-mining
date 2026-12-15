@@ -1,0 +1,42 @@
+{
+  "name": "Q8PHQ1 / MPO (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ksx A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 1 Ketten, Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode MPO (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ksx A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 1 Ketten, Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q8PHQ1_coords",
+  "ausgabe": "runs/sieb/q8phq1_composite.txt",
+  "strukturen": {
+    "3ksj A": {
+      "datei": "3ksj.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3ksx A": {
+      "datei": "3ksx.cif",
+      "kette": "A",
+      "zustand": "mpo_unklar"
+    }
+  },
+  "referenz": "3ksj A",
+  "holo": [
+    "3ksx A"
+  ],
+  "null": [
+    "3ksj A"
+  ],
+  "ligand": "MPO",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

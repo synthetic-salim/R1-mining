@@ -1,0 +1,78 @@
+{
+  "name": "Q5SHV2 / BCT (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3wae A, 3wae B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 16 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode BCT (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3wae A, 3wae B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 16 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q5SHV2_coords",
+  "ausgabe": "runs/sieb/q5shv2_composite.txt",
+  "strukturen": {
+    "3wae A": {
+      "datei": "3wae.cif",
+      "kette": "A",
+      "zustand": "bct_unklar"
+    },
+    "3wae B": {
+      "datei": "3wae.cif",
+      "kette": "B",
+      "zustand": "bct_unklar"
+    },
+    "3waf A": {
+      "datei": "3waf.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3waf B": {
+      "datei": "3waf.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4elo A": {
+      "datei": "4elo.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "4elo B": {
+      "datei": "4elo.cif",
+      "kette": "B",
+      "zustand": "frei_offen"
+    },
+    "4elq A": {
+      "datei": "4elq.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4elq B": {
+      "datei": "4elq.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3waf A",
+  "holo": [
+    "3wae A",
+    "3wae B"
+  ],
+  "null": [
+    "3waf A",
+    "3waf B",
+    "4elq A",
+    "4elq B",
+    "4elo A",
+    "4elo B"
+  ],
+  "ligand": "BCT",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

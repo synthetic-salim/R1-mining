@@ -1,0 +1,91 @@
+{
+  "name": "P42262 / GLU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 263 Resten ab (haeufigste Laenge; Konstrukt deckt 263 von 883 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 2wjw A (388 Reste), 2wjx A (388 Reste), 2wjx B (388 Reste), 2wjx C (388 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3r7x A QSN, 3ua8 A 08W, 5zg2 A 9C0,ZK1, 5zg2 B ZK1, 8i0b B NXO. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2xhd A, 2xhd B, 3r7x B, 3rn8 A, 3rn8 B, 3rn8 C, 3rnn A, 3rnn B, 3rnn C, 5h8s A, 5h8s B, 5h8s C, 5ybf A, 5ybf B, 5ybf C, 5ybf D, 5ybf E, 5ybf F, 5ybg A, 5ybg B, 5ybg C, 5ybg D, 5ybg E, 5ybg F, 5zg0 A, 5zg0 B, 5zg0 C, 5zg0 D, 5zg0 E, 5zg0 F, 5zg1 A, 5zg1 B, 5zg3 A, 5zg3 B, 5zg3 C, 5zg3 D, 5zg3 E, 5zg3 F, 7f3o A, 7f3o B, 7f3o C, 7f3o D, 7f3o E, 7f3o F, 3r7x A, 3ua8 A, 5zg2 A, 5zg2 B, 8i0b B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 49 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLU (44x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 263 Resten ab (haeufigste Laenge; Konstrukt deckt 263 von 883 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 2wjw A (388 Reste), 2wjx A (388 Reste), 2wjx B (388 Reste), 2wjx C (388 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3r7x A QSN, 3ua8 A 08W, 5zg2 A 9C0,ZK1, 5zg2 B ZK1, 8i0b B NXO. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2xhd A, 2xhd B, 3r7x B, 3rn8 A, 3rn8 B, 3rn8 C, 3rnn A, 3rnn B, 3rnn C, 5h8s A, 5h8s B, 5h8s C, 5ybf A, 5ybf B, 5ybf C, 5ybf D, 5ybf E, 5ybf F, 5ybg A, 5ybg B, 5ybg C, 5ybg D, 5ybg E, 5ybg F, 5zg0 A, 5zg0 B, 5zg0 C, 5zg0 D, 5zg0 E, 5zg0 F, 5zg1 A, 5zg1 B, 5zg3 A, 5zg3 B, 5zg3 C, 5zg3 D, 5zg3 E, 5zg3 F, 7f3o A, 7f3o B, 7f3o C, 7f3o D, 7f3o E, 7f3o F, 3r7x A, 3ua8 A, 5zg2 A, 5zg2 B, 8i0b B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 49 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P42262_coords",
+  "ausgabe": "runs/sieb/p42262_composite.txt",
+  "strukturen": {
+    "2xhd A": {
+      "datei": "2xhd.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "2xhd B": {
+      "datei": "2xhd.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "3r7x B": {
+      "datei": "3r7x.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "3rn8 A": {
+      "datei": "3rn8.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3rn8 B": {
+      "datei": "3rn8.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "3rn8 C": {
+      "datei": "3rn8.cif",
+      "kette": "C",
+      "zustand": "glu_unklar"
+    },
+    "3rnn A": {
+      "datei": "3rnn.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3rnn B": {
+      "datei": "3rnn.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "8i0b A": {
+      "datei": "8i0b.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "8i0b A",
+  "holo": [
+    "2xhd A",
+    "2xhd B",
+    "3r7x B",
+    "3rn8 A",
+    "3rn8 B",
+    "3rn8 C",
+    "3rnn A",
+    "3rnn B"
+  ],
+  "null": [
+    "2xhd A",
+    "2xhd B",
+    "3r7x B",
+    "3rn8 A",
+    "3rn8 B",
+    "3rn8 C",
+    "3rnn A",
+    "3rnn B"
+  ],
+  "ligand": "GLU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,88 @@
+=== Q5HSJ4 / ATP (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4yb7 A
+
+--- Inventur ---
+4yb7 A       atp_unklar   4-299 (296 CA)  HET: ACY*4, ATP*372, MG*12, PO4*30
+4yb7 B       atp_unklar   4-299 (296 CA)  HET: ACY*4, ATP*372, MG*12, PO4*30
+4yb7 C       atp_unklar   4-299 (294 CA)  HET: ACY*4, ATP*372, MG*12, PO4*30
+4yb7 D       atp_unklar   4-299 (294 CA)  HET: ACY*4, ATP*372, MG*12, PO4*30
+4yb7 E       atp_unklar   5-299 (295 CA)  HET: ACY*4, ATP*372, MG*12, PO4*30
+4yb7 F       atp_unklar   4-299 (293 CA)  HET: ACY*4, ATP*372, MG*12, PO4*30
+4yb7 G       atp_unklar   5-299 (292 CA)  HET: ACY*4, ATP*372, MG*12, PO4*30
+4yb7 H       atp_unklar   4-299 (296 CA)  HET: ACY*4, ATP*372, MG*12, PO4*30
+
+gemeinsame Reste: 292  (5-299)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4yb7 C       atp_unklar       0.35     3.08
+4yb7 F       atp_unklar       0.29     2.69
+4yb7 E       atp_unklar       0.24     2.24
+4yb7 D       atp_unklar       0.23     1.72
+4yb7 B       atp_unklar       0.20     1.93
+4yb7 G       atp_unklar       0.20     2.13
+4yb7 H       atp_unklar       0.17     2.23
+4yb7 A       atp_unklar       0.00     0.00
+
+Signal/Rauschen: 2.1
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4yb7 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          300 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.194   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.25   ab Rest 59
+  Nettoladung pH 7 -0.9   (-0.0031 je Rest)
+  pI               6.68 (EMBOSS)   6.31 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     20.7 %
+  hydrophob        43.7 %   laengste Folge 4
+  geladen D/E/K/R  27.3 %
+  Cysteine         5
+  max KD N-Term    +0.50   15er-Fenster ab Rest 29
+  Hinweise:
+    - pI 6.7 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 5 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode ATP (14x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 300
+                   Resten ab (haeufigste Laenge), deshalb NICHT in der
+                   Config: 5ub9 A (226 Reste), 5ub9 B (226 Reste), 5ubg A
+                   (226 Reste), 5ubg B (226 Reste), 5ubh A (226 Reste),
+                   5ubh B (226 Reste), 5ubi A (226 Reste), 5ubi B (226
+                   Reste). Verkuerzte Konstrukte und Fusionen schneiden
+                   die gemeinsamen Reste fuer alle anderen mit weg (Regel
+                   2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen:
+                   4yb5 A HIS, 4yb5 B HIS, 4yb5 C HIS, 4yb5 D HIS, 4yb5 E
+                   HIS, 4yb5 F HIS, 4yb6 A AMP,HIS, 4yb6 B AMP,HIS, 4yb6
+                   C AMP,HIS, 4yb6 D AMP,HIS, 4yb6 E AMP,HIS, 4yb6 F
+                   AMP,HIS. Nach Regel 3 nicht in null -- vorlaeufig als
+                   holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   4yb7 A, 4yb7 B, 4yb7 C, 4yb7 D, 4yb7 E, 4yb7 F, 4yb7
+                   G, 4yb7 H, 4yb7 I, 4yb7 J, 4yb7 K, 4yb7 L, 4yb5 A,
+                   4yb5 B, 4yb5 C, 4yb5 D, 4yb5 E, 4yb5 F, 4yb6 A, 4yb6
+                   B, 4yb6 C, 4yb6 D, 4yb6 E, 4yb6 F. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 24 beladene Ketten auf 8 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

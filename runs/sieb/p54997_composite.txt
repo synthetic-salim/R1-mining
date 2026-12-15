@@ -1,0 +1,120 @@
+=== P54997 / OBP (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2de2 A
+
+--- Inventur ---
+2de2 A       frei_unklar  19-365 (347 CA)  HET: ACT*4, GOL*42
+2de3 A       obp_unklar   20-363 (344 CA)  HET: ACT*8, MG*1, OBP*32
+2de3 B       obp_unklar   18-364 (347 CA)  HET: ACT*8, MG*1, OBP*32
+2de4 A       frei_unklar  20-363 (344 CA)  HET: ACT*8, BPS*30
+2de4 B       frei_unklar  18-364 (347 CA)  HET: ACT*8, BPS*30
+
+gemeinsame Reste: 344  (20-363)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2de3 A       obp_unklar       0.84    12.00
+2de3 B       obp_unklar       0.84    11.96
+2de4 A       frei_unklar      0.80    11.83
+2de4 B       frei_unklar      0.77    11.82
+2de2 A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.9
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2de2 A, < 10.0 A in allen holo-Ketten
+
+25 Paare:
+     60 <->   197    19.9 ->   8.2 A   (-11.6)
+     57 <->   197    16.5 ->   6.3 A   (-10.2)
+     60 <->    72    18.8 ->   9.1 A   (-9.7)
+     27 <->    60    18.5 ->   9.1 A   (-9.4)
+     26 <->    60    17.6 ->   8.3 A   (-9.2)
+     60 <->    71    18.9 ->   9.7 A   (-9.2)
+     57 <->   191    15.5 ->   6.7 A   (-8.9)
+     59 <->    70    18.4 ->   9.6 A   (-8.8)
+     57 <->   192    16.0 ->   7.3 A   (-8.7)
+     57 <->   196    15.9 ->   7.4 A   (-8.5)
+     60 <->    70    15.7 ->   7.4 A   (-8.3)
+     25 <->    57    16.8 ->   9.0 A   (-7.8)
+     59 <->    68    16.1 ->   8.6 A   (-7.5)
+     24 <->    59    16.7 ->   9.3 A   (-7.4)
+     51 <->    57    16.6 ->   9.4 A   (-7.3)
+     54 <->   201    16.5 ->   9.2 A   (-7.2)
+     58 <->   191    15.3 ->   8.2 A   (-7.1)
+     56 <->    65    16.8 ->   9.8 A   (-7.0)
+     25 <->    59    16.0 ->   9.2 A   (-6.8)
+     56 <->    64    16.5 ->   9.9 A   (-6.6)
+     58 <->   197    16.0 ->   9.4 A   (-6.6)
+     56 <->   196    15.2 ->   8.7 A   (-6.5)
+     23 <->    59    16.2 ->   9.9 A   (-6.3)
+     51 <->    56    15.8 ->   9.6 A   (-6.1)
+     60 <->    69    15.3 ->   9.3 A   (-6.1)
+
+--- SASA (in 2de3 A, Schwelle 20.0 A^2) ---
+     23     37.7 A^2
+     24      8.3 A^2   <- verworfen
+     25      1.2 A^2   <- verworfen
+     26     10.8 A^2   <- verworfen
+     27     16.0 A^2   <- verworfen
+     51     43.8 A^2
+     54      2.2 A^2   <- verworfen
+     56     93.0 A^2
+     57      0.5 A^2   <- verworfen
+     58     67.4 A^2
+     59     12.7 A^2   <- verworfen
+     60     25.4 A^2
+     64     99.1 A^2
+     65     38.7 A^2
+     68      5.7 A^2   <- verworfen
+     69      0.6 A^2   <- verworfen
+     70      2.7 A^2   <- verworfen
+     71      0.6 A^2   <- verworfen
+     72      0.0 A^2   <- verworfen
+    191      4.8 A^2   <- verworfen
+    192    116.3 A^2
+    196     24.1 A^2
+    197     10.1 A^2   <- verworfen
+    201     68.4 A^2
+
+10 exponierte Reste, 614 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 10 Reste  [23, 51, 56, 58, 60, 64, 65, 192, 196, 201]
+      Patchflaeche: 614 A^2   (Durchmesser 21.9 A, Flaeche reicht)
+      Footprint: 57 Reste, davon 18 % beweglich
+      Footprintflaeche: 2381 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu OBP: 6.9 - 16.5 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 23, 51, 56, 58, 60, 64, 65, 192, 196, 201  (10 Reste, 614 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          365 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.076   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.88   ab Rest 111
+  Nettoladung pH 7 -17.3   (-0.0474 je Rest)
+  pI               4.44 (EMBOSS)   4.67 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     24.7 %
+  hydrophob        43.3 %   laengste Folge 5
+  geladen D/E/K/R  20.0 %
+  Cysteine         0
+  max KD N-Term    +0.61   15er-Fenster ab Rest 28
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode OBP (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2de3 A, 2de3 B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

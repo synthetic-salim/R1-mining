@@ -1,0 +1,95 @@
+{
+  "name": "Q9HXN1 / CYS (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4oyv A LEU, 4oz9 A ILE, 4p0g A AMU*2,BLG, 5aa3 A GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4owd A, 4oyv A, 4oz9 A, 4p0g A, 5aa3 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 22 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode CYS (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4oyv A LEU, 4oz9 A ILE, 4p0g A AMU*2,BLG, 5aa3 A GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4owd A, 4oyv A, 4oz9 A, 4p0g A, 5aa3 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 22 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9HXN1_coords",
+  "ausgabe": "runs/sieb/q9hxn1_composite.txt",
+  "strukturen": {
+    "4owd A": {
+      "datei": "4owd.cif",
+      "kette": "A",
+      "zustand": "cys_unklar"
+    },
+    "4oyv A": {
+      "datei": "4oyv.cif",
+      "kette": "A",
+      "zustand": "leu_unklar"
+    },
+    "4oz9 A": {
+      "datei": "4oz9.cif",
+      "kette": "A",
+      "zustand": "ile_unklar"
+    },
+    "4p0g A": {
+      "datei": "4p0g.cif",
+      "kette": "A",
+      "zustand": "amu_unklar"
+    },
+    "4p11 A": {
+      "datei": "4p11.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5a5x A": {
+      "datei": "5a5x.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5a5x B": {
+      "datei": "5a5x.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5aa2 A": {
+      "datei": "5aa2.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5aa2 B": {
+      "datei": "5aa2.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5aa2 C": {
+      "datei": "5aa2.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "5aa3 A": {
+      "datei": "5aa3.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    }
+  },
+  "referenz": "5a5x A",
+  "holo": [
+    "4owd A",
+    "4p0g A",
+    "4oz9 A",
+    "4oyv A"
+  ],
+  "null": [
+    "5a5x A",
+    "5a5x B",
+    "4p11 A",
+    "5aa2 A",
+    "5aa2 B",
+    "5aa2 C"
+  ],
+  "ligand": "CYS",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

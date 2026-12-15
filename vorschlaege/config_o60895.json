@@ -1,0 +1,65 @@
+{
+  "name": "O60895 / GLC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 91 Resten ab (haeufigste Laenge unter 192 (UniProt 175 + Tag-Spielraum) -- was darueber liegt, ist Fusion; Konstrukt deckt 91 von 175 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4rwf A (591 Reste), 6v2e A (591 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Siebfassung: 13 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLC (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 91 Resten ab (haeufigste Laenge unter 192 (UniProt 175 + Tag-Spielraum) -- was darueber liegt, ist Fusion; Konstrukt deckt 91 von 175 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4rwf A (591 Reste), 6v2e A (591 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Siebfassung: 13 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/O60895_coords",
+  "ausgabe": "runs/sieb/o60895_composite.txt",
+  "strukturen": {
+    "3aqe A": {
+      "datei": "3aqe.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3aqe B": {
+      "datei": "3aqe.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3aqe C": {
+      "datei": "3aqe.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "3aqe D": {
+      "datei": "3aqe.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "3aqe E": {
+      "datei": "3aqe.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "3aqe F": {
+      "datei": "3aqe.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3aqe A",
+  "holo": [],
+  "null": [
+    "3aqe A",
+    "3aqe B",
+    "3aqe C",
+    "3aqe D",
+    "3aqe E",
+    "3aqe F"
+  ],
+  "ligand": "GLC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,90 @@
+{
+  "name": "C6XGT2 / CYS (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6a80 A, 6a80 B, 6a8s A, 6a8s B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode CYS (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6a80 A, 6a80 B, 6a8s A, 6a8s B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/C6XGT2_coords",
+  "ausgabe": "runs/sieb/c6xgt2_composite.txt",
+  "strukturen": {
+    "6a80 A": {
+      "datei": "6a80.cif",
+      "kette": "A",
+      "zustand": "cys_unklar"
+    },
+    "6a80 B": {
+      "datei": "6a80.cif",
+      "kette": "B",
+      "zustand": "cys_unklar"
+    },
+    "6a8s A": {
+      "datei": "6a8s.cif",
+      "kette": "A",
+      "zustand": "cys_unklar"
+    },
+    "6a8s B": {
+      "datei": "6a8s.cif",
+      "kette": "B",
+      "zustand": "cys_unklar"
+    },
+    "6aa1 A": {
+      "datei": "6aa1.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6aa1 B": {
+      "datei": "6aa1.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "6aal A": {
+      "datei": "6aal.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6aal B": {
+      "datei": "6aal.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "8gtu A": {
+      "datei": "8gtu.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "8gtu B": {
+      "datei": "8gtu.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6aa1 A",
+  "holo": [
+    "6a80 A",
+    "6a80 B",
+    "6a8s A",
+    "6a8s B"
+  ],
+  "null": [
+    "6aa1 A",
+    "6aa1 B",
+    "8gtu A",
+    "8gtu B",
+    "6aal A",
+    "6aal B"
+  ],
+  "ligand": "CYS",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

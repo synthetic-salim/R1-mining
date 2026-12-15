@@ -1,0 +1,69 @@
+=== Q7BMQ8 / MET (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3gxa A
+
+--- Inventur ---
+3gxa A       met_unklar   43-281 (239 CA)  HET: MET*54, SO4*80
+3gxa B       met_unklar   43-281 (239 CA)  HET: MET*54, SO4*80
+3gxa C       met_unklar   43-286 (244 CA)  HET: MET*54, SO4*80
+3gxa D       met_unklar   43-281 (239 CA)  HET: MET*54, SO4*80
+3gxa E       met_unklar   43-281 (239 CA)  HET: MET*54, SO4*80
+3gxa F       met_unklar   43-286 (244 CA)  HET: MET*54, SO4*80
+3ir1 A       met_unklar   43-281 (239 CA)  HET: MET*54, SO4*90
+3ir1 B       met_unklar   43-286 (244 CA)  HET: MET*54, SO4*90
+
+gemeinsame Reste: 239  (43-281)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3gxa F       met_unklar       0.18     1.28
+3gxa B       met_unklar       0.17     1.12
+3gxa D       met_unklar       0.17     1.24
+3gxa C       met_unklar       0.16     1.33
+3ir1 B       met_unklar       0.16     1.40
+3gxa E       met_unklar       0.15     1.10
+3ir1 A       met_unklar       0.08     0.80
+3gxa A       met_unklar       0.00     0.00
+
+Signal/Rauschen: 2.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3gxa A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          275 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.427   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.63   ab Rest 131
+  Nettoladung pH 7 -7.8   (-0.0285 je Rest)
+  pI               5.39 (EMBOSS)   5.41 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.5 %
+  hydrophob        42.2 %   laengste Folge 5
+  geladen D/E/K/R  26.2 %
+  Cysteine         0
+  max KD N-Term    +0.77   15er-Fenster ab Rest 24
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode MET (12x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3gxa A, 3gxa B, 3gxa C, 3gxa D, 3gxa E, 3gxa
+                   F, 3ir1 A, 3ir1 B, 3ir1 C, 3ir1 D, 3ir1 E, 3ir1 F. Von
+                   Hand entscheiden: geschlossen -> holo, offen -> null
+                   (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

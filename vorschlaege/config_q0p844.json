@@ -1,0 +1,66 @@
+{
+  "name": "Q0P844 / HIS (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4oeu A, 4oeu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode HIS (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4oeu A, 4oeu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q0P844_coords",
+  "ausgabe": "runs/sieb/q0p844_composite.txt",
+  "strukturen": {
+    "4oet A": {
+      "datei": "4oet.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4oet B": {
+      "datei": "4oet.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4oeu A": {
+      "datei": "4oeu.cif",
+      "kette": "A",
+      "zustand": "his_unklar"
+    },
+    "4oeu B": {
+      "datei": "4oeu.cif",
+      "kette": "B",
+      "zustand": "his_unklar"
+    },
+    "4oev A": {
+      "datei": "4oev.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4oev B": {
+      "datei": "4oev.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "4oev A",
+  "holo": [
+    "4oeu A",
+    "4oeu B"
+  ],
+  "null": [
+    "4oev A",
+    "4oev B",
+    "4oet A",
+    "4oet B"
+  ],
+  "ligand": "HIS",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,84 @@
+{
+  "name": "D0VWX8 / ARG (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2q2a A, 2q2a B, 2q2a C, 2q2a D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode ARG (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2q2a A, 2q2a B, 2q2a C, 2q2a D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/D0VWX8_coords",
+  "ausgabe": "runs/sieb/d0vwx8_composite.txt",
+  "strukturen": {
+    "2pvu A": {
+      "datei": "2pvu.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2q2a A": {
+      "datei": "2q2a.cif",
+      "kette": "A",
+      "zustand": "arg_unklar"
+    },
+    "2q2a B": {
+      "datei": "2q2a.cif",
+      "kette": "B",
+      "zustand": "arg_unklar"
+    },
+    "2q2a C": {
+      "datei": "2q2a.cif",
+      "kette": "C",
+      "zustand": "arg_unklar"
+    },
+    "2q2a D": {
+      "datei": "2q2a.cif",
+      "kette": "D",
+      "zustand": "arg_unklar"
+    },
+    "2q2c A": {
+      "datei": "2q2c.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2q2c B": {
+      "datei": "2q2c.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2q2c C": {
+      "datei": "2q2c.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "2q2c D": {
+      "datei": "2q2c.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "2pvu A",
+  "holo": [
+    "2q2a A",
+    "2q2a B",
+    "2q2a C",
+    "2q2a D"
+  ],
+  "null": [
+    "2pvu A",
+    "2q2c A",
+    "2q2c B",
+    "2q2c C",
+    "2q2c D"
+  ],
+  "ligand": "ARG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

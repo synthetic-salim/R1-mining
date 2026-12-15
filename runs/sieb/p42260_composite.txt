@@ -1,0 +1,18 @@
+=== P42260 / GLU (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5cmm A
+
+--- Inventur ---
+1s50 A       glu_unklar   2-259 (258 CA)  HET: GLU*10
+1s7y A       glu_unklar   3-253 (251 CA)  HET: GLU*20
+1s7y B       frei_unklar  3-253 (251 CA)  HET: GLU*20
+2i0b A       glu_unklar   4-257 (254 CA)  HET: GLU*30, SO4*10
+2i0b B       glu_unklar   1-257 (257 CA)  HET: GLU*30, SO4*10
+2i0b C       glu_unklar   3-257 (255 CA)  HET: GLU*30, SO4*10
+2i0c A       glu_unklar   3-259 (257 CA)  HET: GLU*20
+2i0c B       glu_unklar   4-259 (256 CA)  HET: GLU*20
+2xxr A       glu_unklar   432-799 (248 CA)  HET: CL*1, GLU*20, NA*2
+2xxv A       frei_unklar  432-799 (248 CA)  HET: CL*1, KAI*30
+2xxv B       frei_unklar  431-799 (249 CA)  HET: CL*1, KAI*30
+4bdr A       frei_unklar  432-804 (253 CA)  HET: CL*1, KAI*30, NA*2
+4bdr B       frei_unklar  432-804 (249 CA)  HET: CL*1, KAI*30, NA*2
+5cmm A       frei_unklar  1-259 (257 CA)  HET: SYM*20

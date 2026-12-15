@@ -1,0 +1,81 @@
+{
+  "name": "P19493 / GLU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 257 Resten ab (haeufigste Laenge; Konstrukt deckt 257 von 902 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4gpa A (389 Reste), 5fwx B (389 Reste), 5fwx D (389 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3en3 A KAI, 3fat A AMQ, 3fat B AMQ, 3fat C AMQ, 3kfm A KAI. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3epe A, 3epe B, 3fas A, 3fas B, 3kei A, 3kei B, 3en3 A, 3fat A, 3fat B, 3fat C, 3kfm A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 11 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLU (6x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 257 Resten ab (haeufigste Laenge; Konstrukt deckt 257 von 902 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4gpa A (389 Reste), 5fwx B (389 Reste), 5fwx D (389 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3en3 A KAI, 3fat A AMQ, 3fat B AMQ, 3fat C AMQ, 3kfm A KAI. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3epe A, 3epe B, 3fas A, 3fas B, 3kei A, 3kei B, 3en3 A, 3fat A, 3fat B, 3fat C, 3kfm A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 11 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P19493_coords",
+  "ausgabe": "runs/sieb/p19493_composite.txt",
+  "strukturen": {
+    "3en3 A": {
+      "datei": "3en3.cif",
+      "kette": "A",
+      "zustand": "kai_unklar"
+    },
+    "3epe A": {
+      "datei": "3epe.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3epe B": {
+      "datei": "3epe.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "3fas A": {
+      "datei": "3fas.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3fas B": {
+      "datei": "3fas.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "3fat A": {
+      "datei": "3fat.cif",
+      "kette": "A",
+      "zustand": "amq_unklar"
+    },
+    "3kei A": {
+      "datei": "3kei.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "3kei B": {
+      "datei": "3kei.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    }
+  },
+  "referenz": "3epe A",
+  "holo": [
+    "3fas A",
+    "3fas B",
+    "3fat A"
+  ],
+  "null": [
+    "3epe A",
+    "3epe B",
+    "3fas A",
+    "3fas B",
+    "3kei A",
+    "3kei B",
+    "3en3 A",
+    "3fat A"
+  ],
+  "ligand": "GLU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

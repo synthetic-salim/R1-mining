@@ -1,0 +1,57 @@
+=== P45741 / PYD (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3thi A
+
+--- Inventur ---
+2thi A       frei_unklar  9-370 (362 CA)  HET: SO4*5
+2thi B       frei_unklar  9-370 (362 CA)  HET: SO4*5
+3thi A       frei_unklar  9-370 (362 CA)  HET: SO4*3
+4thi A       pyd_unklar   9-370 (362 CA)  HET: PYD*9, SO4*3
+
+gemeinsame Reste: 362  (9-370)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4thi A       pyd_unklar       0.54     2.34
+2thi B       frei_unklar      0.43     2.18
+2thi A       frei_unklar      0.42     2.27
+3thi A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3thi A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          362 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.273   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.53   ab Rest 52
+  Nettoladung pH 7 -12.1   (-0.0333 je Rest)
+  pI               4.60 (EMBOSS)   4.83 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.2 %
+  hydrophob        44.2 %   laengste Folge 4
+  geladen D/E/K/R  21.8 %
+  Cysteine         1
+  max KD N-Term    +0.62   15er-Fenster ab Rest 1
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode PYD (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4thi A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das).

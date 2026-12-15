@@ -1,0 +1,78 @@
+{
+  "name": "Q9X0D2 / HIS (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1usy E, 1usy F, 1usy G, 1usy H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode HIS (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1usy E, 1usy F, 1usy G, 1usy H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9X0D2_coords",
+  "ausgabe": "runs/sieb/q9x0d2_composite.txt",
+  "strukturen": {
+    "1o63 A": {
+      "datei": "1o63.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1o63 B": {
+      "datei": "1o63.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "1o64 A": {
+      "datei": "1o64.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1o64 B": {
+      "datei": "1o64.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "1usy E": {
+      "datei": "1usy.cif",
+      "kette": "E",
+      "zustand": "his_unklar"
+    },
+    "1usy F": {
+      "datei": "1usy.cif",
+      "kette": "F",
+      "zustand": "his_unklar"
+    },
+    "1usy G": {
+      "datei": "1usy.cif",
+      "kette": "G",
+      "zustand": "his_unklar"
+    },
+    "1usy H": {
+      "datei": "1usy.cif",
+      "kette": "H",
+      "zustand": "his_unklar"
+    }
+  },
+  "referenz": "1o63 A",
+  "holo": [
+    "1usy E",
+    "1usy F",
+    "1usy G",
+    "1usy H"
+  ],
+  "null": [
+    "1o63 A",
+    "1o63 B",
+    "1o64 A",
+    "1o64 B"
+  ],
+  "ligand": "HIS",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

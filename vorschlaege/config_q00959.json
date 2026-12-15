@@ -1,0 +1,114 @@
+{
+  "name": "Q00959 / GLY (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2a5t B, 4nf5 B, 4nf6 B, 4nf8 B, 5dex B, 5i56 B, 5i57 B, 5i58 B, 5i59 B, 5u8c B, 5vih B, 5vii B, 5vij B, 6ovd B, 6ove B, 6usv B, 6uz6 B, 6uzg B, 6uzr B, 6uzw B, 6uzx B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 15 leere Ketten auf 6 gekuerzt, 21 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLY (21x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2a5t B, 4nf5 B, 4nf6 B, 4nf8 B, 5dex B, 5i56 B, 5i57 B, 5i58 B, 5i59 B, 5u8c B, 5vih B, 5vii B, 5vij B, 6ovd B, 6ove B, 6usv B, 6uz6 B, 6uzg B, 6uzr B, 6uzw B, 6uzx B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 15 leere Ketten auf 6 gekuerzt, 21 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q00959_coords",
+  "ausgabe": "runs/sieb/q00959_composite.txt",
+  "strukturen": {
+    "2a5s A": {
+      "datei": "2a5s.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2a5t B": {
+      "datei": "2a5t.cif",
+      "kette": "B",
+      "zustand": "gly_unklar"
+    },
+    "4jwx A": {
+      "datei": "4jwx.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4nf4 B": {
+      "datei": "4nf4.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4nf5 B": {
+      "datei": "4nf5.cif",
+      "kette": "B",
+      "zustand": "gly_unklar"
+    },
+    "4nf6 B": {
+      "datei": "4nf6.cif",
+      "kette": "B",
+      "zustand": "gly_unklar"
+    },
+    "4nf8 B": {
+      "datei": "4nf8.cif",
+      "kette": "B",
+      "zustand": "gly_unklar"
+    },
+    "5dex B": {
+      "datei": "5dex.cif",
+      "kette": "B",
+      "zustand": "gly_unklar"
+    },
+    "5i56 B": {
+      "datei": "5i56.cif",
+      "kette": "B",
+      "zustand": "gly_unklar"
+    },
+    "5i57 B": {
+      "datei": "5i57.cif",
+      "kette": "B",
+      "zustand": "gly_unklar"
+    },
+    "5i58 B": {
+      "datei": "5i58.cif",
+      "kette": "B",
+      "zustand": "gly_unklar"
+    },
+    "9gib A": {
+      "datei": "9gib.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "9gj1 A": {
+      "datei": "9gj1.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "9nyz B": {
+      "datei": "9nyz.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "4jwx A",
+  "holo": [
+    "2a5t B",
+    "4nf5 B",
+    "4nf6 B",
+    "4nf8 B",
+    "5dex B",
+    "5i56 B",
+    "5i57 B",
+    "5i58 B"
+  ],
+  "null": [
+    "4jwx A",
+    "9gj1 A",
+    "2a5s A",
+    "9nyz B",
+    "9gib A",
+    "4nf4 B"
+  ],
+  "ligand": "GLY",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

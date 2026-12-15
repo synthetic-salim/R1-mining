@@ -1,0 +1,66 @@
+=== P35755 / EDT (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1mrp A
+
+--- Inventur ---
+1d9v A       frei_offen   1-309 (309 CA)  HET: PO4*5
+1mrp A       frei_unklar  1-309 (309 CA)  HET: FE*1, PO4*5
+1nnf A       edt_unklar   1-308 (308 CA)  HET: EDT*20, FE*1
+2o68 A       frei_unklar  1-307 (307 CA)  HET: FE*1, PO4*5
+2o6a A       frei_unklar  1-307 (307 CA)  HET: FE*1, PO4*5
+3kn7 A       frei_unklar  1-308 (308 CA)  HET: FE*1, PO4*5
+3odb A       frei_offen   1-308 (308 CA)  HET: FE*3
+
+gemeinsame Reste: 307  (1-307)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3kn7 A       frei_unklar      1.20     8.33
+2o6a A       frei_unklar      1.18     8.16
+3odb A       frei_offen       1.17     8.12
+1d9v A       frei_offen       1.16     8.01
+2o68 A       frei_unklar      1.14     8.09
+1nnf A       edt_unklar       1.14     7.97
+1mrp A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1mrp A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          309 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.373   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.81   ab Rest 131
+  Nettoladung pH 7 +1.7   (+0.0056 je Rest)
+  pI               8.55 (EMBOSS)   7.87 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     20.1 %
+  hydrophob        43.0 %   laengste Folge 5
+  geladen D/E/K/R  25.6 %
+  Cysteine         0
+  max KD N-Term    +0.29   15er-Fenster ab Rest 12
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode EDT (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1nnf A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). Siebfassung: 11 leere
+                   Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer
+                   einen Befund die Config von Hand mit allen Eintraegen
+                   neu bauen.

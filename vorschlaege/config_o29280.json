@@ -1,0 +1,78 @@
+{
+  "name": "O29280 / PBE (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1sw1 A, 1sw1 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode PBE (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1sw1 A, 1sw1 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/O29280_coords",
+  "ausgabe": "runs/sieb/o29280_composite.txt",
+  "strukturen": {
+    "1sw1 A": {
+      "datei": "1sw1.cif",
+      "kette": "A",
+      "zustand": "pbe_unklar"
+    },
+    "1sw1 B": {
+      "datei": "1sw1.cif",
+      "kette": "B",
+      "zustand": "pbe_unklar"
+    },
+    "1sw4 A": {
+      "datei": "1sw4.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1sw5 A": {
+      "datei": "1sw5.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1sw5 B": {
+      "datei": "1sw5.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "1sw5 C": {
+      "datei": "1sw5.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "1sw5 D": {
+      "datei": "1sw5.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "3mam A": {
+      "datei": "3mam.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "1sw5 A",
+  "holo": [
+    "1sw1 A",
+    "1sw1 B"
+  ],
+  "null": [
+    "1sw5 A",
+    "1sw5 B",
+    "1sw5 C",
+    "1sw5 D",
+    "3mam A",
+    "1sw4 A"
+  ],
+  "ligand": "PBE",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

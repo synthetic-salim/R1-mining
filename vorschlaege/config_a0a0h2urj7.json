@@ -1,0 +1,115 @@
+{
+  "name": "A0A0H2URJ7 / FRU*3 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2i58 A, 2i58 B, 6pql A, 6pql B, 6pql C, 6pql D, 6pre A, 6pre B, 6pre C, 6pre D, 6prg A, 6prg B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode FRU*3 (12x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2i58 A, 2i58 B, 6pql A, 6pql B, 6pql C, 6pql D, 6pre A, 6pre B, 6pre C, 6pre D, 6prg A, 6prg B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A0A0H2URJ7_coords",
+  "ausgabe": "runs/sieb/a0a0h2urj7_composite.txt",
+  "strukturen": {
+    "2heu A": {
+      "datei": "2heu.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2heu B": {
+      "datei": "2heu.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2heu C": {
+      "datei": "2heu.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "2hfb A": {
+      "datei": "2hfb.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2hfb B": {
+      "datei": "2hfb.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2hq0 A": {
+      "datei": "2hq0.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2i58 A": {
+      "datei": "2i58.cif",
+      "kette": "A",
+      "zustand": "fru*3_unklar"
+    },
+    "2i58 B": {
+      "datei": "2i58.cif",
+      "kette": "B",
+      "zustand": "fru*3_unklar"
+    },
+    "6pql A": {
+      "datei": "6pql.cif",
+      "kette": "A",
+      "zustand": "fru*3_unklar"
+    },
+    "6pql B": {
+      "datei": "6pql.cif",
+      "kette": "B",
+      "zustand": "fru*3_unklar"
+    },
+    "6pql C": {
+      "datei": "6pql.cif",
+      "kette": "C",
+      "zustand": "fru*3_unklar"
+    },
+    "6pql D": {
+      "datei": "6pql.cif",
+      "kette": "D",
+      "zustand": "fru*3_unklar"
+    },
+    "6pre A": {
+      "datei": "6pre.cif",
+      "kette": "A",
+      "zustand": "fru*3_unklar"
+    },
+    "6pre B": {
+      "datei": "6pre.cif",
+      "kette": "B",
+      "zustand": "fru*3_unklar"
+    }
+  },
+  "referenz": "2heu A",
+  "holo": [
+    "2i58 A",
+    "2i58 B",
+    "6pql A",
+    "6pql B",
+    "6pql C",
+    "6pql D",
+    "6pre A",
+    "6pre B"
+  ],
+  "null": [
+    "2heu A",
+    "2heu B",
+    "2heu C",
+    "2hq0 A",
+    "2hfb A",
+    "2hfb B"
+  ],
+  "ligand": "FRU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3,
+  "ligand_oligo": "FRU*3"
+}

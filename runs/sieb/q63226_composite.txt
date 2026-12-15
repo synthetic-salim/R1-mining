@@ -1,0 +1,128 @@
+=== Q63226 / DSN (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2v3t A
+
+--- Inventur ---
+2v3t A       frei_offen   2-263 (237 CA)  HET: CA*2, MSE*112
+2v3t B       frei_offen   3-258 (247 CA)  HET: CA*2, MSE*112
+2v3u A       dsn_unklar   1-261 (253 CA)  HET: CL*1, DSN*7, NA*1, SCN*6
+5cc2 A       cka_unklar   3-258 (256 CA)  HET: CKA*45, CL*1, GOL*6
+
+gemeinsame Reste: 229  (3-258)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2v3u A       dsn_unklar       1.48    11.67
+5cc2 A       cka_unklar       0.87    16.04
+2v3t B       frei_offen       0.42     5.18
+2v3t A       frei_offen       0.00     0.00
+
+Signal/Rauschen: 5.0
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2v3t A, < 10.0 A in allen holo-Ketten
+
+24 Paare:
+     55 <->   175    20.6 ->   9.1 A   (-11.4)
+     56 <->   175    19.1 ->   7.9 A   (-11.2)
+     57 <->   175    18.1 ->   7.6 A   (-10.5)
+     69 <->   136    17.3 ->   7.6 A   (-9.7)
+     68 <->   136    17.4 ->   7.8 A   (-9.5)
+     67 <->   136    18.4 ->   9.3 A   (-9.1)
+     59 <->   135    17.3 ->   8.6 A   (-8.7)
+     10 <->   176    17.9 ->   9.4 A   (-8.5)
+     56 <->   176    15.4 ->   7.0 A   (-8.4)
+     57 <->   135    16.1 ->   7.8 A   (-8.4)
+     58 <->   135    16.7 ->   8.9 A   (-7.8)
+     11 <->   176    16.9 ->   9.2 A   (-7.7)
+     56 <->   136    17.5 ->   9.9 A   (-7.6)
+     60 <->   135    15.9 ->   8.6 A   (-7.4)
+     61 <->   141    15.8 ->   8.5 A   (-7.3)
+     60 <->   140    15.7 ->   8.6 A   (-7.1)
+     55 <->   176    16.9 ->   9.7 A   (-7.1)
+     58 <->   176    16.2 ->   9.5 A   (-6.7)
+     57 <->   134    15.0 ->   8.5 A   (-6.6)
+     59 <->   141    16.3 ->   9.8 A   (-6.5)
+     69 <->   137    15.1 ->   8.8 A   (-6.3)
+     58 <->   134    15.5 ->   9.2 A   (-6.3)
+     12 <->   176    15.5 ->   9.3 A   (-6.2)
+     68 <->   137    15.9 ->  10.0 A   (-5.9)
+
+--- SASA (in 2v3u A, Schwelle 20.0 A^2) ---
+     10      6.6 A^2   <- verworfen
+     11     75.9 A^2
+     12      7.9 A^2   <- verworfen
+     55     63.4 A^2
+     56     85.9 A^2
+     57     31.3 A^2
+     58      9.6 A^2   <- verworfen
+     59      1.1 A^2   <- verworfen
+     60      2.1 A^2   <- verworfen
+     61     38.8 A^2
+     67     25.5 A^2
+     68     29.3 A^2
+     69      5.4 A^2   <- verworfen
+    134      6.0 A^2   <- verworfen
+    135     22.3 A^2
+    136     15.6 A^2   <- verworfen
+    137      2.4 A^2   <- verworfen
+    140     17.2 A^2   <- verworfen
+    141     32.9 A^2
+    175    107.5 A^2
+    176     78.3 A^2
+
+11 exponierte Reste, 591 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 11 Reste  [11, 55, 56, 57, 61, 67, 68, 135, 141, 175, 176]
+      Patchflaeche: 591 A^2   (Durchmesser 20.6 A, Flaeche reicht)
+      Footprint: 63 Reste, davon 17 % beweglich
+      Footprintflaeche: 2416 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu DSN: 7.8 - 13.2 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 11, 55, 56, 57, 61, 67, 68, 135, 141, 175, 176  (11 Reste, 591 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          265 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.305   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.38   ab Rest 1
+  Nettoladung pH 7 -6.1   (-0.0230 je Rest)
+  pI               4.96 (EMBOSS)   5.15 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     24.9 %
+  hydrophob        42.6 %   laengste Folge 5
+  geladen D/E/K/R  21.5 %
+  Cysteine         2
+  max KD N-Term    +1.58   15er-Fenster ab Rest 4
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.58 im 15er-Fenster ab Rest 4 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode DSN (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 265
+                   Resten ab (haeufigste Laenge), deshalb NICHT in der
+                   Config: 5l2e A (688 Reste), 5l2e B (688 Reste), 5l2e C
+                   (688 Reste). Verkuerzte Konstrukte und Fusionen
+                   schneiden die gemeinsamen Reste fuer alle anderen mit
+                   weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 5cc2 A CKA. Nach Regel 3 nicht in null --
+                   vorlaeufig als holo-Kandidat gefuehrt. Von Hand
+                   entscheiden: Analytvariante (holo) oder Fremdstoff
+                   (ganz raus). Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2v3u A, 5cc2 A. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 2 Ketten, Regel 4 will 3. nur 2
+                   Kontrollkette(n) und unter 3 beladene -- S/N nicht
+                   lesbar (Regel 4).

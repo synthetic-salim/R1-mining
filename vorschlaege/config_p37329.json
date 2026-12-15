@@ -1,0 +1,78 @@
+{
+  "name": "P37329 / REO (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3axf A, 3axf B, 3axf C, 3r26 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode REO (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3axf A, 3axf B, 3axf C, 3r26 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P37329_coords",
+  "ausgabe": "runs/sieb/p37329_composite.txt",
+  "strukturen": {
+    "1amf A": {
+      "datei": "1amf.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1wod A": {
+      "datei": "1wod.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3axf A": {
+      "datei": "3axf.cif",
+      "kette": "A",
+      "zustand": "reo_unklar"
+    },
+    "3axf B": {
+      "datei": "3axf.cif",
+      "kette": "B",
+      "zustand": "reo_unklar"
+    },
+    "3axf C": {
+      "datei": "3axf.cif",
+      "kette": "C",
+      "zustand": "reo_unklar"
+    },
+    "3r26 A": {
+      "datei": "3r26.cif",
+      "kette": "A",
+      "zustand": "reo_unklar"
+    },
+    "4xxu A": {
+      "datei": "4xxu.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4xxu B": {
+      "datei": "4xxu.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "4xxu A",
+  "holo": [
+    "3axf A",
+    "3axf B",
+    "3axf C",
+    "3r26 A"
+  ],
+  "null": [
+    "4xxu A",
+    "4xxu B",
+    "1amf A",
+    "1wod A"
+  ],
+  "ligand": "REO",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,114 @@
+{
+  "name": "P42264 / KAI (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3u92 A, 3u92 B, 4e0w A, 8bst A, 8bst B, 8bst C, 8bst D, 8bsu A, 8bsu B, 8bsu C, 8bsu D, 8bsu E, 8bsu F, 8bsu G, 8bsu H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 24 leere Ketten auf 6 gekuerzt, 15 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode KAI (15x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3u92 A, 3u92 B, 4e0w A, 8bst A, 8bst B, 8bst C, 8bst D, 8bsu A, 8bsu B, 8bsu C, 8bsu D, 8bsu E, 8bsu F, 8bsu G, 8bsu H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 24 leere Ketten auf 6 gekuerzt, 15 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P42264_coords",
+  "ausgabe": "runs/sieb/p42264_composite.txt",
+  "strukturen": {
+    "3s9e A": {
+      "datei": "3s9e.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3s9e B": {
+      "datei": "3s9e.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3u92 A": {
+      "datei": "3u92.cif",
+      "kette": "A",
+      "zustand": "kai_unklar"
+    },
+    "3u92 B": {
+      "datei": "3u92.cif",
+      "kette": "B",
+      "zustand": "kai_unklar"
+    },
+    "3u93 A": {
+      "datei": "3u93.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4e0w A": {
+      "datei": "4e0w.cif",
+      "kette": "A",
+      "zustand": "kai_unklar"
+    },
+    "4mh5 A": {
+      "datei": "4mh5.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6jmv A": {
+      "datei": "6jmv.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6jmv B": {
+      "datei": "6jmv.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "8bst A": {
+      "datei": "8bst.cif",
+      "kette": "A",
+      "zustand": "kai_unklar"
+    },
+    "8bst B": {
+      "datei": "8bst.cif",
+      "kette": "B",
+      "zustand": "kai_unklar"
+    },
+    "8bst C": {
+      "datei": "8bst.cif",
+      "kette": "C",
+      "zustand": "kai_unklar"
+    },
+    "8bst D": {
+      "datei": "8bst.cif",
+      "kette": "D",
+      "zustand": "kai_unklar"
+    },
+    "8bsu A": {
+      "datei": "8bsu.cif",
+      "kette": "A",
+      "zustand": "kai_unklar"
+    }
+  },
+  "referenz": "3s9e A",
+  "holo": [
+    "3u92 A",
+    "3u92 B",
+    "4e0w A",
+    "8bst A",
+    "8bst B",
+    "8bst C",
+    "8bst D",
+    "8bsu A"
+  ],
+  "null": [
+    "3s9e A",
+    "3s9e B",
+    "4mh5 A",
+    "6jmv A",
+    "6jmv B",
+    "3u93 A"
+  ],
+  "ligand": "KAI",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

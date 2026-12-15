@@ -1,0 +1,98 @@
+=== O75787 / GLC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3lc8 A
+
+--- Inventur ---
+3lbs A       glc_unklar   4-375 (372 CA)  HET: GLC*46
+3lbs B       glc_unklar   3-378 (376 CA)  HET: GLC*46
+3lc8 A       frei_unklar  3-374 (372 CA)  HET: GOL*18, MG*1, PG4*26
+3lc8 B       frei_unklar  4-377 (374 CA)  HET: GOL*18, MG*1, PG4*26
+
+gemeinsame Reste: 371  (4-374)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3lbs B       glc_unklar       1.74    13.48
+3lbs A       glc_unklar       1.73    13.53
+3lc8 B       frei_unklar      0.28     8.27
+3lc8 A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 8.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3lc8 A, < 10.0 A in allen holo-Ketten
+
+7 Paare:
+    234 <->   296    17.9 ->   9.9 A   (-8.0)
+    233 <->   295    15.3 ->   8.4 A   (-7.0)
+    230 <->   296    15.3 ->   8.8 A   (-6.5)
+     45 <->   337    15.5 ->   9.1 A   (-6.4)
+     44 <->   337    15.6 ->   9.3 A   (-6.4)
+    346 <->   372    15.6 ->   9.9 A   (-5.6)
+     16 <->   233    15.3 ->   9.9 A   (-5.5)
+
+--- SASA (in 3lbs A, Schwelle 20.0 A^2) ---
+     16      2.2 A^2   <- verworfen
+     44     24.7 A^2
+     45     76.3 A^2
+    230     16.8 A^2   <- verworfen
+    233     21.3 A^2
+    234     76.9 A^2
+    295    154.6 A^2
+    296     43.3 A^2
+    337     62.5 A^2
+    346      3.5 A^2   <- verworfen
+    372     43.2 A^2
+
+8 exponierte Reste, 503 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 4 Reste  [233, 234, 295, 296]
+      Patchflaeche: 296 A^2   (Durchmesser 11.7 A, Flaeche unter ~500, zu klein)
+      Footprint: 29 Reste, davon 14 % beweglich
+      Footprintflaeche: 1162 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu GLC: 14.3 - 16.7 A
+  Patch 2: 3 Reste  [44, 45, 337]
+      Patchflaeche: 163 A^2   (Durchmesser 9.2 A, Flaeche unter ~500, zu klein)
+      Footprint: 26 Reste, davon 12 % beweglich
+      Footprintflaeche: 1123 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu GLC: 6.6 - 9.1 A
+  Patch 3: 1 Reste  [372]   <- zu klein fuer ein Epitop
+
+=== Epitop-Kandidaten ===
+Patch 1: 233, 234, 295, 296  (4 Reste, 296 A^2)
+Patch 2: 44, 45, 337  (3 Reste, 163 A^2)
+Einzelreste (verworfen): 372
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          384 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.364   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.07   ab Rest 181
+  Nettoladung pH 7 -11.3   (-0.0293 je Rest)
+  pI               4.72 (EMBOSS)   4.98 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.7 %
+  hydrophob        43.5 %   laengste Folge 6
+  geladen D/E/K/R  25.5 %
+  Cysteine         0
+  max KD N-Term    +0.32   15er-Fenster ab Rest 7
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLC (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3lbs A, 3lbs B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0
+                   beladen-offene Ketten -- zweite Sorte ist die
+                   Regel-6-Kontrolle

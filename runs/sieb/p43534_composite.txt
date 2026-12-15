@@ -1,0 +1,77 @@
+=== P43534 / PLP (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4h65 A
+
+--- Inventur ---
+4h65 A       frei_unklar  4-336 (308 CA)  HET: MSE*104
+4h65 B       frei_unklar  3-307 (260 CA)  HET: MSE*104
+4h67 A       frei_unklar  4-345 (337 CA)  HET: PLP*15, SO4*85
+4h67 B       plp_unklar   4-336 (307 CA)  HET: PLP*15, SO4*85
+4h67 C       frei_unklar  4-344 (338 CA)  HET: PLP*15, SO4*85
+4h67 D       frei_unklar  4-338 (335 CA)  HET: PLP*15, SO4*85
+4h67 E       frei_unklar  3-336 (305 CA)  HET: PLP*15, SO4*85
+4h6d A       plp_unklar   4-338 (314 CA)  HET: PLP*60
+4h6d B       plp_unklar   4-338 (329 CA)  HET: PLP*60
+4h6d E       plp_unklar   4-333 (302 CA)  HET: PLP*60
+4h6d H       plp_unklar   4-335 (328 CA)  HET: PLP*60
+
+gemeinsame Reste: 253  (4-307)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4h6d E       plp_unklar       0.37     6.28
+4h6d H       plp_unklar       0.37     6.36
+4h6d B       plp_unklar       0.37     6.24
+4h6d A       plp_unklar       0.37     6.18
+4h67 D       frei_unklar      0.33     5.87
+4h67 A       frei_unklar      0.33     5.74
+4h67 C       frei_unklar      0.33     5.37
+4h67 E       frei_unklar      0.33     5.02
+4h67 B       plp_unklar       0.32     5.45
+4h65 B       frei_unklar      0.23     4.97
+4h65 A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4h65 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          346 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.340   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.81   ab Rest 187
+  Nettoladung pH 7 +5.3   (+0.0154 je Rest)
+  pI               8.09 (EMBOSS)   8.21 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.7 %
+  hydrophob        43.6 %   laengste Folge 5
+  geladen D/E/K/R  24.6 %
+  Cysteine         10
+  max KD N-Term    +0.35   15er-Fenster ab Rest 9
+  Hinweise:
+    - pI 8.1 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 10 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode PLP (5x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4h67 B, 4h6d A, 4h6d B, 4h6d E, 4h6d H. Von
+                   Hand entscheiden: geschlossen -> holo, offen -> null
+                   (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 13 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

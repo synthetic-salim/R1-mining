@@ -1,0 +1,114 @@
+{
+  "name": "P42260 / GLU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1s50 A, 1s7y A, 2i0b A, 2i0b B, 2i0b C, 2i0c A, 2i0c B, 2xxr A, 2xxr B, 2xxu A, 2xxu B, 2xxw A, 2xxw B, 2xxx A, 2xxx B, 2xxx C, 2xxx D, 3g3f A, 3g3f B, 3g3g A, 3g3g B, 3g3h A, 3g3h B, 3g3i A, 3g3i B, 3g3j A, 3g3j B, 3g3k A, 3g3k B, 4bdl A, 4bdl B, 4bdn A, 4bdn B, 4bdn C, 4bdn D, 4bdo D, 4bdq A, 4bdq B, 5cmk A, 8r32 A, 8r32 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 47 leere Ketten auf 6 gekuerzt, 41 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLU (41x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1s50 A, 1s7y A, 2i0b A, 2i0b B, 2i0b C, 2i0c A, 2i0c B, 2xxr A, 2xxr B, 2xxu A, 2xxu B, 2xxw A, 2xxw B, 2xxx A, 2xxx B, 2xxx C, 2xxx D, 3g3f A, 3g3f B, 3g3g A, 3g3g B, 3g3h A, 3g3h B, 3g3i A, 3g3i B, 3g3j A, 3g3j B, 3g3k A, 3g3k B, 4bdl A, 4bdl B, 4bdn A, 4bdn B, 4bdn C, 4bdn D, 4bdo D, 4bdq A, 4bdq B, 5cmk A, 8r32 A, 8r32 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 47 leere Ketten auf 6 gekuerzt, 41 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P42260_coords",
+  "ausgabe": "runs/sieb/p42260_composite.txt",
+  "strukturen": {
+    "1s50 A": {
+      "datei": "1s50.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "1s7y A": {
+      "datei": "1s7y.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "1s7y B": {
+      "datei": "1s7y.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2i0b A": {
+      "datei": "2i0b.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "2i0b B": {
+      "datei": "2i0b.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "2i0b C": {
+      "datei": "2i0b.cif",
+      "kette": "C",
+      "zustand": "glu_unklar"
+    },
+    "2i0c A": {
+      "datei": "2i0c.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "2i0c B": {
+      "datei": "2i0c.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "2xxr A": {
+      "datei": "2xxr.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "2xxv A": {
+      "datei": "2xxv.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2xxv B": {
+      "datei": "2xxv.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4bdr A": {
+      "datei": "4bdr.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4bdr B": {
+      "datei": "4bdr.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5cmm A": {
+      "datei": "5cmm.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "5cmm A",
+  "holo": [
+    "1s50 A",
+    "1s7y A",
+    "2i0b A",
+    "2i0b B",
+    "2i0b C",
+    "2i0c A",
+    "2i0c B",
+    "2xxr A"
+  ],
+  "null": [
+    "5cmm A",
+    "4bdr A",
+    "4bdr B",
+    "2xxv A",
+    "2xxv B",
+    "1s7y B"
+  ],
+  "ligand": "GLU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

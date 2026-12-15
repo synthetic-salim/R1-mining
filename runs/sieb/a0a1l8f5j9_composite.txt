@@ -1,0 +1,132 @@
+=== A0A1L8F5J9 / NAG (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5b3j A
+
+--- Inventur ---
+3qek A       nag_unklar   23-405 (352 CA)  HET: BMA*11, K*2, MSE*144, NAG*84
+3qek B       nag_unklar   24-405 (349 CA)  HET: BMA*11, K*2, MSE*144, NAG*84
+3qel A       nag_unklar   23-405 (355 CA)  HET: BMA*11, FUC*10, MAN*22, NA*2, NAG*112, QEL*48
+3qel C       nag_unklar   24-404 (351 CA)  HET: BMA*11, FUC*10, MAN*22, NA*2, NAG*112, QEL*48
+3qem A       nag_unklar   23-405 (355 CA)  HET: BMA*11, MAN*22, NA*2, NAG*98, QEM*50
+3qem C       nag_unklar   24-405 (352 CA)  HET: BMA*11, MAN*22, NA*2, NAG*98, QEM*50
+5b3j A       frei_unklar  25-405 (347 CA)  HET: NA*1
+5b3j B       frei_unklar  27-403 (338 CA)  HET: NA*1
+5ewj A       nag_unklar   23-407 (357 CA)  HET: BMA*11, MAN*22, NA*2, NAG*112, QEL*48
+5ewj C       nag_unklar   23-407 (356 CA)  HET: BMA*11, MAN*22, NA*2, NAG*112, QEL*48
+5ewl A       nag_unklar   23-407 (357 CA)  HET: 5SL*56, BMA*11, MAN*22, NA*6, NAG*112
+5ewl C       nag_unklar   23-407 (356 CA)  HET: 5SL*56, BMA*11, MAN*22, NA*6, NAG*112
+5ewm A       nag_unklar   23-407 (357 CA)  HET: 5SM*46, BMA*11, MAN*22, NA*5, NAG*112
+5ewm C       nag_unklar   23-407 (356 CA)  HET: 5SM*46, BMA*11, MAN*22, NA*5, NAG*112
+5tpw A       nag_unklar   24-412 (362 CA)  HET: GOL*12, NAG*28, SO4*30, ZN*1
+5tpz A       nag_zu       23-405 (354 CA)  HET: NAG*56
+5tq0 A       nag_unklar   24-414 (364 CA)  HET: GOL*12, IPA*4, NAG*28, SO4*60
+5tq2 A       nag_unklar   24-412 (365 CA)  HET: GOL*12, NAG*28, SO4*20, ZN*2
+6e7r A       nag_unklar   23-405 (358 CA)  HET: BMA*11, CL*12, HYS*54, MAN*22, NA*2, NAG*139
+6e7r C       nag_unklar   23-405 (357 CA)  HET: BMA*11, CL*12, HYS*54, MAN*22, NA*2, NAG*139
+6e7s A       nag_unklar   23-405 (358 CA)  HET: BMA*11, CL*8, HZ4*58, MAN*22, NA*2, NAG*167
+6e7s C       nag_unklar   23-405 (357 CA)  HET: BMA*11, CL*8, HZ4*58, MAN*22, NA*2, NAG*167
+6e7t A       nag_unklar   23-405 (355 CA)  HET: BMA*11, CL*11, HYY*60, MAN*22, NA*2, NAG*112
+6e7t C       nag_unklar   23-405 (355 CA)  HET: BMA*11, CL*11, HYY*60, MAN*22, NA*2, NAG*112
+6e7u A       nag_unklar   23-407 (359 CA)  HET: BMA*11, CL*12, HX7*62, MAN*22, NA*2, NAG*112
+6e7u C       nag_unklar   23-406 (357 CA)  HET: BMA*11, CL*12, HX7*62, MAN*22, NA*2, NAG*112
+6e7v A       nag_unklar   23-405 (358 CA)  HET: BMA*11, CL*11, MAN*22, NA*2, NAG*97, T88*62
+6e7v C       nag_unklar   23-405 (357 CA)  HET: BMA*11, CL*11, MAN*22, NA*2, NAG*97, T88*62
+6e7w A       nag_unklar   23-405 (358 CA)  HET: BMA*11, CL*11, HXM*60, MAN*22, NA*2, NAG*139
+6e7w C       nag_unklar   23-405 (357 CA)  HET: BMA*11, CL*11, HXM*60, MAN*22, NA*2, NAG*139
+6e7x A       nag_unklar   23-405 (358 CA)  HET: BMA*11, CL*9, MAN*22, NA*2, NAG*111, T97*62
+6e7x C       nag_unklar   23-405 (357 CA)  HET: BMA*11, CL*9, MAN*22, NA*2, NAG*111, T97*62
+7te6 A       frei_unklar  23-396 (346 CA)  HET: -
+7te6 E       frei_unklar  23-395 (345 CA)  HET: -
+9q3y A       nag_unklar   23-407 (359 CA)  HET: A1CNW*58, BMA*11, CL*9, MAN*22, NA*2, NAG*112
+9q3y C       nag_unklar   23-406 (358 CA)  HET: A1CNW*58, BMA*11, CL*9, MAN*22, NA*2, NAG*112
+
+gemeinsame Reste: 313  (27-395)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+7te6 A       frei_unklar      0.62     6.34
+7te6 E       frei_unklar      0.62     6.34
+5tq2 A       nag_unklar       0.54     4.57
+6e7u C       nag_unklar       0.53     6.04
+5tpw A       nag_unklar       0.51     5.35
+6e7v C       nag_unklar       0.50     5.93
+6e7u A       nag_unklar       0.48     5.88
+6e7w C       nag_unklar       0.48     5.82
+5tq0 A       nag_unklar       0.47     4.73
+6e7v A       nag_unklar       0.47     5.70
+6e7r C       nag_unklar       0.47     5.74
+6e7x C       nag_unklar       0.46     5.61
+6e7w A       nag_unklar       0.46     5.65
+5ewl A       nag_unklar       0.46     5.77
+6e7t A       nag_unklar       0.45     5.60
+6e7x A       nag_unklar       0.45     5.60
+5ewj A       nag_unklar       0.45     5.69
+6e7r A       nag_unklar       0.45     5.56
+6e7t C       nag_unklar       0.45     5.70
+5tpz A       nag_zu           0.44     4.37
+5ewl C       nag_unklar       0.43     5.60
+5ewj C       nag_unklar       0.42     5.69
+5ewm A       nag_unklar       0.42     5.56
+9q3y C       nag_unklar       0.42     5.65
+9q3y A       nag_unklar       0.42     5.58
+3qek B       nag_unklar       0.42     4.61
+3qel A       nag_unklar       0.41     5.28
+6e7s A       nag_unklar       0.41     5.31
+3qem A       nag_unklar       0.41     5.09
+3qem C       nag_unklar       0.40     5.37
+6e7s C       nag_unklar       0.40     5.34
+3qel C       nag_unklar       0.40     5.56
+5ewm C       nag_unklar       0.39     5.35
+3qek A       nag_unklar       0.37     5.59
+5b3j B       frei_unklar      0.07     1.03
+5b3j A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.3
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 5b3j A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          383 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.272   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.41   ab Rest 52
+  Nettoladung pH 7 +6.6   (+0.0172 je Rest)
+  pI               9.10 (EMBOSS)   8.80 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.2 %
+  hydrophob        42.0 %   laengste Folge 6
+  geladen D/E/K/R  22.5 %
+  Cysteine         2
+  max KD N-Term    +0.07   15er-Fenster ab Rest 2
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode NAG (40x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 385
+                   Resten ab (haeufigste Laenge; Konstrukt deckt 385 von
+                   903 UniProt-Resten, ist also eine Domaene -- der Lauf
+                   vergleicht nur sie (Regel 9)), deshalb NICHT in der
+                   Config: 4tll A (823 Reste), 4tll C (823 Reste), 4tlm A
+                   (823 Reste), 4tlm C (823 Reste), 5un1 A (451 Reste),
+                   5un1 C (451 Reste), 5un1 E (451 Reste), 5un1 G (451
+                   Reste). Verkuerzte Konstrukte und Fusionen schneiden
+                   die gemeinsamen Reste fuer alle anderen mit weg (Regel
+                   2). Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3qek A, 3qek B, 3qel A, 3qel C, 3qem A, 3qem
+                   C, 5ewj A, 5ewj C, 5ewl A, 5ewl C, 5ewm A, 5ewm C,
+                   5tpw A, 5tq0 A, 5tq2 A, 6e7r A, 6e7r C, 6e7s A, 6e7s
+                   C, 6e7t A, 6e7t C, 6e7u A, 6e7u C, 6e7v A, 6e7v C,
+                   6e7w A, 6e7w C, 6e7x A, 6e7x C, 9q3y A, 9q3y C. Von
+                   Hand entscheiden: geschlossen -> holo, offen -> null
+                   (Regel 6).

@@ -1,0 +1,48 @@
+{
+  "name": "P56410 / NAG (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 159 Resten ab (haeufigste Laenge; Konstrukt deckt 159 von 686 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 1aov A (686 Reste), 1dot A (686 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1gv8 A GLY, 1gvc A NTA. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1gv8 A, 1gvc A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 1 Ketten, Regel 4 will 3. nur 1 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode NAG (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 159 Resten ab (haeufigste Laenge; Konstrukt deckt 159 von 686 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 1aov A (686 Reste), 1dot A (686 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1gv8 A GLY, 1gvc A NTA. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1gv8 A, 1gvc A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 1 Ketten, Regel 4 will 3. nur 1 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P56410_coords",
+  "ausgabe": "runs/sieb/p56410_composite.txt",
+  "strukturen": {
+    "1gv8 A": {
+      "datei": "1gv8.cif",
+      "kette": "A",
+      "zustand": "gly_unklar"
+    },
+    "1gvc A": {
+      "datei": "1gvc.cif",
+      "kette": "A",
+      "zustand": "nta_unklar"
+    },
+    "1ovb A": {
+      "datei": "1ovb.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "1ovb A",
+  "holo": [
+    "1gv8 A",
+    "1gvc A"
+  ],
+  "null": [
+    "1ovb A"
+  ],
+  "ligand": "NAG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

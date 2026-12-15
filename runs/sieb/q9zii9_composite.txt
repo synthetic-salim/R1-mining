@@ -1,0 +1,57 @@
+=== Q9ZII9 / DSL (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2xxq A
+
+--- Inventur ---
+2xxp A       dsl_unklar   111-484 (374 CA)  HET: DSL*55, PEG*34
+2xxq A       frei_unklar  110-482 (373 CA)  HET: ACT*4, EDO*20, ZTP*49
+4de8 A       frei_unklar  111-484 (374 CA)  HET: 0K3*45, PEG*17
+
+gemeinsame Reste: 372  (111-482)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4de8 A       frei_unklar      0.31     4.60
+2xxp A       dsl_unklar       0.27     4.24
+2xxq A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2xxq A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          398 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.317   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.08   ab Rest 78
+  Nettoladung pH 7 -6.1   (-0.0154 je Rest)
+  pI               6.09 (EMBOSS)   5.75 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.1 %
+  hydrophob        39.9 %   laengste Folge 6
+  geladen D/E/K/R  20.9 %
+  Cysteine         0
+  max KD N-Term    +0.80   15er-Fenster ab Rest 18
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode DSL (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2xxp A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). null hat nur 2 Ketten,
+                   Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene
+                   Ketten -- zweite Sorte ist die Regel-6-Kontrolle

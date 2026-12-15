@@ -1,0 +1,67 @@
+{
+  "name": "A8W790 / GAL*2 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2z8d A, 2z8d B, 2z8e A, 2z8e B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GAL*2 (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2z8d A, 2z8d B, 2z8e A, 2z8e B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A8W790_coords",
+  "ausgabe": "runs/sieb/a8w790_composite.txt",
+  "strukturen": {
+    "2z8d A": {
+      "datei": "2z8d.cif",
+      "kette": "A",
+      "zustand": "gal*2_unklar"
+    },
+    "2z8d B": {
+      "datei": "2z8d.cif",
+      "kette": "B",
+      "zustand": "gal*2_unklar"
+    },
+    "2z8e A": {
+      "datei": "2z8e.cif",
+      "kette": "A",
+      "zustand": "gal*2_unklar"
+    },
+    "2z8e B": {
+      "datei": "2z8e.cif",
+      "kette": "B",
+      "zustand": "gal*2_unklar"
+    },
+    "2z8f A": {
+      "datei": "2z8f.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2z8f B": {
+      "datei": "2z8f.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "2z8f A",
+  "holo": [
+    "2z8d A",
+    "2z8d B",
+    "2z8e A",
+    "2z8e B"
+  ],
+  "null": [
+    "2z8f A",
+    "2z8f B"
+  ],
+  "ligand": "GAL",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3,
+  "ligand_oligo": "GAL*2"
+}

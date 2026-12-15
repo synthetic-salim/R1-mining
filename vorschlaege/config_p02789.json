@@ -1,0 +1,59 @@
+{
+  "name": "P02789 / NAG*2 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 686 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 1d9k P (16 Reste), 1d9k Q (16 Reste), 1iej A (332 Reste), 1iq7 A (345 Reste), 1jl4 C (16 Reste), 1nft A (329 Reste), 1nnt A (328 Reste), 1tfa A (329 Reste), 8x3h A (332 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1n04 A FUL, 2d3i A AL,BCT. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1aiv A, 1n04 A, 2d3i A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode NAG*2 (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 686 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 1d9k P (16 Reste), 1d9k Q (16 Reste), 1iej A (332 Reste), 1iq7 A (345 Reste), 1jl4 C (16 Reste), 1nft A (329 Reste), 1nnt A (328 Reste), 1tfa A (329 Reste), 8x3h A (332 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1n04 A FUL, 2d3i A AL,BCT. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1aiv A, 1n04 A, 2d3i A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P02789_coords",
+  "ausgabe": "runs/sieb/p02789_composite.txt",
+  "strukturen": {
+    "1aiv A": {
+      "datei": "1aiv.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "1n04 A": {
+      "datei": "1n04.cif",
+      "kette": "A",
+      "zustand": "ful_unklar"
+    },
+    "1ovt A": {
+      "datei": "1ovt.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1ryx A": {
+      "datei": "1ryx.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2d3i A": {
+      "datei": "2d3i.cif",
+      "kette": "A",
+      "zustand": "al_unklar"
+    }
+  },
+  "referenz": "1ovt A",
+  "holo": [
+    "1aiv A"
+  ],
+  "null": [
+    "1aiv A",
+    "1n04 A",
+    "2d3i A"
+  ],
+  "ligand": "NAG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

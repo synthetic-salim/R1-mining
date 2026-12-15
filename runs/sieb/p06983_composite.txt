@@ -1,0 +1,63 @@
+=== P06983 / DPM (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1ah5 A
+
+--- Inventur ---
+1ah5 A       dpm_unklar   3-313 (294 CA)  HET: DPM*30, MSE*40
+1gtk A       dpm_unklar   3-313 (294 CA)  HET: DPM*30
+1pda A       dpm_unklar   3-307 (296 CA)  HET: ACY*4, DPM*30
+1ypn A       dpm_unklar   3-306 (294 CA)  HET: DPM*30
+2ypn A       dpm_unklar   3-313 (294 CA)  HET: DPM*30
+
+gemeinsame Reste: 282  (3-306)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1gtk A       dpm_unklar       0.20     1.84
+2ypn A       dpm_unklar       0.20     1.62
+1ypn A       dpm_unklar       0.19     3.02
+1pda A       dpm_unklar       0.16     1.75
+1ah5 A       dpm_unklar       0.00     0.00
+
+Signal/Rauschen: 1.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1ah5 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          313 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.066   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.05   ab Rest 33
+  Nettoladung pH 7 -6.9   (-0.0221 je Rest)
+  pI               5.12 (EMBOSS)   5.31 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.7 %
+  hydrophob        44.4 %   laengste Folge 7
+  geladen D/E/K/R  24.9 %
+  Cysteine         4
+  max KD N-Term    +1.26   15er-Fenster ab Rest 28
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.26 im 15er-Fenster ab Rest 28 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode DPM (5x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1ah5 A, 1gtk A, 1pda A, 1ypn A, 2ypn A. Von
+                   Hand entscheiden: geschlossen -> holo, offen -> null
+                   (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

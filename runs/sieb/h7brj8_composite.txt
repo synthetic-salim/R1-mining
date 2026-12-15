@@ -1,0 +1,116 @@
+=== H7BRJ8 / BGC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5dvf A
+
+--- Inventur ---
+5dvf A       frei_unklar  26-421 (389 CA)  HET: SO4*10
+5dvf B       frei_unklar  26-421 (389 CA)  HET: SO4*10
+5dvi A       bgc_unklar   26-421 (396 CA)  HET: BGC*24, GOL*48, SO4*15
+5dvi B       bgc_unklar   26-421 (396 CA)  HET: BGC*24, GOL*48, SO4*15
+5dvj A       gal_unklar   26-421 (396 CA)  HET: GAL*24, GOL*12, SO4*10
+5dvj B       gal_unklar   26-421 (396 CA)  HET: GAL*24, GOL*12, SO4*10
+5xpj A       frei_unklar  24-417 (389 CA)  HET: -
+5xpj B       frei_unklar  24-417 (387 CA)  HET: -
+
+gemeinsame Reste: 382  (26-417)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5xpj B       frei_unklar      3.95    15.13
+5xpj A       frei_unklar      3.93    15.07
+5dvj A       gal_unklar       1.16     9.71
+5dvi B       bgc_unklar       1.15     9.55
+5dvj B       gal_unklar       1.15     9.47
+5dvi A       bgc_unklar       1.14     9.64
+5dvf B       frei_unklar      0.18     1.25
+5dvf A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.5
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 5dvf A, < 10.0 A in allen holo-Ketten
+
+11 Paare:
+     39 <->   251    17.1 ->   8.3 A   (-8.8)
+     43 <->   274    17.9 ->   9.9 A   (-8.1)
+     38 <->   252    17.6 ->   9.8 A   (-7.9)
+     43 <->   277    15.8 ->   8.1 A   (-7.7)
+     38 <->   250    16.6 ->   9.1 A   (-7.5)
+     38 <->   249    16.9 ->   9.6 A   (-7.3)
+     40 <->   251    16.3 ->   9.1 A   (-7.2)
+     44 <->   273    15.4 ->   8.4 A   (-7.0)
+     43 <->   273    15.1 ->   8.5 A   (-6.6)
+     39 <->   278    15.4 ->   9.3 A   (-6.1)
+     47 <->   339    15.1 ->  10.0 A   (-5.2)
+
+--- SASA (in 5dvi A, Schwelle 20.0 A^2) ---
+     38     10.8 A^2   <- verworfen
+     39     47.6 A^2
+     40      0.0 A^2   <- verworfen
+     43     65.8 A^2
+     44      0.6 A^2   <- verworfen
+     47     17.4 A^2   <- verworfen
+    249     65.2 A^2
+    250      8.9 A^2   <- verworfen
+    251     50.4 A^2
+    252     72.3 A^2
+    273      1.7 A^2   <- verworfen
+    274     26.8 A^2
+    277     53.8 A^2
+    278     52.0 A^2
+    339      3.8 A^2   <- verworfen
+
+8 exponierte Reste, 434 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 8 Reste  [39, 43, 249, 251, 252, 274, 277, 278]
+      Patchflaeche: 434 A^2   (Durchmesser 17.7 A, Flaeche unter ~500, zu klein)
+      Footprint: 47 Reste, davon 17 % beweglich
+      Footprintflaeche: 1339 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu BGC: 8.4 - 16.1 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 39, 43, 249, 251, 252, 274, 277, 278  (8 Reste, 434 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          419 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.258   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.29   ab Rest 379
+  Nettoladung pH 7 -4.9   (-0.0118 je Rest)
+  pI               6.32 (EMBOSS)   5.90 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.2 %
+  hydrophob        43.9 %   laengste Folge 5
+  geladen D/E/K/R  20.5 %
+  Cysteine         2
+  max KD N-Term    -0.09   15er-Fenster ab Rest 26
+  --- ohne die ersten 21 Reste (erkannte Vektor-Motive) ---
+  Laenge           398
+  GRAVY            -0.217
+  Nettoladung pH 7 -7.6
+  pI               5.10 (EMBOSS)   5.24 (Bjellqvist)
+  Cysteine         2
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (5-10), Thrombin-Stelle (pET-28a) (14-19), Klonierungsnarbe GSHM (18-21). Die Werte oben gelten fuer das Konstrukt MIT diesen 21 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BGC (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 5dvj A GAL, 5dvj B GAL. Nach Regel 3 nicht in
+                   null -- vorlaeufig als holo-Kandidat gefuehrt. Von
+                   Hand entscheiden: Analytvariante (holo) oder
+                   Fremdstoff (ganz raus). Beladen, Konformation nicht
+                   aus dem Titel ablesbar: 5dvi A, 5dvi B, 5dvj A, 5dvj
+                   B. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

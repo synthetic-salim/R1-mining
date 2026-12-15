@@ -1,0 +1,47 @@
+{
+  "name": "P59213 / GLC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Laut Titel beladen UND offen: 2xd3 A. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLC (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Laut Titel beladen UND offen: 2xd3 A. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P59213_coords",
+  "ausgabe": "runs/sieb/p59213_composite.txt",
+  "strukturen": {
+    "2xd2 A": {
+      "datei": "2xd2.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2xd2 B": {
+      "datei": "2xd2.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2xd3 A": {
+      "datei": "2xd3.cif",
+      "kette": "A",
+      "zustand": "glc_offen"
+    }
+  },
+  "referenz": "2xd2 A",
+  "holo": [],
+  "null": [
+    "2xd2 A",
+    "2xd2 B",
+    "2xd3 A"
+  ],
+  "ligand": "GLC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

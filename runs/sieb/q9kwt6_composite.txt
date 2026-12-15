@@ -1,0 +1,123 @@
+=== Q9KWT6 / BEM*2 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1y3q A
+
+--- Inventur ---
+1y3q A       frei_unklar  1-490 (490 CA)  HET: CA*1
+3a09 A       bem_unklar   1-490 (490 CA)  HET: BEM*12, CA*1, MAV*13, MAW*11
+3vlu A       bem_unklar   1-490 (490 CA)  HET: BEM*37, CA*1
+3vlv A       lgu_unklar   1-490 (490 CA)  HET: CA*1, LGU*25, MAW*11
+3vlw A       bem_unklar   2-490 (489 CA)  HET: BEM*24, CA*2, GOL*108, LGU*26
+3vlw B       bem_unklar   2-490 (489 CA)  HET: BEM*24, CA*2, GOL*108, LGU*26
+
+gemeinsame Reste: 489  (2-490)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3a09 A       bem_unklar       2.20    15.86
+3vlw B       bem_unklar       2.18    15.68
+3vlv A       lgu_unklar       2.17    15.74
+3vlu A       bem_unklar       2.15    15.90
+3vlw A       bem_unklar       2.11    15.07
+1y3q A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 67.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1y3q A, < 10.0 A in allen holo-Ketten
+
+21 Paare:
+     22 <->   252    21.7 ->   9.6 A   (-12.2)
+    281 <->   371    19.1 ->   8.8 A   (-10.3)
+    280 <->   371    15.3 ->   5.6 A   (-9.7)
+     20 <->   252    19.4 ->  10.0 A   (-9.4)
+    280 <->   372    17.4 ->   8.2 A   (-9.2)
+    280 <->   370    17.5 ->   8.3 A   (-9.1)
+    277 <->   372    18.1 ->   9.1 A   (-9.1)
+    277 <->   371    16.9 ->   8.5 A   (-8.5)
+    277 <->   373    16.4 ->   8.7 A   (-7.7)
+    280 <->   369    16.6 ->   9.1 A   (-7.5)
+    280 <->   373    16.6 ->   9.5 A   (-7.1)
+    274 <->   373    15.5 ->   8.6 A   (-7.0)
+    276 <->   372    15.7 ->   8.8 A   (-6.9)
+    279 <->   370    16.6 ->   9.9 A   (-6.7)
+     78 <->   439    16.4 ->   9.7 A   (-6.7)
+    279 <->   371    15.2 ->   8.6 A   (-6.5)
+     81 <->   435    16.2 ->   9.8 A   (-6.4)
+    273 <->   376    15.5 ->   9.2 A   (-6.3)
+     75 <->   208    15.8 ->   9.6 A   (-6.3)
+    275 <->   373    15.9 ->   9.7 A   (-6.1)
+    276 <->   374    15.3 ->   9.7 A   (-5.6)
+
+--- SASA (in 3vlw A, Schwelle 20.0 A^2) ---
+     20     55.3 A^2
+     22    113.3 A^2
+     75     67.6 A^2
+     78     51.0 A^2
+     81      6.0 A^2   <- verworfen
+    208     63.8 A^2
+    252     45.1 A^2
+    273      3.9 A^2   <- verworfen
+    274      0.0 A^2   <- verworfen
+    275      0.0 A^2   <- verworfen
+    276     18.1 A^2   <- verworfen
+    277     11.5 A^2   <- verworfen
+    279     99.4 A^2
+    280     28.3 A^2
+    281     15.7 A^2   <- verworfen
+    369    150.7 A^2
+    370     49.8 A^2
+    371     54.2 A^2
+    372     75.9 A^2
+    373      6.0 A^2   <- verworfen
+    374      1.8 A^2   <- verworfen
+    376     37.3 A^2
+    435     30.4 A^2
+    439     67.8 A^2
+
+15 exponierte Reste, 990 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 15 Reste  [20, 22, 75, 78, 208, 252, 279, 280, 369, 370, 371, 372, 376, 435, 439]
+      Patchflaeche: 990 A^2   (Durchmesser 45.8 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 95 Reste, davon 16 % beweglich
+      Footprintflaeche: 4195 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu BEM: 7.8 - 27.8 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 20, 22, 75, 78, 208, 252, 279, 280, 369, 370, 371, 372, 376, 435, 439  (15 Reste, 990 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          502 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.587   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.55   ab Rest 29
+  Nettoladung pH 7 +4.7   (+0.0094 je Rest)
+  pI               8.99 (EMBOSS)   8.53 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.1 %
+  hydrophob        41.0 %   laengste Folge 5
+  geladen D/E/K/R  24.9 %
+  Cysteine         0
+  max KD N-Term    +0.47   15er-Fenster ab Rest 31
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BEM*2 (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 3a09 A BEM*3, 3vlu A BEM, 3vlv A LGU*2. Nach
+                   Regel 3 nicht in null -- vorlaeufig als holo-Kandidat
+                   gefuehrt. Von Hand entscheiden: Analytvariante (holo)
+                   oder Fremdstoff (ganz raus). Beladen, Konformation
+                   nicht aus dem Titel ablesbar: 3vlw A, 3vlw B, 3a09 A,
+                   3vlu A, 3vlv A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das).

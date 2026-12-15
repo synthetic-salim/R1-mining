@@ -1,0 +1,64 @@
+=== C3K8K1 / 8AR (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4f1v A
+
+--- Inventur ---
+4f18 A       8ar_unklar   1000-1374 (375 CA)  HET: 8AR*6
+4f19 A       8ar_unklar   1000-1374 (375 CA)  HET: 8AR*6
+4f1u A       frei_unklar  1000-1374 (375 CA)  HET: EDO*16, PI*6, SO4*5
+4f1v A       frei_unklar  1000-1371 (372 CA)  HET: PI*6, SO4*5
+
+gemeinsame Reste: 372  (1000-1371)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4f1u A       frei_unklar      0.13     2.98
+4f18 A       8ar_unklar       0.11     0.75
+4f19 A       8ar_unklar       0.10     1.04
+4f1v A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4f1v A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          381 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.010   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.25   ab Rest 242
+  Nettoladung pH 7 +2.8   (+0.0073 je Rest)
+  pI               8.00 (EMBOSS)   7.85 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     31.0 %
+  hydrophob        42.3 %   laengste Folge 5
+  geladen D/E/K/R  11.3 %
+  Cysteine         4
+  max KD N-Term    +1.01   15er-Fenster ab Rest 20
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.01 im 15er-Fenster ab Rest 20 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - pI 8.0 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 8AR (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4f18 A, 4f19 A. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0
+                   beladen-offene Ketten -- zweite Sorte ist die
+                   Regel-6-Kontrolle

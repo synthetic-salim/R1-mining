@@ -1,0 +1,79 @@
+=== O32243 / DCK (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3ppq A
+
+--- Inventur ---
+3ppn A       frei_unklar  32-301 (270 CA)  HET: -
+3ppn B       frei_unklar  32-301 (270 CA)  HET: -
+3ppo A       dck_unklar   32-303 (272 CA)  HET: DCK*22
+3ppo B       dck_unklar   32-303 (272 CA)  HET: DCK*22
+3ppq A       frei_unklar  33-303 (271 CA)  HET: CHT*14
+3ppq B       frei_unklar  33-303 (271 CA)  HET: CHT*14
+3ppr A       frei_unklar  33-303 (271 CA)  HET: 4CS*20
+3ppr B       frei_unklar  33-303 (271 CA)  HET: 4CS*20
+
+gemeinsame Reste: 269  (33-301)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3ppn B       frei_unklar      0.97     8.19
+3ppn A       frei_unklar      0.64     4.97
+3ppo B       dck_unklar       0.21     1.90
+3ppr B       frei_unklar      0.18     1.35
+3ppo A       dck_unklar       0.17     1.09
+3ppq B       frei_unklar      0.16     1.18
+3ppr A       frei_unklar      0.12     0.82
+3ppq A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.5
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3ppq A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          311 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.409   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.95   ab Rest 15
+  Nettoladung pH 7 -2.2   (-0.0070 je Rest)
+  pI               6.65 (EMBOSS)   6.19 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     20.6 %
+  hydrophob        40.8 %   laengste Folge 10
+  geladen D/E/K/R  25.4 %
+  Cysteine         2
+  max KD N-Term    +2.40   15er-Fenster ab Rest 15
+  --- ohne die ersten 8 Reste (erkannte Vektor-Motive) ---
+  Laenge           303
+  GRAVY            -0.362
+  Nettoladung pH 7 -3.6
+  pI               5.99 (EMBOSS)   5.77 (Bjellqvist)
+  Cysteine         2
+  Hinweise:
+    - N-Terminus hydrophob: KD +2.40 im 15er-Fenster ab Rest 15 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - Vektor-Motive am N-Terminus: His6-Tag (3-8). Die Werte oben gelten fuer das Konstrukt MIT diesen 8 Resten.
+    - pI 6.7 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 10 hydrophobe Reste in Folge
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode DCK (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3ppo A, 3ppo B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).
+                   Siebfassung: 8 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

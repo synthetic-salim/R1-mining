@@ -1,0 +1,130 @@
+=== Q8NP91 / PEO (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 6g1d A
+
+--- Inventur ---
+6g1b B       peo_unklar   -2-323 (326 CA)  HET: 1PS*13, FMT*9, NA*1, NI*1, PEO*6, SME*9
+6g1b J       peo_unklar   4-319 (308 CA)  HET: 1PS*13, FMT*9, NA*1, NI*1, PEO*6, SME*9
+6g1d A       frei_unklar  3-322 (315 CA)  HET: EDO*44, FMT*8, FOR*2, NA*1, PEG*41, SO4*20
+6g1d B       frei_unklar  4-325 (313 CA)  HET: EDO*44, FMT*8, FOR*2, NA*1, PEG*41, SO4*20
+6g1d C       frei_unklar  4-322 (310 CA)  HET: EDO*44, FMT*8, FOR*2, NA*1, PEG*41, SO4*20
+6g1d D       frei_unklar  -1-323 (318 CA)  HET: EDO*44, FMT*8, FOR*2, NA*1, PEG*41, SO4*20
+6g4r A       frei_unklar  6-320 (309 CA)  HET: CSD*24, CSO*7, EDO*4, OCS*9, PEO*6, SO4*5
+6g4r B       peo_unklar   4-325 (320 CA)  HET: CSD*24, CSO*7, EDO*4, OCS*9, PEO*6, SO4*5
+6g4r E       peo_unklar   5-320 (309 CA)  HET: CSD*24, CSO*7, EDO*4, OCS*9, PEO*6, SO4*5
+6g4r G       frei_unklar  6-321 (292 CA)  HET: CSD*24, CSO*7, EDO*4, OCS*9, PEO*6, SO4*5
+
+gemeinsame Reste: 282  (6-319)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+6g1b B       peo_unklar       6.36    51.79
+6g1b J       peo_unklar       6.09    28.73
+6g1d B       frei_unklar      3.73    20.75
+6g4r B       peo_unklar       3.16    20.30
+6g4r E       peo_unklar       2.48    11.54
+6g4r A       frei_unklar      2.25    17.42
+6g1d D       frei_unklar      1.64    17.84
+6g4r G       frei_unklar      1.12    17.10
+6g1d C       frei_unklar      0.46     4.56
+6g1d A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 4.6
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 6g1d A, < 10.0 A in allen holo-Ketten
+
+17 Paare:
+    209 <->   271    21.8 ->   9.6 A   (-12.1)
+    189 <->   209    19.5 ->   8.5 A   (-11.1)
+    189 <->   208    19.7 ->   9.8 A   (-9.9)
+    170 <->   204    19.8 ->   9.9 A   (-9.9)
+    190 <->   208    16.5 ->   7.4 A   (-9.0)
+    190 <->   207    16.7 ->   8.0 A   (-8.7)
+    190 <->   209    16.0 ->   7.4 A   (-8.6)
+    171 <->   205    16.8 ->   8.6 A   (-8.2)
+    155 <->   204    15.6 ->   7.7 A   (-8.0)
+    108 <->   203    16.5 ->   8.7 A   (-7.9)
+    206 <->   216    15.4 ->   8.1 A   (-7.4)
+    172 <->   205    15.0 ->   7.7 A   (-7.3)
+    207 <->   270    17.3 ->  10.0 A   (-7.3)
+    156 <->   204    16.2 ->   9.2 A   (-7.0)
+    170 <->   205    16.1 ->   9.2 A   (-6.9)
+    153 <->   203    15.7 ->   8.9 A   (-6.7)
+    154 <->   202    16.5 ->   9.9 A   (-6.7)
+
+--- SASA (in 6g1b B, Schwelle 20.0 A^2) ---
+    108      2.3 A^2   <- verworfen
+    153      2.4 A^2   <- verworfen
+    154     19.9 A^2   <- verworfen
+    155     29.9 A^2
+    156     81.9 A^2
+    170      1.1 A^2   <- verworfen
+    171     24.3 A^2
+    172      5.5 A^2   <- verworfen
+    189     71.4 A^2
+    190     14.1 A^2   <- verworfen
+    202    149.0 A^2
+    203      7.4 A^2   <- verworfen
+    204     26.3 A^2
+    205     44.5 A^2
+    206     24.6 A^2
+    207      1.7 A^2   <- verworfen
+    208     50.2 A^2
+    209     34.0 A^2
+    216    177.1 A^2
+    270      7.0 A^2   <- verworfen
+    271     42.9 A^2
+
+12 exponierte Reste, 756 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 12 Reste  [155, 156, 171, 189, 202, 204, 205, 206, 208, 209, 216, 271]
+      Patchflaeche: 756 A^2   (Durchmesser 25.1 A, Flaeche reicht)
+      Footprint: 71 Reste, davon 17 % beweglich
+      Footprintflaeche: 3262 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu PEO: 12.2 - 30.8 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 155, 156, 171, 189, 202, 204, 205, 206, 208, 209, 216, 271  (12 Reste, 756 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          327 Reste (hinterlegte Konstruktsequenz), 1 unbekannt
+  GRAVY            +0.124   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.82   ab Rest 241
+  Nettoladung pH 7 -10.2   (-0.0312 je Rest)
+  pI               4.91 (EMBOSS)   5.11 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.3 %
+  hydrophob        44.6 %   laengste Folge 6
+  geladen D/E/K/R  19.0 %
+  Cysteine         4
+  max KD N-Term    +0.67   15er-Fenster ab Rest 11
+  --- ohne die ersten 4 Reste (erkannte Vektor-Motive) ---
+  Laenge           323
+  GRAVY            +0.133
+  Nettoladung pH 7 -10.4
+  pI               4.81 (EMBOSS)   5.04 (Bjellqvist)
+  Cysteine         4
+  Hinweise:
+    - Vektor-Motive am N-Terminus: Klonierungsnarbe GSHM (1-4). Die Werte oben gelten fuer das Konstrukt MIT diesen 4 Resten.
+    - GRAVY +0.12 > 0: im Mittel hydrophob
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode PEO (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 6g1b B, 6g1b J, 6g4r B, 6g4r E. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

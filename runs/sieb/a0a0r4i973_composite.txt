@@ -1,0 +1,71 @@
+=== A0A0R4I973 / GLY (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4yki A
+
+--- Inventur ---
+4yki A       gly_unklar   5-251 (247 CA)  HET: GLY*20, MG*1, SO4*5
+4yki B       gly_unklar   1-255 (255 CA)  HET: GLY*20, MG*1, SO4*5
+4ykj A       gly_unklar   5-251 (247 CA)  HET: ALA*26, GLY*20
+4ykj B       gly_unklar   1-255 (255 CA)  HET: ALA*26, GLY*20
+4ykk A       gly_unklar   4-250 (247 CA)  HET: DSN*26, GLY*10, MG*1
+4ykk B       gly_unklar   1-255 (255 CA)  HET: DSN*26, GLY*10, MG*1
+4ykp A       gly_unklar   5-251 (247 CA)  HET: GLY*20, MG*1, SER*28
+4ykp B       gly_unklar   1-255 (255 CA)  HET: GLY*20, MG*1, SER*28
+
+gemeinsame Reste: 246  (5-250)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4ykj B       gly_unklar       0.25     4.97
+4ykk B       gly_unklar       0.24     5.03
+4ykp B       gly_unklar       0.22     5.00
+4yki B       gly_unklar       0.22     5.08
+4ykj A       gly_unklar       0.12     0.90
+4ykk A       gly_unklar       0.12     0.83
+4ykp A       gly_unklar       0.07     0.57
+4yki A       gly_unklar       0.00     0.00
+
+Signal/Rauschen: 1.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4yki A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          256 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.335   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.99   ab Rest 180
+  Nettoladung pH 7 -14.7   (-0.0573 je Rest)
+  pI               4.52 (EMBOSS)   4.76 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.8 %
+  hydrophob        40.2 %   laengste Folge 5
+  geladen D/E/K/R  27.3 %
+  Cysteine         4
+  max KD N-Term    +0.41   15er-Fenster ab Rest 10
+  Hinweise:
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLY (12x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4yki A, 4yki B, 4ykj A, 4ykj B, 4ykk A, 4ykk
+                   B, 4ykp A, 4ykp B, 5cmb A, 5cmb B, 5cmc A, 5cmc B. Von
+                   Hand entscheiden: geschlossen -> holo, offen -> null
+                   (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

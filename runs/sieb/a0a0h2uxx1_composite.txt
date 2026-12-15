@@ -1,0 +1,64 @@
+=== A0A0H2UXX1 / GLU (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2ia4 A
+
+--- Inventur ---
+2ia4 A       glu_unklar   3-279 (269 CA)  HET: GLU*20, MSE*128, TRS*16
+2ia4 B       glu_unklar   2-279 (270 CA)  HET: GLU*20, MSE*128, TRS*16
+2vha A       glu_unklar   3-278 (276 CA)  HET: GLU*20, TRS*16
+2vha B       glu_unklar   3-278 (276 CA)  HET: GLU*20, TRS*16
+
+gemeinsame Reste: 268  (3-278)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2vha B       glu_unklar       0.12     2.38
+2ia4 B       glu_unklar       0.10     2.26
+2vha A       glu_unklar       0.08     0.70
+2ia4 A       glu_unklar       0.00     0.00
+
+Signal/Rauschen: 1.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2ia4 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          287 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.607   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.73   ab Rest 3
+  Nettoladung pH 7 +2.9   (+0.0100 je Rest)
+  pI               8.23 (EMBOSS)   7.87 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.3 %
+  hydrophob        37.6 %   laengste Folge 6
+  geladen D/E/K/R  27.5 %
+  Cysteine         2
+  max KD N-Term    +0.67   15er-Fenster ab Rest 7
+  Hinweise:
+    - pI 8.2 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLU (5x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 287
+                   Resten ab (Median -- keine Laenge wiederholt sich),
+                   deshalb NICHT in der Config: 9fbu A (520 Reste).
+                   Verkuerzte Konstrukte und Fusionen schneiden die
+                   gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   2ia4 A, 2ia4 B, 2vha A, 2vha B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

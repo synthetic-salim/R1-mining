@@ -1,0 +1,95 @@
+{
+  "name": "DCTB / MLA (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2zbb A, 2zbb B, 2zbb C, 2zbb D, 3e4p A, 3e4p B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | KEIN Eintrag traegt 'closed' im Titel. holo ist deshalb leer und muss von Hand gefuellt werden -- aus den unklaren oben.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode MLA (6x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2zbb A, 2zbb B, 2zbb C, 2zbb D, 3e4p A, 3e4p B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). KEIN Eintrag traegt 'closed' im Titel. holo ist deshalb leer und muss von Hand gefuellt werden -- aus den unklaren oben."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/DCTB_coords",
+  "ausgabe": "runs/miss/dctb_composite.txt",
+  "strukturen": {
+    "2zbb A": {
+      "datei": "2zbb.cif",
+      "kette": "A",
+      "zustand": "mla_unklar"
+    },
+    "2zbb B": {
+      "datei": "2zbb.cif",
+      "kette": "B",
+      "zustand": "mla_unklar"
+    },
+    "2zbb C": {
+      "datei": "2zbb.cif",
+      "kette": "C",
+      "zustand": "mla_unklar"
+    },
+    "2zbb D": {
+      "datei": "2zbb.cif",
+      "kette": "D",
+      "zustand": "mla_unklar"
+    },
+    "3e4o A": {
+      "datei": "3e4o.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3e4o B": {
+      "datei": "3e4o.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3e4p A": {
+      "datei": "3e4p.cif",
+      "kette": "A",
+      "zustand": "mla_unklar"
+    },
+    "3e4p B": {
+      "datei": "3e4p.cif",
+      "kette": "B",
+      "zustand": "mla_unklar"
+    },
+    "3e4q A": {
+      "datei": "3e4q.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3e4q B": {
+      "datei": "3e4q.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4gkg A": {
+      "datei": "4gkg.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4gkg F": {
+      "datei": "4gkg.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "4gkg A",
+  "holo": [],
+  "null": [
+    "4gkg A",
+    "4gkg F",
+    "3e4o A",
+    "3e4o B",
+    "3e4q A",
+    "3e4q B"
+  ],
+  "ligand": "MLA",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

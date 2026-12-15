@@ -1,0 +1,14 @@
+=== Q9CES5 / PG4 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4la9 A
+
+--- Inventur ---
+4kpt A       pg4_unklar   29-251 (223 CA)  HET: ETE*14, MES*24, P6G*38, PEG*63, PG4*59
+4kpt B       pg4_unklar   29-251 (223 CA)  HET: ETE*14, MES*24, P6G*38, PEG*63, PG4*59
+4kqp A       gln_unklar   255-484 (230 CA)  HET: GLN*19
+4kr5 A       frei_offen   253-481 (229 CA)  HET: CL*4, MG*2, P33*19, P6G*19, PE4*19, PEG*14, PG0*8
+4kr5 B       p33_offen    253-484 (232 CA)  HET: CL*4, MG*2, P33*19, P6G*19, PE4*19, PEG*14, PG0*8
+4la9 A       frei_unklar  26-251 (226 CA)  HET: PEG*49, PO4*5
+4la9 B       frei_unklar  27-251 (225 CA)  HET: PEG*49, PO4*5
+6fxg A       asn_unklar   27-251 (225 CA)  HET: ASN*25
+6fxg B       asn_unklar   26-251 (226 CA)  HET: ASN*25
+6fxg C       asn_unklar   27-250 (224 CA)  HET: ASN*25

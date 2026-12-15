@@ -1,0 +1,88 @@
+=== O68014 / BEZ (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2f6g A
+
+--- Inventur ---
+2f6g A       frei_unklar  90-305 (216 CA)  HET: CL*1, SO4*5
+2f6g B       frei_unklar  87-309 (223 CA)  HET: CL*1, SO4*5
+2f6p A       frei_unklar  90-307 (213 CA)  HET: ACT*4, MSE*80, NA*1, SO4*10
+2f6p B       frei_unklar  87-310 (219 CA)  HET: ACT*4, MSE*80, NA*1, SO4*10
+2f78 A       bez_unklar   87-308 (222 CA)  HET: BEZ*45
+2f78 B       bez_unklar   90-303 (214 CA)  HET: BEZ*45
+2f7a A       bez_unklar   84-311 (228 CA)  HET: ACT*4, BEZ*18, CCU*14, SO4*5
+2f7a B       bez_unklar   90-302 (213 CA)  HET: ACT*4, BEZ*18, CCU*14, SO4*5
+2f8d A       bez_unklar   89-309 (221 CA)  HET: BEZ*27, GOL*36, PO4*5
+2f8d B       bez_unklar   89-306 (218 CA)  HET: BEZ*27, GOL*36, PO4*5
+2f97 A       pg4_unklar   89-304 (216 CA)  HET: ACT*7, PEG*34, PG4*26
+
+gemeinsame Reste: 208  (90-302)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2f7a B       bez_unklar       0.76     6.19
+2f97 A       pg4_unklar       0.47     6.45
+2f8d B       bez_unklar       0.45     6.30
+2f6p B       frei_unklar      0.44     4.29
+2f8d A       bez_unklar       0.43     7.01
+2f7a A       bez_unklar       0.42     4.19
+2f78 B       bez_unklar       0.42     6.07
+2f78 A       bez_unklar       0.36     3.55
+2f6g B       frei_unklar      0.27     3.31
+2f6p A       frei_unklar      0.27     4.75
+2f6g A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 4.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2f6g A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          232 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.180   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.56   ab Rest 11
+  Nettoladung pH 7 +2.1   (+0.0091 je Rest)
+  pI               7.53 (EMBOSS)   6.98 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.0 %
+  hydrophob        43.1 %   laengste Folge 5
+  geladen D/E/K/R  21.1 %
+  Cysteine         0
+  max KD N-Term    +1.79   15er-Fenster ab Rest 11
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.79 im 15er-Fenster ab Rest 11 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - pI 7.5 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BEZ (6x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 232
+                   Resten ab (haeufigste Laenge), deshalb NICHT in der
+                   Config: 2h99 A (312 Reste), 2h99 B (312 Reste), 2h9b A
+                   (312 Reste), 2h9b B (312 Reste), 3k1m A (312 Reste),
+                   3k1m B (312 Reste), 3k1n A (312 Reste), 3k1n B (312
+                   Reste), 3k1p A (312 Reste), 3k1p B (312 Reste), 3m1e A
+                   (94 Reste), 4ihs A (94 Reste) ... und 7 weitere.
+                   Verkuerzte Konstrukte und Fusionen schneiden die
+                   gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
+                   Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2f97
+                   A PG4. Nach Regel 3 nicht in null -- vorlaeufig als
+                   holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   2f78 A, 2f78 B, 2f7a A, 2f7a B, 2f8d A, 2f8d B, 2f97
+                   A. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

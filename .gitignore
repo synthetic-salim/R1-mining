@@ -6,3 +6,8 @@ __pycache__/
 
 # venv: pro Rechner neu anzulegen, siehe CLAUDE.md
 .venv/
+
+# PDB-Metadaten des Siebs: 9 MB, via "python suche.py <acc>" reproduzierbar --
+# dieselbe Begruendung wie ApoHolo/. Die Tabellen daneben (*.tsv, *.md) sind
+# die Befunde und bleiben drin.
+kandidaten/*.json

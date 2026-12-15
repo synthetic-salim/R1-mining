@@ -1,0 +1,60 @@
+{
+  "name": "Q9X0V3 / BMA (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4pfu A, 4pfu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode BMA (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4pfu A, 4pfu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9X0V3_coords",
+  "ausgabe": "runs/sieb/q9x0v3_composite.txt",
+  "strukturen": {
+    "4pfu A": {
+      "datei": "4pfu.cif",
+      "kette": "A",
+      "zustand": "bma_unklar"
+    },
+    "4pfu B": {
+      "datei": "4pfu.cif",
+      "kette": "B",
+      "zustand": "bma_unklar"
+    },
+    "4pfw A": {
+      "datei": "4pfw.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4pfw B": {
+      "datei": "4pfw.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5hm4 B": {
+      "datei": "5hm4.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "5hm4 B",
+  "holo": [
+    "4pfu A",
+    "4pfu B"
+  ],
+  "null": [
+    "5hm4 B",
+    "4pfw A",
+    "4pfw B"
+  ],
+  "ligand": "BMA",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

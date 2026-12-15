@@ -1,0 +1,78 @@
+{
+  "name": "Q02129 / WO4 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1z7m E, 1z7m F, 1z7m G, 1z7m H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode WO4 (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1z7m E, 1z7m F, 1z7m G, 1z7m H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q02129_coords",
+  "ausgabe": "runs/sieb/q02129_composite.txt",
+  "strukturen": {
+    "1z7m E": {
+      "datei": "1z7m.cif",
+      "kette": "E",
+      "zustand": "wo4_unklar"
+    },
+    "1z7m F": {
+      "datei": "1z7m.cif",
+      "kette": "F",
+      "zustand": "wo4_unklar"
+    },
+    "1z7m G": {
+      "datei": "1z7m.cif",
+      "kette": "G",
+      "zustand": "wo4_unklar"
+    },
+    "1z7m H": {
+      "datei": "1z7m.cif",
+      "kette": "H",
+      "zustand": "wo4_unklar"
+    },
+    "1z7n E": {
+      "datei": "1z7n.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "1z7n F": {
+      "datei": "1z7n.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    },
+    "1z7n G": {
+      "datei": "1z7n.cif",
+      "kette": "G",
+      "zustand": "frei_unklar"
+    },
+    "1z7n H": {
+      "datei": "1z7n.cif",
+      "kette": "H",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "1z7n E",
+  "holo": [
+    "1z7m E",
+    "1z7m F",
+    "1z7m G",
+    "1z7m H"
+  ],
+  "null": [
+    "1z7n E",
+    "1z7n F",
+    "1z7n G",
+    "1z7n H"
+  ],
+  "ligand": "WO4",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,68 @@
+=== Q9R1M7 / 1AC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2rc8 A
+
+--- Inventur ---
+2rc7 A       frei_unklar  4-287 (284 CA)  HET: BR*1, CL*7, GLY*10, GOL*24
+2rc7 B       frei_unklar  4-287 (284 CA)  HET: BR*1, CL*7, GLY*10, GOL*24
+2rc8 A       frei_unklar  4-287 (284 CA)  HET: CL*3, DSN*14, GOL*18
+2rc8 B       frei_unklar  4-288 (285 CA)  HET: CL*3, DSN*14, GOL*18
+2rc9 A       1ac_unklar   4-290 (287 CA)  HET: 1AC*14
+2rc9 B       1ac_unklar   4-288 (285 CA)  HET: 1AC*14
+4kcd A       frei_unklar  3-292 (290 CA)  HET: GOL*28
+4kcd B       frei_unklar  4-294 (291 CA)  HET: GOL*28
+
+gemeinsame Reste: 284  (4-287)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4kcd B       frei_unklar      0.64     5.56
+4kcd A       frei_unklar      0.55     4.82
+2rc9 B       1ac_unklar       0.18     2.18
+2rc7 B       frei_unklar      0.18     4.54
+2rc8 B       frei_unklar      0.17     4.58
+2rc9 A       1ac_unklar       0.14     2.25
+2rc7 A       frei_unklar      0.10     2.06
+2rc8 A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.6
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2rc8 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          294 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.232   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.11   ab Rest 108
+  Nettoladung pH 7 -8.8   (-0.0300 je Rest)
+  pI               5.33 (EMBOSS)   5.33 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.5 %
+  hydrophob        41.2 %   laengste Folge 4
+  geladen D/E/K/R  22.1 %
+  Cysteine         7
+  max KD N-Term    +1.16   15er-Fenster ab Rest 5
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.16 im 15er-Fenster ab Rest 5 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - 7 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 1AC (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2rc9 A, 2rc9 B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

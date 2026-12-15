@@ -1,0 +1,74 @@
+=== Q72KX2 / GAL (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2b3b A
+
+--- Inventur ---
+2b3b A       frei_unklar  1-392 (392 CA)  HET: BGC*24, GLC*48
+2b3b B       frei_unklar  1-391 (391 CA)  HET: BGC*24, GLC*48
+2b3b C       frei_unklar  1-392 (392 CA)  HET: BGC*24, GLC*48
+2b3b D       frei_unklar  1-392 (392 CA)  HET: BGC*24, GLC*48
+2b3b E       frei_unklar  1-392 (392 CA)  HET: BGC*24, GLC*48
+2b3b F       frei_unklar  1-392 (392 CA)  HET: BGC*24, GLC*48
+2b3f A       gal_unklar   1-392 (392 CA)  HET: GAL*72
+2b3f B       gal_unklar   1-392 (392 CA)  HET: GAL*72
+2b3f C       gal_unklar   1-391 (391 CA)  HET: GAL*72
+2b3f D       gal_unklar   1-392 (392 CA)  HET: GAL*72
+2b3f E       gal_unklar   1-392 (392 CA)  HET: GAL*72
+2b3f F       gal_unklar   1-392 (392 CA)  HET: GAL*72
+
+gemeinsame Reste: 391  (1-391)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2b3f C       gal_unklar       0.17     1.89
+2b3b C       frei_unklar      0.16     1.99
+2b3b B       frei_unklar      0.16     2.22
+2b3f B       gal_unklar       0.16     1.97
+2b3f E       gal_unklar       0.14     1.44
+2b3b E       frei_unklar      0.13     1.29
+2b3b D       frei_unklar      0.11     1.00
+2b3f D       gal_unklar       0.11     1.02
+2b3f F       gal_unklar       0.10     1.57
+2b3b F       frei_unklar      0.10     1.49
+2b3f A       gal_unklar       0.05     0.47
+2b3b A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.0
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2b3b A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          400 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.250   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.93   ab Rest 350
+  Nettoladung pH 7 +9.3   (+0.0234 je Rest)
+  pI               9.76 (EMBOSS)   9.27 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.0 %
+  hydrophob        44.0 %   laengste Folge 6
+  geladen D/E/K/R  18.8 %
+  Cysteine         2
+  max KD N-Term    +0.99   15er-Fenster ab Rest 30
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GAL (6x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2b3f A, 2b3f B, 2b3f C, 2b3f D, 2b3f E, 2b3f
+                   F. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

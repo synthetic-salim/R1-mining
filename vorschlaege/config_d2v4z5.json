@@ -1,0 +1,102 @@
+{
+  "name": "D2V4Z5 / 0YN (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4hcy A, 4hcy B, 4hcy C, 4hcy D, 4hcy E, 4hcy F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode 0YN (6x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4hcy A, 4hcy B, 4hcy C, 4hcy D, 4hcy E, 4hcy F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/D2V4Z5_coords",
+  "ausgabe": "runs/sieb/d2v4z5_composite.txt",
+  "strukturen": {
+    "4hcw A": {
+      "datei": "4hcw.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4hcw B": {
+      "datei": "4hcw.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4hcw C": {
+      "datei": "4hcw.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "4hcw D": {
+      "datei": "4hcw.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "4hcw E": {
+      "datei": "4hcw.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "4hcw F": {
+      "datei": "4hcw.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    },
+    "4hcy A": {
+      "datei": "4hcy.cif",
+      "kette": "A",
+      "zustand": "0yn_unklar"
+    },
+    "4hcy B": {
+      "datei": "4hcy.cif",
+      "kette": "B",
+      "zustand": "0yn_unklar"
+    },
+    "4hcy C": {
+      "datei": "4hcy.cif",
+      "kette": "C",
+      "zustand": "0yn_unklar"
+    },
+    "4hcy D": {
+      "datei": "4hcy.cif",
+      "kette": "D",
+      "zustand": "0yn_unklar"
+    },
+    "4hcy E": {
+      "datei": "4hcy.cif",
+      "kette": "E",
+      "zustand": "0yn_unklar"
+    },
+    "4hcy F": {
+      "datei": "4hcy.cif",
+      "kette": "F",
+      "zustand": "0yn_unklar"
+    }
+  },
+  "referenz": "4hcw A",
+  "holo": [
+    "4hcy A",
+    "4hcy B",
+    "4hcy C",
+    "4hcy D",
+    "4hcy E",
+    "4hcy F"
+  ],
+  "null": [
+    "4hcw A",
+    "4hcw B",
+    "4hcw C",
+    "4hcw D",
+    "4hcw E",
+    "4hcw F"
+  ],
+  "ligand": "0YN",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

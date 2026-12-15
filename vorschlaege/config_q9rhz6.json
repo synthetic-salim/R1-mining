@@ -1,0 +1,65 @@
+{
+  "name": "Q9RHZ6 / GLC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1urd A, 1urd B, 1urg A, 1urs A, 1urs B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLC (5x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1urd A, 1urd B, 1urg A, 1urs A, 1urs B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9RHZ6_coords",
+  "ausgabe": "runs/sieb/q9rhz6_composite.txt",
+  "strukturen": {
+    "1urd A": {
+      "datei": "1urd.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "1urd B": {
+      "datei": "1urd.cif",
+      "kette": "B",
+      "zustand": "glc_unklar"
+    },
+    "1urg A": {
+      "datei": "1urg.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "1urs A": {
+      "datei": "1urs.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "1urs B": {
+      "datei": "1urs.cif",
+      "kette": "B",
+      "zustand": "glc_unklar"
+    }
+  },
+  "referenz": "1urd A",
+  "holo": [
+    "1urd A",
+    "1urd B",
+    "1urg A",
+    "1urs A",
+    "1urs B"
+  ],
+  "null": [
+    "1urd A",
+    "1urd B",
+    "1urg A",
+    "1urs A",
+    "1urs B"
+  ],
+  "ligand": "GLC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

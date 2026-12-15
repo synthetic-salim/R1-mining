@@ -1,0 +1,60 @@
+=== Q9VDH5 / GLU (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5ehm A
+
+--- Inventur ---
+5dtb A       glu_unklar   6-268 (263 CA)  HET: GLU*33, GOL*28, NA*1
+5dtb B       glu_unklar   6-268 (263 CA)  HET: GLU*33, GOL*28, NA*1
+5ehm A       frei_unklar  3-263 (261 CA)  HET: OEM*34
+5ehm B       frei_unklar  8-264 (257 CA)  HET: OEM*34
+
+gemeinsame Reste: 256  (8-263)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5dtb B       glu_unklar       1.08     8.74
+5dtb A       glu_unklar       1.07     8.03
+5ehm B       frei_unklar      0.54     4.72
+5ehm A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 5ehm A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          267 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.365   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.54   ab Rest 100
+  Nettoladung pH 7 +6.4   (+0.0239 je Rest)
+  pI               9.37 (EMBOSS)   9.07 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.1 %
+  hydrophob        39.7 %   laengste Folge 5
+  geladen D/E/K/R  24.0 %
+  Cysteine         3
+  max KD N-Term    +0.78   15er-Fenster ab Rest 7
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLU (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 5dtb A, 5dtb B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0
+                   beladen-offene Ketten -- zweite Sorte ist die
+                   Regel-6-Kontrolle

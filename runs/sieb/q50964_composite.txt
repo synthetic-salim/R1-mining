@@ -1,0 +1,76 @@
+=== Q50964 / HF5 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1d9y A
+
+--- Inventur ---
+1d9y A       frei_unklar  1-309 (309 CA)  HET: FE*1, PO4*5
+1o7t A       hf5_unklar   1-309 (309 CA)  HET: HF3*19, HF5*130, PHF*87
+1o7t B       hf5_unklar   1-309 (309 CA)  HET: HF3*19, HF5*130, PHF*87
+1o7t C       hf5_unklar   1-309 (309 CA)  HET: HF3*19, HF5*130, PHF*87
+1o7t D       hf3_unklar   1-309 (309 CA)  HET: HF3*19, HF5*130, PHF*87
+1o7t E       hf5_unklar   1-309 (309 CA)  HET: HF3*19, HF5*130, PHF*87
+1o7t F       hf5_unklar   1-309 (309 CA)  HET: HF3*19, HF5*130, PHF*87
+1o7t G       phf_unklar   1-309 (309 CA)  HET: HF3*19, HF5*130, PHF*87
+1o7t H       phf_unklar   1-309 (309 CA)  HET: HF3*19, HF5*130, PHF*87
+
+gemeinsame Reste: 309  (1-309)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1o7t F       hf5_unklar       1.59    11.04
+1o7t D       hf3_unklar       1.54    11.05
+1o7t B       hf5_unklar       1.52    10.64
+1o7t E       hf5_unklar       1.51    10.09
+1o7t A       hf5_unklar       1.47     9.99
+1o7t C       hf5_unklar       1.45    10.17
+1o7t H       phf_unklar       1.37     8.42
+1o7t G       phf_unklar       1.33     8.58
+1d9y A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 16.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1d9y A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          309 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.329   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.15   ab Rest 141
+  Nettoladung pH 7 +12.4   (+0.0403 je Rest)
+  pI               10.08 (EMBOSS)   9.52 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.4 %
+  hydrophob        43.4 %   laengste Folge 6
+  geladen D/E/K/R  24.3 %
+  Cysteine         0
+  max KD N-Term    +0.60   15er-Fenster ab Rest 12
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode HF5 (5x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 1o7t D HF3, 1o7t G PHF, 1o7t H PHF, 1o7t I
+                   PHF. Nach Regel 3 nicht in null -- vorlaeufig als
+                   holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   1o7t A, 1o7t B, 1o7t C, 1o7t E, 1o7t F, 1o7t D, 1o7t
+                   G, 1o7t H, 1o7t I. Von Hand entscheiden: geschlossen
+                   -> holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). Siebfassung: 9 beladene
+                   Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer
+                   einen Befund die Config von Hand mit allen Eintraegen
+                   neu bauen.

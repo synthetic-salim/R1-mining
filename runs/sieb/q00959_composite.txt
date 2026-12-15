@@ -1,0 +1,18 @@
+=== Q00959 / GLY (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4jwx A
+
+--- Inventur ---
+2a5s A       frei_unklar  7-285 (278 CA)  HET: GLU*10
+2a5t B       gly_unklar   7-284 (276 CA)  HET: GLU*10, GLY*5
+4jwx A       frei_unklar  7-286 (280 CA)  HET: 1N4*28
+4nf4 B       frei_unklar  6-284 (277 CA)  HET: 2JK*16, GLU*10
+4nf5 B       gly_unklar   7-285 (273 CA)  HET: 2JJ*12, GLY*5, GOL*18
+4nf6 B       gly_unklar   5-284 (278 CA)  HET: 2JL*28, GLY*5
+4nf8 B       gly_unklar   5-284 (280 CA)  HET: GLU*10, GLY*5
+5dex B       gly_unklar   6-285 (279 CA)  HET: 5E0*20, GLY*5
+5i56 B       gly_unklar   5-284 (280 CA)  HET: 67P*31, GLU*10, GLY*5
+5i57 B       gly_unklar   7-284 (277 CA)  HET: GLU*10, GLY*5
+5i58 B       gly_unklar   6-284 (277 CA)  HET: 67R*29, GLU*10, GLY*5
+9gib A       frei_unklar  401-800 (281 CA)  HET: A1ILP*39, GLU*18, GOL*14, SO4*5
+9gj1 A       frei_unklar  402-800 (280 CA)  HET: A1IME*32, GLU*18, GOL*14
+9nyz B       frei_unklar  6-286 (281 CA)  HET: A1B7E*55, DK1*19, GLU*17

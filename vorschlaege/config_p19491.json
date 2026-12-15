@@ -1,0 +1,114 @@
+{
+  "name": "P19491 / GLU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1ftj A, 1ftj B, 1ftj C, 1lbc A, 1lbc B, 1lbc C, 2cmo B, 2gfe A, 2gfe B, 2gfe C, 2i3v A, 2i3v B, 2i3v C, 2i3v D, 2i3w A, 2i3w B, 2p2a A, 2uxa A, 2uxa B, 2uxa C, 2xx7 A, 2xx7 B, 2xx7 C, 2xx8 A, 2xx8 B, 2xx8 C, 2xx9 A, 2xx9 B, 2xx9 C, 2xxh A, 2xxh B, 2xxh C, 2xxi A, 2xxi B, 2xxi C, 3b6q A, 3b6w A, 3b6w B, 3bbr A, 3bbr B, 3dp6 A, 3dp6 B, 3dp6 C, 3h6t A, 3h6t B, 3h6t C, 3h6u A, 3h6v A, 3h6v B, 3h6w A, 3h6w B, 3ijo B, 3ijo E, 3ijo H, 3ijx B, 3ijx D, 3ijx H, 3ik6 B, 3ik6 E, 3ik6 H, 3il1 B, 3il1 E, 3il1 H, 3ilt B, 3ilt E, 3ilt H, 3ilu B, 3ilu E, 3ilu H, 3kgc A, 3lsf B, 3lsf E, 3lsf H, 3lsl A, 3lsl D, 3lsl G, 3m3l A, 3m3l D, 3m3l G, 3o28 A, 3o29 A, 3o2a A, 3o6g A, 3o6h A, 3o6i A, 3pmv A, 3pmw A, 3pmx A, 3t93 B, 3t93 D, 3t93 F, 3t9x B, 3t9x D, 3t9x F, 3tdj A, 3tdj B, 3tkd A, 3tkd B, 4fat A, 4iy5 A, 4iy5 B, 4iy6 A, 4lz5 A, 4lz5 B, 4lz5 C, 4lz7 A, 4lz7 B, 4lz7 C, 4lz8 A, 4lz8 B, 4lz8 C, 4n07 A, 4n07 B, 4n07 C, 4o3b B, 4u4s A, 4u4s B, 4u4x A, 4u4x B, 4x48 A, 4x48 B, 4x48 C, 4yu0 A, 4yu0 B, 4z0i A, 4z0i B, 5buu A, 5buu B, 5elv A, 5elv B, 5fth A, 5fth B, 5fth C, 5fti A, 5fti B, 5ns9 A, 5ns9 B, 5o9a A, 5o9a B, 5o9a C, 5o9a D, 5oew A, 5oew B, 5oew C, 6faz A, 6faz B, 6fqg A, 6fqg B, 6fqi A, 6fqi B, 6giv A, 6gl4 A, 6gl4 B, 6hc9 A, 6hc9 B, 6hcb A, 6hcb B, 6hcc A, 6hcc B, 6hch A, 6hch B, 6hch C, 6zyu A, 6zyu B, 6zyu C, 8qez A, 8qez B, 8qez C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 345 leere Ketten auf 6 gekuerzt, 168 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLU (168x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1ftj A, 1ftj B, 1ftj C, 1lbc A, 1lbc B, 1lbc C, 2cmo B, 2gfe A, 2gfe B, 2gfe C, 2i3v A, 2i3v B, 2i3v C, 2i3v D, 2i3w A, 2i3w B, 2p2a A, 2uxa A, 2uxa B, 2uxa C, 2xx7 A, 2xx7 B, 2xx7 C, 2xx8 A, 2xx8 B, 2xx8 C, 2xx9 A, 2xx9 B, 2xx9 C, 2xxh A, 2xxh B, 2xxh C, 2xxi A, 2xxi B, 2xxi C, 3b6q A, 3b6w A, 3b6w B, 3bbr A, 3bbr B, 3dp6 A, 3dp6 B, 3dp6 C, 3h6t A, 3h6t B, 3h6t C, 3h6u A, 3h6v A, 3h6v B, 3h6w A, 3h6w B, 3ijo B, 3ijo E, 3ijo H, 3ijx B, 3ijx D, 3ijx H, 3ik6 B, 3ik6 E, 3ik6 H, 3il1 B, 3il1 E, 3il1 H, 3ilt B, 3ilt E, 3ilt H, 3ilu B, 3ilu E, 3ilu H, 3kgc A, 3lsf B, 3lsf E, 3lsf H, 3lsl A, 3lsl D, 3lsl G, 3m3l A, 3m3l D, 3m3l G, 3o28 A, 3o29 A, 3o2a A, 3o6g A, 3o6h A, 3o6i A, 3pmv A, 3pmw A, 3pmx A, 3t93 B, 3t93 D, 3t93 F, 3t9x B, 3t9x D, 3t9x F, 3tdj A, 3tdj B, 3tkd A, 3tkd B, 4fat A, 4iy5 A, 4iy5 B, 4iy6 A, 4lz5 A, 4lz5 B, 4lz5 C, 4lz7 A, 4lz7 B, 4lz7 C, 4lz8 A, 4lz8 B, 4lz8 C, 4n07 A, 4n07 B, 4n07 C, 4o3b B, 4u4s A, 4u4s B, 4u4x A, 4u4x B, 4x48 A, 4x48 B, 4x48 C, 4yu0 A, 4yu0 B, 4z0i A, 4z0i B, 5buu A, 5buu B, 5elv A, 5elv B, 5fth A, 5fth B, 5fth C, 5fti A, 5fti B, 5ns9 A, 5ns9 B, 5o9a A, 5o9a B, 5o9a C, 5o9a D, 5oew A, 5oew B, 5oew C, 6faz A, 6faz B, 6fqg A, 6fqg B, 6fqi A, 6fqi B, 6giv A, 6gl4 A, 6gl4 B, 6hc9 A, 6hc9 B, 6hcb A, 6hcb B, 6hcc A, 6hcc B, 6hch A, 6hch B, 6hch C, 6zyu A, 6zyu B, 6zyu C, 8qez A, 8qez B, 8qez C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 345 leere Ketten auf 6 gekuerzt, 168 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P19491_coords",
+  "ausgabe": "runs/sieb/p19491_composite.txt",
+  "strukturen": {
+    "1ftj A": {
+      "datei": "1ftj.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "1ftj B": {
+      "datei": "1ftj.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "1ftj C": {
+      "datei": "1ftj.cif",
+      "kette": "C",
+      "zustand": "glu_unklar"
+    },
+    "1lbc A": {
+      "datei": "1lbc.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "1lbc B": {
+      "datei": "1lbc.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "1lbc C": {
+      "datei": "1lbc.cif",
+      "kette": "C",
+      "zustand": "glu_unklar"
+    },
+    "2cmo B": {
+      "datei": "2cmo.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "2gfe A": {
+      "datei": "2gfe.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "4igt A": {
+      "datei": "4igt.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5jei A": {
+      "datei": "5jei.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5ng9 A": {
+      "datei": "5ng9.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6yk3 A": {
+      "datei": "6yk3.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6yk4 A": {
+      "datei": "6yk4.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6yk5 A": {
+      "datei": "6yk5.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6yk4 A",
+  "holo": [
+    "1ftj A",
+    "1ftj B",
+    "1ftj C",
+    "1lbc A",
+    "1lbc B",
+    "1lbc C",
+    "2cmo B",
+    "2gfe A"
+  ],
+  "null": [
+    "6yk4 A",
+    "5ng9 A",
+    "6yk5 A",
+    "6yk3 A",
+    "5jei A",
+    "4igt A"
+  ],
+  "ligand": "GLU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

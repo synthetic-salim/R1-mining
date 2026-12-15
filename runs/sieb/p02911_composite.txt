@@ -1,0 +1,156 @@
+=== P02911 / ARG (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 6mld A
+
+--- Inventur ---
+1laf E       arg_unklar   1-238 (238 CA)  HET: ARG*12
+2lao A       frei_unklar  1-238 (238 CA)  HET: -
+6ft2 A       arg_unklar   2-237 (236 CA)  HET: ARG*12, CL*3, EDO*8
+6mku E       arg_unklar   1-238 (238 CA)  HET: ACT*4, ARG*12, GOL*6
+6mkx A       frei_unklar  1-238 (238 CA)  HET: -
+6ml0 A       frei_unklar  1-238 (238 CA)  HET: ACT*4, GOL*6
+6ml9 E       arg_unklar   2-238 (237 CA)  HET: ACT*14, ARG*27, GOL*14
+6mla E       arg_unklar   1-238 (238 CA)  HET: ACT*4, ARG*12, GOL*6, PO4*5
+6mld A       frei_unklar  1-238 (238 CA)  HET: ACT*16
+6mle E       arg_unklar   1-238 (238 CA)  HET: ACT*8, ARG*12
+6mlg E       arg_unklar   1-238 (238 CA)  HET: ACT*12, ARG*12, NA*1
+6mlj A       arg_unklar   2-238 (237 CA)  HET: ACT*4, ARG*24
+6mlv A       frei_unklar  1-238 (238 CA)  HET: -
+
+gemeinsame Reste: 236  (2-237)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+6mlg E       arg_unklar       1.89    14.61
+6ml9 E       arg_unklar       1.88    14.68
+6mla E       arg_unklar       1.87    14.68
+6ft2 A       arg_unklar       1.86    14.52
+6mlj A       arg_unklar       1.86    14.75
+6mku E       arg_unklar       1.86    14.51
+6mle E       arg_unklar       1.83    14.33
+1laf E       arg_unklar       1.80    14.05
+6ml0 A       frei_unklar      0.67     5.39
+2lao A       frei_unklar      0.59     4.25
+6mlv A       frei_unklar      0.47     3.90
+6mkx A       frei_unklar      0.14     1.72
+6mld A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 6.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 6mld A, < 10.0 A in allen holo-Ketten
+
+33 Paare:
+     51 <->   141    20.9 ->   6.9 A   (-14.0)
+     50 <->   142    23.8 ->   9.9 A   (-13.9)
+     51 <->   142    20.7 ->   6.8 A   (-13.9)
+     11 <->   142    20.9 ->   8.2 A   (-12.7)
+     52 <->   142    19.4 ->   7.1 A   (-12.2)
+     12 <->   142    20.9 ->   9.0 A   (-12.0)
+     53 <->   141    19.7 ->   7.9 A   (-11.8)
+     52 <->   141    19.5 ->   7.7 A   (-11.8)
+     13 <->   145    20.7 ->   9.2 A   (-11.5)
+     12 <->   144    21.1 ->   9.6 A   (-11.4)
+     13 <->   144    17.3 ->   6.0 A   (-11.3)
+     53 <->   142    20.4 ->   9.1 A   (-11.3)
+     54 <->   118    20.7 ->   9.7 A   (-11.0)
+     13 <->   142    17.2 ->   6.5 A   (-10.8)
+     53 <->   118    17.0 ->   6.2 A   (-10.8)
+     51 <->   143    20.4 ->   9.9 A   (-10.5)
+     51 <->   118    19.3 ->   9.0 A   (-10.3)
+     11 <->   143    19.6 ->   9.5 A   (-10.1)
+     12 <->   143    19.4 ->   9.4 A   (-10.0)
+     51 <->   117    19.9 ->   9.9 A   (-10.0)
+     13 <->   143    15.7 ->   5.9 A   (-9.8)
+     52 <->   118    17.1 ->   7.3 A   (-9.8)
+     53 <->   117    18.1 ->   8.6 A   (-9.6)
+     52 <->   117    17.5 ->   8.0 A   (-9.5)
+     56 <->   119    18.8 ->   9.3 A   (-9.4)
+     52 <->   143    18.7 ->   9.3 A   (-9.4)
+     54 <->   119    17.4 ->   8.2 A   (-9.2)
+     55 <->   119    18.4 ->   9.2 A   (-9.2)
+     14 <->   144    16.7 ->   8.0 A   (-8.7)
+     14 <->   142    17.2 ->   8.6 A   (-8.6)
+     15 <->   144    17.3 ->   9.8 A   (-7.5)
+     51 <->   119    16.6 ->   9.3 A   (-7.3)
+     15 <->   143    16.4 ->   9.6 A   (-6.8)
+
+--- SASA (in 1laf E, Schwelle 20.0 A^2) ---
+     11      8.6 A^2   <- verworfen
+     12     24.1 A^2
+     13     23.4 A^2
+     14     22.3 A^2
+     15     39.5 A^2
+     50     31.8 A^2
+     51     76.2 A^2
+     52     21.6 A^2
+     53     67.6 A^2
+     54     35.6 A^2
+     55      0.6 A^2   <- verworfen
+     56     30.7 A^2
+    117     10.2 A^2   <- verworfen
+    118     70.9 A^2
+    119     35.7 A^2
+    141     39.9 A^2
+    142     34.6 A^2
+    143      0.5 A^2   <- verworfen
+    144     77.3 A^2
+    145     79.0 A^2
+
+16 exponierte Reste, 710 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 16 Reste  [12, 13, 14, 15, 50, 51, 52, 53, 54, 56, 118, 119, 141, 142, 144, 145]
+      Patchflaeche: 710 A^2   (Durchmesser 21.1 A, Flaeche reicht)
+      Footprint: 64 Reste, davon 25 % beweglich
+      Footprintflaeche: 1875 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu ARG: 4.8 - 11.5 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 12, 13, 14, 15, 50, 51, 52, 53, 54, 56, 118, 119, 141, 142, 144, 145  (16 Reste, 710 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          238 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.413   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.92   ab Rest 55
+  Nettoladung pH 7 -2.8   (-0.0119 je Rest)
+  pI               5.18 (EMBOSS)   5.37 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.3 %
+  hydrophob        41.6 %   laengste Folge 5
+  geladen D/E/K/R  28.2 %
+  Cysteine         2
+  max KD N-Term    +0.27   15er-Fenster ab Rest 24
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode ARG (11x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 238
+                   Resten ab (haeufigste Laenge), deshalb NICHT in der
+                   Config: 6xks A (145 Reste), 6xks B (145 Reste), 6xks C
+                   (145 Reste). Verkuerzte Konstrukte und Fusionen
+                   schneiden die gemeinsamen Reste fuer alle anderen mit
+                   weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 1lag E HIS, 1lah E ORN, 1lst A LYS, 5owf A
+                   GLN, 6mkw A HIS, 6mli E HIS, 6mlp E HIS. Nach Regel 3
+                   nicht in null -- vorlaeufig als holo-Kandidat
+                   gefuehrt. Von Hand entscheiden: Analytvariante (holo)
+                   oder Fremdstoff (ganz raus). Beladen, Konformation
+                   nicht aus dem Titel ablesbar: 1laf E, 6ft2 A, 6mku E,
+                   6ml9 E, 6mla E, 6mle E, 6mlg E, 6mlj A, 6mlj B, 6mln
+                   E, 6mlo E, 1lag E, 1lah E, 1lst A, 5owf A, 6mkw A,
+                   6mli E, 6mlp E. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). Siebfassung: 18
+                   beladene Ketten auf 8 gekuerzt (bestaufgeloeste
+                   zuerst). Fuer einen Befund die Config von Hand mit
+                   allen Eintraegen neu bauen.

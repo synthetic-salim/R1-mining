@@ -1,0 +1,86 @@
+{
+  "name": "Q12879 / GLU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 285 Resten ab (haeufigste Laenge; Konstrukt deckt 285 von 1464 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3nfl E (16 Reste), 3nfl F (16 Reste), 3nfl G (16 Reste), 3nfl H (16 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 5h8f A, 5h8h A, 5h8n A, 5h8q A, 5i2k A, 5i2n A, 5kcj A, 5kdt A, 5tp9 A, 5tpa A, 9mul B, 9mum B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLU (12x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 285 Resten ab (haeufigste Laenge; Konstrukt deckt 285 von 1464 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3nfl E (16 Reste), 3nfl F (16 Reste), 3nfl G (16 Reste), 3nfl H (16 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 5h8f A, 5h8h A, 5h8n A, 5h8q A, 5i2k A, 5i2n A, 5kcj A, 5kdt A, 5tp9 A, 5tpa A, 9mul B, 9mum B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q12879_coords",
+  "ausgabe": "runs/sieb/q12879_composite.txt",
+  "strukturen": {
+    "5h8f A": {
+      "datei": "5h8f.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "5h8h A": {
+      "datei": "5h8h.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "5h8n A": {
+      "datei": "5h8n.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "5h8q A": {
+      "datei": "5h8q.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "5i2k A": {
+      "datei": "5i2k.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "5i2n A": {
+      "datei": "5i2n.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "5kcj A": {
+      "datei": "5kcj.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "5kdt A": {
+      "datei": "5kdt.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    }
+  },
+  "referenz": "5h8f A",
+  "holo": [
+    "5h8f A",
+    "5h8h A",
+    "5h8n A",
+    "5h8q A",
+    "5i2k A",
+    "5i2n A",
+    "5kcj A",
+    "5kdt A"
+  ],
+  "null": [
+    "5h8f A",
+    "5h8h A",
+    "5h8n A",
+    "5h8q A",
+    "5i2k A",
+    "5i2n A",
+    "5kcj A",
+    "5kdt A"
+  ],
+  "ligand": "GLU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

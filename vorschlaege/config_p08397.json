@@ -1,0 +1,108 @@
+{
+  "name": "P08397 / DPM (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ecr A, 3ecr B, 3eq1 A, 3eq1 B, 5m7f A, 5m7f B, 7aaj A, 7aaj B, 7ccx A, 7ccx C, 7ccy A, 7ccy C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 10 leere Ketten auf 6 gekuerzt, 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode DPM (12x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ecr A, 3ecr B, 3eq1 A, 3eq1 B, 5m7f A, 5m7f B, 7aaj A, 7aaj B, 7ccx A, 7ccx C, 7ccy A, 7ccy C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 10 leere Ketten auf 6 gekuerzt, 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P08397_coords",
+  "ausgabe": "runs/sieb/p08397_composite.txt",
+  "strukturen": {
+    "3ecr A": {
+      "datei": "3ecr.cif",
+      "kette": "A",
+      "zustand": "dpm_unklar"
+    },
+    "3ecr B": {
+      "datei": "3ecr.cif",
+      "kette": "B",
+      "zustand": "dpm_unklar"
+    },
+    "3eq1 A": {
+      "datei": "3eq1.cif",
+      "kette": "A",
+      "zustand": "dpm_unklar"
+    },
+    "3eq1 B": {
+      "datei": "3eq1.cif",
+      "kette": "B",
+      "zustand": "dpm_unklar"
+    },
+    "5m7f A": {
+      "datei": "5m7f.cif",
+      "kette": "A",
+      "zustand": "dpm_unklar"
+    },
+    "5m7f B": {
+      "datei": "5m7f.cif",
+      "kette": "B",
+      "zustand": "dpm_unklar"
+    },
+    "7aaj A": {
+      "datei": "7aaj.cif",
+      "kette": "A",
+      "zustand": "dpm_unklar"
+    },
+    "7aaj B": {
+      "datei": "7aaj.cif",
+      "kette": "B",
+      "zustand": "dpm_unklar"
+    },
+    "7aak A": {
+      "datei": "7aak.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "7aak B": {
+      "datei": "7aak.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "7ccz A": {
+      "datei": "7ccz.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "7ccz B": {
+      "datei": "7ccz.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "8pnd A": {
+      "datei": "8pnd.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "8pnd B": {
+      "datei": "8pnd.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "7aak A",
+  "holo": [
+    "3ecr A",
+    "3ecr B"
+  ],
+  "null": [
+    "7aak A",
+    "7aak B",
+    "7ccz A",
+    "7ccz B",
+    "8pnd A",
+    "8pnd B"
+  ],
+  "ligand": "DPM",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

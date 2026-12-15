@@ -1,0 +1,66 @@
+=== O77811 / OXL (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1b1x A
+
+--- Inventur ---
+1b1x A       frei_unklar  1-689 (689 CA)  HET: CO3*8, FE*2
+1b7u A       frei_zu      1-689 (689 CA)  HET: -
+1b7z A       oxl_unklar   1-689 (689 CA)  HET: FE*2, OXL*12
+1f9b A       frei_unklar  1-689 (689 CA)  HET: 3ID*22, BCT*8, FE*2
+1i6b A       frei_unklar  1-689 (689 CA)  HET: -
+1qjm A       frei_unklar  1-689 (689 CA)  HET: CO3*8, SM*2
+3cr9 A       frei_unklar  1-689 (689 CA)  HET: FE*2, GLC*12
+
+gemeinsame Reste: 689  (1-689)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1b7u A       frei_zu          0.82     6.99
+1i6b A       frei_unklar      0.52     7.36
+1qjm A       frei_unklar      0.32     2.34
+1b7z A       oxl_unklar       0.18     1.16
+1f9b A       frei_unklar      0.13     1.08
+3cr9 A       frei_unklar      0.12     3.84
+1b1x A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.6
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1b1x A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          689 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.365   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.34   ab Rest 394
+  Nettoladung pH 7 +7.4   (+0.0107 je Rest)
+  pI               7.84 (EMBOSS)   8.16 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     24.5 %
+  hydrophob        41.9 %   laengste Folge 7
+  geladen D/E/K/R  23.2 %
+  Cysteine         34
+  max KD N-Term    +0.33   15er-Fenster ab Rest 6
+  Hinweise:
+    - pI 7.8 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 34 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode OXL (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1b7z A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das).

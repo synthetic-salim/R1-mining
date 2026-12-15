@@ -1,0 +1,54 @@
+{
+  "name": "A0A1A9TAB8 / FRU*3 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4zza A, 4zza B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode FRU*3 (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4zza A, 4zza B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A0A1A9TAB8_coords",
+  "ausgabe": "runs/sieb/a0a1a9tab8_composite.txt",
+  "strukturen": {
+    "4zza A": {
+      "datei": "4zza.cif",
+      "kette": "A",
+      "zustand": "fru*3_unklar"
+    },
+    "4zza B": {
+      "datei": "4zza.cif",
+      "kette": "B",
+      "zustand": "fru*3_unklar"
+    },
+    "4zze A": {
+      "datei": "4zze.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4zze B": {
+      "datei": "4zze.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "4zze A",
+  "holo": [
+    "4zza B"
+  ],
+  "null": [
+    "4zze A",
+    "4zze B"
+  ],
+  "ligand": "FRU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3,
+  "ligand_oligo": "FRU*3"
+}

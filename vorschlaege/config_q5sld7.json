@@ -1,0 +1,114 @@
+{
+  "name": "Q5SLD7 / GLC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6j9w A, 6j9y A, 6jah A, 6jai A, 6jam A, 6jan A, 6jaq A, 6jar A, 6jaz A, 6jb0 A, 6jb4 A, 6jbe A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 7 leere Ketten auf 6 gekuerzt, 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLC (12x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6j9w A, 6j9y A, 6jah A, 6jai A, 6jam A, 6jan A, 6jaq A, 6jar A, 6jaz A, 6jb0 A, 6jb4 A, 6jbe A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 7 leere Ketten auf 6 gekuerzt, 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q5SLD7_coords",
+  "ausgabe": "runs/sieb/q5sld7_composite.txt",
+  "strukturen": {
+    "6j9w A": {
+      "datei": "6j9w.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "6j9y A": {
+      "datei": "6j9y.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "6jad A": {
+      "datei": "6jad.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6jag A": {
+      "datei": "6jag.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6jah A": {
+      "datei": "6jah.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "6jai A": {
+      "datei": "6jai.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "6jal A": {
+      "datei": "6jal.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6jam A": {
+      "datei": "6jam.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "6jan A": {
+      "datei": "6jan.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "6jao A": {
+      "datei": "6jao.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6jap A": {
+      "datei": "6jap.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6jaq A": {
+      "datei": "6jaq.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "6jar A": {
+      "datei": "6jar.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "6jbb A": {
+      "datei": "6jbb.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6jal A",
+  "holo": [
+    "6j9w A",
+    "6j9y A",
+    "6jah A",
+    "6jai A",
+    "6jam A",
+    "6jan A",
+    "6jaq A",
+    "6jar A"
+  ],
+  "null": [
+    "6jal A",
+    "6jao A",
+    "6jap A",
+    "6jag A",
+    "6jad A",
+    "6jbb A"
+  ],
+  "ligand": "GLC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

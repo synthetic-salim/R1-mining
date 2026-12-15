@@ -1,0 +1,62 @@
+{
+  "name": "P9WMN1 / HIS (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5lht A TIH, 5u99 A ATP. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1nh8 A, 5lhu A, 5lht A, 5u99 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode HIS (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5lht A TIH, 5u99 A ATP. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1nh8 A, 5lhu A, 5lht A, 5u99 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P9WMN1_coords",
+  "ausgabe": "runs/sieb/p9wmn1_composite.txt",
+  "strukturen": {
+    "1nh7 A": {
+      "datei": "1nh7.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1nh8 A": {
+      "datei": "1nh8.cif",
+      "kette": "A",
+      "zustand": "his_unklar"
+    },
+    "5lht A": {
+      "datei": "5lht.cif",
+      "kette": "A",
+      "zustand": "tih_unklar"
+    },
+    "5lhu A": {
+      "datei": "5lhu.cif",
+      "kette": "A",
+      "zustand": "his_unklar"
+    },
+    "5u99 A": {
+      "datei": "5u99.cif",
+      "kette": "A",
+      "zustand": "atp_unklar"
+    }
+  },
+  "referenz": "1nh7 A",
+  "holo": [
+    "5lht A",
+    "5lhu A",
+    "1nh8 A"
+  ],
+  "null": [
+    "1nh8 A",
+    "5lhu A",
+    "5lht A",
+    "5u99 A"
+  ],
+  "ligand": "HIS",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

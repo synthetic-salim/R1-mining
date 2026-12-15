@@ -1,0 +1,86 @@
+{
+  "name": "CBP / NAG (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1zu0 B, 4gfr B, 8i5k B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | KEIN Eintrag traegt 'closed' im Titel. holo ist deshalb leer und muss von Hand gefuellt werden -- aus den unklaren oben.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode NAG (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1zu0 B, 4gfr B, 8i5k B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). KEIN Eintrag traegt 'closed' im Titel. holo ist deshalb leer und muss von Hand gefuellt werden -- aus den unklaren oben."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/CBP_coords",
+  "ausgabe": "runs/miss/cbp_composite.txt",
+  "strukturen": {
+    "1zty A": {
+      "datei": "1zty.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1zu0 A": {
+      "datei": "1zu0.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1zu0 B": {
+      "datei": "1zu0.cif",
+      "kette": "B",
+      "zustand": "nag_unklar"
+    },
+    "4gf8 A": {
+      "datei": "4gf8.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4gfr A": {
+      "datei": "4gfr.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4gfr B": {
+      "datei": "4gfr.cif",
+      "kette": "B",
+      "zustand": "nag_unklar"
+    },
+    "8i5j A": {
+      "datei": "8i5j.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "8i5j B": {
+      "datei": "8i5j.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "8i5k A": {
+      "datei": "8i5k.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "8i5k B": {
+      "datei": "8i5k.cif",
+      "kette": "B",
+      "zustand": "nag_unklar"
+    }
+  },
+  "referenz": "8i5k A",
+  "holo": [],
+  "null": [
+    "8i5k A",
+    "8i5j A",
+    "8i5j B",
+    "1zu0 A",
+    "4gfr A",
+    "1zty A",
+    "4gf8 A"
+  ],
+  "ligand": "NAG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

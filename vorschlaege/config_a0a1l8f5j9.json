@@ -1,0 +1,215 @@
+{
+  "name": "A0A1L8F5J9 / NAG (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 385 Resten ab (haeufigste Laenge; Konstrukt deckt 385 von 903 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4tll A (823 Reste), 4tll C (823 Reste), 4tlm A (823 Reste), 4tlm C (823 Reste), 5un1 A (451 Reste), 5un1 C (451 Reste), 5un1 E (451 Reste), 5un1 G (451 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 3qek A, 3qek B, 3qel A, 3qel C, 3qem A, 3qem C, 5ewj A, 5ewj C, 5ewl A, 5ewl C, 5ewm A, 5ewm C, 5tpw A, 5tq0 A, 5tq2 A, 6e7r A, 6e7r C, 6e7s A, 6e7s C, 6e7t A, 6e7t C, 6e7u A, 6e7u C, 6e7v A, 6e7v C, 6e7w A, 6e7w C, 6e7x A, 6e7x C, 9q3y A, 9q3y C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode NAG (40x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 385 Resten ab (haeufigste Laenge; Konstrukt deckt 385 von 903 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4tll A (823 Reste), 4tll C (823 Reste), 4tlm A (823 Reste), 4tlm C (823 Reste), 5un1 A (451 Reste), 5un1 C (451 Reste), 5un1 E (451 Reste), 5un1 G (451 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 3qek A, 3qek B, 3qel A, 3qel C, 3qem A, 3qem C, 5ewj A, 5ewj C, 5ewl A, 5ewl C, 5ewm A, 5ewm C, 5tpw A, 5tq0 A, 5tq2 A, 6e7r A, 6e7r C, 6e7s A, 6e7s C, 6e7t A, 6e7t C, 6e7u A, 6e7u C, 6e7v A, 6e7v C, 6e7w A, 6e7w C, 6e7x A, 6e7x C, 9q3y A, 9q3y C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A0A1L8F5J9_coords",
+  "ausgabe": "runs/sieb/a0a1l8f5j9_composite.txt",
+  "strukturen": {
+    "3qek A": {
+      "datei": "3qek.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "3qek B": {
+      "datei": "3qek.cif",
+      "kette": "B",
+      "zustand": "nag_unklar"
+    },
+    "3qel A": {
+      "datei": "3qel.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "3qel C": {
+      "datei": "3qel.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "3qem A": {
+      "datei": "3qem.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "3qem C": {
+      "datei": "3qem.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "5b3j A": {
+      "datei": "5b3j.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5b3j B": {
+      "datei": "5b3j.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5ewj A": {
+      "datei": "5ewj.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "5ewj C": {
+      "datei": "5ewj.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "5ewl A": {
+      "datei": "5ewl.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "5ewl C": {
+      "datei": "5ewl.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "5ewm A": {
+      "datei": "5ewm.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "5ewm C": {
+      "datei": "5ewm.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "5tpw A": {
+      "datei": "5tpw.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "5tpz A": {
+      "datei": "5tpz.cif",
+      "kette": "A",
+      "zustand": "nag_zu"
+    },
+    "5tq0 A": {
+      "datei": "5tq0.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "5tq2 A": {
+      "datei": "5tq2.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "6e7r A": {
+      "datei": "6e7r.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "6e7r C": {
+      "datei": "6e7r.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "6e7s A": {
+      "datei": "6e7s.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "6e7s C": {
+      "datei": "6e7s.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "6e7t A": {
+      "datei": "6e7t.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "6e7t C": {
+      "datei": "6e7t.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "6e7u A": {
+      "datei": "6e7u.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "6e7u C": {
+      "datei": "6e7u.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "6e7v A": {
+      "datei": "6e7v.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "6e7v C": {
+      "datei": "6e7v.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "6e7w A": {
+      "datei": "6e7w.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "6e7w C": {
+      "datei": "6e7w.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "6e7x A": {
+      "datei": "6e7x.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "6e7x C": {
+      "datei": "6e7x.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    },
+    "7te6 A": {
+      "datei": "7te6.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "7te6 E": {
+      "datei": "7te6.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "9q3y A": {
+      "datei": "9q3y.cif",
+      "kette": "A",
+      "zustand": "nag_unklar"
+    },
+    "9q3y C": {
+      "datei": "9q3y.cif",
+      "kette": "C",
+      "zustand": "nag_unklar"
+    }
+  },
+  "referenz": "5b3j A",
+  "holo": [
+    "5tpz A"
+  ],
+  "null": [
+    "5b3j A",
+    "5b3j B",
+    "7te6 A",
+    "7te6 E"
+  ],
+  "ligand": "NAG",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

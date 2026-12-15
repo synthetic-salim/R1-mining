@@ -1,0 +1,102 @@
+{
+  "name": "P35120 / 6DB (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5ito A, 5ito B, 5itp A, 5itp B, 5ot8 A, 5ot8 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 14 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode 6DB (6x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5ito A, 5ito B, 5itp A, 5itp B, 5ot8 A, 5ot8 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 14 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P35120_coords",
+  "ausgabe": "runs/sieb/p35120_composite.txt",
+  "strukturen": {
+    "4pow A": {
+      "datei": "4pow.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4pow B": {
+      "datei": "4pow.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4pp0 A": {
+      "datei": "4pp0.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4pp0 B": {
+      "datei": "4pp0.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5ito A": {
+      "datei": "5ito.cif",
+      "kette": "A",
+      "zustand": "6db_unklar"
+    },
+    "5ito B": {
+      "datei": "5ito.cif",
+      "kette": "B",
+      "zustand": "6db_unklar"
+    },
+    "5itp A": {
+      "datei": "5itp.cif",
+      "kette": "A",
+      "zustand": "6db_unklar"
+    },
+    "5itp B": {
+      "datei": "5itp.cif",
+      "kette": "B",
+      "zustand": "6db_unklar"
+    },
+    "5ot8 A": {
+      "datei": "5ot8.cif",
+      "kette": "A",
+      "zustand": "6db_unklar"
+    },
+    "5ot8 B": {
+      "datei": "5ot8.cif",
+      "kette": "B",
+      "zustand": "6db_unklar"
+    },
+    "5ovz A": {
+      "datei": "5ovz.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5ovz B": {
+      "datei": "5ovz.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "4pow A",
+  "holo": [
+    "5ito A",
+    "5ito B",
+    "5itp A",
+    "5itp B",
+    "5ot8 A",
+    "5ot8 B"
+  ],
+  "null": [
+    "4pow A",
+    "4pow B",
+    "4pp0 A",
+    "4pp0 B",
+    "5ovz A",
+    "5ovz B"
+  ],
+  "ligand": "6DB",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

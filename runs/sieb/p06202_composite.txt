@@ -1,0 +1,83 @@
+=== P06202 / IUM (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1b5j A
+
+--- Inventur ---
+1b0h A       frei_unklar  1-517 (517 CA)  HET: ALN*15, U1*8
+1b1h A       ium_unklar   1-517 (517 CA)  HET: HPE*12, IUM*8
+1b2h A       frei_unklar  1-517 (517 CA)  HET: ACT*4, ORN*8, U1*8
+1b32 A       ium_unklar   1-517 (517 CA)  HET: ACT*28, IUM*8
+1b3f A       ium_unklar   1-517 (517 CA)  HET: IUM*8
+1b3g A       ium_unklar   1-517 (517 CA)  HET: IUM*8
+1b3l C       ium_unklar   1-517 (517 CA)  HET: IUM*1
+1b40 A       ium_unklar   1-517 (517 CA)  HET: IUM*8
+1b46 A       ium_unklar   1-517 (517 CA)  HET: ACT*20, IUM*8
+1b4h A       frei_unklar  1-517 (517 CA)  HET: DAB*8, U1*8
+1b4z A       ium_unklar   1-517 (517 CA)  HET: ACT*23, IUM*8
+1b5h A       frei_unklar  1-517 (517 CA)  HET: DPP*6, U1*8
+1b5j A       frei_unklar  1-517 (517 CA)  HET: U1*8
+1b6h A       frei_unklar  1-517 (517 CA)  HET: NVA*7, U1*8
+
+gemeinsame Reste: 517  (1-517)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1b3l C       ium_unklar       0.32     3.53
+1b1h A       ium_unklar       0.11     0.96
+1b40 A       ium_unklar       0.11     0.79
+1b2h A       frei_unklar      0.10     0.78
+1b3g A       ium_unklar       0.10     2.25
+1b0h A       frei_unklar      0.09     2.70
+1b6h A       frei_unklar      0.09     0.77
+1b5h A       frei_unklar      0.09     0.61
+1b3f A       ium_unklar       0.07     2.46
+1b46 A       ium_unklar       0.07     0.71
+1b32 A       ium_unklar       0.07     0.50
+1b4h A       frei_unklar      0.07     0.57
+1b4z A       ium_unklar       0.05     0.40
+1b5j A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 3.0
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1b5j A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          517 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.529   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.95   ab Rest 374
+  Nettoladung pH 7 -5.4   (-0.0105 je Rest)
+  pI               6.16 (EMBOSS)   5.85 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.6 %
+  hydrophob        41.2 %   laengste Folge 6
+  geladen D/E/K/R  24.8 %
+  Cysteine         2
+  max KD N-Term    +0.21   15er-Fenster ab Rest 2
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode IUM (21x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1b1h A, 1b32 A, 1b3f A, 1b3g A, 1b3l C, 1b40
+                   A, 1b46 A, 1b4z A, 1b51 A, 1b52 A, 1b58 A, 1b9j A,
+                   1jet A, 1jeu A, 1jev A, 1ola A, 1olc A, 1qka A, 1qkb
+                   A, 2olb A, 2rkm A. Von Hand entscheiden: geschlossen
+                   -> holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). Siebfassung: 12 leere
+                   Ketten auf 6 gekuerzt, 21 beladene Ketten auf 8
+                   gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund
+                   die Config von Hand mit allen Eintraegen neu bauen.

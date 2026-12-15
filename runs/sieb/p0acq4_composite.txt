@@ -1,0 +1,7 @@
+=== P0ACQ4 / BEZ (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1i6a A
+
+--- Inventur ---
+1i69 A       bez_unklar   87-298 (206 CA)  HET: BEZ*9
+1i69 B       frei_unklar  1087-1298 (206 CA)  HET: BEZ*9
+1i6a A       frei_unklar  87-298 (212 CA)  HET: -

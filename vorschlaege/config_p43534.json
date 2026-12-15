@@ -1,0 +1,96 @@
+{
+  "name": "P43534 / PLP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4h67 B, 4h6d A, 4h6d B, 4h6d E, 4h6d H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 13 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode PLP (5x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4h67 B, 4h6d A, 4h6d B, 4h6d E, 4h6d H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 13 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P43534_coords",
+  "ausgabe": "runs/sieb/p43534_composite.txt",
+  "strukturen": {
+    "4h65 A": {
+      "datei": "4h65.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4h65 B": {
+      "datei": "4h65.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4h67 A": {
+      "datei": "4h67.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4h67 B": {
+      "datei": "4h67.cif",
+      "kette": "B",
+      "zustand": "plp_unklar"
+    },
+    "4h67 C": {
+      "datei": "4h67.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "4h67 D": {
+      "datei": "4h67.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "4h67 E": {
+      "datei": "4h67.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "4h6d A": {
+      "datei": "4h6d.cif",
+      "kette": "A",
+      "zustand": "plp_unklar"
+    },
+    "4h6d B": {
+      "datei": "4h6d.cif",
+      "kette": "B",
+      "zustand": "plp_unklar"
+    },
+    "4h6d E": {
+      "datei": "4h6d.cif",
+      "kette": "E",
+      "zustand": "plp_unklar"
+    },
+    "4h6d H": {
+      "datei": "4h6d.cif",
+      "kette": "H",
+      "zustand": "plp_unklar"
+    }
+  },
+  "referenz": "4h65 A",
+  "holo": [
+    "4h67 B",
+    "4h6d A",
+    "4h6d B",
+    "4h6d E",
+    "4h6d H"
+  ],
+  "null": [
+    "4h65 A",
+    "4h65 B",
+    "4h67 A",
+    "4h67 C",
+    "4h67 D",
+    "4h67 E"
+  ],
+  "ligand": "PLP",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

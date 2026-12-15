@@ -1,0 +1,67 @@
+{
+  "name": "A9CGI0 / BGC*2 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4qrz A, 4qsc A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode BGC*2 (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4qrz A, 4qsc A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A9CGI0_coords",
+  "ausgabe": "runs/sieb/a9cgi0_composite.txt",
+  "strukturen": {
+    "4qrz A": {
+      "datei": "4qrz.cif",
+      "kette": "A",
+      "zustand": "bgc*2_unklar"
+    },
+    "4qsc A": {
+      "datei": "4qsc.cif",
+      "kette": "A",
+      "zustand": "bgc*2_unklar"
+    },
+    "4qsd A": {
+      "datei": "4qsd.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4qse A": {
+      "datei": "4qse.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4qse B": {
+      "datei": "4qse.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4rjz A": {
+      "datei": "4rjz.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    }
+  },
+  "referenz": "4rjz A",
+  "holo": [
+    "4qrz A",
+    "4qsc A"
+  ],
+  "null": [
+    "4rjz A",
+    "4qsd A",
+    "4qse A",
+    "4qse B"
+  ],
+  "ligand": "BGC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3,
+  "ligand_oligo": "BGC*2"
+}

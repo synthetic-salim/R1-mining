@@ -1,0 +1,80 @@
+{
+  "name": "Q45462 / CHT (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5nxy A 1Y8, 5nxy C 1Y8, 6eyg A BET, 6eyh A DQY, 6eyl A 152, 6eyl B 152. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3r6u A, 6eyq A, 6eyq B, 5nxy A, 5nxy C, 6eyg A, 6eyh A, 6eyl A, 6eyl B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode CHT (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5nxy A 1Y8, 5nxy C 1Y8, 6eyg A BET, 6eyh A DQY, 6eyl A 152, 6eyl B 152. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3r6u A, 6eyq A, 6eyq B, 5nxy A, 5nxy C, 6eyg A, 6eyh A, 6eyl A, 6eyl B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q45462_coords",
+  "ausgabe": "runs/sieb/q45462_composite.txt",
+  "strukturen": {
+    "3r6u A": {
+      "datei": "3r6u.cif",
+      "kette": "A",
+      "zustand": "cht_unklar"
+    },
+    "5nxy A": {
+      "datei": "5nxy.cif",
+      "kette": "A",
+      "zustand": "1y8_unklar"
+    },
+    "5nxy C": {
+      "datei": "5nxy.cif",
+      "kette": "C",
+      "zustand": "1y8_unklar"
+    },
+    "6eyg A": {
+      "datei": "6eyg.cif",
+      "kette": "A",
+      "zustand": "bet_unklar"
+    },
+    "6eyh A": {
+      "datei": "6eyh.cif",
+      "kette": "A",
+      "zustand": "dqy_unklar"
+    },
+    "6eyl A": {
+      "datei": "6eyl.cif",
+      "kette": "A",
+      "zustand": "152_unklar"
+    },
+    "6eyq A": {
+      "datei": "6eyq.cif",
+      "kette": "A",
+      "zustand": "cht_unklar"
+    },
+    "6eyq B": {
+      "datei": "6eyq.cif",
+      "kette": "B",
+      "zustand": "cht_unklar"
+    }
+  },
+  "referenz": "3r6u A",
+  "holo": [
+    "5nxy C",
+    "5nxy A"
+  ],
+  "null": [
+    "3r6u A",
+    "6eyq A",
+    "6eyq B",
+    "5nxy A",
+    "5nxy C",
+    "6eyg A",
+    "6eyh A",
+    "6eyl A"
+  ],
+  "ligand": "CHT",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,169 @@
+=== Q8TTZ5 / MOO (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3k6v A
+
+--- Inventur ---
+3k6u A       frei_offen   41-352 (312 CA)  HET: -
+3k6v A       frei_offen   41-352 (312 CA)  HET: CIT*13
+3k6w A       moo_unklar   41-352 (312 CA)  HET: MOO*5, SO4*15
+3k6x A       moo_zu       13-352 (322 CA)  HET: MOO*10, SO4*40
+3k6x B       moo_zu       13-352 (322 CA)  HET: MOO*10, SO4*40
+
+gemeinsame Reste: 312  (41-352)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3k6x A       moo_zu           2.00    16.04
+3k6x B       moo_zu           1.98    15.92
+3k6w A       moo_unklar       1.97    15.98
+3k6u A       frei_offen       0.08     0.55
+3k6v A       frei_offen       0.00     0.00
+
+Signal/Rauschen: 36.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3k6v A, < 10.0 A in allen holo-Ketten
+
+51 Paare:
+     83 <->   160    20.5 ->   9.2 A   (-11.3)
+     80 <->   160    16.5 ->   5.2 A   (-11.3)
+     80 <->   159    19.4 ->   8.2 A   (-11.3)
+     76 <->   226    17.3 ->   6.3 A   (-11.1)
+     81 <->   160    19.3 ->   8.3 A   (-11.0)
+     82 <->   160    20.5 ->   9.6 A   (-10.9)
+     76 <->   225    18.9 ->   8.1 A   (-10.8)
+     80 <->   225    20.6 ->   9.8 A   (-10.8)
+    106 <->   285    19.4 ->   8.8 A   (-10.5)
+     77 <->   226    16.0 ->   5.5 A   (-10.5)
+     79 <->   160    15.4 ->   4.9 A   (-10.5)
+     79 <->   159    17.9 ->   7.4 A   (-10.5)
+     80 <->   226    20.1 ->   9.8 A   (-10.3)
+     75 <->   226    19.2 ->   8.9 A   (-10.2)
+     79 <->   158    19.1 ->   9.0 A   (-10.1)
+     49 <->   229    18.9 ->   9.2 A   (-9.7)
+     78 <->   226    18.9 ->   9.2 A   (-9.7)
+     77 <->   157    17.9 ->   8.3 A   (-9.6)
+     77 <->   225    17.0 ->   7.4 A   (-9.6)
+     79 <->   281    19.4 ->  10.0 A   (-9.4)
+     48 <->   226    18.3 ->   8.9 A   (-9.4)
+    105 <->   285    18.1 ->   8.8 A   (-9.3)
+     75 <->   228    19.0 ->   9.8 A   (-9.3)
+     49 <->   228    15.3 ->   6.1 A   (-9.2)
+     81 <->   161    18.2 ->   9.0 A   (-9.1)
+     77 <->   156    17.7 ->   8.6 A   (-9.1)
+     76 <->   228    18.3 ->   9.3 A   (-9.0)
+     49 <->   226    15.6 ->   6.7 A   (-8.9)
+     78 <->   160    15.6 ->   6.7 A   (-8.9)
+     77 <->   158    17.9 ->   9.1 A   (-8.8)
+     48 <->   228    18.5 ->   9.8 A   (-8.7)
+     80 <->   161    16.0 ->   7.3 A   (-8.7)
+     76 <->   160    16.9 ->   8.4 A   (-8.6)
+    105 <->   286    17.6 ->   9.3 A   (-8.3)
+     76 <->   227    17.4 ->   9.1 A   (-8.2)
+     77 <->   159    17.2 ->   9.0 A   (-8.2)
+     77 <->   227    16.0 ->   7.8 A   (-8.2)
+     77 <->   228    17.7 ->   9.5 A   (-8.2)
+     77 <->   164    16.8 ->   8.7 A   (-8.1)
+     52 <->   228    17.0 ->   9.0 A   (-8.0)
+    102 <->   285    17.5 ->   9.7 A   (-7.8)
+     76 <->   161    15.5 ->   7.8 A   (-7.7)
+     48 <->   227    17.3 ->   9.6 A   (-7.7)
+     97 <->   161    16.9 ->   9.7 A   (-7.3)
+    102 <->   286    17.0 ->   9.9 A   (-7.1)
+     48 <->   161    15.2 ->   8.3 A   (-6.9)
+    105 <->   287    16.0 ->   9.3 A   (-6.7)
+     50 <->   226    15.3 ->   9.3 A   (-6.0)
+     80 <->   162    15.8 ->  10.0 A   (-5.8)
+    102 <->   162    15.4 ->   9.6 A   (-5.7)
+     48 <->   163    15.3 ->   9.9 A   (-5.4)
+
+--- SASA (in 3k6x A, Schwelle 20.0 A^2) ---
+     48      1.8 A^2   <- verworfen
+     49      1.6 A^2   <- verworfen
+     50      1.7 A^2   <- verworfen
+     52     31.5 A^2
+     75     41.8 A^2
+     76     13.9 A^2   <- verworfen
+     77      3.8 A^2   <- verworfen
+     78      1.6 A^2   <- verworfen
+     79      0.6 A^2   <- verworfen
+     80     54.1 A^2
+     81      0.6 A^2   <- verworfen
+     82      0.0 A^2   <- verworfen
+     83     26.1 A^2
+     97      0.6 A^2   <- verworfen
+    102      6.6 A^2   <- verworfen
+    105     76.6 A^2
+    106     45.5 A^2
+    156      0.0 A^2   <- verworfen
+    157     14.8 A^2   <- verworfen
+    158      0.0 A^2   <- verworfen
+    159      3.6 A^2   <- verworfen
+    160     26.6 A^2
+    161      1.6 A^2   <- verworfen
+    162      0.0 A^2   <- verworfen
+    163      0.0 A^2   <- verworfen
+    164      0.0 A^2   <- verworfen
+    225     60.0 A^2
+    226     22.6 A^2
+    227      1.6 A^2   <- verworfen
+    228     36.7 A^2
+    229     90.6 A^2
+    281     10.0 A^2   <- verworfen
+    285     68.7 A^2
+    286     69.5 A^2
+    287     12.1 A^2   <- verworfen
+
+13 exponierte Reste, 650 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 13 Reste  [52, 75, 80, 83, 105, 106, 160, 225, 226, 228, 229, 285, 286]
+      Patchflaeche: 650 A^2   (Durchmesser 26.5 A, Flaeche reicht)
+      Footprint: 80 Reste, davon 16 % beweglich
+      Footprintflaeche: 2647 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu MOO: 4.4 - 15.6 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 52, 75, 80, 83, 105, 106, 160, 225, 226, 228, 229, 285, 286  (13 Reste, 650 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          354 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.323   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.13   ab Rest 309
+  Nettoladung pH 7 -37.6   (-0.1061 je Rest)
+  pI               3.99 (EMBOSS)   4.26 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     24.6 %
+  hydrophob        42.4 %   laengste Folge 6
+  geladen D/E/K/R  20.9 %
+  Cysteine         0
+  max KD N-Term    -0.14   15er-Fenster ab Rest 15
+  --- ohne die ersten 24 Reste (erkannte Vektor-Motive) ---
+  Laenge           330
+  GRAVY            -0.244
+  Nettoladung pH 7 -37.0
+  pI               3.81 (EMBOSS)   4.08 (Bjellqvist)
+  Cysteine         0
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (3-8), TEV-Stelle (19-24). Die Werte oben gelten fuer das Konstrukt MIT diesen 24 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode MOO (3x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 354
+                   Resten ab (haeufigste Laenge), deshalb NICHT in der
+                   Config: 3cfx A (296 Reste), 3cfx B (296 Reste).
+                   Verkuerzte Konstrukte und Fusionen schneiden die
+                   gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   3k6w A. Von Hand entscheiden: geschlossen -> holo,
+                   offen -> null (Regel 6). null hat nur 2 Ketten, Regel
+                   4 will 3. nur 2 Kontrollkette(n) und unter 3 beladene
+                   -- S/N nicht lesbar (Regel 4).

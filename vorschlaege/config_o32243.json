@@ -1,0 +1,78 @@
+{
+  "name": "O32243 / DCK (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ppo A, 3ppo B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode DCK (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ppo A, 3ppo B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/O32243_coords",
+  "ausgabe": "runs/sieb/o32243_composite.txt",
+  "strukturen": {
+    "3ppn A": {
+      "datei": "3ppn.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3ppn B": {
+      "datei": "3ppn.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3ppo A": {
+      "datei": "3ppo.cif",
+      "kette": "A",
+      "zustand": "dck_unklar"
+    },
+    "3ppo B": {
+      "datei": "3ppo.cif",
+      "kette": "B",
+      "zustand": "dck_unklar"
+    },
+    "3ppq A": {
+      "datei": "3ppq.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3ppq B": {
+      "datei": "3ppq.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3ppr A": {
+      "datei": "3ppr.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3ppr B": {
+      "datei": "3ppr.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3ppq A",
+  "holo": [
+    "3ppo A",
+    "3ppo B"
+  ],
+  "null": [
+    "3ppq A",
+    "3ppq B",
+    "3ppr A",
+    "3ppr B",
+    "3ppn A",
+    "3ppn B"
+  ],
+  "ligand": "DCK",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,108 @@
+=== P37902 / ASP (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 8ovn A
+
+--- Inventur ---
+8ovn A       frei_unklar  4-519 (503 CA)  HET: CIT*13, CRO*22
+8ovo A       asp_unklar   2-519 (503 CA)  HET: ASP*18, CRO*44
+8ovo B       asp_unklar   4-519 (501 CA)  HET: ASP*18, CRO*44
+8ovp A       asp_unklar   4-512 (499 CA)  HET: ACT*8, ASP*18, CRO*44, MG*3
+8ovp B       asp_unklar   1-512 (496 CA)  HET: ACT*8, ASP*18, CRO*44, MG*3
+
+gemeinsame Reste: 492  (4-512)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+8ovo B       asp_unklar       3.56    30.24
+8ovp B       asp_unklar       3.49    29.79
+8ovp A       asp_unklar       3.48    29.78
+8ovo A       asp_unklar       3.44    30.88
+8ovn A       frei_unklar      0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 8ovn A, < 10.0 A in allen holo-Ketten
+
+9 Paare:
+    191 <->   277    15.7 ->   7.2 A   (-8.5)
+    191 <->   276    16.8 ->   9.2 A   (-7.5)
+     71 <->   135    15.5 ->   8.5 A   (-7.0)
+    247 <->   310    16.7 ->  10.0 A   (-6.7)
+     68 <->   134    15.4 ->   9.0 A   (-6.4)
+    189 <->   278    15.3 ->   9.1 A   (-6.2)
+     72 <->   135    15.7 ->   9.7 A   (-6.0)
+     70 <->   133    15.7 ->   9.7 A   (-5.9)
+     32 <->   272    15.4 ->   9.6 A   (-5.8)
+
+--- SASA (in 8ovo A, Schwelle 20.0 A^2) ---
+     32     67.2 A^2
+     68     38.5 A^2
+     70    111.8 A^2
+     71     53.7 A^2
+     72     12.1 A^2   <- verworfen
+    133      1.2 A^2   <- verworfen
+    134     27.0 A^2
+    135     18.0 A^2   <- verworfen
+    189     94.6 A^2
+    191    121.1 A^2
+    247     73.9 A^2
+    272     70.7 A^2
+    276    108.5 A^2
+    277     92.7 A^2
+    278     41.0 A^2
+    310     73.5 A^2
+
+13 exponierte Reste, 974 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 7 Reste  [32, 189, 191, 272, 276, 277, 278]
+      Patchflaeche: 596 A^2   (Durchmesser 17.4 A, Flaeche reicht)
+      Footprint: 45 Reste, davon 16 % beweglich
+      Footprintflaeche: 2125 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu ASP: 16.3 - 29.1 A
+  Patch 2: 4 Reste  [68, 70, 71, 134]
+      Patchflaeche: 231 A^2   (Durchmesser 10.6 A, Flaeche unter ~500, zu klein)
+      Footprint: 27 Reste, davon 15 % beweglich
+      Footprintflaeche: 904 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu ASP: 7.8 - 10.7 A
+  Patch 3: 2 Reste  [247, 310]   <- zu klein fuer ein Epitop
+
+=== Epitop-Kandidaten ===
+Patch 1: 32, 189, 191, 272, 276, 277, 278  (7 Reste, 596 A^2)
+Patch 2: 68, 70, 71, 134  (4 Reste, 231 A^2)
+Einzelreste (verworfen): 247, 310
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          520 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.507   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.35   ab Rest 322
+  Nettoladung pH 7 -1.5   (-0.0028 je Rest)
+  pI               6.75 (EMBOSS)   6.32 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.3 %
+  hydrophob        37.5 %   laengste Folge 6
+  geladen D/E/K/R  26.5 %
+  Cysteine         4
+  max KD N-Term    +0.67   15er-Fenster ab Rest 4
+  Hinweise:
+    - pI 6.8 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode ASP (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 8ovo A, 8ovo B, 8ovp A, 8ovp B. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). null hat nur 1 Ketten, Regel 4 will 3. 1
+                   ligandenfreie + 0 beladen-offene Ketten -- zweite
+                   Sorte ist die Regel-6-Kontrolle

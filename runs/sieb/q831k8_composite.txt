@@ -1,0 +1,58 @@
+=== Q831K8 / MSE (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4ef1 A
+
+--- Inventur ---
+4ef1 A       mse_unklar   28-272 (244 CA)  HET: MSE*34
+4ef1 B       mse_unklar   28-272 (244 CA)  HET: MSE*34
+4ef2 A       mse_unklar   28-270 (242 CA)  HET: CL*1, MSE*34, PE8*25, PEG*14, PGE*10
+4ef2 B       mse_unklar   30-270 (240 CA)  HET: CL*1, MSE*34, PE8*25, PEG*14, PGE*10
+
+gemeinsame Reste: 240  (30-270)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4ef2 B       mse_unklar       0.30     4.44
+4ef2 A       mse_unklar       0.18     1.36
+4ef1 B       mse_unklar       0.10     1.14
+4ef1 A       mse_unklar       0.00     0.00
+
+Signal/Rauschen: 1.1
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4ef1 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          246 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.429   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.75   ab Rest 111
+  Nettoladung pH 7 -12.8   (-0.0520 je Rest)
+  pI               4.58 (EMBOSS)   4.83 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.8 %
+  hydrophob        39.8 %   laengste Folge 5
+  geladen D/E/K/R  28.5 %
+  Cysteine         0
+  max KD N-Term    +0.89   15er-Fenster ab Rest 5
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode MSE (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4ef1 A, 4ef1 B, 4ef2 A, 4ef2 B. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

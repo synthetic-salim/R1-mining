@@ -1,0 +1,54 @@
+{
+  "name": "Q2G1E9 / P33 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4hs7 A, 4hs7 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode P33 (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4hs7 A, 4hs7 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q2G1E9_coords",
+  "ausgabe": "runs/sieb/q2g1e9_composite.txt",
+  "strukturen": {
+    "4hs7 A": {
+      "datei": "4hs7.cif",
+      "kette": "A",
+      "zustand": "p33_unklar"
+    },
+    "4hs7 B": {
+      "datei": "4hs7.cif",
+      "kette": "B",
+      "zustand": "p33_unklar"
+    },
+    "4hw8 A": {
+      "datei": "4hw8.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4hw8 B": {
+      "datei": "4hw8.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "4hw8 A",
+  "holo": [
+    "4hs7 A",
+    "4hs7 B"
+  ],
+  "null": [
+    "4hw8 A",
+    "4hw8 B"
+  ],
+  "ligand": "P33",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

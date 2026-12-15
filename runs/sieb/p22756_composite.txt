@@ -1,0 +1,98 @@
+=== P22756 / KAI (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3gba A
+
+--- Inventur ---
+2qs4 A       frei_unklar  2-257 (256 CA)  HET: GOL*12, LY5*118, NH4*2
+2qs4 B       frei_unklar  4-254 (251 CA)  HET: GOL*12, LY5*118, NH4*2
+3c31 A       kai_unklar   4-257 (254 CA)  HET: CL*4, GOL*36, KAI*30, LI*2, SO4*5
+3c31 B       kai_unklar   4-257 (254 CA)  HET: CL*4, GOL*36, KAI*30, LI*2, SO4*5
+3c32 A       kai_unklar   4-257 (254 CA)  HET: CL*4, GOL*24, KAI*30, NA*2
+3c32 B       kai_unklar   4-257 (254 CA)  HET: CL*4, GOL*24, KAI*30, NA*2
+3c33 A       kai_unklar   4-257 (254 CA)  HET: CL*4, GOL*24, K*3, KAI*30
+3c33 B       kai_unklar   4-257 (254 CA)  HET: CL*4, GOL*24, K*3, KAI*30
+3c34 A       kai_unklar   4-257 (254 CA)  HET: CL*4, GOL*18, KAI*30, RB*6
+3c34 B       kai_unklar   4-257 (254 CA)  HET: CL*4, GOL*18, KAI*30, RB*6
+3gba A       frei_unklar  1-257 (257 CA)  HET: CL*2, DYH*84, GOL*18, SO4*10
+3gba B       frei_unklar  1-257 (257 CA)  HET: CL*2, DYH*84, GOL*18, SO4*10
+3gba C       frei_unklar  5-257 (251 CA)  HET: CL*2, DYH*84, GOL*18, SO4*10
+3gba D       frei_unklar  5-257 (250 CA)  HET: CL*2, DYH*84, GOL*18, SO4*10
+
+gemeinsame Reste: 247  (5-254)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2qs4 B       frei_unklar      1.43    10.10
+2qs4 A       frei_unklar      1.38    10.01
+3c31 B       kai_unklar       0.68     7.18
+3c31 A       kai_unklar       0.66     7.09
+3c32 B       kai_unklar       0.65     7.09
+3c34 A       kai_unklar       0.64     7.17
+3c33 A       kai_unklar       0.64     7.19
+3c32 A       kai_unklar       0.64     7.10
+3c34 B       kai_unklar       0.63     7.24
+3c33 B       kai_unklar       0.63     7.28
+3gba C       frei_unklar      0.29     6.75
+3gba D       frei_unklar      0.29     6.65
+3gba B       frei_unklar      0.06     0.55
+3gba A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.0
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3gba A, < 10.0 A in allen holo-Ketten
+
+1 Paare:
+    158 <->   166    15.0 ->   9.9 A   (-5.1)
+
+--- SASA (in 3c31 A, Schwelle 20.0 A^2) ---
+    158     41.3 A^2
+    166     54.9 A^2
+
+2 exponierte Reste, 96 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 2 Reste  [158, 166]   <- zu klein fuer ein Epitop
+
+=== Epitop-Kandidaten ===
+Nur Einzelreste -- kein zusammenhaengendes Epitop.
+Einzelreste (verworfen): 158, 166
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          258 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.375   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.85   ab Rest 39
+  Nettoladung pH 7 +1.4   (+0.0054 je Rest)
+  pI               8.00 (EMBOSS)   7.78 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.1 %
+  hydrophob        40.7 %   laengste Folge 5
+  geladen D/E/K/R  26.0 %
+  Cysteine         3
+  max KD N-Term    +0.91   15er-Fenster ab Rest 5
+  Hinweise:
+    - pI 8.0 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode KAI (22x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3c31 A, 3c31 B, 3c32 A, 3c32 B, 3c33 A, 3c33
+                   B, 3c34 A, 3c34 B, 3c35 A, 3c35 B, 3c36 A, 3c36 B,
+                   4e0x A, 4e0x B, 5mfq A, 5mfq B, 5mfv A, 5mfv B, 5mfw
+                   A, 5mfw B, 8r36 A, 8r36 B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).
+                   Siebfassung: 51 leere Ketten auf 6 gekuerzt, 22
+                   beladene Ketten auf 8 gekuerzt (bestaufgeloeste
+                   zuerst). Fuer einen Befund die Config von Hand mit
+                   allen Eintraegen neu bauen.

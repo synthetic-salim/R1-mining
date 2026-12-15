@@ -1,0 +1,55 @@
+{
+  "name": "B0B0V1 / AC1*2 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3jzj A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode AC1*2 (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3jzj A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/B0B0V1_coords",
+  "ausgabe": "runs/sieb/b0b0v1_composite.txt",
+  "strukturen": {
+    "3jzj A": {
+      "datei": "3jzj.cif",
+      "kette": "A",
+      "zustand": "ac1*2_unklar"
+    },
+    "3k00 A": {
+      "datei": "3k00.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3k01 A": {
+      "datei": "3k01.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3k02 A": {
+      "datei": "3k02.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3k01 A",
+  "holo": [
+    "3jzj A"
+  ],
+  "null": [
+    "3k01 A",
+    "3k00 A",
+    "3k02 A"
+  ],
+  "ligand": "AC1",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3,
+  "ligand_oligo": "AC1*2"
+}

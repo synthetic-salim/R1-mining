@@ -1,0 +1,72 @@
+=== Q52012 / 4GL*2 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 8cke A
+
+--- Inventur ---
+4ze8 A       frei_unklar  31-521 (491 CA)  HET: EDO*32, GOL*12, PEG*7, SO4*30
+4ze8 B       frei_unklar  31-521 (491 CA)  HET: EDO*32, GOL*12, PEG*7, SO4*30
+4ze8 C       frei_unklar  31-521 (491 CA)  HET: EDO*32, GOL*12, PEG*7, SO4*30
+4ze9 A       4gl*2_unklar 32-521 (471 CA)  HET: 4GL*11, ARA*10, MSE*144, TT7*15
+4zeb A       4gl*2_unklar 32-521 (490 CA)  HET: 4GL*22, ARA*20, EDO*4, PEG*7, TT7*30
+4zeb B       4gl*2_unklar 32-521 (489 CA)  HET: 4GL*22, ARA*20, EDO*4, PEG*7, TT7*30
+8ckd A       frei_unklar  32-521 (490 CA)  HET: EDO*30, Y45*37, Y4H*37
+8cke A       frei_unklar  31-521 (491 CA)  HET: ACT*7, EDO*10, FRU*39, GLC*44, LAO*21, VDF*22
+8cko A       frei_unklar  30-521 (492 CA)  HET: ALX*26, BNX*26, FRU*46, GLC*40
+
+gemeinsame Reste: 470  (32-521)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4ze8 B       frei_unklar      0.84     7.15
+4ze8 C       frei_unklar      0.82     6.40
+4ze8 A       frei_unklar      0.80     6.20
+4zeb A       4gl*2_unklar     0.20     2.17
+8cko A       frei_unklar      0.17     1.48
+4zeb B       4gl*2_unklar     0.17     2.26
+4ze9 A       4gl*2_unklar     0.15     2.68
+8ckd A       frei_unklar      0.10     1.27
+8cke A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 8cke A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          499 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.399   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.02   ab Rest 352
+  Nettoladung pH 7 +0.4   (+0.0008 je Rest)
+  pI               7.09 (EMBOSS)   6.63 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.2 %
+  hydrophob        43.5 %   laengste Folge 6
+  geladen D/E/K/R  24.0 %
+  Cysteine         1
+  max KD N-Term    +0.84   15er-Fenster ab Rest 27
+  Hinweise:
+    - pI 7.1 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 4GL*2 (3x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4ze9 A, 4zeb A, 4zeb B. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 13 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

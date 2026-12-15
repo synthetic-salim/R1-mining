@@ -22,6 +22,7 @@ import glob
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -491,12 +492,204 @@ def ein_kandidat(pfad):
     }
 
 
+def _ist_entwurf(pfad):
+    """Ungepruefte Entwuerfe gehoeren nicht auf eine oeffentliche Seite.
+
+    config_bauen.py erzeugt Vorschlaege mit TODO-Steckbrief und dem Hinweis
+    "AUTOMATISCH ERZEUGT, ungeprueft". Ohne diese Sperre nimmt build_site.py
+    sie mit, weil es jede config_*.json greift -- und dann steht ein
+    ungepruefter Entwurf samt TODO neben den belegten Kandidaten. Das ist
+    genau die Verwechslung, vor der Regel 9 schuetzen soll.
+
+    Zwei Erkennungswege, damit es nicht an einer Namenskonvention haengt:
+    der Dateiname und ein ausdrueckliches Feld in der Config.
+    """
+    if "_vorschlag" in os.path.basename(pfad):
+        return True
+    try:
+        with open(pfad, encoding="utf-8") as f:
+            cfg = json.load(f)
+    except (OSError, ValueError):
+        return False
+    if cfg.get("entwurf"):
+        return True
+    sb = cfg.get("steckbrief") or {}
+    return any("TODO" in str(v) for v in sb.values())
+
+
+SIEB_QUELLEN = [
+    (os.path.join("kandidaten", "geprueft.md"),
+     "Nach Regel 8 und 10 nachgerechnet"),
+    (os.path.join("kandidaten", "morgen.md"),
+     "Der ganze Stapel, nach Signal"),
+]
+
+
+def _md_inline(s):
+    s = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    while "**" in s:
+        s = s.replace("**", "<b>", 1)
+        if "**" in s:
+            s = s.replace("**", "</b>", 1)
+        else:
+            s += "</b>"
+    teile = s.split("`")
+    return "".join(x if i % 2 == 0 else f"<code>{x}</code>"
+                   for i, x in enumerate(teile))
+
+
+def _md_zu_html(text):
+    """Nur so viel Markdown, wie in morgen.md und geprueft.md vorkommt:
+    Ueberschriften, Absaetze, Tabellen. Kein allgemeiner Parser."""
+    aus, absatz, tabelle = [], [], []
+
+    def absatz_zu():
+        if absatz:
+            aus.append("<p>%s</p>" % _md_inline(" ".join(absatz)))
+            absatz.clear()
+
+    def tabelle_zu():
+        if not tabelle:
+            return
+        zellen = [[z.strip() for z in r.strip().strip("|").split("|")]
+                  for r in tabelle]
+        kopf = zellen[0]
+        koerper = [z for z in zellen[1:]
+                   if not all(set(c) <= set("-: ") for c in z)]
+        aus.append("<div class='tabwrap'><table><thead><tr>%s</tr></thead>"
+                   "<tbody>%s</tbody></table></div>" % (
+                       "".join("<th>%s</th>" % _md_inline(c) for c in kopf),
+                       "".join("<tr>%s</tr>" % "".join(
+                           "<td>%s</td>" % _md_inline(c) for c in z)
+                           for z in koerper)))
+        tabelle.clear()
+
+    for zeile in text.splitlines():
+        s = zeile.rstrip()
+        if s.startswith("|"):
+            absatz_zu()
+            tabelle.append(s)
+            continue
+        if not s.strip():
+            # Leerzeile schliesst die Tabelle NICHT: morgen.py setzt eine
+            # zwischen Kopf und Rumpf, und ohne diese Zeile wurde daraus
+            # eine kopflose Tabelle plus eine, deren erste Datenzeile der
+            # Kopf war (15.12.2026).
+            absatz_zu()
+            continue
+        tabelle_zu()
+        if s.startswith("#"):
+            absatz_zu()
+            stufe = min(len(s) - len(s.lstrip("#")), 3)
+            aus.append("<h%d>%s</h%d>" % (stufe + 1,
+                                          _md_inline(s.lstrip("# ")),
+                                          stufe + 1))
+        else:
+            absatz.append(s.strip())
+    absatz_zu()
+    tabelle_zu()
+    return "\n".join(aus)
+
+
+def sieb_seite(ziel=os.path.join("site", "sieb.html")):
+    """kandidaten/*.md als Seite -- damit die Tabellen auch ohne Rechner
+    lesbar sind, auf dem Handy etwa. Fehlen die Dateien (frischer Clone
+    ohne Stapellauf), passiert nichts."""
+    teile = []
+    for pfad, untertitel in SIEB_QUELLEN:
+        if not os.path.exists(pfad):
+            continue
+        with open(pfad, encoding="utf-8") as f:
+            teile.append((untertitel, _md_zu_html(f.read()), pfad))
+    if not teile:
+        return None
+    stand = time.strftime("%d.%m.%Y", time.localtime(
+        max(os.path.getmtime(p) for _, _, p in teile)))
+    rumpf = "\n".join(
+        f"<section><p class='quelle'>{u} &middot; <code>{q}</code></p>{h}"
+        "</section>" for u, h, q in teile)
+    html = SIEB_VORLAGE % {"stand": stand, "rumpf": rumpf}
+    with open(ziel, "w", encoding="utf-8") as f:
+        f.write(html)
+    print(f"Siebtabellen -> {ziel}  ({os.path.getsize(ziel) / 1024:.0f} KB)")
+    return ziel
+
+
+SIEB_VORLAGE = """<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sieblauf \u2014 Rezeptorkandidaten R1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { color-scheme: light;
+    --bg:#f7f8fa; --flaeche:#fff; --flaeche-2:#eef1f5; --linie:#dde2e9;
+    --linie-2:#c6cdd8; --text:#171a1f; --text-2:#5b6472; --text-3:#8a94a3;
+    --akzent:#257de0; --patch:#f47230;
+    --serif:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font-family:var(--serif); font-size:15px; line-height:1.55;
+         -webkit-text-size-adjust:100%%; }
+  .wrap { max-width:1100px; margin:0 auto; padding:18px 14px 60px; }
+  .kopf { display:flex; flex-wrap:wrap; gap:4px 16px; align-items:baseline; }
+  h1 { font-size:21px; margin:0; font-weight:600; letter-spacing:-0.01em; }
+  h2 { font-size:17px; margin:30px 0 8px; font-weight:600; }
+  h3 { font-size:15px; margin:22px 0 6px; font-weight:600; color:var(--text-2); }
+  p { margin:8px 0; }
+  a { color:var(--akzent); }
+  code { font-family:var(--mono); font-size:0.88em; background:var(--flaeche-2);
+         padding:1px 4px; border-radius:4px; }
+  .chip { font-family:var(--mono); font-size:11px; padding:2px 7px;
+          border-radius:99px; border:1px solid var(--linie-2);
+          color:var(--text-2); white-space:nowrap; text-decoration:none; }
+  .lead { color:var(--text-2); max-width:70ch; }
+  .quelle { color:var(--text-3); font-size:12px; margin:0 0 4px; }
+  section { margin-top:26px; }
+  .tabwrap { overflow-x:auto; -webkit-overflow-scrolling:touch;
+             border:1px solid var(--linie); border-radius:6px;
+             background:var(--flaeche); }
+  table { border-collapse:collapse; width:100%%; font-size:13px; }
+  th, td { text-align:left; padding:6px 9px; border-bottom:1px solid var(--linie);
+           white-space:nowrap; }
+  th { background:var(--flaeche-2); font-weight:600; font-size:12px;
+       position:sticky; top:0; }
+  tr:last-child td { border-bottom:none; }
+  td:nth-child(n+3) { font-family:var(--mono); }
+  @media (max-width:560px) { body { font-size:14px; } table { font-size:12px; }
+    th, td { padding:5px 7px; } }
+</style></head><body><div class="wrap">
+<div class="kopf"><h1>Sieblauf</h1>
+  <span class="chip">Stand %(stand)s</span>
+  <a class="chip" href="index.html">&larr; Kandidaten</a></div>
+<p class="lead">Vorsortierung aus dem Stapellauf, <b>keine Befunde</b>: die
+Configs dazu sind automatisch erzeugt, niemand hat die Dateien inventarisiert
+und niemand hat den Steckbrief belegt (Regel&nbsp;2 und 9). Ein gro&szlig;es
+Signal ist ein Hinweis, der von Hand nachzurechnen ist; ein kleines kann ein
+Zuordnungsfehler sein. Das Band echter Scharniersignale liegt bei
+1,4&ndash;2,2&nbsp;&Aring;, alles unter ~0,5&nbsp;&Aring; ist Rauschen. Die
+gepr&uuml;ften Kandidaten stehen unter
+<a href="index.html">Kandidaten</a>.</p>
+%(rumpf)s
+</div></body></html>
+"""
+
+
 def main(argv):
     configs = [a for a in argv if a.endswith(".json")] or sorted(
         glob.glob("config_*.json")
     )
     if not configs:
         sys.exit("keine config_*.json gefunden")
+
+    # Ausdruecklich genannte Configs werden gebaut, auch Entwuerfe -- wer
+    # sie auf der Kommandozeile nennt, will sie sehen. Nur beim Sammeln
+    # ueber glob bleiben sie draussen.
+    if not [a for a in argv if a.endswith(".json")]:
+        entwuerfe = [c for c in configs if _ist_entwurf(c)]
+        for c in entwuerfe:
+            print(f"  {c}  <- Entwurf, uebersprungen (nicht auf die Seite)")
+        configs = [c for c in configs if c not in entwuerfe]
 
     kandidaten = []
     for pfad in configs:
@@ -533,6 +726,8 @@ def main(argv):
             if k["loeslichkeit"]:
                 f.write(k["loeslichkeit"]["fasta"] + "\n")
     print(f"\nFASTA -> {fa}")
+
+    sieb_seite()
 
     kb = os.path.getsize(ziel) / 1024
     print(f"{len(kandidaten)} Kandidaten -> {ziel}  ({kb:.0f} KB)")

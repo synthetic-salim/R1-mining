@@ -1,0 +1,114 @@
+{
+  "name": "P22756 / KAI (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3c31 A, 3c31 B, 3c32 A, 3c32 B, 3c33 A, 3c33 B, 3c34 A, 3c34 B, 3c35 A, 3c35 B, 3c36 A, 3c36 B, 4e0x A, 4e0x B, 5mfq A, 5mfq B, 5mfv A, 5mfv B, 5mfw A, 5mfw B, 8r36 A, 8r36 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 51 leere Ketten auf 6 gekuerzt, 22 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode KAI (22x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3c31 A, 3c31 B, 3c32 A, 3c32 B, 3c33 A, 3c33 B, 3c34 A, 3c34 B, 3c35 A, 3c35 B, 3c36 A, 3c36 B, 4e0x A, 4e0x B, 5mfq A, 5mfq B, 5mfv A, 5mfv B, 5mfw A, 5mfw B, 8r36 A, 8r36 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 51 leere Ketten auf 6 gekuerzt, 22 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P22756_coords",
+  "ausgabe": "runs/sieb/p22756_composite.txt",
+  "strukturen": {
+    "2qs4 A": {
+      "datei": "2qs4.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2qs4 B": {
+      "datei": "2qs4.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3c31 A": {
+      "datei": "3c31.cif",
+      "kette": "A",
+      "zustand": "kai_unklar"
+    },
+    "3c31 B": {
+      "datei": "3c31.cif",
+      "kette": "B",
+      "zustand": "kai_unklar"
+    },
+    "3c32 A": {
+      "datei": "3c32.cif",
+      "kette": "A",
+      "zustand": "kai_unklar"
+    },
+    "3c32 B": {
+      "datei": "3c32.cif",
+      "kette": "B",
+      "zustand": "kai_unklar"
+    },
+    "3c33 A": {
+      "datei": "3c33.cif",
+      "kette": "A",
+      "zustand": "kai_unklar"
+    },
+    "3c33 B": {
+      "datei": "3c33.cif",
+      "kette": "B",
+      "zustand": "kai_unklar"
+    },
+    "3c34 A": {
+      "datei": "3c34.cif",
+      "kette": "A",
+      "zustand": "kai_unklar"
+    },
+    "3c34 B": {
+      "datei": "3c34.cif",
+      "kette": "B",
+      "zustand": "kai_unklar"
+    },
+    "3gba A": {
+      "datei": "3gba.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3gba B": {
+      "datei": "3gba.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3gba C": {
+      "datei": "3gba.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "3gba D": {
+      "datei": "3gba.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3gba A",
+  "holo": [
+    "3c31 A",
+    "3c31 B",
+    "3c32 A",
+    "3c32 B",
+    "3c33 A",
+    "3c33 B",
+    "3c34 A",
+    "3c34 B"
+  ],
+  "null": [
+    "3gba A",
+    "3gba B",
+    "3gba C",
+    "3gba D",
+    "2qs4 A",
+    "2qs4 B"
+  ],
+  "ligand": "KAI",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

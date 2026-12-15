@@ -1,0 +1,59 @@
+=== L0E2M2 / BMA*2 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4r9f A
+
+--- Inventur ---
+4r9f A       frei_unklar  15-416 (386 CA)  HET: BMA*23, MSE*128
+4r9g A       bma*2_unklar 16-416 (394 CA)  HET: BMA*44, MAN*24, ZN*8
+4r9g B       bma*2_unklar 16-416 (394 CA)  HET: BMA*44, MAN*24, ZN*8
+
+gemeinsame Reste: 378  (16-416)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4r9g A       bma*2_unklar     0.29     3.86
+4r9g B       bma*2_unklar     0.27     3.53
+4r9f A       frei_unklar      0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4r9f A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          447 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.237   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +2.52   ab Rest 10
+  Nettoladung pH 7 +8.7   (+0.0194 je Rest)
+  pI               9.61 (EMBOSS)   9.11 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     28.0 %
+  hydrophob        43.4 %   laengste Folge 15
+  geladen D/E/K/R  17.9 %
+  Cysteine         1
+  max KD N-Term    +3.13   15er-Fenster ab Rest 10
+  Hinweise:
+    - N-Terminus hydrophob: KD +3.13 im 15er-Fenster ab Rest 10 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - 15 hydrophobe Reste in Folge
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BMA*2 (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4r9g A, 4r9g B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 1 Ketten, Regel 4 will 3. 1 ligandenfreie + 0
+                   beladen-offene Ketten -- zweite Sorte ist die
+                   Regel-6-Kontrolle

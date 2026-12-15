@@ -1,0 +1,90 @@
+=== Q9HTL4 / PEO (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4y0m A
+
+--- Inventur ---
+4x6g A       peo_unklar   0-297 (298 CA)  HET: GOL*90, PEO*16
+4x6g B       peo_unklar   -3-301 (296 CA)  HET: GOL*90, PEO*16
+4x6g C       peo_unklar   0-294 (295 CA)  HET: GOL*90, PEO*16
+4x6g D       peo_unklar   -2-307 (302 CA)  HET: GOL*90, PEO*16
+4x6g E       peo_unklar   -1-310 (307 CA)  HET: GOL*90, PEO*16
+4x6g F       peo_unklar   -1-307 (300 CA)  HET: GOL*90, PEO*16
+4x6g G       peo_unklar   1-295 (279 CA)  HET: GOL*90, PEO*16
+4x6g H       peo_unklar   0-300 (292 CA)  HET: GOL*90, PEO*16
+4y0m A       frei_unklar  87-296 (200 CA)  HET: MSE*288
+4y0m B       frei_unklar  88-302 (202 CA)  HET: MSE*288
+4y0m C       frei_unklar  87-301 (203 CA)  HET: MSE*288
+4y0m D       frei_unklar  87-297 (200 CA)  HET: MSE*288
+4y0m E       frei_unklar  88-296 (197 CA)  HET: MSE*288
+4y0m F       frei_unklar  88-301 (204 CA)  HET: MSE*288
+
+gemeinsame Reste: 194  (88-294)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4x6g C       peo_unklar       0.29     4.19
+4x6g G       peo_unklar       0.29     2.41
+4y0m C       frei_unklar      0.25     1.76
+4x6g H       peo_unklar       0.23     1.95
+4y0m F       frei_unklar      0.23     1.98
+4x6g B       peo_unklar       0.23     1.36
+4x6g A       peo_unklar       0.23     2.32
+4y0m E       frei_unklar      0.22     1.66
+4y0m B       frei_unklar      0.22     1.60
+4y0m D       frei_unklar      0.22     2.05
+4x6g E       peo_unklar       0.21     2.54
+4x6g D       peo_unklar       0.20     1.19
+4x6g F       peo_unklar       0.17     1.18
+4y0m A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.5
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4y0m A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          316 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.103   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.30   ab Rest 236
+  Nettoladung pH 7 -1.0   (-0.0032 je Rest)
+  pI               6.88 (EMBOSS)   6.39 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.3 %
+  hydrophob        43.7 %   laengste Folge 6
+  geladen D/E/K/R  21.2 %
+  Cysteine         3
+  max KD N-Term    +0.40   15er-Fenster ab Rest 5
+  --- ohne die ersten 6 Reste (erkannte Vektor-Motive) ---
+  Laenge           310
+  GRAVY            -0.043
+  Nettoladung pH 7 -2.4
+  pI               6.59 (EMBOSS)   6.14 (Bjellqvist)
+  Cysteine         3
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (1-6). Die Werte oben gelten fuer das Konstrukt MIT diesen 6 Resten.
+    - pI 6.9 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode PEO (8x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4x6g A, 4x6g B, 4x6g C, 4x6g D, 4x6g E, 4x6g
+                   F, 4x6g G, 4x6g H. Von Hand entscheiden: geschlossen
+                   -> holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). Siebfassung: 16 leere
+                   Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer
+                   einen Befund die Config von Hand mit allen Eintraegen
+                   neu bauen.

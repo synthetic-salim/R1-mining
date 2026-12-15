@@ -1,0 +1,72 @@
+{
+  "name": "Q9X0T1 / GLC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2gha A, 2gha B, 6dtu A, 6dtu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLC (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2gha A, 2gha B, 6dtu A, 6dtu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9X0T1_coords",
+  "ausgabe": "runs/sieb/q9x0t1_composite.txt",
+  "strukturen": {
+    "2gha A": {
+      "datei": "2gha.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "2gha B": {
+      "datei": "2gha.cif",
+      "kette": "B",
+      "zustand": "glc_unklar"
+    },
+    "2ghb A": {
+      "datei": "2ghb.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2ghb B": {
+      "datei": "2ghb.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2ghb C": {
+      "datei": "2ghb.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "6dtu A": {
+      "datei": "6dtu.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "6dtu B": {
+      "datei": "6dtu.cif",
+      "kette": "B",
+      "zustand": "glc_unklar"
+    }
+  },
+  "referenz": "2ghb A",
+  "holo": [
+    "2gha A",
+    "2gha B",
+    "6dtu A",
+    "6dtu B"
+  ],
+  "null": [
+    "2ghb A",
+    "2ghb B",
+    "2ghb C"
+  ],
+  "ligand": "GLC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

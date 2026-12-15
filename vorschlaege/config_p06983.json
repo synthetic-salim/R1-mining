@@ -1,0 +1,65 @@
+{
+  "name": "P06983 / DPM (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1ah5 A, 1gtk A, 1pda A, 1ypn A, 2ypn A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode DPM (5x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1ah5 A, 1gtk A, 1pda A, 1ypn A, 2ypn A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P06983_coords",
+  "ausgabe": "runs/sieb/p06983_composite.txt",
+  "strukturen": {
+    "1ah5 A": {
+      "datei": "1ah5.cif",
+      "kette": "A",
+      "zustand": "dpm_unklar"
+    },
+    "1gtk A": {
+      "datei": "1gtk.cif",
+      "kette": "A",
+      "zustand": "dpm_unklar"
+    },
+    "1pda A": {
+      "datei": "1pda.cif",
+      "kette": "A",
+      "zustand": "dpm_unklar"
+    },
+    "1ypn A": {
+      "datei": "1ypn.cif",
+      "kette": "A",
+      "zustand": "dpm_unklar"
+    },
+    "2ypn A": {
+      "datei": "2ypn.cif",
+      "kette": "A",
+      "zustand": "dpm_unklar"
+    }
+  },
+  "referenz": "1ah5 A",
+  "holo": [
+    "1ah5 A",
+    "1gtk A",
+    "1pda A",
+    "1ypn A",
+    "2ypn A"
+  ],
+  "null": [
+    "1ah5 A",
+    "1gtk A",
+    "1pda A",
+    "1ypn A",
+    "2ypn A"
+  ],
+  "ligand": "DPM",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

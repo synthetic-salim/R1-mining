@@ -1,0 +1,23 @@
+=== P0AEX9 / GLC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 8c8f A
+
+--- Inventur ---
+1a7l A       glc_unklar   4-383 (366 CA)  HET: GLC*68
+1a7l B       glc_unklar   4-365 (362 CA)  HET: GLC*68
+1a7l C       glc_unklar   4-365 (362 CA)  HET: GLC*68
+1anf A       glc_unklar   1-370 (370 CA)  HET: GLC*23
+1dmb A       glc_unklar   1-370 (370 CA)  HET: GLC*77
+1ez9 A       glc_offen    1-370 (370 CA)  HET: GLC*66, GLO*24
+1ez9 B       glc_offen    1001-1370 (370 CA)  HET: GLC*66, GLO*24
+1fqa A       glc_offen    1-370 (370 CA)  HET: GLC*33, SOR*12
+1fqb A       glc_offen    1-370 (370 CA)  HET: GLC*22, SOR*12
+1iud A       glc_unklar   4-370 (364 CA)  HET: GLC*23
+1jvx A       glc_unklar   1-371 (371 CA)  HET: GLC*23
+1jvy A       glc_unklar   1-371 (369 CA)  HET: CME*20, GLC*23
+1jw5 A       glc_offen    1-370 (370 CA)  HET: GLC*23
+3kjt A       frei_unklar  1-370 (370 CA)  HET: -
+5m13 A       frei_unklar  1-366 (366 CA)  HET: EDO*28
+5m14 A       frei_unklar  1-366 (366 CA)  HET: -
+8c8f A       frei_unklar  2-371 (370 CA)  HET: PEG*7
+9clc A       frei_unklar  1-370 (369 CA)  HET: A1AWS*25, CD*3, EDO*110, NA*6, PEG*68, PGE*24
+9cld A       frei_unklar  0-370 (371 CA)  HET: CD*4, EDO*40, NA*6, PEG*102, PGE*48

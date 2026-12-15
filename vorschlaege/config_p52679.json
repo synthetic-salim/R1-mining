@@ -1,0 +1,90 @@
+{
+  "name": "P52679 / PCI (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4rpn A, 4rpn B, 4rpn C, 4rpn D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode PCI (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4rpn A, 4rpn B, 4rpn C, 4rpn D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P52679_coords",
+  "ausgabe": "runs/sieb/p52679_composite.txt",
+  "strukturen": {
+    "4rns A": {
+      "datei": "4rns.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4rns B": {
+      "datei": "4rns.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4rpn A": {
+      "datei": "4rpn.cif",
+      "kette": "A",
+      "zustand": "pci_unklar"
+    },
+    "4rpn B": {
+      "datei": "4rpn.cif",
+      "kette": "B",
+      "zustand": "pci_unklar"
+    },
+    "4rpn C": {
+      "datei": "4rpn.cif",
+      "kette": "C",
+      "zustand": "pci_unklar"
+    },
+    "4rpn D": {
+      "datei": "4rpn.cif",
+      "kette": "D",
+      "zustand": "pci_unklar"
+    },
+    "4rpo A": {
+      "datei": "4rpo.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4rpo B": {
+      "datei": "4rpo.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4rpo C": {
+      "datei": "4rpo.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "4rpo D": {
+      "datei": "4rpo.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "4rpo A",
+  "holo": [
+    "4rpn A",
+    "4rpn B",
+    "4rpn C",
+    "4rpn D"
+  ],
+  "null": [
+    "4rpo A",
+    "4rpo B",
+    "4rpo C",
+    "4rpo D",
+    "4rns A",
+    "4rns B"
+  ],
+  "ligand": "PCI",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

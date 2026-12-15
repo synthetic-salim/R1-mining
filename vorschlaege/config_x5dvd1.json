@@ -1,0 +1,84 @@
+{
+  "name": "X5DVD1 / G6P (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6lkg A, 6lkg C, 6lkh A, 6lkh B, 6lkk A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode G6P (5x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6lkg A, 6lkg C, 6lkh A, 6lkh B, 6lkk A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/X5DVD1_coords",
+  "ausgabe": "runs/sieb/x5dvd1_composite.txt",
+  "strukturen": {
+    "6lkg A": {
+      "datei": "6lkg.cif",
+      "kette": "A",
+      "zustand": "g6p_unklar"
+    },
+    "6lkg C": {
+      "datei": "6lkg.cif",
+      "kette": "C",
+      "zustand": "g6p_unklar"
+    },
+    "6lkh A": {
+      "datei": "6lkh.cif",
+      "kette": "A",
+      "zustand": "g6p_unklar"
+    },
+    "6lkh B": {
+      "datei": "6lkh.cif",
+      "kette": "B",
+      "zustand": "g6p_unklar"
+    },
+    "6lki A": {
+      "datei": "6lki.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6lkj A": {
+      "datei": "6lkj.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6lkk A": {
+      "datei": "6lkk.cif",
+      "kette": "A",
+      "zustand": "g6p_unklar"
+    },
+    "6lkl A": {
+      "datei": "6lkl.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6lkl B": {
+      "datei": "6lkl.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6lki A",
+  "holo": [
+    "6lkg A",
+    "6lkg C",
+    "6lkh A",
+    "6lkh B",
+    "6lkk A"
+  ],
+  "null": [
+    "6lki A",
+    "6lkj A",
+    "6lkl A",
+    "6lkl B"
+  ],
+  "ligand": "G6P",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

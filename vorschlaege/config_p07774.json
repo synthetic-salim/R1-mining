@@ -1,0 +1,69 @@
+{
+  "name": "P07774 / CCU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 225 Resten ab (haeufigste Laenge; Konstrukt deckt 225 von 303 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 2h98 A (313 Reste), 2h98 B (313 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 2f7c A, 3glb A, 3glb B, 3glb C, 3glb D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode CCU (5x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 225 Resten ab (haeufigste Laenge; Konstrukt deckt 225 von 303 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 2h98 A (313 Reste), 2h98 B (313 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 2f7c A, 3glb A, 3glb B, 3glb C, 3glb D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P07774_coords",
+  "ausgabe": "runs/sieb/p07774_composite.txt",
+  "strukturen": {
+    "2f7b A": {
+      "datei": "2f7b.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2f7c A": {
+      "datei": "2f7c.cif",
+      "kette": "A",
+      "zustand": "ccu_unklar"
+    },
+    "3glb A": {
+      "datei": "3glb.cif",
+      "kette": "A",
+      "zustand": "ccu_unklar"
+    },
+    "3glb B": {
+      "datei": "3glb.cif",
+      "kette": "B",
+      "zustand": "ccu_unklar"
+    },
+    "3glb C": {
+      "datei": "3glb.cif",
+      "kette": "C",
+      "zustand": "ccu_unklar"
+    },
+    "3glb D": {
+      "datei": "3glb.cif",
+      "kette": "D",
+      "zustand": "ccu_unklar"
+    }
+  },
+  "referenz": "2f7b A",
+  "holo": [
+    "3glb B",
+    "3glb A",
+    "3glb C",
+    "3glb D"
+  ],
+  "null": [
+    "2f7c A",
+    "3glb A",
+    "3glb B",
+    "3glb C",
+    "3glb D"
+  ],
+  "ligand": "CCU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Q8NP91 / PEO (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6g1b B, 6g1b J, 6g4r B, 6g4r E. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode PEO (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6g1b B, 6g1b J, 6g4r B, 6g4r E. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q8NP91_coords",
+  "ausgabe": "runs/sieb/q8np91_composite.txt",
+  "strukturen": {
+    "6g1b B": {
+      "datei": "6g1b.cif",
+      "kette": "B",
+      "zustand": "peo_unklar"
+    },
+    "6g1b J": {
+      "datei": "6g1b.cif",
+      "kette": "J",
+      "zustand": "peo_unklar"
+    },
+    "6g1d A": {
+      "datei": "6g1d.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6g1d B": {
+      "datei": "6g1d.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "6g1d C": {
+      "datei": "6g1d.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "6g1d D": {
+      "datei": "6g1d.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "6g4r A": {
+      "datei": "6g4r.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6g4r B": {
+      "datei": "6g4r.cif",
+      "kette": "B",
+      "zustand": "peo_unklar"
+    },
+    "6g4r E": {
+      "datei": "6g4r.cif",
+      "kette": "E",
+      "zustand": "peo_unklar"
+    },
+    "6g4r G": {
+      "datei": "6g4r.cif",
+      "kette": "G",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6g1d A",
+  "holo": [
+    "6g1b B",
+    "6g1b J"
+  ],
+  "null": [
+    "6g1d A",
+    "6g1d B",
+    "6g1d C",
+    "6g1d D",
+    "6g4r A",
+    "6g4r G"
+  ],
+  "ligand": "PEO",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

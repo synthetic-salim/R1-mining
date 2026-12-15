@@ -1,0 +1,74 @@
+=== P9WMN1 / HIS (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1nh7 A
+
+--- Inventur ---
+1nh7 A       frei_unklar  1-284 (274 CA)  HET: MG*1, SO4*25
+1nh8 A       his_unklar   1-284 (276 CA)  HET: AMP*23, HIS*10, SO4*15
+5lht A       tih_unklar   1-284 (284 CA)  HET: GOL*6, SO4*20, TIH*11
+5lhu A       his_unklar   1-284 (284 CA)  HET: GOL*6, HIS*11, SO4*30
+5u99 A       atp_unklar   -1-284 (278 CA)  HET: ATP*31, MG*2, SO4*15
+
+gemeinsame Reste: 272  (1-284)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5lht A       tih_unklar       1.94    14.72
+5lhu A       his_unklar       1.93    14.77
+1nh8 A       his_unklar       1.80    14.03
+5u99 A       atp_unklar       0.44     3.34
+1nh7 A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.6
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1nh7 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          294 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            +0.005   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.34   ab Rest 148
+  Nettoladung pH 7 -5.4   (-0.0185 je Rest)
+  pI               5.63 (EMBOSS)   5.53 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.4 %
+  hydrophob        46.6 %   laengste Folge 5
+  geladen D/E/K/R  23.5 %
+  Cysteine         4
+  max KD N-Term    +0.69   15er-Fenster ab Rest 9
+  --- ohne die ersten 8 Reste (erkannte Vektor-Motive) ---
+  Laenge           286
+  GRAVY            +0.059
+  Nettoladung pH 7 -6.9
+  pI               4.71 (EMBOSS)   4.95 (Bjellqvist)
+  Cysteine         4
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (3-8). Die Werte oben gelten fuer das Konstrukt MIT diesen 8 Resten.
+    - GRAVY +0.01 > 0: im Mittel hydrophob
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode HIS (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 5lht A TIH, 5u99 A ATP. Nach Regel 3 nicht in
+                   null -- vorlaeufig als holo-Kandidat gefuehrt. Von
+                   Hand entscheiden: Analytvariante (holo) oder
+                   Fremdstoff (ganz raus). Beladen, Konformation nicht
+                   aus dem Titel ablesbar: 1nh8 A, 5lhu A, 5lht A, 5u99
+                   A. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

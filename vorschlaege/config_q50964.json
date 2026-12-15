@@ -1,0 +1,91 @@
+{
+  "name": "Q50964 / HF5 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1o7t D HF3, 1o7t G PHF, 1o7t H PHF, 1o7t I PHF. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1o7t A, 1o7t B, 1o7t C, 1o7t E, 1o7t F, 1o7t D, 1o7t G, 1o7t H, 1o7t I. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode HF5 (5x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1o7t D HF3, 1o7t G PHF, 1o7t H PHF, 1o7t I PHF. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1o7t A, 1o7t B, 1o7t C, 1o7t E, 1o7t F, 1o7t D, 1o7t G, 1o7t H, 1o7t I. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q50964_coords",
+  "ausgabe": "runs/sieb/q50964_composite.txt",
+  "strukturen": {
+    "1d9y A": {
+      "datei": "1d9y.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1o7t A": {
+      "datei": "1o7t.cif",
+      "kette": "A",
+      "zustand": "hf5_unklar"
+    },
+    "1o7t B": {
+      "datei": "1o7t.cif",
+      "kette": "B",
+      "zustand": "hf5_unklar"
+    },
+    "1o7t C": {
+      "datei": "1o7t.cif",
+      "kette": "C",
+      "zustand": "hf5_unklar"
+    },
+    "1o7t D": {
+      "datei": "1o7t.cif",
+      "kette": "D",
+      "zustand": "hf3_unklar"
+    },
+    "1o7t E": {
+      "datei": "1o7t.cif",
+      "kette": "E",
+      "zustand": "hf5_unklar"
+    },
+    "1o7t F": {
+      "datei": "1o7t.cif",
+      "kette": "F",
+      "zustand": "hf5_unklar"
+    },
+    "1o7t G": {
+      "datei": "1o7t.cif",
+      "kette": "G",
+      "zustand": "phf_unklar"
+    },
+    "1o7t H": {
+      "datei": "1o7t.cif",
+      "kette": "H",
+      "zustand": "phf_unklar"
+    }
+  },
+  "referenz": "1d9y A",
+  "holo": [
+    "1o7t A",
+    "1o7t B",
+    "1o7t C",
+    "1o7t E",
+    "1o7t F",
+    "1o7t D",
+    "1o7t G",
+    "1o7t H"
+  ],
+  "null": [
+    "1o7t A",
+    "1o7t B",
+    "1o7t C",
+    "1o7t E",
+    "1o7t F",
+    "1o7t D",
+    "1o7t G",
+    "1o7t H"
+  ],
+  "ligand": "HF5",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

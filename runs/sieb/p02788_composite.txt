@@ -1,0 +1,16 @@
+=== P02788 / NAG (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1cb6 A
+
+--- Inventur ---
+1b0l A       frei_unklar  1-691 (691 CA)  HET: CO3*8, FE*2
+1bka A       oxl_unklar   4-691 (688 CA)  HET: FE*2, OXL*12
+1cb6 A       frei_unklar  1001-1691 (691 CA)  HET: CL*2
+1fck A       ce_unklar    1-691 (691 CA)  HET: CE*2, CO3*8
+1lcf A       nag_unklar   1-691 (691 CA)  HET: CO3*4, CU*2, NAG*14, OXL*6
+1lfg A       fuc_unklar   1-691 (691 CA)  HET: CO3*8, FE*2, FUC*19, NAG*42
+1lfh A       frei_unklar  1-691 (691 CA)  HET: CL*1
+1lfi A       fuc_unklar   1-691 (691 CA)  HET: CO3*8, CU*2, FUC*10, FUL*10, NAG*42
+1n76 A       frei_unklar  2-691 (690 CA)  HET: CO3*8, FE*2, NA*1
+1sqy A       nag_unklar   1-691 (691 CA)  HET: CO3*8, FE*2, NAG*56
+2bjj X       nag_unklar   1-692 (692 CA)  HET: CO3*8, FE*2, NAG*28
+7jrd B       bct_unklar   5-692 (688 CA)  HET: BCT*8, FE*2, SO4*65

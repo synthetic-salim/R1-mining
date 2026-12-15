@@ -1,0 +1,57 @@
+=== Q8KRB4 / ARG (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2wol A
+
+--- Inventur ---
+2wok A       frei_unklar  8-560 (553 CA)  HET: GOL*12
+2wol A       frei_unklar  8-560 (553 CA)  HET: GOL*18
+2wop A       arg_unklar   7-560 (554 CA)  HET: ACT*4, ARG*12, GOL*6
+
+gemeinsame Reste: 553  (8-560)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2wok A       frei_unklar      0.12     1.25
+2wop A       arg_unklar       0.08     1.09
+2wol A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.9
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2wol A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          562 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.365   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.34   ab Rest 404
+  Nettoladung pH 7 -15.4   (-0.0275 je Rest)
+  pI               5.45 (EMBOSS)   5.40 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.2 %
+  hydrophob        40.6 %   laengste Folge 8
+  geladen D/E/K/R  24.6 %
+  Cysteine         1
+  max KD N-Term    +0.80   15er-Fenster ab Rest 11
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode ARG (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2wop A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). null hat nur 2 Ketten,
+                   Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene
+                   Ketten -- zweite Sorte ist die Regel-6-Kontrolle

@@ -1,0 +1,66 @@
+{
+  "name": "Q9HVA8 / GA (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6j2s A, 6j2s B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GA (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6j2s A, 6j2s B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9HVA8_coords",
+  "ausgabe": "runs/sieb/q9hva8_composite.txt",
+  "strukturen": {
+    "6ivy A": {
+      "datei": "6ivy.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6ivy B": {
+      "datei": "6ivy.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "6iwf A": {
+      "datei": "6iwf.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6iwf B": {
+      "datei": "6iwf.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "6j2s A": {
+      "datei": "6j2s.cif",
+      "kette": "A",
+      "zustand": "ga_unklar"
+    },
+    "6j2s B": {
+      "datei": "6j2s.cif",
+      "kette": "B",
+      "zustand": "ga_unklar"
+    }
+  },
+  "referenz": "6iwf A",
+  "holo": [
+    "6j2s A",
+    "6j2s B"
+  ],
+  "null": [
+    "6iwf A",
+    "6iwf B",
+    "6ivy A",
+    "6ivy B"
+  ],
+  "ligand": "GA",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

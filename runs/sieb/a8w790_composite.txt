@@ -1,0 +1,64 @@
+=== A8W790 / GAL*2 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2z8f A
+
+--- Inventur ---
+2z8d A       gal*2_unklar 37-437 (401 CA)  HET: GAL*22, MES*24, NAG*30, ZN*7
+2z8d B       gal*2_unklar 36-437 (399 CA)  HET: GAL*22, MES*24, NAG*30, ZN*7
+2z8e A       gal*2_unklar 37-437 (401 CA)  HET: GAL*22, MES*24, NGA*30, ZN*7
+2z8e B       gal*2_unklar 36-437 (399 CA)  HET: GAL*22, MES*24, NGA*30, ZN*7
+2z8f A       frei_unklar  37-437 (401 CA)  HET: BGC*24, GAL*44, MES*24, NA*3, NAG*28, ZN*5
+2z8f B       frei_unklar  36-437 (399 CA)  HET: BGC*24, GAL*44, MES*24, NA*3, NAG*28, ZN*5
+
+gemeinsame Reste: 398  (37-437)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2z8d B       gal*2_unklar     0.17     1.47
+2z8e B       gal*2_unklar     0.17     1.42
+2z8f B       frei_unklar      0.15     1.42
+2z8e A       gal*2_unklar     0.11     1.01
+2z8d A       gal*2_unklar     0.11     1.02
+2z8f A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.3
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2z8f A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          412 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.369   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.97   ab Rest 242
+  Nettoladung pH 7 -22.3   (-0.0540 je Rest)
+  pI               4.24 (EMBOSS)   4.47 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.0 %
+  hydrophob        39.8 %   laengste Folge 5
+  geladen D/E/K/R  21.6 %
+  Cysteine         0
+  max KD N-Term    +0.45   15er-Fenster ab Rest 24
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GAL*2 (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2z8d A, 2z8d B, 2z8e A, 2z8e B. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). null hat nur 2 Ketten, Regel 4 will 3. 2
+                   ligandenfreie + 0 beladen-offene Ketten -- zweite
+                   Sorte ist die Regel-6-Kontrolle

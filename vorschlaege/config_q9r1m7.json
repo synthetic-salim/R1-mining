@@ -1,0 +1,78 @@
+{
+  "name": "Q9R1M7 / 1AC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2rc9 A, 2rc9 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode 1AC (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2rc9 A, 2rc9 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9R1M7_coords",
+  "ausgabe": "runs/sieb/q9r1m7_composite.txt",
+  "strukturen": {
+    "2rc7 A": {
+      "datei": "2rc7.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2rc7 B": {
+      "datei": "2rc7.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2rc8 A": {
+      "datei": "2rc8.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2rc8 B": {
+      "datei": "2rc8.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2rc9 A": {
+      "datei": "2rc9.cif",
+      "kette": "A",
+      "zustand": "1ac_unklar"
+    },
+    "2rc9 B": {
+      "datei": "2rc9.cif",
+      "kette": "B",
+      "zustand": "1ac_unklar"
+    },
+    "4kcd A": {
+      "datei": "4kcd.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4kcd B": {
+      "datei": "4kcd.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "2rc8 A",
+  "holo": [
+    "2rc9 A",
+    "2rc9 B"
+  ],
+  "null": [
+    "2rc8 A",
+    "2rc8 B",
+    "2rc7 A",
+    "2rc7 B",
+    "4kcd A",
+    "4kcd B"
+  ],
+  "ligand": "1AC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

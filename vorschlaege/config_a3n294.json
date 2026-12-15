@@ -1,0 +1,84 @@
+{
+  "name": "A3N294 / F6P (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4r73 A G6P,M6P, 4r73 B G6P,M6P, 4r75 A S7P. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4r74 A, 4r74 B, 4r74 C, 4r74 D, 4r73 A, 4r73 B, 4r75 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode F6P (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4r73 A G6P,M6P, 4r73 B G6P,M6P, 4r75 A S7P. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4r74 A, 4r74 B, 4r74 C, 4r74 D, 4r73 A, 4r73 B, 4r75 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A3N294_coords",
+  "ausgabe": "runs/sieb/a3n294_composite.txt",
+  "strukturen": {
+    "4r72 A": {
+      "datei": "4r72.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "4r73 A": {
+      "datei": "4r73.cif",
+      "kette": "A",
+      "zustand": "g6p_unklar"
+    },
+    "4r73 B": {
+      "datei": "4r73.cif",
+      "kette": "B",
+      "zustand": "g6p_unklar"
+    },
+    "4r74 A": {
+      "datei": "4r74.cif",
+      "kette": "A",
+      "zustand": "f6p_unklar"
+    },
+    "4r74 B": {
+      "datei": "4r74.cif",
+      "kette": "B",
+      "zustand": "f6p_unklar"
+    },
+    "4r74 C": {
+      "datei": "4r74.cif",
+      "kette": "C",
+      "zustand": "f6p_unklar"
+    },
+    "4r74 D": {
+      "datei": "4r74.cif",
+      "kette": "D",
+      "zustand": "f6p_unklar"
+    },
+    "4r75 A": {
+      "datei": "4r75.cif",
+      "kette": "A",
+      "zustand": "s7p_unklar"
+    }
+  },
+  "referenz": "4r72 A",
+  "holo": [
+    "4r74 A",
+    "4r74 B",
+    "4r74 C",
+    "4r74 D",
+    "4r73 A",
+    "4r73 B",
+    "4r75 A"
+  ],
+  "null": [
+    "4r74 A",
+    "4r74 B",
+    "4r74 C",
+    "4r74 D",
+    "4r73 A",
+    "4r73 B",
+    "4r75 A"
+  ],
+  "ligand": "F6P",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

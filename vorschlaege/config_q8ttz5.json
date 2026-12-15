@@ -1,0 +1,59 @@
+{
+  "name": "Q8TTZ5 / MOO (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 354 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 3cfx A (296 Reste), 3cfx B (296 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 3k6w A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | null hat nur 2 Ketten, Regel 4 will 3. nur 2 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode MOO (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 354 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 3cfx A (296 Reste), 3cfx B (296 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 3k6w A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). null hat nur 2 Ketten, Regel 4 will 3. nur 2 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q8TTZ5_coords",
+  "ausgabe": "runs/sieb/q8ttz5_composite.txt",
+  "strukturen": {
+    "3k6u A": {
+      "datei": "3k6u.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "3k6v A": {
+      "datei": "3k6v.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "3k6w A": {
+      "datei": "3k6w.cif",
+      "kette": "A",
+      "zustand": "moo_unklar"
+    },
+    "3k6x A": {
+      "datei": "3k6x.cif",
+      "kette": "A",
+      "zustand": "moo_zu"
+    },
+    "3k6x B": {
+      "datei": "3k6x.cif",
+      "kette": "B",
+      "zustand": "moo_zu"
+    }
+  },
+  "referenz": "3k6v A",
+  "holo": [
+    "3k6x A",
+    "3k6x B"
+  ],
+  "null": [
+    "3k6v A",
+    "3k6u A"
+  ],
+  "ligand": "MOO",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

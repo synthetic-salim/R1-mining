@@ -1,0 +1,18 @@
+=== P42264 / KAI (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3s9e A
+
+--- Inventur ---
+3s9e A       frei_unklar  3-258 (253 CA)  HET: CL*4, GLU*36, GOL*6, NA*3, PO4*15
+3s9e B       frei_unklar  3-258 (253 CA)  HET: CL*4, GLU*36, GOL*6, NA*3, PO4*15
+3u92 A       kai_unklar   3-256 (254 CA)  HET: CL*2, KAI*56, ZN*8
+3u92 B       kai_unklar   3-256 (254 CA)  HET: CL*2, KAI*56, ZN*8
+3u93 A       frei_unklar  3-256 (252 CA)  HET: CL*2, GLU*36, ZN*5
+4e0w A       kai_unklar   5-258 (254 CA)  HET: CL*2, K*2, KAI*15
+4mh5 A       frei_unklar  3-258 (256 CA)  HET: CL*2, GLU*10, GOL*6, K*2
+6jmv A       frei_unklar  1-256 (256 CA)  HET: ACT*42, CL*4, GOL*69, NA*2, SYM*40, ZN*4
+6jmv B       frei_unklar  3-255 (253 CA)  HET: ACT*42, CL*4, GOL*69, NA*2, SYM*40, ZN*4
+8bst A       kai_unklar   434-805 (252 CA)  HET: ACT*24, CL*7, GOL*30, KAI*60, PEG*7, SO4*50, ZN*13
+8bst B       kai_unklar   434-806 (253 CA)  HET: ACT*24, CL*7, GOL*30, KAI*60, PEG*7, SO4*50, ZN*13
+8bst C       kai_unklar   434-800 (242 CA)  HET: ACT*24, CL*7, GOL*30, KAI*60, PEG*7, SO4*50, ZN*13
+8bst D       kai_unklar   435-801 (247 CA)  HET: ACT*24, CL*7, GOL*30, KAI*60, PEG*7, SO4*50, ZN*13
+8bsu A       kai_unklar   7-258 (252 CA)  HET: 2J9*128, ACT*12, CL*22, GOL*78, KAI*120, SO4*40, ZN*20

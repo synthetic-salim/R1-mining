@@ -1,0 +1,84 @@
+{
+  "name": "A0ACD6BAW2 / GLC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 399 Resten ab (haeufigste Laenge unter 514 (UniProt 468 + Tag-Spielraum) -- was darueber liegt, ist Fusion), deshalb NICHT in der Config: 5gxt A (468 Reste), 6zis A (594 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 7kd5 A, 8r2o A, 8r2o B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 7 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLC (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 399 Resten ab (haeufigste Laenge unter 514 (UniProt 468 + Tag-Spielraum) -- was darueber liegt, ist Fusion), deshalb NICHT in der Config: 5gxt A (468 Reste), 6zis A (594 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 7kd5 A, 8r2o A, 8r2o B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 7 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A0ACD6BAW2_coords",
+  "ausgabe": "runs/sieb/a0acd6baw2_composite.txt",
+  "strukturen": {
+    "7kd5 A": {
+      "datei": "7kd5.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "8r2o A": {
+      "datei": "8r2o.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "8r2o B": {
+      "datei": "8r2o.cif",
+      "kette": "B",
+      "zustand": "glc_unklar"
+    },
+    "8r3e A": {
+      "datei": "8r3e.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "8r3e B": {
+      "datei": "8r3e.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "8r3e C": {
+      "datei": "8r3e.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "8r3e D": {
+      "datei": "8r3e.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "8r3e E": {
+      "datei": "8r3e.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "8zlw A": {
+      "datei": "8zlw.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "8zlw A",
+  "holo": [
+    "7kd5 A",
+    "8r2o A",
+    "8r2o B"
+  ],
+  "null": [
+    "8zlw A",
+    "8r3e A",
+    "8r3e B",
+    "8r3e C",
+    "8r3e D",
+    "8r3e E"
+  ],
+  "ligand": "GLC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,83 @@
+=== P06614 / OAS (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4lon B
+
+--- Inventur ---
+4gxa A       frei_unklar  86-324 (239 CA)  HET: -
+4gxa B       frei_unklar  86-324 (239 CA)  HET: -
+4lon B       frei_unklar  86-324 (239 CA)  HET: -
+4lp2 B       frei_unklar  86-324 (239 CA)  HET: -
+4lq2 A       oas_unklar   86-324 (239 CA)  HET: OAS*10
+4lq5 A       oas_unklar   86-324 (239 CA)  HET: OAS*20
+4m4g A       sac_unklar   86-324 (239 CA)  HET: PEG*7, SAC*20
+
+gemeinsame Reste: 239  (86-324)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4lq5 A       oas_unklar       0.57     6.33
+4lq2 A       oas_unklar       0.48     6.58
+4m4g A       sac_unklar       0.47     6.29
+4gxa A       frei_unklar      0.41     6.38
+4gxa B       frei_unklar      0.40     6.39
+4lp2 B       frei_unklar      0.30     8.40
+4lon B       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 3.0
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4lon B, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          245 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.116   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.49   ab Rest 155
+  Nettoladung pH 7 -1.2   (-0.0049 je Rest)
+  pI               6.84 (EMBOSS)   6.34 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     17.6 %
+  hydrophob        44.5 %   laengste Folge 4
+  geladen D/E/K/R  20.0 %
+  Cysteine         1
+  max KD N-Term    +0.47   15er-Fenster ab Rest 23
+  --- ohne die ersten 6 Reste (erkannte Vektor-Motive) ---
+  Laenge           239
+  GRAVY            -0.038
+  Nettoladung pH 7 -2.6
+  pI               6.51 (EMBOSS)   6.05 (Bjellqvist)
+  Cysteine         1
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (1-6). Die Werte oben gelten fuer das Konstrukt MIT diesen 6 Resten.
+    - pI 6.8 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode OAS (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 239
+                   Resten ab (haeufigste Laenge; Konstrukt deckt 239 von
+                   324 UniProt-Resten, ist also eine Domaene -- der Lauf
+                   vergleicht nur sie (Regel 9)), deshalb NICHT in der
+                   Config: 4gwo A (330 Reste), 4gwo B (330 Reste).
+                   Verkuerzte Konstrukte und Fusionen schneiden die
+                   gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
+                   Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4m4g
+                   A SAC. Nach Regel 3 nicht in null -- vorlaeufig als
+                   holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   4lq2 A, 4lq5 A, 4m4g A. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

@@ -1,0 +1,72 @@
+{
+  "name": "Q1R3F7 / P7I (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3p7i A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 7 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode P7I (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3p7i A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 7 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q1R3F7_coords",
+  "ausgabe": "runs/sieb/q1r3f7_composite.txt",
+  "strukturen": {
+    "3p7i A": {
+      "datei": "3p7i.cif",
+      "kette": "A",
+      "zustand": "p7i_unklar"
+    },
+    "3qk6 A": {
+      "datei": "3qk6.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3qk6 B": {
+      "datei": "3qk6.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3quj A": {
+      "datei": "3quj.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3quj B": {
+      "datei": "3quj.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3quj C": {
+      "datei": "3quj.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "3quj D": {
+      "datei": "3quj.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3quj A",
+  "holo": [
+    "3p7i A"
+  ],
+  "null": [
+    "3quj A",
+    "3quj B",
+    "3quj C",
+    "3quj D",
+    "3qk6 A",
+    "3qk6 B"
+  ],
+  "ligand": "P7I",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

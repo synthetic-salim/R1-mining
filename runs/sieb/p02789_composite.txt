@@ -1,0 +1,110 @@
+=== P02789 / NAG*2 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1ovt A
+
+--- Inventur ---
+1aiv A       nag_unklar   1-686 (686 CA)  HET: NAG*14, NDG*14
+1n04 A       ful_unklar   4-686 (683 CA)  HET: CO3*8, FE*2, FUL*11
+1ovt A       frei_unklar  5-686 (682 CA)  HET: CO3*8, FE*2
+1ryx A       frei_unklar  1-686 (686 CA)  HET: -
+2d3i A       al_unklar    5-686 (670 CA)  HET: AL*2, BCT*8
+
+gemeinsame Reste: 670  (5-686)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1aiv A       nag_unklar       3.53    24.71
+1ryx A       frei_unklar      3.48    24.09
+2d3i A       al_unklar        0.70     9.13
+1n04 A       ful_unklar       0.65     5.97
+1ovt A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.1
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1ovt A, < 10.0 A in allen holo-Ketten
+
+10 Paare:
+    136 <->   343    27.7 ->   9.5 A   (-18.3)
+    135 <->   343    27.3 ->   9.7 A   (-17.6)
+    230 <->   599    23.2 ->   7.3 A   (-15.9)
+    230 <->   598    24.6 ->   9.0 A   (-15.6)
+    229 <->   599    22.3 ->   8.7 A   (-13.6)
+    135 <->   326    16.4 ->   9.4 A   (-7.0)
+     69 <->   333    16.2 ->   9.2 A   (-7.0)
+     66 <->   333    16.0 ->   9.3 A   (-6.8)
+    243 <->   323    16.0 ->   9.5 A   (-6.5)
+    132 <->   326    15.6 ->   9.8 A   (-5.8)
+
+--- SASA (in 1aiv A, Schwelle 20.0 A^2) ---
+     66     74.0 A^2
+     69     34.4 A^2
+    132      8.5 A^2   <- verworfen
+    135     90.3 A^2
+    136     42.4 A^2
+    229     57.8 A^2
+    230    103.7 A^2
+    243     13.7 A^2   <- verworfen
+    323     33.0 A^2
+    326     21.3 A^2
+    333     87.9 A^2
+    343     96.1 A^2
+    598     87.6 A^2
+    599    113.1 A^2
+
+12 exponierte Reste, 842 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 12 Reste  [66, 69, 135, 136, 229, 230, 323, 326, 333, 343, 598, 599]
+      Patchflaeche: 842 A^2   (Durchmesser 29.5 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 79 Reste, davon 15 % beweglich
+      Footprintflaeche: 3643 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu NAG: 27.8 - 45.2 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 66, 69, 135, 136, 229, 230, 323, 326, 333, 343, 598, 599  (12 Reste, 842 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          686 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.436   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.57   ab Rest 392
+  Nettoladung pH 7 +0.0   (+0.0000 je Rest)
+  pI               7.00 (EMBOSS)   6.69 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.0 %
+  hydrophob        40.2 %   laengste Folge 7
+  geladen D/E/K/R  26.2 %
+  Cysteine         30
+  max KD N-Term    +0.28   15er-Fenster ab Rest 31
+  Hinweise:
+    - pI 7.0 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 30 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode NAG*2 (3x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 686
+                   Resten ab (haeufigste Laenge), deshalb NICHT in der
+                   Config: 1d9k P (16 Reste), 1d9k Q (16 Reste), 1iej A
+                   (332 Reste), 1iq7 A (345 Reste), 1jl4 C (16 Reste),
+                   1nft A (329 Reste), 1nnt A (328 Reste), 1tfa A (329
+                   Reste), 8x3h A (332 Reste). Verkuerzte Konstrukte und
+                   Fusionen schneiden die gemeinsamen Reste fuer alle
+                   anderen mit weg (Regel 2). Mit einem ANDEREN
+                   Nicht-Puffer-Liganden beladen: 1n04 A FUL, 2d3i A
+                   AL,BCT. Nach Regel 3 nicht in null -- vorlaeufig als
+                   holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   1aiv A, 1n04 A, 2d3i A. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

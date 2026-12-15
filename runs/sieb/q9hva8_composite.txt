@@ -1,0 +1,61 @@
+=== Q9HVA8 / GA (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 6iwf A
+
+--- Inventur ---
+6ivy A       frei_unklar  29-334 (306 CA)  HET: FE*2, PO4*10
+6ivy B       frei_unklar  29-335 (307 CA)  HET: FE*2, PO4*10
+6iwf A       frei_unklar  29-334 (306 CA)  HET: -
+6iwf B       frei_unklar  29-334 (306 CA)  HET: -
+6j2s A       ga_unklar    29-335 (307 CA)  HET: GA*2, PO4*10
+6j2s B       ga_unklar    29-335 (307 CA)  HET: GA*2, PO4*10
+
+gemeinsame Reste: 306  (29-334)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+6ivy A       frei_unklar      0.34     2.21
+6j2s B       ga_unklar        0.34     2.37
+6ivy B       frei_unklar      0.32     2.09
+6j2s A       ga_unklar        0.32     2.15
+6iwf B       frei_unklar      0.18     2.29
+6iwf A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.1
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 6iwf A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          307 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.302   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.10   ab Rest 134
+  Nettoladung pH 7 -7.0   (-0.0229 je Rest)
+  pI               4.98 (EMBOSS)   5.22 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     24.4 %
+  hydrophob        41.4 %   laengste Folge 6
+  geladen D/E/K/R  23.5 %
+  Cysteine         0
+  max KD N-Term    +0.55   15er-Fenster ab Rest 4
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GA (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 6j2s A, 6j2s B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

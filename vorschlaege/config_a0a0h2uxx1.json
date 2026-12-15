@@ -1,0 +1,58 @@
+{
+  "name": "A0A0H2UXX1 / GLU (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 287 Resten ab (Median -- keine Laenge wiederholt sich), deshalb NICHT in der Config: 9fbu A (520 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 2ia4 A, 2ia4 B, 2vha A, 2vha B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLU (5x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 287 Resten ab (Median -- keine Laenge wiederholt sich), deshalb NICHT in der Config: 9fbu A (520 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 2ia4 A, 2ia4 B, 2vha A, 2vha B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A0A0H2UXX1_coords",
+  "ausgabe": "runs/sieb/a0a0h2uxx1_composite.txt",
+  "strukturen": {
+    "2ia4 A": {
+      "datei": "2ia4.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "2ia4 B": {
+      "datei": "2ia4.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "2vha A": {
+      "datei": "2vha.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "2vha B": {
+      "datei": "2vha.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    }
+  },
+  "referenz": "2ia4 A",
+  "holo": [
+    "2ia4 A",
+    "2ia4 B",
+    "2vha A",
+    "2vha B"
+  ],
+  "null": [
+    "2ia4 A",
+    "2ia4 B",
+    "2vha A",
+    "2vha B"
+  ],
+  "ligand": "GLU",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

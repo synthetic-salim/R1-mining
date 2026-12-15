@@ -1,0 +1,83 @@
+=== Q3J1R2 / PYR (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2hzk A
+
+--- Inventur ---
+2hzk A       frei_offen   32-365 (324 CA)  HET: GOL*24, MSE*320
+2hzk B       frei_offen   30-365 (326 CA)  HET: GOL*24, MSE*320
+2hzk C       frei_offen   31-365 (325 CA)  HET: GOL*24, MSE*320
+2hzk D       frei_offen   28-365 (328 CA)  HET: GOL*24, MSE*320
+2hzl A       pyr_zu       32-365 (334 CA)  HET: NA*2, PYR*18
+2hzl B       pyr_zu       29-365 (337 CA)  HET: NA*2, PYR*18
+
+gemeinsame Reste: 324  (32-365)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2hzl A       pyr_zu           0.82     7.75
+2hzl B       pyr_zu           0.79     7.48
+2hzk D       frei_offen       0.21     1.63
+2hzk C       frei_offen       0.17     1.71
+2hzk B       frei_offen       0.16     1.17
+2hzk A       frei_offen       0.00     0.00
+
+Signal/Rauschen: 8.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2hzk A, < 10.0 A in allen holo-Ketten
+
+4 Paare:
+     41 <->   200    15.2 ->   8.8 A   (-6.4)
+     79 <->   196    15.1 ->   8.9 A   (-6.2)
+     39 <->   199    15.6 ->   9.9 A   (-5.8)
+     81 <->   197    15.4 ->   9.6 A   (-5.8)
+
+--- SASA (in 2hzl A, Schwelle 20.0 A^2) ---
+     39      0.5 A^2   <- verworfen
+     41     15.7 A^2   <- verworfen
+     79      5.5 A^2   <- verworfen
+     81     93.8 A^2
+    196     25.4 A^2
+    197     12.5 A^2   <- verworfen
+    199     43.2 A^2
+    200     98.8 A^2
+
+4 exponierte Reste, 261 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 4 Reste  [81, 196, 199, 200]
+      Patchflaeche: 261 A^2   (Durchmesser 14.5 A, Flaeche unter ~500, zu klein)
+      Footprint: 32 Reste, davon 12 % beweglich
+      Footprintflaeche: 1057 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu PYR: 7.6 - 12.1 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 81, 196, 199, 200  (4 Reste, 261 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          365 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.115   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.30   ab Rest 7
+  Nettoladung pH 7 -5.4   (-0.0149 je Rest)
+  pI               5.63 (EMBOSS)   5.55 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.3 %
+  hydrophob        47.4 %   laengste Folge 7
+  geladen D/E/K/R  17.3 %
+  Cysteine         4
+  max KD N-Term    +1.53   15er-Fenster ab Rest 12
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.53 im 15er-Fenster ab Rest 12 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode PYR (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft.

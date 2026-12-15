@@ -1,0 +1,165 @@
+=== D1AWE0 / GCD*2 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5gx8 A
+
+--- Inventur ---
+5gub A       gcd*2_unklar 27-500 (474 CA)  HET: CA*3, EDO*15, GCD*33, MES*36, NGA*45
+5gub B       gcd*2_unklar 28-498 (471 CA)  HET: CA*3, EDO*15, GCD*33, MES*36, NGA*45
+5gub C       gcd*2_unklar 27-499 (473 CA)  HET: CA*3, EDO*15, GCD*33, MES*36, NGA*45
+5gx6 A       frei_unklar  27-500 (474 CA)  HET: ASG*57, CA*3, EDO*60, GCD*33
+5gx6 B       frei_unklar  27-500 (474 CA)  HET: ASG*57, CA*3, EDO*60, GCD*33
+5gx6 C       frei_unklar  27-500 (474 CA)  HET: ASG*57, CA*3, EDO*60, GCD*33
+5gx7 A       gcd*2_unklar 27-500 (474 CA)  HET: CA*3, GCD*33, NG6*57
+5gx7 B       gcd*2_unklar 27-500 (474 CA)  HET: CA*3, GCD*33, NG6*57
+5gx7 C       gcd*2_unklar 27-500 (474 CA)  HET: CA*3, GCD*33, NG6*57
+5gx8 A       frei_unklar  28-500 (473 CA)  HET: CA*2, EDO*32, SO4*35, TAR*10
+5gx8 B       frei_unklar  28-500 (473 CA)  HET: CA*2, EDO*32, SO4*35, TAR*10
+5xs8 A       frei_unklar  27-500 (474 CA)  HET: 8EX*92, CA*4, GCD*44
+6inz A       gcd*2_unklar 27-500 (474 CA)  HET: CA*1, GCD*11, NAG*15, SO4*40
+
+gemeinsame Reste: 471  (28-498)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5gx7 A       gcd*2_unklar     2.86    22.07
+5gub A       gcd*2_unklar     2.83    22.21
+6inz A       gcd*2_unklar     2.81    21.38
+5gub B       gcd*2_unklar     2.80    22.48
+5gx6 A       frei_unklar      2.79    21.74
+5gx7 B       gcd*2_unklar     2.78    22.14
+5gx6 B       frei_unklar      2.78    22.19
+5gx7 C       gcd*2_unklar     2.77    22.07
+5gub C       gcd*2_unklar     2.74    22.31
+5gx6 C       frei_unklar      2.73    22.21
+5xs8 A       frei_unklar      2.45    18.73
+5gx8 B       frei_unklar      0.11     1.68
+5gx8 A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.0
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 5gx8 A, < 10.0 A in allen holo-Ketten
+
+37 Paare:
+     38 <->   206    23.8 ->   7.3 A   (-16.5)
+     68 <->   206    25.9 ->   9.7 A   (-16.2)
+     69 <->   207    25.0 ->   8.8 A   (-16.2)
+     38 <->   207    25.2 ->   9.5 A   (-15.7)
+     69 <->   206    24.3 ->   9.4 A   (-15.0)
+     38 <->   266    24.3 ->   9.5 A   (-14.8)
+     37 <->   206    22.1 ->   7.4 A   (-14.7)
+     37 <->   205    23.1 ->   9.2 A   (-13.9)
+     37 <->   266    22.4 ->   8.5 A   (-13.8)
+     37 <->   207    23.5 ->   9.8 A   (-13.8)
+    270 <->   386    22.7 ->   9.4 A   (-13.3)
+    295 <->   385    21.1 ->   8.5 A   (-12.6)
+    270 <->   387    21.2 ->   9.0 A   (-12.2)
+    294 <->   382    20.8 ->   8.9 A   (-11.8)
+    294 <->   381    19.1 ->   8.0 A   (-11.0)
+    291 <->   386    20.5 ->   9.5 A   (-11.0)
+    294 <->   386    19.2 ->   8.4 A   (-10.8)
+    294 <->   385    17.5 ->   6.8 A   (-10.6)
+    291 <->   387    18.3 ->   7.8 A   (-10.5)
+    294 <->   380    19.6 ->   9.8 A   (-9.7)
+    294 <->   387    17.7 ->   8.2 A   (-9.5)
+    293 <->   381    18.5 ->   9.4 A   (-9.0)
+    290 <->   388    16.7 ->   8.1 A   (-8.6)
+    290 <->   387    15.3 ->   6.7 A   (-8.6)
+    288 <->   387    17.9 ->   9.3 A   (-8.5)
+    287 <->   389    15.4 ->   7.1 A   (-8.3)
+    287 <->   390    17.1 ->   9.0 A   (-8.1)
+    290 <->   386    17.8 ->   9.8 A   (-8.1)
+    287 <->   388    15.7 ->   7.7 A   (-8.0)
+    290 <->   389    17.6 ->   9.8 A   (-7.8)
+    289 <->   387    17.6 ->  10.0 A   (-7.6)
+    290 <->   380    17.3 ->   9.7 A   (-7.6)
+     94 <->   449    15.2 ->   7.8 A   (-7.4)
+    101 <->   446    17.1 ->  10.0 A   (-7.1)
+     97 <->   449    16.2 ->   9.4 A   (-6.8)
+    100 <->   446    16.3 ->   9.6 A   (-6.7)
+    286 <->   388    15.0 ->   9.9 A   (-5.1)
+
+--- SASA (in 5gub A, Schwelle 20.0 A^2) ---
+     37     45.9 A^2
+     38     18.1 A^2   <- verworfen
+     68     87.1 A^2
+     69     74.0 A^2
+     94     39.3 A^2
+     97     13.2 A^2   <- verworfen
+    100     28.0 A^2
+    101    131.8 A^2
+    205      8.7 A^2   <- verworfen
+    206     64.1 A^2
+    207     55.5 A^2
+    266     58.9 A^2
+    270     62.3 A^2
+    286      5.1 A^2   <- verworfen
+    287      5.5 A^2   <- verworfen
+    288      0.5 A^2   <- verworfen
+    289     10.9 A^2   <- verworfen
+    290     15.0 A^2   <- verworfen
+    291      1.8 A^2   <- verworfen
+    293    130.0 A^2
+    294     39.2 A^2
+    295      7.2 A^2   <- verworfen
+    380     51.9 A^2
+    381    121.9 A^2
+    382     29.8 A^2
+    385     21.2 A^2
+    386     77.6 A^2
+    387      9.5 A^2   <- verworfen
+    388     14.5 A^2   <- verworfen
+    389     28.4 A^2
+    390     34.1 A^2
+    446     93.3 A^2
+    449     18.0 A^2   <- verworfen
+
+20 exponierte Reste, 1274 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 16 Reste  [37, 68, 69, 206, 207, 266, 270, 293, 294, 380, 381, 382, 385, 386, 389, 390]
+      Patchflaeche: 982 A^2   (Durchmesser 32.4 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 81 Reste, davon 20 % beweglich
+      Footprintflaeche: 3803 A^2   (Scaffold-Paratop deckt typisch 700-900)
+  Patch 2: 4 Reste  [94, 100, 101, 446]
+      Patchflaeche: 292 A^2   (Durchmesser 10.5 A, Flaeche unter ~500, zu klein)
+      Footprint: 34 Reste, davon 12 % beweglich
+      Footprintflaeche: 1365 A^2   (Scaffold-Paratop deckt typisch 700-900)
+
+=== Epitop-Kandidaten ===
+Patch 1: 37, 68, 69, 206, 207, 266, 270, 293, 294, 380, 381, 382, 385, 386, 389, 390  (16 Reste, 982 A^2)
+Patch 2: 94, 100, 101, 446  (4 Reste, 292 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          483 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.535   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.89   ab Rest 14
+  Nettoladung pH 7 -7.8   (-0.0161 je Rest)
+  pI               5.23 (EMBOSS)   5.43 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.5 %
+  hydrophob        41.2 %   laengste Folge 4
+  geladen D/E/K/R  28.4 %
+  Cysteine         0
+  max KD N-Term    +0.57   15er-Fenster ab Rest 18
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GCD*2 (7x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 5gub A, 5gub B, 5gub C, 5gx7 A, 5gx7 B, 5gx7
+                   C, 6inz A. Von Hand entscheiden: geschlossen -> holo,
+                   offen -> null (Regel 6). Kein Titel nennt 'closed' --
+                   holo enthaelt vorlaeufig alle beladenen Ketten. Nach
+                   dem ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das). Siebfassung: 9 leere Ketten
+                   auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen
+                   Befund die Config von Hand mit allen Eintraegen neu
+                   bauen.

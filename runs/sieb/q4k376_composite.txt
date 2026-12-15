@@ -1,0 +1,56 @@
+=== Q4K376 / ZTP (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3tel A
+
+--- Inventur ---
+3tel A       ztp_unklar   110-481 (372 CA)  HET: ACT*16, EDO*12, MN*1, ZTP*49
+3tep A       ztp_unklar   110-481 (372 CA)  HET: EDO*32, MG*1, ZTP*49
+3tfl A       ztp_unklar   110-480 (371 CA)  HET: EDO*24, ZTP*49
+
+gemeinsame Reste: 371  (110-480)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3tfl A       ztp_unklar       0.12     1.05
+3tep A       ztp_unklar       0.12     1.11
+3tel A       ztp_unklar       0.00     0.00
+
+Signal/Rauschen: 1.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3tel A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          398 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.302   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.08   ab Rest 78
+  Nettoladung pH 7 -7.1   (-0.0179 je Rest)
+  pI               5.93 (EMBOSS)   5.65 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.1 %
+  hydrophob        40.2 %   laengste Folge 6
+  geladen D/E/K/R  20.6 %
+  Cysteine         0
+  max KD N-Term    +0.80   15er-Fenster ab Rest 18
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode ZTP (3x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 3tel A, 3tep A, 3tfl A. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

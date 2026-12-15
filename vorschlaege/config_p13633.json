@@ -1,0 +1,89 @@
+{
+  "name": "P13633 / MLA (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 305 Resten ab (haeufigste Laenge; Konstrukt deckt 305 von 621 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4gkg A (67 Reste), 4gkg F (67 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3e4o A SIN. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2zbb A, 2zbb B, 2zbb C, 2zbb D, 3e4p A, 3e4p B, 3e4o A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode MLA (6x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 305 Resten ab (haeufigste Laenge; Konstrukt deckt 305 von 621 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4gkg A (67 Reste), 4gkg F (67 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3e4o A SIN. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2zbb A, 2zbb B, 2zbb C, 2zbb D, 3e4p A, 3e4p B, 3e4o A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P13633_coords",
+  "ausgabe": "runs/sieb/p13633_composite.txt",
+  "strukturen": {
+    "2zbb A": {
+      "datei": "2zbb.cif",
+      "kette": "A",
+      "zustand": "mla_unklar"
+    },
+    "2zbb B": {
+      "datei": "2zbb.cif",
+      "kette": "B",
+      "zustand": "mla_unklar"
+    },
+    "2zbb C": {
+      "datei": "2zbb.cif",
+      "kette": "C",
+      "zustand": "mla_unklar"
+    },
+    "2zbb D": {
+      "datei": "2zbb.cif",
+      "kette": "D",
+      "zustand": "mla_unklar"
+    },
+    "3e4o A": {
+      "datei": "3e4o.cif",
+      "kette": "A",
+      "zustand": "sin_unklar"
+    },
+    "3e4o B": {
+      "datei": "3e4o.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3e4p A": {
+      "datei": "3e4p.cif",
+      "kette": "A",
+      "zustand": "mla_unklar"
+    },
+    "3e4p B": {
+      "datei": "3e4p.cif",
+      "kette": "B",
+      "zustand": "mla_unklar"
+    },
+    "3e4q A": {
+      "datei": "3e4q.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3e4q B": {
+      "datei": "3e4q.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3e4o B",
+  "holo": [
+    "3e4p B",
+    "2zbb B",
+    "2zbb C",
+    "3e4p A",
+    "2zbb A",
+    "2zbb D"
+  ],
+  "null": [
+    "3e4o B",
+    "3e4q A",
+    "3e4q B"
+  ],
+  "ligand": "MLA",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

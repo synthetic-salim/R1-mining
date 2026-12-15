@@ -1,0 +1,159 @@
+=== O69052 / 2PO (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5o2k A
+
+--- Inventur ---
+5o2j A       2po_unklar   2-260 (259 CA)  HET: 2PO*4, EDO*4
+5o2k A       frei_unklar  2-267 (266 CA)  HET: -
+5o2k B       frei_unklar  2-263 (262 CA)  HET: -
+5o2k C       frei_unklar  5-263 (259 CA)  HET: -
+5o2k D       frei_unklar  5-263 (259 CA)  HET: -
+5o2k E       frei_unklar  6-263 (258 CA)  HET: -
+5o2k F       frei_unklar  9-264 (256 CA)  HET: -
+5o37 A       gb_unklar    2-262 (261 CA)  HET: GB*5
+
+gemeinsame Reste: 252  (9-260)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+5o2j A       2po_unklar       3.07    26.47
+5o37 A       gb_unklar        3.06    26.30
+5o2k C       frei_unklar      0.25     1.95
+5o2k F       frei_unklar      0.24     1.79
+5o2k E       frei_unklar      0.24     1.82
+5o2k B       frei_unklar      0.22     1.97
+5o2k D       frei_unklar      0.19     1.22
+5o2k A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 32.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 5o2k A, < 10.0 A in allen holo-Ketten
+
+48 Paare:
+     21 <->   183    34.5 ->   9.7 A   (-24.8)
+     17 <->   156    29.7 ->   5.5 A   (-24.2)
+     18 <->   156    30.5 ->   7.2 A   (-23.3)
+     18 <->   157    31.6 ->   9.1 A   (-22.6)
+     17 <->   157    30.5 ->   8.1 A   (-22.4)
+     17 <->   155    27.8 ->   6.1 A   (-21.7)
+     17 <->   176    29.8 ->   8.3 A   (-21.5)
+     16 <->   156    27.7 ->   7.4 A   (-20.4)
+     17 <->   154    25.7 ->   5.4 A   (-20.3)
+     16 <->   155    25.6 ->   5.6 A   (-20.1)
+     18 <->   155    28.9 ->   9.1 A   (-19.8)
+     16 <->   157    28.8 ->   9.3 A   (-19.6)
+     18 <->   154    26.9 ->   7.6 A   (-19.3)
+     16 <->   154    23.9 ->   4.8 A   (-19.1)
+     16 <->   176    27.1 ->   8.8 A   (-18.3)
+     47 <->   153    27.6 ->   9.4 A   (-18.2)
+     48 <->   153    25.3 ->   7.2 A   (-18.0)
+     16 <->   172    27.5 ->   9.7 A   (-17.8)
+     47 <->   154    27.6 ->  10.0 A   (-17.7)
+     15 <->   154    24.4 ->   6.7 A   (-17.6)
+     48 <->   154    25.5 ->   8.3 A   (-17.2)
+     17 <->   153    25.8 ->   9.0 A   (-16.8)
+     16 <->   120    25.2 ->   8.4 A   (-16.8)
+     15 <->   155    25.7 ->   8.9 A   (-16.7)
+     16 <->   173    26.0 ->   9.3 A   (-16.7)
+     16 <->   153    24.4 ->   7.9 A   (-16.5)
+     15 <->   153    24.9 ->   8.6 A   (-16.2)
+     49 <->   153    24.9 ->   8.8 A   (-16.1)
+     16 <->   127    24.8 ->   9.3 A   (-15.5)
+     49 <->   154    25.0 ->   9.5 A   (-15.5)
+     50 <->   121    23.7 ->   8.9 A   (-14.9)
+     48 <->   121    22.0 ->   7.6 A   (-14.4)
+     49 <->   121    21.1 ->   6.9 A   (-14.3)
+     14 <->   154    23.5 ->   9.7 A   (-13.8)
+     16 <->   121    22.1 ->   8.7 A   (-13.4)
+     50 <->   122    21.9 ->   9.0 A   (-13.0)
+     15 <->   121    22.0 ->   9.6 A   (-12.4)
+     49 <->   122    19.8 ->   8.4 A   (-11.4)
+     50 <->   123    18.6 ->   7.4 A   (-11.2)
+     16 <->   124    19.8 ->   8.7 A   (-11.1)
+     53 <->   123    20.4 ->   9.7 A   (-10.7)
+     49 <->   124    17.9 ->   7.9 A   (-10.0)
+     49 <->   123    16.3 ->   6.5 A   (-9.8)
+     48 <->   123    17.6 ->   9.4 A   (-8.2)
+     73 <->   123    15.6 ->   8.3 A   (-7.4)
+     70 <->   122    16.8 ->   9.6 A   (-7.2)
+     71 <->   123    16.1 ->   9.5 A   (-6.7)
+     66 <->   124    16.1 ->  10.0 A   (-6.2)
+
+--- SASA (in 5o2j A, Schwelle 20.0 A^2) ---
+     14      6.2 A^2   <- verworfen
+     15      9.7 A^2   <- verworfen
+     16     12.3 A^2   <- verworfen
+     17     12.3 A^2   <- verworfen
+     18     80.6 A^2
+     21     36.8 A^2
+     47    130.8 A^2
+     48     62.2 A^2
+     49      6.4 A^2   <- verworfen
+     50     67.4 A^2
+     53      7.1 A^2   <- verworfen
+     66      0.0 A^2   <- verworfen
+     70      1.7 A^2   <- verworfen
+     71      0.0 A^2   <- verworfen
+     73     44.9 A^2
+    120      2.1 A^2   <- verworfen
+    121     23.0 A^2
+    122    157.2 A^2
+    123      6.5 A^2   <- verworfen
+    124      2.1 A^2   <- verworfen
+    127      0.0 A^2   <- verworfen
+    153     27.1 A^2
+    154     38.9 A^2
+    155      1.1 A^2   <- verworfen
+    156     12.2 A^2   <- verworfen
+    157     19.9 A^2   <- verworfen
+    172      0.0 A^2   <- verworfen
+    173      3.2 A^2   <- verworfen
+    176     13.1 A^2   <- verworfen
+    183     74.5 A^2
+
+11 exponierte Reste, 743 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 11 Reste  [18, 21, 47, 48, 50, 73, 121, 122, 153, 154, 183]
+      Patchflaeche: 743 A^2   (Durchmesser 31.0 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 63 Reste, davon 17 % beweglich
+      Footprintflaeche: 2433 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu 2PO: 7.2 - 18.8 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 18, 21, 47, 48, 50, 73, 121, 122, 153, 154, 183  (11 Reste, 743 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          273 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.241   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.72   ab Rest 82
+  Nettoladung pH 7 -10.4   (-0.0379 je Rest)
+  pI               5.17 (EMBOSS)   5.24 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.6 %
+  hydrophob        44.0 %   laengste Folge 6
+  geladen D/E/K/R  24.5 %
+  Cysteine         0
+  max KD N-Term    +0.63   15er-Fenster ab Rest 1
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 2PO (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 5o37 A GB. Nach Regel 3 nicht in null --
+                   vorlaeufig als holo-Kandidat gefuehrt. Von Hand
+                   entscheiden: Analytvariante (holo) oder Fremdstoff
+                   (ganz raus). Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 5o2j A, 5o37 A. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

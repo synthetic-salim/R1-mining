@@ -1,0 +1,70 @@
+=== E9P5T5 / GLU (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4io6 A
+
+--- Inventur ---
+4io2 A       glu_unklar   1-248 (242 CA)  HET: CL*4, GLU*33
+4io2 B       glu_unklar   1-248 (242 CA)  HET: CL*4, GLU*33
+4io3 A       frei_unklar  1-248 (242 CA)  HET: ASP*27, CL*4
+4io3 B       frei_unklar  1-248 (242 CA)  HET: ASP*27, CL*4
+4io5 A       frei_unklar  1-248 (242 CA)  HET: ALA*26, CL*6
+4io5 B       frei_unklar  1-248 (242 CA)  HET: ALA*26, CL*6
+4io6 A       frei_unklar  1-248 (243 CA)  HET: CL*7, MET*40
+4io6 B       frei_unklar  1-248 (243 CA)  HET: CL*7, MET*40
+
+gemeinsame Reste: 241  (1-248)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4io2 A       glu_unklar       0.20     2.27
+4io2 B       glu_unklar       0.18     1.41
+4io3 B       frei_unklar      0.18     1.07
+4io3 A       frei_unklar      0.16     2.19
+4io5 B       frei_unklar      0.16     1.22
+4io5 A       frei_unklar      0.14     2.17
+4io6 B       frei_unklar      0.12     1.03
+4io6 A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 3.0
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4io6 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          248 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.045   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.45   ab Rest 8
+  Nettoladung pH 7 -2.1   (-0.0083 je Rest)
+  pI               5.13 (EMBOSS)   5.37 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.8 %
+  hydrophob        44.0 %   laengste Folge 6
+  geladen D/E/K/R  23.4 %
+  Cysteine         2
+  max KD N-Term    +1.63   15er-Fenster ab Rest 13
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.63 im 15er-Fenster ab Rest 13 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLU (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4io2 A, 4io2 B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).
+                   Siebfassung: 10 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

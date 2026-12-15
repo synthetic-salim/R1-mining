@@ -1,0 +1,78 @@
+{
+  "name": "Q2YP76 / TLA (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5teu A, 5teu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode TLA (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5teu A, 5teu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q2YP76_coords",
+  "ausgabe": "runs/sieb/q2yp76_composite.txt",
+  "strukturen": {
+    "5teu A": {
+      "datei": "5teu.cif",
+      "kette": "A",
+      "zustand": "tla_unklar"
+    },
+    "5teu B": {
+      "datei": "5teu.cif",
+      "kette": "B",
+      "zustand": "tla_unklar"
+    },
+    "5uve A": {
+      "datei": "5uve.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5uve B": {
+      "datei": "5uve.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "5uve C": {
+      "datei": "5uve.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "5uve D": {
+      "datei": "5uve.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "5uve E": {
+      "datei": "5uve.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "5uve F": {
+      "datei": "5uve.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "5uve A",
+  "holo": [
+    "5teu A",
+    "5teu B"
+  ],
+  "null": [
+    "5uve A",
+    "5uve B",
+    "5uve C",
+    "5uve D",
+    "5uve E",
+    "5uve F"
+  ],
+  "ligand": "TLA",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

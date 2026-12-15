@@ -1,0 +1,56 @@
+=== P83817 / GLU (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1us4 A
+
+--- Inventur ---
+1us4 A       glu_unklar   17-313 (293 CA)  HET: EDO*4, GLU*10, MSE*32
+1us5 A       glu_unklar   17-313 (297 CA)  HET: EDO*4, GLU*10
+
+gemeinsame Reste: 293  (17-313)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1us5 A       glu_unklar       0.19     2.00
+1us4 A       glu_unklar       0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1us4 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          314 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            +0.195   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.75   ab Rest 5
+  Nettoladung pH 7 +7.7   (+0.0244 je Rest)
+  pI               9.63 (EMBOSS)   9.25 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.0 %
+  hydrophob        49.4 %   laengste Folge 6
+  geladen D/E/K/R  18.8 %
+  Cysteine         2
+  max KD N-Term    +1.61   15er-Fenster ab Rest 4
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.61 im 15er-Fenster ab Rest 4 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+    - GRAVY +0.20 > 0: im Mittel hydrophob
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLU (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1us4 A, 1us5 A. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer
+                   eine Nullverteilung.

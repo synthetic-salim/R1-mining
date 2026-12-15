@@ -1,0 +1,77 @@
+=== Q9RXE3 / 3HB (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2i6e A
+
+--- Inventur ---
+2i6e A       frei_unklar  16-287 (268 CA)  HET: MSE*256, SO4*90
+2i6e B       frei_unklar  16-287 (268 CA)  HET: MSE*256, SO4*90
+2i6e C       frei_unklar  16-287 (268 CA)  HET: MSE*256, SO4*90
+2i6e D       frei_unklar  16-287 (268 CA)  HET: MSE*256, SO4*90
+2i6e E       frei_unklar  16-287 (268 CA)  HET: MSE*256, SO4*90
+2i6e F       frei_unklar  16-287 (268 CA)  HET: MSE*256, SO4*90
+6o9a A       3hb_unklar   17-287 (271 CA)  HET: 3HB*20, ACT*8
+6o9a B       3hb_unklar   17-287 (271 CA)  HET: 3HB*20, ACT*8
+
+gemeinsame Reste: 267  (17-287)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+6o9a B       3hb_unklar       0.45     4.81
+2i6e B       frei_unklar      0.34     3.12
+2i6e C       frei_unklar      0.34     3.37
+2i6e F       frei_unklar      0.33     3.25
+6o9a A       3hb_unklar       0.25     4.32
+2i6e D       frei_unklar      0.19     1.83
+2i6e E       frei_unklar      0.16     2.27
+2i6e A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 2.6
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2i6e A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          314 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.166   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.35   ab Rest 96
+  Nettoladung pH 7 -4.2   (-0.0134 je Rest)
+  pI               6.59 (EMBOSS)   6.11 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.9 %
+  hydrophob        43.0 %   laengste Folge 6
+  geladen D/E/K/R  18.8 %
+  Cysteine         1
+  max KD N-Term    -0.87   15er-Fenster ab Rest 31
+  --- ohne die ersten 24 Reste (erkannte Vektor-Motive) ---
+  Laenge           290
+  GRAVY            -0.076
+  Nettoladung pH 7 -4.9
+  pI               6.32 (EMBOSS)   5.89 (Bjellqvist)
+  Cysteine         1
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (7-12), TEV-Stelle (16-21), Klonierungsnarbe GHM (22-24). Die Werte oben gelten fuer das Konstrukt MIT diesen 24 Resten.
+    - pI 6.6 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 3HB (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 6o9a A, 6o9a B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).
+                   Siebfassung: 8 leere Ketten auf 6 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

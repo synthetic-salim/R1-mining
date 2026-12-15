@@ -1,0 +1,66 @@
+{
+  "name": "Q3J1R2 / PYR (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode PYR (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. "
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q3J1R2_coords",
+  "ausgabe": "runs/sieb/q3j1r2_composite.txt",
+  "strukturen": {
+    "2hzk A": {
+      "datei": "2hzk.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "2hzk B": {
+      "datei": "2hzk.cif",
+      "kette": "B",
+      "zustand": "frei_offen"
+    },
+    "2hzk C": {
+      "datei": "2hzk.cif",
+      "kette": "C",
+      "zustand": "frei_offen"
+    },
+    "2hzk D": {
+      "datei": "2hzk.cif",
+      "kette": "D",
+      "zustand": "frei_offen"
+    },
+    "2hzl A": {
+      "datei": "2hzl.cif",
+      "kette": "A",
+      "zustand": "pyr_zu"
+    },
+    "2hzl B": {
+      "datei": "2hzl.cif",
+      "kette": "B",
+      "zustand": "pyr_zu"
+    }
+  },
+  "referenz": "2hzk A",
+  "holo": [
+    "2hzl A",
+    "2hzl B"
+  ],
+  "null": [
+    "2hzk A",
+    "2hzk B",
+    "2hzk C",
+    "2hzk D"
+  ],
+  "ligand": "PYR",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

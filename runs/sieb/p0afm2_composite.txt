@@ -1,0 +1,53 @@
+=== P0AFM2 / BET (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1r9q A
+
+--- Inventur ---
+1r9l A       bet_unklar   1-309 (309 CA)  HET: BET*8, UNX*1
+1r9q A       frei_unklar  1-309 (309 CA)  HET: PBE*10, UNX*1
+
+gemeinsame Reste: 309  (1-309)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1r9l A       bet_unklar       0.28     1.19
+1r9q A       frei_unklar      0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1r9q A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          309 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.402   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.05   ab Rest 254
+  Nettoladung pH 7 -4.4   (-0.0142 je Rest)
+  pI               5.90 (EMBOSS)   5.65 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.9 %
+  hydrophob        42.4 %   laengste Folge 6
+  geladen D/E/K/R  19.4 %
+  Cysteine         2
+  max KD N-Term    +0.64   15er-Fenster ab Rest 24
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BET (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1r9l A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). null hat nur 1 Ketten,
+                   Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene
+                   Ketten -- zweite Sorte ist die Regel-6-Kontrolle

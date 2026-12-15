@@ -1,0 +1,114 @@
+{
+  "name": "P33590 / DTD (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3mw0 A, 3mw0 B, 3mz9 A, 3mz9 B, 3mzb A, 3mzb B, 5on1 A, 5on1 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 55 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode DTD (8x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3mw0 A, 3mw0 B, 3mz9 A, 3mz9 B, 3mzb A, 3mzb B, 5on1 A, 5on1 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 55 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P33590_coords",
+  "ausgabe": "runs/sieb/p33590_composite.txt",
+  "strukturen": {
+    "2noo A": {
+      "datei": "2noo.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3mvx A": {
+      "datei": "3mvx.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3mvx B": {
+      "datei": "3mvx.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3mvz A": {
+      "datei": "3mvz.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3mw0 A": {
+      "datei": "3mw0.cif",
+      "kette": "A",
+      "zustand": "dtd_unklar"
+    },
+    "3mw0 B": {
+      "datei": "3mw0.cif",
+      "kette": "B",
+      "zustand": "dtd_unklar"
+    },
+    "3mz9 A": {
+      "datei": "3mz9.cif",
+      "kette": "A",
+      "zustand": "dtd_unklar"
+    },
+    "3mz9 B": {
+      "datei": "3mz9.cif",
+      "kette": "B",
+      "zustand": "dtd_unklar"
+    },
+    "3mzb A": {
+      "datei": "3mzb.cif",
+      "kette": "A",
+      "zustand": "dtd_unklar"
+    },
+    "3mzb B": {
+      "datei": "3mzb.cif",
+      "kette": "B",
+      "zustand": "dtd_unklar"
+    },
+    "5on1 A": {
+      "datei": "5on1.cif",
+      "kette": "A",
+      "zustand": "dtd_unklar"
+    },
+    "5on1 B": {
+      "datei": "5on1.cif",
+      "kette": "B",
+      "zustand": "dtd_unklar"
+    },
+    "5on8 A": {
+      "datei": "5on8.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5on8 B": {
+      "datei": "5on8.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "5on8 A",
+  "holo": [
+    "3mw0 A",
+    "3mw0 B",
+    "3mz9 A",
+    "3mz9 B",
+    "3mzb A",
+    "3mzb B",
+    "5on1 A",
+    "5on1 B"
+  ],
+  "null": [
+    "5on8 A",
+    "5on8 B",
+    "2noo A",
+    "3mvx A",
+    "3mvx B",
+    "3mvz A"
+  ],
+  "ligand": "DTD",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

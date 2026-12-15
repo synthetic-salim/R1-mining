@@ -1,0 +1,74 @@
+=== Q02129 / WO4 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1z7n E
+
+--- Inventur ---
+1z7m E       wo4_unklar   1-204 (200 CA)  HET: PO4*30, WO4*10
+1z7m F       wo4_unklar   1-205 (201 CA)  HET: PO4*30, WO4*10
+1z7m G       wo4_unklar   1-206 (203 CA)  HET: PO4*30, WO4*10
+1z7m H       wo4_unklar   1-205 (199 CA)  HET: PO4*30, WO4*10
+1z7n E       frei_unklar  1-204 (203 CA)  HET: PO4*10, PRP*88
+1z7n F       frei_unklar  1-205 (205 CA)  HET: PO4*10, PRP*88
+1z7n G       frei_unklar  1-206 (203 CA)  HET: PO4*10, PRP*88
+1z7n H       frei_unklar  1-205 (200 CA)  HET: PO4*10, PRP*88
+
+gemeinsame Reste: 192  (1-204)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1z7m F       wo4_unklar       0.27     3.50
+1z7m G       wo4_unklar       0.26     3.28
+1z7m H       wo4_unklar       0.24     2.93
+1z7m E       wo4_unklar       0.21     2.06
+1z7n G       frei_unklar      0.16     3.84
+1z7n F       frei_unklar      0.14     3.33
+1z7n H       frei_unklar      0.14     1.86
+1z7n E       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 3.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1z7n E, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          344 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.419   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.12   ab Rest 159
+  Nettoladung pH 7 -3.9   (-0.0114 je Rest)
+  pI               6.26 (EMBOSS)   5.93 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     20.6 %
+  hydrophob        40.1 %   laengste Folge 4
+  geladen D/E/K/R  26.7 %
+  Cysteine         3
+  max KD N-Term    -0.15   15er-Fenster ab Rest 20
+  --- ohne die ersten 10 Reste (erkannte Vektor-Motive) ---
+  Laenge           334
+  GRAVY            -0.363
+  Nettoladung pH 7 -6.4
+  pI               5.09 (EMBOSS)   5.35 (Bjellqvist)
+  Cysteine         3
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (5-10). Die Werte oben gelten fuer das Konstrukt MIT diesen 10 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode WO4 (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1z7m E, 1z7m F, 1z7m G, 1z7m H. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

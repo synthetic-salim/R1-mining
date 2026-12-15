@@ -1,0 +1,73 @@
+{
+  "name": "Q9AJF5 / GLC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2zyk A, 2zyk B, 2zyk C, 2zyk D, 2zym A, 2zyn A, 2zyo A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLC (7x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2zyk A, 2zyk B, 2zyk C, 2zyk D, 2zym A, 2zyn A, 2zyo A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9AJF5_coords",
+  "ausgabe": "runs/sieb/q9ajf5_composite.txt",
+  "strukturen": {
+    "2zyk A": {
+      "datei": "2zyk.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "2zyk B": {
+      "datei": "2zyk.cif",
+      "kette": "B",
+      "zustand": "glc_unklar"
+    },
+    "2zyk C": {
+      "datei": "2zyk.cif",
+      "kette": "C",
+      "zustand": "glc_unklar"
+    },
+    "2zyk D": {
+      "datei": "2zyk.cif",
+      "kette": "D",
+      "zustand": "glc_unklar"
+    },
+    "2zym A": {
+      "datei": "2zym.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "2zyn A": {
+      "datei": "2zyn.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "2zyo A": {
+      "datei": "2zyo.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    }
+  },
+  "referenz": "2zyk A",
+  "holo": [
+    "2zyo A"
+  ],
+  "null": [
+    "2zyk A",
+    "2zyk B",
+    "2zyk C",
+    "2zyk D",
+    "2zym A",
+    "2zyn A",
+    "2zyo A"
+  ],
+  "ligand": "GLC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -1,0 +1,60 @@
+{
+  "name": "G4FGN8 / GLC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6dtq A, 6dtq B, 6dtq C, 6dtq D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 1 Ketten, Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLC (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6dtq A, 6dtq B, 6dtq C, 6dtq D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 1 Ketten, Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/G4FGN8_coords",
+  "ausgabe": "runs/sieb/g4fgn8_composite.txt",
+  "strukturen": {
+    "6dtq A": {
+      "datei": "6dtq.cif",
+      "kette": "A",
+      "zustand": "glc_unklar"
+    },
+    "6dtq B": {
+      "datei": "6dtq.cif",
+      "kette": "B",
+      "zustand": "glc_unklar"
+    },
+    "6dtq C": {
+      "datei": "6dtq.cif",
+      "kette": "C",
+      "zustand": "glc_unklar"
+    },
+    "6dtq D": {
+      "datei": "6dtq.cif",
+      "kette": "D",
+      "zustand": "glc_unklar"
+    },
+    "6dtr A": {
+      "datei": "6dtr.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6dtr A",
+  "holo": [
+    "6dtq A",
+    "6dtq B",
+    "6dtq C",
+    "6dtq D"
+  ],
+  "null": [
+    "6dtr A"
+  ],
+  "ligand": "GLC",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

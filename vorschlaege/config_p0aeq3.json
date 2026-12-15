@@ -1,0 +1,96 @@
+{
+  "name": "P0AEQ3 / GLN (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1wdn A, 8eyz A, 8eyz B, 8eyz C, 8eyz D, 8eyz E, 8eyz F, 8eyz G, 8eyz H, 8eyz I, 8eyz J, 8eyz K, 8eyz L, 8hnj A, 8hnj B, 8hnj C, 8hnj D, 8hnj E, 8hnj F, 9p4d A, 9p4d B, 9p4d C, 9p4d D, 9p4d E, 9p4d F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 25 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GLN (25x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1wdn A, 8eyz A, 8eyz B, 8eyz C, 8eyz D, 8eyz E, 8eyz F, 8eyz G, 8eyz H, 8eyz I, 8eyz J, 8eyz K, 8eyz L, 8hnj A, 8hnj B, 8hnj C, 8hnj D, 8hnj E, 8hnj F, 9p4d A, 9p4d B, 9p4d C, 9p4d D, 9p4d E, 9p4d F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 25 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P0AEQ3_coords",
+  "ausgabe": "runs/sieb/p0aeq3_composite.txt",
+  "strukturen": {
+    "1ggg A": {
+      "datei": "1ggg.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "1ggg B": {
+      "datei": "1ggg.cif",
+      "kette": "B",
+      "zustand": "frei_offen"
+    },
+    "1wdn A": {
+      "datei": "1wdn.cif",
+      "kette": "A",
+      "zustand": "gln_unklar"
+    },
+    "8eyz A": {
+      "datei": "8eyz.cif",
+      "kette": "A",
+      "zustand": "gln_unklar"
+    },
+    "8eyz B": {
+      "datei": "8eyz.cif",
+      "kette": "B",
+      "zustand": "gln_unklar"
+    },
+    "8eyz C": {
+      "datei": "8eyz.cif",
+      "kette": "C",
+      "zustand": "gln_unklar"
+    },
+    "8eyz D": {
+      "datei": "8eyz.cif",
+      "kette": "D",
+      "zustand": "gln_unklar"
+    },
+    "8eyz E": {
+      "datei": "8eyz.cif",
+      "kette": "E",
+      "zustand": "gln_unklar"
+    },
+    "8eyz F": {
+      "datei": "8eyz.cif",
+      "kette": "F",
+      "zustand": "gln_unklar"
+    },
+    "8eyz G": {
+      "datei": "8eyz.cif",
+      "kette": "G",
+      "zustand": "gln_unklar"
+    },
+    "9p4e C": {
+      "datei": "9p4e.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "9p4e C",
+  "holo": [
+    "1wdn A",
+    "8eyz A",
+    "8eyz B",
+    "8eyz C",
+    "8eyz D",
+    "8eyz E",
+    "8eyz F",
+    "8eyz G"
+  ],
+  "null": [
+    "9p4e C",
+    "1ggg A",
+    "1ggg B"
+  ],
+  "ligand": "GLN",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

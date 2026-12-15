@@ -1,0 +1,85 @@
+=== Q4FQF7 / PRP (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 6fcc A
+
+--- Inventur ---
+5m8h E       frei_unklar  21-228 (208 CA)  HET: CL*15, MPD*96, SR*10
+6fca A       prp_unklar   21-229 (209 CA)  HET: PRP*22
+6fcc A       frei_unklar  21-229 (209 CA)  HET: TLA*10
+6fct A       prp_unklar   21-229 (209 CA)  HET: ATP*31, MG*1, PRP*22
+6fcw A       frei_unklar  21-229 (209 CA)  HET: MG*1, PRT*44
+6fcy A       prp_unklar   21-228 (208 CA)  HET: ADP*27, MG*1, PRP*22
+6fd9 A       frei_unklar  21-229 (209 CA)  HET: AMP*23
+6ftt E       prp_unklar   21-227 (207 CA)  HET: CL*12, MG*4, PRP*88
+6ftt F       prp_unklar   21-228 (208 CA)  HET: CL*12, MG*4, PRP*88
+6ftt G       prp_unklar   21-228 (208 CA)  HET: CL*12, MG*4, PRP*88
+6ftt H       prp_unklar   21-228 (208 CA)  HET: CL*12, MG*4, PRP*88
+6fu2 C       prp_unklar   20-228 (209 CA)  HET: ATP*62, MG*2, PRP*44, TRS*24
+6fu7 C       frei_unklar  22-227 (206 CA)  HET: CL*3, MG*1, PRT*88, TRS*8
+6fu7 D       frei_unklar  21-227 (207 CA)  HET: CL*3, MG*1, PRT*88, TRS*8
+
+gemeinsame Reste: 206  (22-227)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+6fu7 C       frei_unklar      0.37     4.02
+6ftt E       prp_unklar       0.35     2.70
+6fu2 C       prp_unklar       0.34     3.33
+6fu7 D       frei_unklar      0.34     3.26
+6ftt F       prp_unklar       0.33     3.35
+5m8h E       frei_unklar      0.32     3.11
+6ftt H       prp_unklar       0.31     2.56
+6ftt G       prp_unklar       0.31     3.14
+6fcy A       prp_unklar       0.14     1.59
+6fct A       prp_unklar       0.14     1.41
+6fca A       prp_unklar       0.14     1.76
+6fcw A       frei_unklar      0.13     1.39
+6fd9 A       frei_unklar      0.11     0.84
+6fcc A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 6fcc A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          232 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            +0.036   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.37   ab Rest 161
+  Nettoladung pH 7 -3.1   (-0.0134 je Rest)
+  pI               5.71 (EMBOSS)   5.63 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.3 %
+  hydrophob        45.3 %   laengste Folge 4
+  geladen D/E/K/R  22.4 %
+  Cysteine         2
+  max KD N-Term    +0.93   15er-Fenster ab Rest 22
+  Hinweise:
+    - GRAVY +0.04 > 0: im Mittel hydrophob
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode PRP (18x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 6fca A, 6fct A, 6fcy A, 6ftt E, 6ftt F, 6ftt
+                   G, 6ftt H, 6fu2 C, 6fu2 D, 6fua C, 6fua D, 6r02 E,
+                   6r02 F, 6r02 G, 6r02 H, 7z6r C, 7z6r D, 7z8u A. Von
+                   Hand entscheiden: geschlossen -> holo, offen -> null
+                   (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 9 leere Ketten auf 6 gekuerzt, 18
+                   beladene Ketten auf 8 gekuerzt (bestaufgeloeste
+                   zuerst). Fuer einen Befund die Config von Hand mit
+                   allen Eintraegen neu bauen.

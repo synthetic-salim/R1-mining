@@ -1,0 +1,73 @@
+=== Q59X88 / AE3 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2x7q A
+
+--- Inventur ---
+2x7p A       ae3_unklar   1-306 (304 CA)  HET: ACY*20, AE3*9, CA*1, CL*1, CO2*3, GOL*12, MSE*16
+2x7q A       frei_unklar  1-306 (304 CA)  HET: CA*2, GOL*6, MSE*16
+
+gemeinsame Reste: 304  (1-306)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2x7p A       ae3_unklar       0.68     5.87
+2x7q A       frei_unklar      0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2x7q A, < 10.0 A in allen holo-Ketten
+
+1 Paare:
+    113 <->   276    15.8 ->   9.9 A   (-5.9)
+
+--- SASA (in 2x7p A, Schwelle 20.0 A^2) ---
+    113    107.6 A^2
+    276      5.4 A^2   <- verworfen
+
+1 exponierte Reste, 108 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 1 Reste  [113]   <- zu klein fuer ein Epitop
+
+=== Epitop-Kandidaten ===
+Nur Einzelreste -- kein zusammenhaengendes Epitop.
+Einzelreste (verworfen): 113
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          321 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.360   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.97   ab Rest 121
+  Nettoladung pH 7 -9.4   (-0.0293 je Rest)
+  pI               5.83 (EMBOSS)   5.55 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.1 %
+  hydrophob        41.1 %   laengste Folge 5
+  geladen D/E/K/R  22.7 %
+  Cysteine         0
+  max KD N-Term    +0.79   15er-Fenster ab Rest 19
+  --- ohne die ersten 8 Reste (erkannte Vektor-Motive) ---
+  Laenge           313
+  GRAVY            -0.319
+  Nettoladung pH 7 -10.8
+  pI               4.95 (EMBOSS)   5.12 (Bjellqvist)
+  Cysteine         0
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (3-8). Die Werte oben gelten fuer das Konstrukt MIT diesen 8 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode AE3 (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2x7p A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). null hat nur 1 Ketten,
+                   Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene
+                   Ketten -- zweite Sorte ist die Regel-6-Kontrolle

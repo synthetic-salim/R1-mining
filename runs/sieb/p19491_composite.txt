@@ -1,0 +1,18 @@
+=== P19491 / GLU (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 6yk4 A
+
+--- Inventur ---
+1ftj A       glu_unklar   4-261 (258 CA)  HET: GLU*30, ZN*5
+1ftj B       glu_unklar   3-261 (259 CA)  HET: GLU*30, ZN*5
+1ftj C       glu_unklar   4-261 (258 CA)  HET: GLU*30, ZN*5
+1lbc A       glu_unklar   3-261 (259 CA)  HET: CYZ*72, GLU*30, ZN*5
+1lbc B       glu_unklar   1-261 (260 CA)  HET: CYZ*72, GLU*30, ZN*5
+1lbc C       glu_unklar   4-261 (258 CA)  HET: CYZ*72, GLU*30, ZN*5
+2cmo B       glu_unklar   5-261 (257 CA)  HET: GLU*10, M1L*36, SO4*20
+2gfe A       glu_unklar   2-261 (260 CA)  HET: GLU*30, ZN*5
+4igt A       frei_unklar  411-796 (263 CA)  HET: 3ZA*17, GOL*24, LI*1, SO4*15
+5jei A       frei_unklar  1-264 (264 CA)  HET: EDO*10, ETE*67, FWD*22, NA*1, PEG*47, PG0*20, PG4*44, PO4*10, TOE*27
+5ng9 A       frei_unklar  1-263 (263 CA)  HET: 8VN*14, 8WQ*14, FLC*26, GOL*6, LI*1, SO4*15
+6yk3 A       frei_unklar  1-263 (263 CA)  HET: CL*2, GOL*30, NH4*1, PVQ*17, SO4*20
+6yk4 A       frei_unklar  1-263 (263 CA)  HET: CG8*20, CL*2, GOL*24, LI*1, SO4*20
+6yk5 A       frei_unklar  1-263 (263 CA)  HET: CL*1, GOL*24, LI*1, PVK*17, SO4*30

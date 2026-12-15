@@ -1,0 +1,360 @@
+=== Q9WXN8 / BGC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3i5o A
+
+--- Inventur ---
+2o7i A       bgc_unklar   2-583 (582 CA)  HET: BGC*23
+3i5o A       bgc_offen    2-583 (582 CA)  HET: BGC*112
+3i5o B       bgc_offen    2-583 (582 CA)  HET: BGC*112
+4jsd A       bgc_unklar   1-582 (582 CA)  HET: BGC*23, CA*1
+4jso A       bgc_unklar   1-582 (582 CA)  HET: BGC*56, CA*1
+
+gemeinsame Reste: 581  (2-582)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4jso A       bgc_unklar       2.47     8.00
+4jsd A       bgc_unklar       2.46     7.89
+2o7i A       bgc_unklar       0.13     1.08
+3i5o B       bgc_offen        0.01     0.18
+3i5o A       bgc_offen        0.00     0.00
+
+Signal/Rauschen: 250.9
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3i5o A, < 10.0 A in allen holo-Ketten
+
+100 Paare:
+    439 <->   468    16.1 ->   8.4 A   (-7.7)
+     84 <->   112    16.6 ->   9.3 A   (-7.3)
+    308 <->   488    15.9 ->   8.7 A   (-7.2)
+     36 <->   169    16.5 ->   9.2 A   (-7.2)
+    189 <->   201    15.7 ->   8.5 A   (-7.2)
+     46 <->   527    15.4 ->   8.3 A   (-7.1)
+    229 <->   532    16.3 ->   9.1 A   (-7.1)
+     70 <->    81    17.0 ->   9.9 A   (-7.1)
+    262 <->   309    16.8 ->   9.7 A   (-7.1)
+    131 <->   578    16.3 ->   9.2 A   (-7.0)
+    463 <->   498    16.4 ->   9.4 A   (-7.0)
+    529 <->   538    16.7 ->   9.7 A   (-7.0)
+    319 <->   481    16.6 ->   9.7 A   (-6.9)
+     81 <->   117    16.2 ->   9.3 A   (-6.9)
+    199 <->   544    15.1 ->   8.2 A   (-6.9)
+    260 <->   311    16.0 ->   9.2 A   (-6.8)
+    249 <->   257    16.0 ->   9.2 A   (-6.8)
+    459 <->   500    16.2 ->   9.4 A   (-6.8)
+    277 <->   351    16.3 ->   9.5 A   (-6.8)
+     30 <->   534    16.1 ->   9.3 A   (-6.8)
+    427 <->   437    16.1 ->   9.3 A   (-6.7)
+    306 <->   326    15.8 ->   9.1 A   (-6.7)
+    148 <->   168    15.9 ->   9.2 A   (-6.7)
+    383 <->   423    16.3 ->   9.7 A   (-6.7)
+    307 <->   499    15.6 ->   9.0 A   (-6.6)
+    387 <->   401    16.3 ->   9.7 A   (-6.6)
+     41 <->    49    16.3 ->   9.7 A   (-6.6)
+    135 <->   574    15.7 ->   9.2 A   (-6.6)
+    293 <->   382    15.9 ->   9.4 A   (-6.5)
+    284 <->   390    15.4 ->   8.9 A   (-6.5)
+    467 <->   490    16.1 ->   9.6 A   (-6.5)
+    173 <->   540    15.5 ->   9.0 A   (-6.5)
+     26 <->   416    15.5 ->   9.0 A   (-6.5)
+    266 <->   374    15.4 ->   8.9 A   (-6.5)
+     17 <->   180    16.3 ->   9.8 A   (-6.5)
+    283 <->   397    15.4 ->   9.0 A   (-6.4)
+     26 <->   412    16.3 ->   9.8 A   (-6.4)
+    509 <->   530    16.1 ->   9.7 A   (-6.4)
+    479 <->   575    15.1 ->   8.8 A   (-6.4)
+    175 <->   186    16.2 ->   9.8 A   (-6.3)
+     13 <->    29    16.0 ->   9.7 A   (-6.3)
+    373 <->   387    16.0 ->   9.7 A   (-6.3)
+    265 <->   422    16.2 ->   9.9 A   (-6.3)
+    102 <->   136    15.5 ->   9.2 A   (-6.3)
+    387 <->   422    15.9 ->   9.5 A   (-6.3)
+     93 <->   158    16.0 ->   9.7 A   (-6.3)
+    120 <->   138    15.6 ->   9.3 A   (-6.3)
+     31 <->   175    15.0 ->   8.8 A   (-6.2)
+    285 <->   307    15.5 ->   9.3 A   (-6.2)
+     33 <->   142    15.6 ->   9.4 A   (-6.2)
+    526 <->   555    16.1 ->   9.9 A   (-6.2)
+      7 <->   186    15.8 ->   9.6 A   (-6.2)
+    288 <->   386    15.4 ->   9.2 A   (-6.2)
+     19 <->    25    15.1 ->   9.0 A   (-6.2)
+    443 <->   491    15.4 ->   9.2 A   (-6.1)
+    266 <->   284    15.0 ->   8.9 A   (-6.1)
+    103 <->   446    16.0 ->   9.9 A   (-6.1)
+    218 <->   230    15.2 ->   9.1 A   (-6.1)
+    465 <->   494    15.5 ->   9.4 A   (-6.1)
+    368 <->   398    15.6 ->   9.5 A   (-6.1)
+    227 <->   512    15.4 ->   9.3 A   (-6.1)
+    237 <->   248    15.7 ->   9.6 A   (-6.1)
+    266 <->   281    15.9 ->   9.9 A   (-6.1)
+    202 <->   540    15.1 ->   9.0 A   (-6.0)
+    128 <->   469    16.0 ->  10.0 A   (-6.0)
+    222 <->   512    15.2 ->   9.2 A   (-6.0)
+    101 <->   137    15.8 ->   9.8 A   (-6.0)
+    222 <->   240    15.6 ->   9.5 A   (-6.0)
+    223 <->   244    15.0 ->   9.0 A   (-6.0)
+    287 <->   389    15.9 ->   9.9 A   (-6.0)
+     21 <->   176    15.4 ->   9.5 A   (-6.0)
+    231 <->   508    15.7 ->   9.7 A   (-6.0)
+     71 <->   194    15.7 ->   9.8 A   (-5.9)
+    255 <->   299    15.6 ->   9.7 A   (-5.9)
+     56 <->   567    15.3 ->   9.5 A   (-5.8)
+    282 <->   337    15.7 ->   9.9 A   (-5.8)
+    229 <->   542    15.8 ->  10.0 A   (-5.8)
+    222 <->   246    15.5 ->   9.7 A   (-5.8)
+    557 <->   564    15.6 ->   9.8 A   (-5.8)
+     91 <->   137    15.2 ->   9.5 A   (-5.8)
+    309 <->   427    15.6 ->   9.8 A   (-5.8)
+    142 <->   172    15.1 ->   9.4 A   (-5.7)
+    104 <->   133    15.1 ->   9.5 A   (-5.6)
+    440 <->   457    15.0 ->   9.4 A   (-5.6)
+     58 <->   138    15.5 ->   9.9 A   (-5.6)
+      2 <->   205    15.2 ->   9.6 A   (-5.6)
+    199 <->   541    15.2 ->   9.6 A   (-5.6)
+     73 <->   193    15.4 ->   9.9 A   (-5.5)
+     98 <->   453    15.1 ->   9.6 A   (-5.5)
+     76 <->   169    15.4 ->   9.9 A   (-5.5)
+     91 <->   111    15.3 ->   9.8 A   (-5.5)
+    203 <->   518    15.0 ->   9.6 A   (-5.5)
+    282 <->   343    15.2 ->   9.8 A   (-5.4)
+    131 <->   575    15.1 ->   9.7 A   (-5.4)
+     93 <->   149    15.0 ->   9.7 A   (-5.4)
+    309 <->   434    15.2 ->   9.9 A   (-5.4)
+    104 <->   440    15.3 ->  10.0 A   (-5.3)
+     18 <->   164    15.1 ->   9.8 A   (-5.3)
+    308 <->   438    15.3 ->  10.0 A   (-5.3)
+    263 <->   502    15.1 ->  10.0 A   (-5.1)
+
+--- SASA (in 4jso A, Schwelle 20.0 A^2) ---
+      2     41.5 A^2
+      7      0.0 A^2   <- verworfen
+     13     20.9 A^2
+     17     71.9 A^2
+     18     23.2 A^2
+     19     44.1 A^2
+     21      0.0 A^2   <- verworfen
+     25      6.0 A^2   <- verworfen
+     26     63.9 A^2
+     29      4.0 A^2   <- verworfen
+     30     18.1 A^2   <- verworfen
+     31      0.0 A^2   <- verworfen
+     33     64.0 A^2
+     36      0.0 A^2   <- verworfen
+     41      3.8 A^2   <- verworfen
+     46     48.2 A^2
+     49      0.0 A^2   <- verworfen
+     56     79.3 A^2
+     58     26.9 A^2
+     70      6.0 A^2   <- verworfen
+     71     24.6 A^2
+     73     88.6 A^2
+     76      5.4 A^2   <- verworfen
+     81     53.4 A^2
+     84      0.5 A^2   <- verworfen
+     91      7.8 A^2   <- verworfen
+     93      8.3 A^2   <- verworfen
+     98     34.2 A^2
+    101     20.8 A^2
+    102     29.3 A^2
+    103     25.3 A^2
+    104     16.5 A^2   <- verworfen
+    111     62.0 A^2
+    112     11.3 A^2   <- verworfen
+    117     82.1 A^2
+    120      0.6 A^2   <- verworfen
+    128     15.5 A^2   <- verworfen
+    131     15.2 A^2   <- verworfen
+    133     13.7 A^2   <- verworfen
+    135      3.0 A^2   <- verworfen
+    136     36.3 A^2
+    137     31.4 A^2
+    138      0.0 A^2   <- verworfen
+    142     32.1 A^2
+    148     15.7 A^2   <- verworfen
+    149      1.2 A^2   <- verworfen
+    158      8.9 A^2   <- verworfen
+    164     48.3 A^2
+    168     76.1 A^2
+    169      3.8 A^2   <- verworfen
+    172      0.6 A^2   <- verworfen
+    173      1.1 A^2   <- verworfen
+    175      0.0 A^2   <- verworfen
+    176     48.3 A^2
+    180     76.8 A^2
+    186      4.2 A^2   <- verworfen
+    189     44.8 A^2
+    193      9.2 A^2   <- verworfen
+    194     26.5 A^2
+    199     10.4 A^2   <- verworfen
+    201     50.0 A^2
+    202      1.1 A^2   <- verworfen
+    203     54.5 A^2
+    205     56.2 A^2
+    218      0.6 A^2   <- verworfen
+    222      4.4 A^2   <- verworfen
+    223     66.6 A^2
+    227      0.6 A^2   <- verworfen
+    229      0.0 A^2   <- verworfen
+    230      0.0 A^2   <- verworfen
+    231      3.8 A^2   <- verworfen
+    237      1.8 A^2   <- verworfen
+    240      7.2 A^2   <- verworfen
+    244    107.9 A^2
+    246     40.7 A^2
+    248     21.7 A^2
+    249      8.2 A^2   <- verworfen
+    255    125.5 A^2
+    257     28.0 A^2
+    260     22.8 A^2
+    262      2.9 A^2   <- verworfen
+    263      1.7 A^2   <- verworfen
+    265      0.0 A^2   <- verworfen
+    266      1.2 A^2   <- verworfen
+    277     41.9 A^2
+    281      8.3 A^2   <- verworfen
+    282     61.8 A^2
+    283      0.0 A^2   <- verworfen
+    284      1.1 A^2   <- verworfen
+    285      0.0 A^2   <- verworfen
+    287      0.0 A^2   <- verworfen
+    288      0.0 A^2   <- verworfen
+    293      0.0 A^2   <- verworfen
+    299     65.8 A^2
+    306      0.0 A^2   <- verworfen
+    307      3.5 A^2   <- verworfen
+    308      0.0 A^2   <- verworfen
+    309      0.6 A^2   <- verworfen
+    311      3.0 A^2   <- verworfen
+    319     89.9 A^2
+    326      0.0 A^2   <- verworfen
+    337      7.5 A^2   <- verworfen
+    343     58.5 A^2
+    351     32.1 A^2
+    368     92.6 A^2
+    373     42.6 A^2
+    374      0.0 A^2   <- verworfen
+    382      6.1 A^2   <- verworfen
+    383     16.7 A^2   <- verworfen
+    386      0.0 A^2   <- verworfen
+    387      0.0 A^2   <- verworfen
+    389     38.1 A^2
+    390      0.0 A^2   <- verworfen
+    397      0.0 A^2   <- verworfen
+    398      1.2 A^2   <- verworfen
+    401      0.6 A^2   <- verworfen
+    412      0.6 A^2   <- verworfen
+    416      3.2 A^2   <- verworfen
+    422      1.7 A^2   <- verworfen
+    423      2.4 A^2   <- verworfen
+    427     14.1 A^2   <- verworfen
+    434      2.7 A^2   <- verworfen
+    437     23.0 A^2
+    438      0.0 A^2   <- verworfen
+    439      0.0 A^2   <- verworfen
+    440      9.7 A^2   <- verworfen
+    443      3.0 A^2   <- verworfen
+    446     67.6 A^2
+    453     95.6 A^2
+    457     37.0 A^2
+    459      1.1 A^2   <- verworfen
+    463     10.6 A^2   <- verworfen
+    465     21.1 A^2
+    467     59.6 A^2
+    468      2.4 A^2   <- verworfen
+    469     24.7 A^2
+    479     49.7 A^2
+    481     59.2 A^2
+    488      0.0 A^2   <- verworfen
+    490     69.1 A^2
+    491      0.6 A^2   <- verworfen
+    494      1.8 A^2   <- verworfen
+    498     21.8 A^2
+    499      3.1 A^2   <- verworfen
+    500      1.2 A^2   <- verworfen
+    502      0.6 A^2   <- verworfen
+    508      3.2 A^2   <- verworfen
+    509      0.5 A^2   <- verworfen
+    512      0.6 A^2   <- verworfen
+    518      0.0 A^2   <- verworfen
+    526     51.4 A^2
+    527     83.0 A^2
+    529      2.4 A^2   <- verworfen
+    530     46.3 A^2
+    532      0.0 A^2   <- verworfen
+    534      0.0 A^2   <- verworfen
+    538     41.3 A^2
+    540      6.6 A^2   <- verworfen
+    541      0.0 A^2   <- verworfen
+    542      0.0 A^2   <- verworfen
+    544      3.6 A^2   <- verworfen
+    555     88.1 A^2
+    557    100.0 A^2
+    564    134.5 A^2
+    567     49.5 A^2
+    574      4.2 A^2   <- verworfen
+    575     43.1 A^2
+    578      4.8 A^2   <- verworfen
+
+67 exponierte Reste, 3587 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 57 Reste  [2, 13, 17, 18, 19, 26, 33, 46, 56, 58, 71, 73, 81, 98, 101, 102, 103, 111, 117, 136, 137, 142, 164, 168, 176, 180, 189, 194, 201, 203, 205, 255, 257, 260, 277, 282, 299, 343, 351, 368, 437, 446, 453, 457, 465, 467, 469, 490, 498, 526, 527, 530, 538, 555, 557, 564, 567]
+      Patchflaeche: 3028 A^2   (Durchmesser 63.3 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 383 Reste, davon 15 % beweglich
+      Footprintflaeche: 13173 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu BGC: 3.8 - 33.1 A
+  Patch 2: 4 Reste  [223, 244, 246, 248]
+      Patchflaeche: 237 A^2   (Durchmesser 10.0 A, Flaeche unter ~500, zu klein)
+      Footprint: 28 Reste, davon 14 % beweglich
+      Footprintflaeche: 1277 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu BGC: 14.1 - 20.0 A
+  Patch 3: 4 Reste  [319, 479, 481, 575]
+      Patchflaeche: 242 A^2   (Durchmesser 19.2 A, Flaeche unter ~500, zu klein)
+      Footprint: 32 Reste, davon 12 % beweglich
+      Footprintflaeche: 1721 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu BGC: 24.9 - 27.8 A
+  Patch 4: 1 Reste  [373]   <- zu klein fuer ein Epitop
+  Patch 5: 1 Reste  [389]   <- zu klein fuer ein Epitop
+
+=== Epitop-Kandidaten ===
+Patch 1: 2, 13, 17, 18, 19, 26, 33, 46, 56, 58, 71, 73, 81, 98, 101, 102, 103, 111, 117, 136, 137, 142, 164, 168, 176, 180, 189, 194, 201, 203, 205, 255, 257, 260, 277, 282, 299, 343, 351, 368, 437, 446, 453, 457, 465, 467, 469, 490, 498, 526, 527, 530, 538, 555, 557, 564, 567  (57 Reste, 3028 A^2)
+Patch 2: 223, 244, 246, 248  (4 Reste, 237 A^2)
+Patch 3: 319, 479, 481, 575  (4 Reste, 242 A^2)
+Einzelreste (verworfen): 373, 389
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          582 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.413   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.65   ab Rest 383
+  Nettoladung pH 7 -17.6   (-0.0302 je Rest)
+  pI               4.71 (EMBOSS)   4.95 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.5 %
+  hydrophob        44.2 %   laengste Folge 6
+  geladen D/E/K/R  24.9 %
+  Cysteine         1
+  max KD N-Term    +0.54   15er-Fenster ab Rest 7
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BGC (5x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2o7i A, 4jsd A, 4jso A. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Laut Titel beladen UND offen: 3i5o A, 3i5o B. Nach
+                   Regel 6 in null gesetzt, nicht in holo -- das ist die
+                   wertvollste Kontrolle. Titel gegenpruefen. Kein Titel
+                   nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 2 Ketten, Regel 4 will 3. 0 ligandenfreie + 2
+                   beladen-offene Ketten -- zweite Sorte ist die
+                   Regel-6-Kontrolle

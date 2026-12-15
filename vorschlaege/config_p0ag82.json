@@ -1,0 +1,84 @@
+{
+  "name": "P0AG82 / 2HP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1a54 A, 1a55 A, 1ixi A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 11 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode 2HP (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1a54 A, 1a55 A, 1ixi A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 11 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P0AG82_coords",
+  "ausgabe": "runs/sieb/p0ag82_composite.txt",
+  "strukturen": {
+    "1a40 A": {
+      "datei": "1a40.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1a54 A": {
+      "datei": "1a54.cif",
+      "kette": "A",
+      "zustand": "2hp_unklar"
+    },
+    "1a55 A": {
+      "datei": "1a55.cif",
+      "kette": "A",
+      "zustand": "2hp_unklar"
+    },
+    "1ixg A": {
+      "datei": "1ixg.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1ixh A": {
+      "datei": "1ixh.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1ixi A": {
+      "datei": "1ixi.cif",
+      "kette": "A",
+      "zustand": "2hp_unklar"
+    },
+    "1quk A": {
+      "datei": "1quk.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1qul A": {
+      "datei": "1qul.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2abh A": {
+      "datei": "2abh.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "1ixh A",
+  "holo": [
+    "1a54 A",
+    "1a55 A",
+    "1ixi A"
+  ],
+  "null": [
+    "1ixh A",
+    "1ixg A",
+    "1a40 A",
+    "1quk A",
+    "1qul A",
+    "2abh A"
+  ],
+  "ligand": "2HP",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

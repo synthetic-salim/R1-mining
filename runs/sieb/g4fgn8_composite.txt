@@ -1,0 +1,131 @@
+=== G4FGN8 / GLC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 6dtr A
+
+--- Inventur ---
+6dtq A       glc_unklar   19-409 (391 CA)  HET: GLC*92, MG*4
+6dtq B       glc_unklar   19-409 (391 CA)  HET: GLC*92, MG*4
+6dtq C       glc_unklar   19-409 (391 CA)  HET: GLC*92, MG*4
+6dtq D       glc_unklar   19-409 (391 CA)  HET: GLC*92, MG*4
+6dtr A       frei_unklar  19-411 (393 CA)  HET: SO4*5
+
+gemeinsame Reste: 391  (19-409)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+6dtq D       glc_unklar       1.68    14.22
+6dtq B       glc_unklar       1.68    14.21
+6dtq C       glc_unklar       1.66    14.24
+6dtq A       glc_unklar       1.65    14.07
+6dtr A       frei_unklar      0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 6dtr A, < 10.0 A in allen holo-Ketten
+
+33 Paare:
+     30 <->   244    23.2 ->   9.3 A   (-13.9)
+     30 <->   241    21.0 ->   7.5 A   (-13.5)
+     30 <->   240    21.7 ->   9.3 A   (-12.5)
+     30 <->   261    18.8 ->   7.1 A   (-11.7)
+     29 <->   241    18.5 ->   7.2 A   (-11.4)
+     30 <->   264    18.2 ->   7.2 A   (-10.9)
+     29 <->   240    18.9 ->   8.2 A   (-10.6)
+     59 <->   239    19.0 ->   8.4 A   (-10.6)
+     30 <->   262    19.8 ->   9.8 A   (-10.0)
+     59 <->   241    18.4 ->   8.7 A   (-9.7)
+     59 <->   240    18.0 ->   8.6 A   (-9.5)
+     30 <->   260    16.1 ->   7.0 A   (-9.1)
+     31 <->   264    16.9 ->   7.9 A   (-9.0)
+     30 <->   263    17.1 ->   8.1 A   (-9.0)
+     60 <->   239    16.7 ->   8.0 A   (-8.8)
+     60 <->   181    18.6 ->  10.0 A   (-8.6)
+    264 <->   331    17.8 ->   9.3 A   (-8.4)
+     31 <->   261    17.6 ->   9.3 A   (-8.3)
+    267 <->   331    18.1 ->  10.0 A   (-8.2)
+     60 <->   182    15.1 ->   7.0 A   (-8.1)
+     63 <->   182    16.4 ->   8.6 A   (-7.8)
+    264 <->   332    15.9 ->   8.3 A   (-7.6)
+     29 <->   261    16.9 ->   9.4 A   (-7.5)
+     60 <->   184    15.5 ->   8.1 A   (-7.4)
+     31 <->   263    15.2 ->   7.9 A   (-7.3)
+     60 <->   240    16.4 ->   9.1 A   (-7.3)
+    261 <->   332    15.5 ->   8.4 A   (-7.1)
+     62 <->   181    16.4 ->   9.5 A   (-6.9)
+    262 <->   331    16.7 ->   9.8 A   (-6.8)
+     63 <->   183    15.6 ->   9.3 A   (-6.2)
+    260 <->   331    15.1 ->   9.3 A   (-5.8)
+    262 <->   330    15.6 ->  10.0 A   (-5.6)
+    266 <->   350    15.5 ->  10.0 A   (-5.5)
+
+--- SASA (in 6dtq A, Schwelle 20.0 A^2) ---
+     29     27.4 A^2
+     30     26.3 A^2
+     31     63.0 A^2
+     59     80.8 A^2
+     60     10.0 A^2   <- verworfen
+     62     46.2 A^2
+     63    101.1 A^2
+    181    109.0 A^2
+    182      7.8 A^2   <- verworfen
+    183      9.0 A^2   <- verworfen
+    184      4.0 A^2   <- verworfen
+    239     56.6 A^2
+    240     29.6 A^2
+    241     31.3 A^2
+    244     30.6 A^2
+    260     15.7 A^2   <- verworfen
+    261      0.0 A^2   <- verworfen
+    262     34.4 A^2
+    263     16.6 A^2   <- verworfen
+    264     23.5 A^2
+    266     42.7 A^2
+    267     34.0 A^2
+    330     62.8 A^2
+    331     48.7 A^2
+    332      2.7 A^2   <- verworfen
+    350     34.9 A^2
+
+18 exponierte Reste, 883 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 18 Reste  [29, 30, 31, 59, 62, 63, 181, 239, 240, 241, 244, 262, 264, 266, 267, 330, 331, 350]
+      Patchflaeche: 883 A^2   (Durchmesser 33.0 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 95 Reste, davon 19 % beweglich
+      Footprintflaeche: 3496 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu GLC: 4.7 - 16.0 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 29, 30, 31, 59, 62, 63, 181, 239, 240, 241, 244, 262, 264, 266, 267, 330, 331, 350  (18 Reste, 883 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          400 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.225   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.43   ab Rest 190
+  Nettoladung pH 7 -11.1   (-0.0278 je Rest)
+  pI               5.32 (EMBOSS)   5.38 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.3 %
+  hydrophob        45.0 %   laengste Folge 5
+  geladen D/E/K/R  24.5 %
+  Cysteine         1
+  max KD N-Term    +0.54   15er-Fenster ab Rest 5
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLC (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 6dtq A, 6dtq B, 6dtq C, 6dtq D. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). null hat nur 1 Ketten, Regel 4 will 3. 1
+                   ligandenfreie + 0 beladen-offene Ketten -- zweite
+                   Sorte ist die Regel-6-Kontrolle

@@ -1,0 +1,72 @@
+{
+  "name": "P35755 / EDT (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1nnf A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 11 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode EDT (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1nnf A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 11 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P35755_coords",
+  "ausgabe": "runs/sieb/p35755_composite.txt",
+  "strukturen": {
+    "1d9v A": {
+      "datei": "1d9v.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "1mrp A": {
+      "datei": "1mrp.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1nnf A": {
+      "datei": "1nnf.cif",
+      "kette": "A",
+      "zustand": "edt_unklar"
+    },
+    "2o68 A": {
+      "datei": "2o68.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2o6a A": {
+      "datei": "2o6a.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3kn7 A": {
+      "datei": "3kn7.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3odb A": {
+      "datei": "3odb.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    }
+  },
+  "referenz": "1mrp A",
+  "holo": [
+    "1nnf A"
+  ],
+  "null": [
+    "1mrp A",
+    "3odb A",
+    "2o68 A",
+    "3kn7 A",
+    "1d9v A",
+    "2o6a A"
+  ],
+  "ligand": "EDT",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

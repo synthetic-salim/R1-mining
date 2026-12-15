@@ -1,0 +1,78 @@
+{
+  "name": "Q27GR2 / GAL (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3oo6 A, 3oo6 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode GAL (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3oo6 A, 3oo6 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q27GR2_coords",
+  "ausgabe": "runs/sieb/q27gr2_composite.txt",
+  "strukturen": {
+    "3oo6 A": {
+      "datei": "3oo6.cif",
+      "kette": "A",
+      "zustand": "gal_unklar"
+    },
+    "3oo6 B": {
+      "datei": "3oo6.cif",
+      "kette": "B",
+      "zustand": "gal_unklar"
+    },
+    "3oo7 A": {
+      "datei": "3oo7.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3oo8 A": {
+      "datei": "3oo8.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3oo9 A": {
+      "datei": "3oo9.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3oo9 B": {
+      "datei": "3oo9.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3ooa A": {
+      "datei": "3ooa.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3ooa B": {
+      "datei": "3ooa.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "3oo8 A",
+  "holo": [
+    "3oo6 A",
+    "3oo6 B"
+  ],
+  "null": [
+    "3oo8 A",
+    "3oo9 A",
+    "3oo9 B",
+    "3ooa A",
+    "3ooa B",
+    "3oo7 A"
+  ],
+  "ligand": "GAL",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

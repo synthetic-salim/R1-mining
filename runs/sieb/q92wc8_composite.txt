@@ -1,0 +1,55 @@
+=== Q92WC8 / 4CS (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2q89 A
+
+--- Inventur ---
+2q88 A       4cs_unklar   0-256 (257 CA)  HET: 4CS*10, CD*4
+2q89 A       frei_unklar  0-256 (257 CA)  HET: 6CS*11, CD*4
+
+gemeinsame Reste: 257  (0-256)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2q88 A       4cs_unklar       0.13     2.94
+2q89 A       frei_unklar      0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2q89 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          257 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.133   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.09   ab Rest 87
+  Nettoladung pH 7 -6.9   (-0.0267 je Rest)
+  pI               4.75 (EMBOSS)   5.02 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.0 %
+  hydrophob        45.1 %   laengste Folge 6
+  geladen D/E/K/R  27.6 %
+  Cysteine         4
+  max KD N-Term    +0.71   15er-Fenster ab Rest 14
+  Hinweise:
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 4CS (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 2q88 A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). null hat nur 1 Ketten,
+                   Regel 4 will 3. 1 ligandenfreie + 0 beladen-offene
+                   Ketten -- zweite Sorte ist die Regel-6-Kontrolle

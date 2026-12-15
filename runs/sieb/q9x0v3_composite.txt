@@ -1,0 +1,134 @@
+=== Q9X0V3 / BMA (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 5hm4 B
+
+--- Inventur ---
+4pfu A       bma_unklar   21-560 (540 CA)  HET: BMA*46, MG*2, SO4*100
+4pfu B       bma_unklar   20-561 (542 CA)  HET: BMA*46, MG*2, SO4*100
+4pfw A       frei_unklar  21-560 (540 CA)  HET: BMA*88, GOL*18, MAN*46, MG*2, SO4*25
+4pfw B       frei_unklar  21-560 (540 CA)  HET: BMA*88, GOL*18, MAN*46, MG*2, SO4*25
+5hm4 B       frei_unklar  21-560 (540 CA)  HET: CA*1
+
+gemeinsame Reste: 540  (21-560)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4pfu B       bma_unklar       1.53    11.68
+4pfu A       bma_unklar       1.50    11.96
+4pfw B       frei_unklar      1.48    11.74
+4pfw A       frei_unklar      1.47    11.59
+5hm4 B       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 5hm4 B, < 10.0 A in allen holo-Ketten
+
+34 Paare:
+     37 <->   416    20.4 ->   9.2 A   (-11.2)
+     36 <->   417    20.8 ->   9.8 A   (-11.0)
+     36 <->   416    17.0 ->   6.2 A   (-10.9)
+     36 <->   414    18.9 ->   8.4 A   (-10.6)
+     47 <->   423    19.6 ->   9.8 A   (-9.8)
+     36 <->   415    16.5 ->   6.8 A   (-9.7)
+     35 <->   414    17.7 ->   8.3 A   (-9.5)
+    229 <->   385    17.5 ->   8.2 A   (-9.3)
+    229 <->   414    18.5 ->   9.4 A   (-9.2)
+     35 <->   415    15.1 ->   6.0 A   (-9.1)
+    230 <->   385    16.3 ->   7.3 A   (-9.0)
+     35 <->   416    16.4 ->   7.5 A   (-8.9)
+     47 <->   419    17.9 ->   9.1 A   (-8.8)
+     46 <->   461    18.0 ->   9.3 A   (-8.7)
+     47 <->   461    15.7 ->   7.0 A   (-8.7)
+     34 <->   415    18.0 ->   9.4 A   (-8.6)
+     35 <->   385    18.1 ->   9.5 A   (-8.5)
+     35 <->   384    17.5 ->   9.0 A   (-8.5)
+    228 <->   386    17.2 ->   8.7 A   (-8.5)
+    233 <->   386    17.8 ->   9.4 A   (-8.4)
+     48 <->   416    17.8 ->   9.6 A   (-8.2)
+     48 <->   419    18.0 ->  10.0 A   (-8.0)
+    230 <->   384    17.5 ->   9.6 A   (-7.9)
+    232 <->   386    15.5 ->   8.0 A   (-7.5)
+    229 <->   415    17.2 ->   9.9 A   (-7.3)
+    231 <->   385    17.0 ->   9.7 A   (-7.2)
+     45 <->   461    17.0 ->   9.8 A   (-7.2)
+    232 <->   388    15.1 ->   7.9 A   (-7.2)
+     35 <->   386    15.9 ->   9.2 A   (-6.6)
+     47 <->   462    15.9 ->   9.3 A   (-6.6)
+    232 <->   387    15.7 ->   9.2 A   (-6.5)
+    229 <->   387    15.3 ->   9.1 A   (-6.2)
+     35 <->   387    15.7 ->   9.8 A   (-6.0)
+    122 <->   460    15.9 ->  10.0 A   (-5.9)
+
+--- SASA (in 4pfu A, Schwelle 20.0 A^2) ---
+     34     10.7 A^2   <- verworfen
+     35     34.0 A^2
+     36     39.7 A^2
+     37     66.6 A^2
+     45      4.2 A^2   <- verworfen
+     46     35.0 A^2
+     47     70.8 A^2
+     48     86.9 A^2
+    122     78.0 A^2
+    228     14.1 A^2   <- verworfen
+    229    127.9 A^2
+    230     15.9 A^2   <- verworfen
+    231      7.1 A^2   <- verworfen
+    232    102.0 A^2
+    233     68.2 A^2
+    384      0.0 A^2   <- verworfen
+    385    100.8 A^2
+    386      1.2 A^2   <- verworfen
+    387     41.1 A^2
+    388     27.5 A^2
+    414     97.8 A^2
+    415      7.8 A^2   <- verworfen
+    416     68.0 A^2
+    417     74.3 A^2
+    419     58.5 A^2
+    423     22.3 A^2
+    460      1.2 A^2   <- verworfen
+    461     70.3 A^2
+    462     54.3 A^2
+
+20 exponierte Reste, 1324 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 20 Reste  [35, 36, 37, 46, 47, 48, 122, 229, 232, 233, 385, 387, 388, 414, 416, 417, 419, 423, 461, 462]
+      Patchflaeche: 1324 A^2   (Durchmesser 35.1 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
+      Footprint: 98 Reste, davon 20 % beweglich
+      Footprintflaeche: 3643 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu BMA: 3.5 - 17.8 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 35, 36, 37, 46, 47, 48, 122, 229, 232, 233, 385, 387, 388, 414, 416, 417, 419, 423, 461, 462  (20 Reste, 1324 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          547 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.418   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.40   ab Rest 482
+  Nettoladung pH 7 -15.5   (-0.0283 je Rest)
+  pI               5.17 (EMBOSS)   5.30 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     25.2 %
+  hydrophob        43.1 %   laengste Folge 5
+  geladen D/E/K/R  21.8 %
+  Cysteine         3
+  max KD N-Term    +0.81   15er-Fenster ab Rest 30
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BMA (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4pfu A, 4pfu B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

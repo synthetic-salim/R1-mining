@@ -1,0 +1,114 @@
+{
+  "name": "A0ABM6N567 / PHE (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4qfn A GLU,GLY, 4qfn B GLU,GLY, 4qfo A LEU,MET, 4qfo B LEU,MET, 4qfp A THR,VAL, 4qfp B THR,VAL. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4qfl A, 4qfl B, 4qfn A, 4qfn B, 4qfo A, 4qfo B, 4qfp A, 4qfp B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode PHE (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4qfn A GLU,GLY, 4qfn B GLU,GLY, 4qfo A LEU,MET, 4qfo B LEU,MET, 4qfp A THR,VAL, 4qfp B THR,VAL. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4qfl A, 4qfl B, 4qfn A, 4qfn B, 4qfo A, 4qfo B, 4qfp A, 4qfp B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A0ABM6N567_coords",
+  "ausgabe": "runs/sieb/a0abm6n567_composite.txt",
+  "strukturen": {
+    "4qfk A": {
+      "datei": "4qfk.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4qfk B": {
+      "datei": "4qfk.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "4qfk C": {
+      "datei": "4qfk.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "4qfk D": {
+      "datei": "4qfk.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "4qfk E": {
+      "datei": "4qfk.cif",
+      "kette": "E",
+      "zustand": "frei_unklar"
+    },
+    "4qfk F": {
+      "datei": "4qfk.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    },
+    "4qfl A": {
+      "datei": "4qfl.cif",
+      "kette": "A",
+      "zustand": "phe_unklar"
+    },
+    "4qfl B": {
+      "datei": "4qfl.cif",
+      "kette": "B",
+      "zustand": "phe_unklar"
+    },
+    "4qfn A": {
+      "datei": "4qfn.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
+    },
+    "4qfn B": {
+      "datei": "4qfn.cif",
+      "kette": "B",
+      "zustand": "glu_unklar"
+    },
+    "4qfo A": {
+      "datei": "4qfo.cif",
+      "kette": "A",
+      "zustand": "leu_unklar"
+    },
+    "4qfo B": {
+      "datei": "4qfo.cif",
+      "kette": "B",
+      "zustand": "leu_unklar"
+    },
+    "4qfp A": {
+      "datei": "4qfp.cif",
+      "kette": "A",
+      "zustand": "thr_unklar"
+    },
+    "4qfp B": {
+      "datei": "4qfp.cif",
+      "kette": "B",
+      "zustand": "thr_unklar"
+    }
+  },
+  "referenz": "4qfk A",
+  "holo": [
+    "4qfl A",
+    "4qfl B",
+    "4qfn A",
+    "4qfn B",
+    "4qfo A",
+    "4qfo B",
+    "4qfp A",
+    "4qfp B"
+  ],
+  "null": [
+    "4qfk A",
+    "4qfk B",
+    "4qfk C",
+    "4qfk D",
+    "4qfk E",
+    "4qfk F"
+  ],
+  "ligand": "PHE",
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

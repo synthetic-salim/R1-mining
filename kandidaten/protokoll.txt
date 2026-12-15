@@ -238,3 +238,4 @@
 2026-12-14 17:08:13  [185/186] Q9WXC7 (Q9WXC7)
 2026-12-14 17:08:15  [186/186] Q9Z869 (Q9Z869)
 2026-12-14 17:08:16  === Uebersicht: 186 Kandidaten -> kandidaten\uebersicht.tsv ===
+2026-12-15 08:48:58  === Uebersicht: 186 Kandidaten -> kandidaten/uebersicht.tsv ===

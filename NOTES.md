@@ -836,12 +836,66 @@ kam. **Das ist die nächste Handrechnung.**
 
 ### Nebenbefund: CBP hat doch einen Nenner, vielleicht
 
+> **Erledigt am 15.12.2026** — siehe „Korrektur" weiter unten. Die
+> Accession-Prüfung greift jetzt nur noch bei Einträgen mit mehreren
+> Polymer-Einheiten; 8I5J und 8I5K sind zurück.
+
 `suche.py` sucht zusätzlich über die Sequenz und findet zu Q9KUA3 **sechs**
 Einträge statt der vier aus dem Kristallform-Test: **8I5J** (P2₁, 1,60 Å) und
 **8I5K** (C2, 1,22 Å) sind nicht als `UNP` Q9KUA3 geführt. Genau das, was CBP
 gefehlt hat — ein Nenner und eine zweite Gitterumgebung — könnte dort liegen.
 Geladen sind sie nicht: die Accession-Prüfung in `triage.ketten_zustand`
 wirft sie weg, in der Inventur stehen sie mit `Ketten: {}`.
+
+### Korrektur 15.12.2026 — die Gold-Einstufungen waren großenteils falsch
+
+`triage.ketten_zustand` hat **Ligandenketten als Proteinketten gezählt**.
+In mmCIF bekommt ein Oligosaccharid fast immer eine eigene
+`auth_asym_id`: 1ZU0 hat genau *eine* Polymerkette A, die NAG sitzt als
+branched entity auf Kennung B. Die Triage las daraus „Kette B beladen,
+Kette A leer" — also den Goldstandard aus Regel 6, beladen und unbeladen
+in einer Elementarzelle. Den gab es dort nie.
+
+Wirkung auf den Sieblauf: **Gold fällt von 66 auf 20 Kandidaten.**
+
+| Kandidat | vorher | jetzt |
+|---|---|---|
+| AlgQ1 (Q9KWT6) | Gold | Mittel |
+| CBP (Q9KUA3) | Gold | Mittel |
+| D1AWE0 | Gold | Mittel |
+| BxlE (Q76BU9) | Gold | **Schwach** |
+| DctB (P13633) | Gold | **Gold** |
+
+**Zwei Aussagen sind damit zurückgenommen:** dass AlgQ1 sechs
+Gold-Kontrollen habe, und dass BxlE deswegen über XylF stehe. BxlE steht
+jetzt darunter. XylF, LAO, SpuD, CmpA und Q5F9M1 sind unverändert Stark
+— sie waren nie auf eine Ligandenkette gestützt.
+
+**Dass DctB als einziger handgeprüfter Kandidat Gold behält, ist die
+Gegenprobe:** 3E4O trägt die beladene Kette A und die leere Kette B
+wirklich als Polymerketten. Der eine Fall, den jemand von Hand
+nachgerechnet hat, bestätigt die reparierte Zählung.
+
+Die Lehre ist dieselbe wie bei Regel 3, eine Ebene tiefer: **Beladung
+pro Kette zu bestimmen genügt nicht, man muss auch wissen, was eine
+Kette ist.** Eine Kennung in der Metadatenabfrage ist nicht automatisch
+ein Protein.
+
+**Begleitender Fund: CBP hat den Nenner jetzt wirklich.** Die
+Accession-Prüfung, die gegen Komplexe eingebaut wurde (2I58: Kette A,B
+das eine Protein, C,D das andere), hat zugleich die beiden Einträge
+weggeworfen, die der Nebenbefund oben vermisst. 8I5J ist als UniProt
+A0A085SLP2 geführt, nicht als Q9KUA3. Die Prüfung greift deshalb jetzt
+nur noch, wenn der Eintrag **mehrere** Polymer-Einheiten hat; bei einem
+einzigen Protein ist die Zuordnung ohnehin eindeutig. Damit kommen
+zurück:
+
+* **8I5J** (P2₁, 1,60 Å) — **zwei ligandenfreie Ketten in einem
+  Kristall**
+* **8I5K** (C2, 1,22 Å) — beladen
+
+CBP hat damit drei ligandenfreie Datensätze in zwei Raumgruppen plus ein
+apo-Paar in einer Zelle. Ob das trägt, ist nachzurechnen.
 
 ## Offene Baustellen an der Pipeline
 

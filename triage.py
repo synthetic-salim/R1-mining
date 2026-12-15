@@ -80,15 +80,30 @@ def ketten_zustand(eintrag, acc=None):
     #
     # Dass Liganden auf fremden Ketten dadurch unbeachtet bleiben, ist
     # hier erwuenscht: angehaengte N-Glykane sind keine Analyten.
-    ketten = {}
-    for pe in eintrag.get("polymer_entities") or []:
+    einheiten = eintrag.get("polymer_entities") or []
+
+    def _passt(pe):
         kennung = pe.get("rcsb_polymer_entity_container_identifiers") or {}
-        if acc:
-            passt = any(
-                (v.get("database_accession") or "").upper() == acc.upper()
-                for v in kennung.get("reference_sequence_identifiers") or [])
-            if not passt:
-                continue
+        return any(
+            (v.get("database_accession") or "").upper() == acc.upper()
+            for v in kennung.get("reference_sequence_identifiers") or [])
+
+    gewaehlt = einheiten
+    if acc:
+        gewaehlt = [pe for pe in einheiten if _passt(pe)]
+        if not gewaehlt and len(einheiten) == 1:
+            # Kein UNP-Verweis, aber nur EIN Protein im Eintrag: dann ist
+            # die Zuordnung eindeutig. Genau diese Faelle findet die
+            # Sequenzsuche, und genau sie hatte die Accession-Pruefung
+            # weggeworfen -- bei CBP die beiden Eintraege 8I5J und 8I5K,
+            # die den fehlenden Nenner liefern koennten (15.12.2026).
+            # Bei mehreren Einheiten bleibt es beim Verwerfen: dort waere
+            # nicht zu entscheiden, welches Molekuel gemeint ist (2I58).
+            gewaehlt = einheiten
+
+    ketten = {}
+    for pe in gewaehlt:
+        kennung = pe.get("rcsb_polymer_entity_container_identifiers") or {}
         for kette in kennung.get("auth_asym_ids") or []:
             ketten.setdefault(kette, set())
     polymer_ketten = set(ketten)

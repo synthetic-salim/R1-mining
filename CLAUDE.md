@@ -128,6 +128,26 @@ der schon passiert ist.
    beladen ist, geht nie nach `null`. Der Sieblauf-Abschnitt in
    [`NOTES.md`](NOTES.md) hat die Zahlen.
 
+   → **Und eine Kettenkennung ist nicht automatisch ein Protein.**
+   Oligosaccharide und viele Liganden bekommen in mmCIF eine eigene
+   `auth_asym_id`: 1ZU0 hat genau eine Polymerkette A, die NAG sitzt auf
+   Kennung B. Wer die Ketten aus den Metadaten einsammelt, ohne gegen die
+   Polymer-Einheiten zu prüfen, erfindet leere Proteinketten — und damit
+   Gold-Kontrollen, die es nicht gibt. Am 15.12.2026 fiel dadurch die
+   Zahl der Gold-Kandidaten im Sieb von 66 auf 20; AlgQ1, CBP, D1AWE0 und
+   BxlE verloren ihre Einstufung, DctB behielt sie zu Recht. Zwei
+   Konsequenzen, beide in `triage.ketten_zustand`:
+
+   - Ligandenketten werden nicht zu Proteinketten. Ihr Ligand geht
+     trotzdem nicht verloren, sonst fallen die Zuckerbindeproteine durch
+     — er wird den Polymerketten zugeschlagen.
+   - Hat ein Eintrag **mehrere** Polymer-Einheiten, muss zusätzlich die
+     Accession stimmen, sonst analysiert man das falsche Molekül eines
+     Komplexes (2I58: A,B das eine Protein, C,D das andere). Bei einer
+     einzigen Einheit darf sie *nicht* geprüft werden — sonst verliert
+     man Einträge, die unter einer anderen Accession geführt sind und
+     die nur die Sequenzsuche findet (CBPs 8I5J, 8I5K).
+
 4. **`null` braucht mindestens 3 Ketten im gleichen Zustand.** Gibt es die
    nicht, sagen statt mit weniger rechnen. Die S/N-Zahl, die das Skript bei
    weniger ausgibt, ist nicht lesbar.

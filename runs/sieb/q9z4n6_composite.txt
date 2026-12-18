@@ -1,0 +1,56 @@
+=== q9z4n6 / FE (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1q35 A
+
+--- Inventur ---
+1q35 A       frei_unklar  1-318 (317 CA)  HET: EDO*4, FMT*6
+1si0 A       fe_zu        1-316 (316 CA)  HET: CO3*4, EDO*4, FE*1
+1si1 A       fe_offen     1-316 (316 CA)  HET: FE*1
+
+gemeinsame Reste: 315  (1-316)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1si1 A       fe_offen         0.98     7.23
+1si0 A       fe_zu            0.32     6.58
+1q35 A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 0.5
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1q35 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          320 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.467   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.19   ab Rest 54
+  Nettoladung pH 7 +1.1   (+0.0036 je Rest)
+  pI               7.60 (EMBOSS)   7.13 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     21.9 %
+  hydrophob        41.6 %   laengste Folge 6
+  geladen D/E/K/R  29.4 %
+  Cysteine         2
+  max KD N-Term    +0.93   15er-Fenster ab Rest 26
+  Hinweise:
+    - pI 7.6 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode FE (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Laut Titel beladen UND offen: 1si1 A. Nach
+                   Regel 6 in null gesetzt, nicht in holo -- das ist die
+                   wertvollste Kontrolle. Titel gegenpruefen. null hat
+                   nur 2 Ketten, Regel 4 will 3. nur 2 Kontrollkette(n)
+                   und unter 3 beladene -- S/N nicht lesbar (Regel 4).

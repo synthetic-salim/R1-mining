@@ -10,7 +10,6 @@ Analyten schon ein Sensor existiert.
 | UniProt | Analyt | Signal | Entsch. | Reste | Fläche | Ø | Ligandabstand |
 |---|---|---|---|---|---|---|---|
 | Q9HXN1 | CYSTEINE | 5.84 Å | Gold | 16 | 938 Å² | 24.2 Å | 18.1-26.7 Å |
-| Q9CES5 | GLUTAMINE | 1.86 Å | Gold | 11 | 491 Å² | 24.4 Å | 6.2-10.9 Å |
 | P19491 | GLUTAMIC ACID | 1.77 Å | Gold | 8 | 479 Å² | 16.2 Å | 5.4-11.5 Å |
 | P56410 | alpha-L-fucopyranose | 4.45 Å | Stark | 6 | 510 Å² | 14.0 Å |  Å |
 | P02788 | 2-acetamido-2-deoxy-beta-D-glucopyrano | 2.77 Å | Stark | 16 | 906 Å² | 26.0 Å | 25.8-39.3 Å |
@@ -19,6 +18,7 @@ Analyten schon ein Sensor existiert.
 | P23843 | Gly-Ser-epsilon-Lys | 2.15 Å | Stark | 9 | 571 Å² | 18.4 Å | 6.8-12.7 Å |
 | P0A4F8 | octopine | 2.08 Å | Stark | 10 | 691 Å² | 15.2 Å | 4.9-11.1 Å |
 | P02911 | ARGININE | 1.89 Å | Stark | 16 | 710 Å² | 21.1 Å | 4.8-11.5 Å |
+| Q9CES5 | GLUTAMINE | 1.86 Å | Stark | 11 | 491 Å² | 24.4 Å | 6.2-10.9 Å |
 | P37387 | beta-D-xylopyranose-(1-4)-beta-D-xylop | 1.78 Å | Stark | 11 | 504 Å² | 25.1 Å | 7.0-16.1 Å |
 | Q9I6J0 | SPERMIDINE | 1.61 Å | Stark | 11 | 536 Å² | 19.9 Å | 4.9-11.8 Å |
 | Q9KR64 | N-acetyl-beta-neuraminic acid | 1.54 Å | Stark | 14 | 778 Å² | 23.2 Å | 4.0-12.6 Å |

@@ -142,6 +142,20 @@ der schon passiert ist.
    **Neue Codes über `_chem_comp.name` aus der mmCIF belegen**, nicht aus
    dem Gedächtnis ergänzen; die Namen stehen in jeder Datei.
 
+   → **Und umgekehrt: `PUFFER` ist global, die Frage ist es nicht.** FE
+   und CO3 sind Kristallisationsbestandteil bei einem Zuckerbindeprotein
+   und der **Analyt** bei einem Transferrin; PO4 ist Puffer überall außer
+   bei einem Phosphatbindeprotein. Am 18.12.2026 hat die Liste dadurch
+   sechs Kandidaten als „kein Ligand" verworfen — darunter FutA2, wo
+   2VOZ „Apo FutA2" heißt und 2VP1 „Fe-FutA2". Global streichen wäre der
+   größere Fehler. Stattdessen **eine Ausnahme je Kandidat, mit Beleg aus
+   der Hinterlegung**, in [`kandidaten/analyten.tsv`](kandidaten/analyten.tsv);
+   `triage.ausnahmen()` liest sie. Und wenn gar kein Nicht-Puffer-Ligand
+   übrig bleibt, nennt die Notizspalte, **welche** Codes gefiltert wurden
+   und welche sich zwischen den Einträgen unterscheiden — ein
+   Zustandskontrast unter lauter „Puffern" ist der Fall, den ein Mensch
+   ansehen muss. „UNBRAUCHBAR" allein verbirgt ihn.
+
    → **Und eine Kettenkennung ist nicht automatisch ein Protein.**
    Oligosaccharide und viele Liganden bekommen in mmCIF eine eigene
    `auth_asym_id`: 1ZU0 hat genau eine Polymerkette A, die NAG sitzt auf

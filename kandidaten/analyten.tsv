@@ -1,0 +1,18 @@
+# Codes, die fuer EINEN Kandidaten der Analyt sind, obwohl sie in
+# triage.PUFFER stehen. Eine Zeile je Kandidat:
+#
+#   UniProt <TAB> CODE[,CODE...] <TAB> Begruendung
+#
+# Warum nicht global aus PUFFER streichen: FE und CO3 sind Puffer bei
+# einem Zuckerbindeprotein und Analyt bei einem Transferrin, PO4 ist
+# Puffer ueberall ausser bei einem Phosphatbindeprotein. Global gestrichen
+# stuenden Kristallisationsionen in jeder zweiten Config als Analyt.
+#
+# Die Begruendung gehoert aus der Hinterlegung belegt (Regel 2), nicht aus
+# dem Gedaechtnis -- bei FutA2 sagen es die Eintragstitel selbst.
+#
+UniProt	Codes	Begruendung
+Q55835	FE	2VOZ heisst "Apo FutA2 from Synechocystis PCC6803", 2VP1 "Fe-FutA2" -- Eisen ist der Analyt eines Eisenbindeproteins, nicht Kristallisationspuffer
+Q9TUM0	FE,CO3	1DTZ heisst "STRUCTURE OF CAMEL APO-LACTOFERRIN", 1I6Q traegt FE+CO3 -- Eisen mit Carbonat als Synergist ist der Analyt der Transferrine
+Q9Z4N6	FE,CO3	1Q35 heisst "Apo Ferric ion binding protein", 1SI0 und 1SI1 sind die eisenbeladenen Formen desselben Proteins
+P72827	FE,FE2	2PT1 ist FutA1 ohne Eisen, 2PT2 "with Iron(II)", 3F11 "with iron(III)" -- beide Oxidationsstufen sind Analyt

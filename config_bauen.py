@@ -123,12 +123,18 @@ def _richtlaenge(laengen, uniprot_laenge=0):
     kandidaten = unter_deckel or werte
     haeufigste = statistics.multimode(kandidaten)
     if kandidaten.count(haeufigste[0]) > 1:
-        # Bei Gleichstand die kleinste: ein Protein ist nie laenger als
-        # eine Fusion desselben Proteins. Vorher stand hier der Median
-        # zwischen den gleichhaeufigen Laengen -- bei A7XY94 (4-mal 824,
-        # 4-mal 448) also 636, und damit fiel JEDE Kette aus der
-        # Toleranz (14.12.2026).
-        anker = min(haeufigste)
+        # Bei Gleichstand die GROESSTE, denn die Obergrenze hat die
+        # Fusionen schon aussortiert -- was jetzt noch gleich haeufig ist,
+        # unterscheidet sich darin, wie viel vom Protein das Konstrukt
+        # abdeckt, und da ist mehr richtiger. Vorher stand hier der Median
+        # zwischen den gleichhaeufigen Laengen (bei A7XY94 also 636
+        # zwischen 824 und 448, womit JEDE Kette aus der Toleranz fiel),
+        # danach die kleinste -- und die holte sich am 18.12.2026 bei
+        # Q9TUM0 (2-mal 689, 2-mal 45) die 45 Reste der beiden
+        # Lactoferrinfragmente aus dem OmpC-Komplex 2J4U und warf die
+        # beiden vollstaendigen Lactoferrine 1DTZ und 1I6Q hinaus -- also
+        # genau das apo/holo-Paar, um das es ging.
+        anker = max(haeufigste)
     else:
         anker = statistics.median(kandidaten)
         grund = "Median -- keine Laenge wiederholt sich"

@@ -51,6 +51,45 @@ PUFFER = {
 }
 
 
+ANALYTEN = os.path.join("kandidaten", "analyten.tsv")
+_ausnahme_cache = {}
+
+
+def ausnahmen(acc):
+    """Codes, die fuer DIESEN Kandidaten Analyt sind statt Puffer.
+
+    Die PUFFER-Liste ist global, die Frage ist es nicht: FE und CO3 sind
+    Puffer bei einem Zuckerbindeprotein und der Analyt bei einem
+    Transferrin, PO4 ist Puffer ueberall ausser bei einem
+    Phosphatbindeprotein. Am 18.12.2026 hat die Liste deshalb sechs
+    Kandidaten der Serie stillschweigend als "kein Ligand" verworfen --
+    darunter FutA2 (Q55835), wo 2VOZ ausdruecklich "Apo FutA2" heisst und
+    2VP1 "Fe-FutA2", also ein sauberes apo/holo-Paar.
+
+    Global aus PUFFER streichen waere falsch: dann stehen in jeder zweiten
+    Config Eisen- und Phosphationen aus der Kristallisation als Analyt.
+    Darum eine Ausnahme je Kandidat, mit Begruendung, in
+    kandidaten/analyten.tsv -- die ueberlebt auch den naechsten Sieblauf.
+    """
+    if not acc:
+        return frozenset()
+    acc = acc.upper()
+    if acc in _ausnahme_cache:
+        return _ausnahme_cache[acc]
+    codes = set()
+    if os.path.exists(ANALYTEN):
+        with open(ANALYTEN, encoding="utf-8") as datei:
+            for zeile in datei:
+                if zeile.startswith("#") or not zeile.strip():
+                    continue
+                teile = zeile.rstrip("\n").split("\t")
+                if len(teile) >= 2 and teile[0].strip().upper() == acc:
+                    codes.update(c.strip().upper()
+                                 for c in teile[1].split(",") if c.strip())
+    _ausnahme_cache[acc] = frozenset(codes)
+    return _ausnahme_cache[acc]
+
+
 def _zelle(eintrag):
     c = eintrag.get("cell") or {}
     werte = [c.get(k) for k in ("length_a", "length_b", "length_c",
@@ -81,6 +120,9 @@ def ketten_zustand(eintrag, acc=None):
     Config daraus analysiert das falsche Molekuel oder bricht ab
     (14.12.2026).
     """
+    # Welche Codes bei DIESEM Kandidaten als Analyt gelten, obwohl sie in
+    # PUFFER stehen -- siehe ausnahmen().
+    puffer = PUFFER - ausnahmen(acc)
     # Nur Polymerketten. Liganden und besonders Glykane bekommen in
     # mmCIF haeufig eine EIGENE auth_asym_id -- die Datei hat dann A und
     # B, die API meldet zusaetzlich C. Wer das als Proteinkette fuehrt,
@@ -137,7 +179,7 @@ def ketten_zustand(eintrag, acc=None):
     for be in eintrag.get("branched_entities") or []:
         kennung = be.get("rcsb_branched_entity_container_identifiers") or {}
         bausteine = [b for b in (kennung.get("chem_comp_monomers") or [])
-                     if b and b.upper() not in PUFFER]
+                     if b and b.upper() not in puffer]
         if not bausteine:
             continue
         # Ein Oligosaccharid ist EIN Ligand, nicht n Zucker: als
@@ -157,7 +199,7 @@ def ketten_zustand(eintrag, acc=None):
             "rcsb_nonpolymer_entity_container_identifiers") or {}
         if not code:
             continue
-        if code.upper() in PUFFER:
+        if code.upper() in puffer:
             ignoriert.add(code)
             continue
         for kette in kennung.get("auth_asym_ids") or []:
@@ -424,6 +466,30 @@ def einstufung(pfad):
     notiz = ""
     if len(liganden) > 1:
         notiz = "mehrere Liganden: %s" % ",".join(sorted(liganden))
+    if not liganden:
+        # "Kein Ligand" kann zweierlei heissen: wirklich keiner, oder
+        # einer, der in PUFFER steht. Das zweite ist am 18.12.2026 sechs
+        # Kandidaten passiert -- FE und CO3 bei den Transferrinen, PO4 bei
+        # zwei Phosphatbindeproteinen -- und die Tabelle sagte beide Male
+        # nur UNBRAUCHBAR. Unterscheiden sich die gefilterten Codes
+        # zwischen den Eintraegen, ist das ein Zustandskontrast und damit
+        # genau der Fall, der von Hand anzusehen ist.
+        je_eintrag = {}
+        for eintrag in eintraege:
+            je_eintrag[eintrag["rcsb_id"]] = {
+                ((ne.get("nonpolymer_comp") or {}).get("chem_comp")
+                 or {}).get("id")
+                for ne in eintrag.get("nonpolymer_entities") or []} - {None}
+        alle = set().union(*je_eintrag.values()) if je_eintrag else set()
+        if alle:
+            gemeinsam = set.intersection(*je_eintrag.values())
+            wechselnd = sorted(alle - gemeinsam)
+            notiz = "kein Nicht-Puffer-Ligand; gefiltert: %s" % ",".join(
+                sorted(alle))
+            if wechselnd:
+                notiz += ("; unterschiedlich je Eintrag: %s -- koennte der "
+                          "Analyt sein, dann in kandidaten/analyten.tsv "
+                          "eintragen" % ",".join(wechselnd))
     return {"acc": daten["uniprot"], "eintraege": len(eintraege),
             "ligand": ligand, "kontrolle": kontrolle,
             "datensaetze": datensaetze, "urteil": urteil, "notiz": notiz}

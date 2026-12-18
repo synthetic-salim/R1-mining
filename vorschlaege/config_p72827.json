@@ -1,0 +1,49 @@
+{
+  "name": "p72827 / FE2 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3f11 A FE. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2pt2 A, 3f11 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 1 Ketten, Regel 4 will 3. nur 1 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode FE2 (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3f11 A FE. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2pt2 A, 3f11 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 1 Ketten, Regel 4 will 3. nur 1 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/p72827_coords",
+  "ausgabe": "runs/sieb/p72827_composite.txt",
+  "strukturen": {
+    "2pt1 A": {
+      "datei": "2pt1.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2pt2 A": {
+      "datei": "2pt2.cif",
+      "kette": "A",
+      "zustand": "fe2_unklar"
+    },
+    "3f11 A": {
+      "datei": "3f11.cif",
+      "kette": "A",
+      "zustand": "fe_unklar"
+    }
+  },
+  "referenz": "2pt1 A",
+  "holo": [
+    "2pt2 A",
+    "3f11 A"
+  ],
+  "null": [
+    "2pt1 A"
+  ],
+  "ligand": "FE2",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

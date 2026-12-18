@@ -638,3 +638,4 @@
 2026-12-15 10:48:45  [203/204] Q21XD7 (Q21XD7)
 2026-12-15 10:48:47  [204/204] Q9KR64 (Q9KR64)
 2026-12-15 10:48:49  === Uebersicht: 204 Kandidaten -> kandidaten\uebersicht.tsv ===
+2026-12-18 12:27:06  === Uebersicht: 204 Kandidaten -> kandidaten\uebersicht.tsv ===

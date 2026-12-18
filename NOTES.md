@@ -1008,6 +1008,81 @@ Regel 11 wörtlich: derselbe Fehler wie XylFs Patch bei 25,1 statt 25,0 Å.
 Jetzt dieselben 8 % Toleranz wie beim Durchmesser, und der knappe Fall
 bleibt als „knapp unter 500" in der Begründung sichtbar.
 
+## Die zwölf UNBRAUCHBAR mit zwei Einträgen (18.12.2026)
+
+**Die Annahme war falsch.** Diese zwölf sind nicht wegen der Eintragszahl
+verworfen — `triage.einstufung` setzt UNBRAUCHBAR bei `if not liganden`,
+also wenn **gar kein** Nicht-Puffer-Ligand gefunden wurde. Dass daneben
+„2 Einträge" steht, ist Zufall. Die Vermutung, hier schlage Regel 5s
+erste Falle zu (die Search-API unterzählt), trifft auf keinen einzigen zu.
+
+Was stattdessen dahinterstand, ist das **Spiegelbild des PG4-Fehlers**:
+bei sechs der zwölf steht der *Analyt* in `PUFFER`.
+
+| | gefiltert | was es wirklich ist |
+|---|---|---|
+| O77698, P19134 | FE, CO3 | Lactoferrin bzw. Transferrin — Eisen mit Carbonat als Synergist |
+| Q0PBW4, Q55835 | FE | Eisenbindeproteine |
+| A0A0H2YSI2, B4SL31 | PO4 | Phosphatbindeproteine |
+| Q21XD7 | MLI | TRAP-SBP, Malonat wie bei DctB |
+
+**`PUFFER` ist global, die Frage ist es nicht.** FE und CO3 sind Puffer
+bei einem Zuckerbindeprotein und Analyt bei einem Transferrin; PO4 ist
+Puffer überall außer bei einem Phosphatbindeprotein. Global streichen
+wäre falsch — dann stehen Kristallisationsionen in jeder zweiten Config
+als Analyt. Deshalb jetzt **eine Ausnahme je Kandidat, mit Beleg**, in
+[`kandidaten/analyten.tsv`](kandidaten/analyten.tsv); `triage.ausnahmen()`
+liest sie, und sie überlebt den nächsten Sieblauf. Und `einstufung`
+schreibt den Verdacht in die Notizspalte, statt nur UNBRAUCHBAR zu sagen:
+welche Codes gefiltert wurden, und welche sich **zwischen den Einträgen
+unterscheiden** — denn das ist der Zustandskontrast.
+
+### Von den zwölf bleibt genau einer übrig, und der trägt nicht
+
+Fünf haben wirklich keinen Liganden (A9CKK7, C4YMW2, P71894, Q9JXG8,
+Q9JXW7 — Puffer und Kryo). Bei sechs der sieben Verdachtsfälle sind
+**alle** Einträge beladen, es gibt also keinen Kontrast: O77698 zwei mal
+diferrisches Lactoferrin, P19134 drei mal Fe-Transferrin, Q0PBW4 zwei mal
+Fe, A0A0H2YSI2 und B4SL31 zwei mal PO4, Q21XD7 zwei mal Malonat. Bleibt
+**Q55835 (FutA2)**: 2VOZ heißt ausdrücklich „Apo FutA2", 2VP1 „Fe-FutA2".
+Gerechnet: **0,97 Å**, kein Patch — unter dem Band, und mit zwei
+Kontrollketten ist die S/N-Zahl ohnehin nicht lesbar (Regel 4).
+
+### Drei weitere Eisenproteine, die die neuen Notizen sichtbar gemacht haben
+
+Alle drei mit echtem apo/holo-Kontrast, alle drei gerechnet, alle drei
+negativ:
+
+| | Einträge | Signal | |
+|---|---|---|---|
+| P72827 (FutA1) | 2PT1 apo, 2PT2 Fe(II), 3F11 Fe(III) | **0,80 Å** | kein Patch |
+| Q9Z4N6 (FbpA) | 1Q35 apo, 1SI0 closed, 1SI1 open | **0,32 Å** | kein Patch |
+| Q9TUM0 (Kamel-Lactoferrin) | 1DTZ apo, 1I6Q Fe+CO3 | **0,29 Å** | kein Patch |
+
+**Q9Z4N6 ist dabei der am besten gebaute Lauf der ganzen Serie** — die
+Titel sagen selbst „in a closed conformation" und „in an open
+conformation", beide eisenbeladen, die offene steht nach Regel 6 im
+Nenner. Das Ergebnis dreht die Erwartung um: gegen das Apo gemessen liegt
+die **geschlossene** Struktur bei 0,32 Å und die **offene** bei 0,98 Å.
+Apo FbpA ist hier also schon geschlossen, und Eisenbindung schaltet
+nichts. Genau dafür ist die Kontrolle da.
+
+Damit ist die Transferrin-Faltung für diese Serie zweimal unabhängig
+durchgefallen (FutA1/FutA2 und FbpA/Lactoferrin), und zwar nicht an
+dünnen Kontrollen, sondern am Signal.
+
+### Nebenbei behoben: der Gleichstand-Tiebreak
+
+`_richtlaenge` nahm bei gleich häufigen Konstruktlängen die **kleinste**.
+Bei Q9TUM0 (2 Ketten mit 689 Resten, 2 mit 45) waren das die beiden
+45-Reste-Fragmente des Lactoferrins im OmpC-Komplex 2J4U — und die
+vollständigen Lactoferrine 1DTZ und 1I6Q, also genau das gesuchte
+apo/holo-Paar, flogen aus der Config. Jetzt die **größte**: die
+Obergrenze hat die Fusionen schon aussortiert, und was danach gleich
+häufig ist, unterscheidet sich nur darin, wie viel vom Protein es abdeckt.
+A7XY94, wegen dem der Tiebreak am 14.12.2026 entstand, ist davon nicht
+betroffen (825 Reste 16-mal, kein Gleichstand).
+
 ## Offene Baustellen an der Pipeline
 
 1. `max_dist` in `patches()` ist mit 12,0 fest verdrahtet und nicht über die

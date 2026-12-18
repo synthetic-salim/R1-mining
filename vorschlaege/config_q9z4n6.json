@@ -1,0 +1,49 @@
+{
+  "name": "q9z4n6 / FE (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Laut Titel beladen UND offen: 1si1 A. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. | null hat nur 2 Ketten, Regel 4 will 3. nur 2 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode FE (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Laut Titel beladen UND offen: 1si1 A. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. null hat nur 2 Ketten, Regel 4 will 3. nur 2 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/q9z4n6_coords",
+  "ausgabe": "runs/sieb/q9z4n6_composite.txt",
+  "strukturen": {
+    "1q35 A": {
+      "datei": "1q35.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1si0 A": {
+      "datei": "1si0.cif",
+      "kette": "A",
+      "zustand": "fe_zu"
+    },
+    "1si1 A": {
+      "datei": "1si1.cif",
+      "kette": "A",
+      "zustand": "fe_offen"
+    }
+  },
+  "referenz": "1q35 A",
+  "holo": [
+    "1si0 A"
+  ],
+  "null": [
+    "1q35 A",
+    "1si1 A"
+  ],
+  "ligand": "FE",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

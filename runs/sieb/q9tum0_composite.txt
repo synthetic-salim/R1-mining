@@ -1,0 +1,61 @@
+=== q9tum0 / CO3 (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 1dtz A
+
+--- Inventur ---
+1dtz A       frei_unklar  1-689 (689 CA)  HET: -
+1i6q A       co3_unklar   1-689 (689 CA)  HET: CO3*8, FE*2
+
+gemeinsame Reste: 689  (1-689)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1i6q A       co3_unklar       0.29     3.42
+1dtz A       frei_unklar      0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1dtz A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          689 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.296   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.14   ab Rest 394
+  Nettoladung pH 7 +16.4   (+0.0238 je Rest)
+  pI               8.36 (EMBOSS)   8.67 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.1 %
+  hydrophob        42.2 %   laengste Folge 7
+  geladen D/E/K/R  23.4 %
+  Cysteine         34
+  max KD N-Term    -0.26   15er-Fenster ab Rest 29
+  Hinweise:
+    - pI 8.4 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 34 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode CO3 (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 689
+                   Resten ab (haeufigste Laenge), deshalb NICHT in der
+                   Config: 2j4u S (45 Reste), 2j4u X (45 Reste).
+                   Verkuerzte Konstrukte und Fusionen schneiden die
+                   gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   1i6q A. Von Hand entscheiden: geschlossen -> holo,
+                   offen -> null (Regel 6). Kein Titel nennt 'closed' --
+                   holo enthaelt vorlaeufig alle beladenen Ketten. Nach
+                   dem ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das). null hat nur 1 Ketten, Regel 4
+                   will 3. nur 1 Kontrollkette(n) und unter 3 beladene --
+                   S/N nicht lesbar (Regel 4).

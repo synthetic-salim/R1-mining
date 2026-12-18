@@ -33,6 +33,7 @@ ergibt, gehört es dorthin, nicht nur in die Antwort.
     suche.py              alle PDB-Einträge zu einer UniProt-ID (braucht Netz)
     triage.py             stuft ein, wie stark die Kontrollen sind
     config_bauen.py       schreibt einen Config-VORSCHLAG nach vorschlaege/
+    nummerierung.py       zieht abweichende Kettennummerierung gerade
     durchlauf.py          rechnet die Vorschläge, sammelt kandidaten/ergebnisse.tsv
     pruefung.py           Regel 8 und 10 auf die im Band, -> geprueft.tsv/.md
     morgen.py             eine Tabelle, nach der sich entscheiden lässt
@@ -127,6 +128,19 @@ der schon passiert ist.
    Töpfe statt zwei: beladen, anders beladen, frei — und was anders
    beladen ist, geht nie nach `null`. Der Sieblauf-Abschnitt in
    [`NOTES.md`](NOTES.md) hat die Zahlen.
+
+   → **Und ein Puffer ist kein Analyt.** `triage.PUFFER` führte PEG, PGE,
+   1PE und P6G, aber nicht `PG4` — dasselbe Tetraethylenglykol eine
+   Stufe weiter —, und nicht `TLA`, die L-Weinsäure zum gelisteten
+   D-Isomer `TAR`. Acht Configs waren dadurch nach einem
+   Kryoschutzmittel sortiert; Q9CES5 stand mit dem Analyten
+   „TETRAETHYLENE GLYCOL" in der Tabelle, P0AEY0 fiel nach der Korrektur
+   von 3,23 Å auf 1,74 Å, und drei Kandidaten hatten überhaupt keinen
+   Nicht-Puffer-Liganden. Ein Stoff steht in der Liste, einer seiner
+   Codes nicht — und das fällt nicht auf, weil die Liste vollständig
+   aussieht.
+   **Neue Codes über `_chem_comp.name` aus der mmCIF belegen**, nicht aus
+   dem Gedächtnis ergänzen; die Namen stehen in jeder Datei.
 
    → **Und eine Kettenkennung ist nicht automatisch ein Protein.**
    Oligosaccharide und viele Liganden bekommen in mmCIF eine eigene
@@ -264,6 +278,23 @@ der schon passiert ist.
     Wer eine Gegenprüfung einbaut, prüft auch sie gegen: eine Schwelle, die
     als „ungefähr" formuliert ist, darf nicht binär entscheiden.
 
+    → **Dasselbe galt für die Fläche.** `pruefung.py` prüfte gegen exakt
+    500,0, obwohl diese Datei und sein eigener Docstring „~500 Å²"
+    schreiben — und verwarf am 18.12.2026 Q9CES5 mit 491 Å² und P19491
+    mit 479 Å², also 2 % und 4 % darunter. Jetzt dieselben 8 %, und der
+    knappe Fall bleibt als „knapp unter 500" in der Begründung stehen.
+
+    → **Und eine Prüfung, die zwischengespeichert wird, muss ihren
+    Cache an den Regeln hängen, nicht nur an den Daten.** `pruefung.py`
+    verglich das Alter jeder Config mit dem der Ergebnistabelle — die es
+    nach jedem Kandidaten selbst neu schrieb. Ab dem zweiten Kandidaten
+    galt damit alles als aktuell: **pro Lauf wurde genau ein Kandidat neu
+    geprüft.** Die Tabelle, nach der entschieden wird, zeigte dadurch
+    Urteile, die gegen längst ersetzte Configs gefällt worden waren; ein
+    vollständiger Neulauf bewegte 15 davon, neun nach „KEIN PATCH".
+    Zeitstempel einmal vor der Schleife merken, und die Mtime der
+    prüfenden Skripte mit einrechnen.
+
     Zweite Hälfte derselben Regel: **was eine Prüfung aussortiert, muss
     sichtbar bleiben.** Exponierte Kernreste, deren Gruppe unter `patch_min`
     fällt, verschwanden auf der Seite lautlos — bei XylF der Rest 42, der im
@@ -312,10 +343,31 @@ der schon passiert ist.
       die Fusionen in der Mehrheit, der Median liegt bei 464 Resten und
       hätte die 370 des echten Proteins aussortiert.
     - **Nummerierungsversatz** — MBPs `1ez9 B` ist mit 1001–1370
-      durchnummeriert, Lactoferrins `1cb6 A` mit 1001–1691, Q9CES5 hat
-      zwei Konventionen nebeneinander. Der gemeinsame Restbereich wird
-      leer, der Lauf bricht mit „kein gemeinsamer Restbereich" ab. **Das
-      ist noch nicht behoben.**
+      durchnummeriert, Lactoferrins `1cb6 A` mit 1001–1691, Q5SK82 trägt
+      pro Tetramerkette einen eigenen Tausender. Der gemeinsame
+      Restbereich wird leer, der Lauf bricht mit „kein gemeinsamer
+      Restbereich" ab. **Behoben am 18.12.2026:**
+      [`nummerierung.py`](nummerierung.py) belegt jede Kette über die
+      **Restnamen** gegen die häufigste Nummerierung und schreibt das
+      Ergebnis als `"versatz"` in die Config; `r1_pipeline` und
+      `build_site` wenden ihn an. Neun der zehn abgebrochenen Läufe
+      rechnen seitdem.
+
+      → **Der Versatz um EINS ist der gefährlichere, weil er nicht
+      abbricht.** MBPs `8c8f A` steht auf 2–371 statt 1–370 — dieselbe
+      Sequenz, um einen Rest weitergezählt — und war die **Referenz** der
+      Config. Die Pipeline paart über die Restnummer, stellt also Rest
+      *i* gegen Rest *i−1*; benachbarte Cα liegen 3,8 Å auseinander, und
+      das Ergebnis ist eine diffuse Erhöhung über die ganze Matrix, die
+      nach Signal aussieht. Gefunden auch bei Lactoferrin (`2bjj X`,
+      `7jrd B`) und P42264 (`4e0w A`, `8bsu A`). Deshalb wird **jede**
+      Kette belegt, nicht nur die mit Tausenderversatz. Zwei Schranken
+      dabei: der Anker ist die **häufigste** Nummerierung und nicht die
+      längste Kette (sonst gilt MBPs Homolog `1jvx A` als richtig und die
+      16 korrekten Ketten als verschoben), und ein Versatz ist nur ein
+      Vielfaches von 1000 oder ein kleiner Wert — ohne diese Schranke
+      schob die Suche bei P42260 die Ligandenbindedomäne mit −427 auf die
+      N-terminale Domäne und traf dabei 88 % der Restnamen.
 
     Die **UniProt-Länge ist dabei Obergrenze, nicht Anker**: ein Konstrukt
     kann nicht länger sein als das Protein plus Tag, aber sehr wohl

@@ -3,5 +3,98 @@ Modus: composite   Referenz: 1i6a A
 
 --- Inventur ---
 1i69 A       bez_unklar   87-298 (206 CA)  HET: BEZ*9
-1i69 B       frei_unklar  1087-1298 (206 CA)  HET: BEZ*9
+1i69 B       frei_unklar  87-298 (206 CA)  HET: BEZ*9  [Versatz -1000]
 1i6a A       frei_unklar  87-298 (212 CA)  HET: -
+
+gemeinsame Reste: 205  (87-298)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1i69 B       frei_unklar      0.84    12.77
+1i69 A       bez_unklar       0.81    12.02
+1i6a A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 1.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 1i6a A, < 10.0 A in allen holo-Ketten
+
+15 Paare:
+    165 <->   204    21.2 ->   9.5 A   (-11.8)
+    204 <->   239    19.8 ->   8.3 A   (-11.5)
+    204 <->   264    18.7 ->   7.7 A   (-11.0)
+    204 <->   265    19.0 ->   9.0 A   (-10.0)
+    205 <->   264    16.9 ->   7.0 A   (-10.0)
+    205 <->   263    19.8 ->   9.9 A   (-9.9)
+    205 <->   265    17.8 ->   8.7 A   (-9.1)
+    205 <->   262    18.6 ->   9.5 A   (-9.1)
+    204 <->   266    17.5 ->   9.3 A   (-8.2)
+    183 <->   205    17.1 ->   9.5 A   (-7.6)
+    205 <->   266    17.1 ->   9.7 A   (-7.4)
+    203 <->   265    16.4 ->   9.1 A   (-7.3)
+    203 <->   264    16.1 ->   9.3 A   (-6.8)
+    193 <->   204    15.6 ->   9.1 A   (-6.5)
+    201 <->   220    15.1 ->   9.9 A   (-5.2)
+
+--- SASA (in 1i69 A, Schwelle 20.0 A^2) ---
+    165      8.2 A^2   <- verworfen
+    183     17.4 A^2   <- verworfen
+    193     29.1 A^2
+    201     18.0 A^2   <- verworfen
+    203     37.1 A^2
+    204     13.9 A^2   <- verworfen
+    205     75.7 A^2
+    220     71.8 A^2
+    239     21.1 A^2
+    262     72.5 A^2
+    263    102.1 A^2
+    264      0.6 A^2   <- verworfen
+    265    125.7 A^2
+    266      6.5 A^2   <- verworfen
+
+8 exponierte Reste, 535 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 8 Reste  [193, 203, 205, 220, 239, 262, 263, 265]
+      Patchflaeche: 535 A^2   (Durchmesser 25.0 A, Flaeche reicht)
+      Footprint: 51 Reste, davon 16 % beweglich
+      Footprintflaeche: 2193 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu BEZ: 16.2 - 27.1 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 193, 203, 205, 220, 239, 262, 263, 265  (8 Reste, 535 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          219 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.057   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.43   ab Rest 57
+  Nettoladung pH 7 -6.9   (-0.0314 je Rest)
+  pI               5.54 (EMBOSS)   5.46 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.2 %
+  hydrophob        46.1 %   laengste Folge 7
+  geladen D/E/K/R  23.3 %
+  Cysteine         1
+  max KD N-Term    +1.22   15er-Fenster ab Rest 10
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.22 im 15er-Fenster ab Rest 10 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BEZ (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1i69 A. Von Hand entscheiden: geschlossen ->
+                   holo, offen -> null (Regel 6). Kein Titel nennt
+                   'closed' -- holo enthaelt vorlaeufig alle beladenen
+                   Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu
+                   setzen (durchlauf.py tut das). null hat nur 2 Ketten,
+                   Regel 4 will 3. nur 2 Kontrollkette(n) und unter 3
+                   beladene -- S/N nicht lesbar (Regel 4).

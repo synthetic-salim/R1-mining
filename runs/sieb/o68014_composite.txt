@@ -1,4 +1,4 @@
-=== O68014 / BEZ (Vorschlag aus config_bauen.py) ===
+=== o68014 / BEZ (Vorschlag aus config_bauen.py) ===
 Modus: composite   Referenz: 2f6g A
 
 --- Inventur ---
@@ -12,14 +12,14 @@ Modus: composite   Referenz: 2f6g A
 2f7a B       bez_unklar   90-302 (213 CA)  HET: ACT*4, BEZ*18, CCU*14, SO4*5
 2f8d A       bez_unklar   89-309 (221 CA)  HET: BEZ*27, GOL*36, PO4*5
 2f8d B       bez_unklar   89-306 (218 CA)  HET: BEZ*27, GOL*36, PO4*5
-2f97 A       pg4_unklar   89-304 (216 CA)  HET: ACT*7, PEG*34, PG4*26
+2f97 A       frei_unklar  89-304 (216 CA)  HET: ACT*7, PEG*34, PG4*26
 
 gemeinsame Reste: 208  (90-302)
 
 --- DDM-Rangfolge (gegen Referenz) ---
 Struktur     Zustand        mittel      max
 2f7a B       bez_unklar       0.76     6.19
-2f97 A       pg4_unklar       0.47     6.45
+2f97 A       frei_unklar      0.47     6.45
 2f8d B       bez_unklar       0.45     6.30
 2f6p B       frei_unklar      0.44     4.29
 2f8d A       bez_unklar       0.43     7.01
@@ -30,7 +30,7 @@ Struktur     Zustand        mittel      max
 2f6p A       frei_unklar      0.27     4.75
 2f6g A       frei_unklar      0.00     0.00
 
-Signal/Rauschen: 4.2
+Signal/Rauschen: 4.1
 
 --- Restpaare, die zusammenkommen ---
 Kriterien: > 15.0 A in 2f6g A, < 10.0 A in allen holo-Ketten
@@ -75,14 +75,10 @@ Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
                    (94 Reste), 4ihs A (94 Reste) ... und 7 weitere.
                    Verkuerzte Konstrukte und Fusionen schneiden die
                    gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
-                   Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2f97
-                   A PG4. Nach Regel 3 nicht in null -- vorlaeufig als
-                   holo-Kandidat gefuehrt. Von Hand entscheiden:
-                   Analytvariante (holo) oder Fremdstoff (ganz raus).
                    Beladen, Konformation nicht aus dem Titel ablesbar:
-                   2f78 A, 2f78 B, 2f7a A, 2f7a B, 2f8d A, 2f8d B, 2f97
-                   A. Von Hand entscheiden: geschlossen -> holo, offen ->
-                   null (Regel 6). Kein Titel nennt 'closed' -- holo
-                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
-                   ersten Lauf aus der DDM-Rangfolge neu setzen
-                   (durchlauf.py tut das).
+                   2f78 A, 2f78 B, 2f7a A, 2f7a B, 2f8d A, 2f8d B. Von
+                   Hand entscheiden: geschlossen -> holo, offen -> null
+                   (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

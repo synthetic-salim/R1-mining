@@ -3,10 +3,72 @@ Modus: composite   Referenz: 2zzv A
 
 --- Inventur ---
 2zzv A       lac_unklar   32-361 (330 CA)  HET: CA*2, LAC*12
-2zzv B       lac_unklar   1032-1361 (330 CA)  HET: CA*2, LAC*12
+2zzv B       lac_unklar   32-361 (330 CA)  HET: CA*2, LAC*12  [Versatz -1000]
 2zzw A       lac_unklar   32-361 (330 CA)  HET: LAC*12, ZN*2
 2zzw B       lac_unklar   32-361 (330 CA)  HET: LAC*12, ZN*2
 2zzx A       lac_unklar   32-361 (330 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10
-2zzx B       lac_unklar   1033-1360 (328 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10
-2zzx C       lac_unklar   2032-2357 (326 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10
-2zzx D       lac_unklar   3033-3361 (329 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10
+2zzx B       lac_unklar   33-360 (328 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10  [Versatz -1000]
+2zzx C       lac_unklar   32-357 (326 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10  [Versatz -2000]
+2zzx D       lac_unklar   33-361 (329 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10  [Versatz -3000]
+
+gemeinsame Reste: 325  (33-357)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2zzx A       lac_unklar       0.15     1.15
+2zzx B       lac_unklar       0.15     1.24
+2zzx C       lac_unklar       0.13     1.85
+2zzw B       lac_unklar       0.12     0.85
+2zzx D       lac_unklar       0.12     0.91
+2zzw A       lac_unklar       0.10     0.94
+2zzv B       lac_unklar       0.08     0.64
+2zzv A       lac_unklar       0.00     0.00
+
+Signal/Rauschen: 2.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2zzv A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          361 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.100   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.48   ab Rest 13
+  Nettoladung pH 7 +10.4   (+0.0289 je Rest)
+  pI               9.91 (EMBOSS)   9.50 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.9 %
+  hydrophob        48.2 %   laengste Folge 5
+  geladen D/E/K/R  22.4 %
+  Cysteine         0
+  max KD N-Term    +1.77   15er-Fenster ab Rest 15
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.77 im 15er-Fenster ab Rest 15 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode LAC (8x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 361
+                   Resten ab (haeufigste Laenge unter 397 (UniProt 361 +
+                   Tag-Spielraum) -- was darueber liegt, ist Fusion),
+                   deshalb NICHT in der Config: 7e9y A (619 Reste).
+                   Verkuerzte Konstrukte und Fusionen schneiden die
+                   gemeinsamen Reste fuer alle anderen mit weg (Regel 2).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   2zzv A, 2zzv B, 2zzw A, 2zzw B, 2zzx A, 2zzx B, 2zzx
+                   C, 2zzx D. Von Hand entscheiden: geschlossen -> holo,
+                   offen -> null (Regel 6). Kein Titel nennt 'closed' --
+                   holo enthaelt vorlaeufig alle beladenen Ketten. Nach
+                   dem ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

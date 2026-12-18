@@ -1,29 +1,29 @@
 {
-  "name": "P60757 / TLA (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1h3d A, 1q1k A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer eine Nullverteilung.",
+  "name": "p60757 / AMP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1q1k A PRT. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1h3d A, 1q1k A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer eine Nullverteilung.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
-    "analyt": "Ligandencode TLA (2x in den Ketten)",
+    "analyt": "Ligandencode AMP (1x in den Ketten)",
     "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1h3d A, 1q1k A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer eine Nullverteilung."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1q1k A PRT. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1h3d A, 1q1k A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer eine Nullverteilung."
   },
   "mode": "composite",
-  "ordner": "ApoHolo/P60757_coords",
+  "ordner": "ApoHolo/p60757_coords",
   "ausgabe": "runs/sieb/p60757_composite.txt",
   "strukturen": {
     "1h3d A": {
       "datei": "1h3d.cif",
       "kette": "A",
-      "zustand": "tla_unklar"
+      "zustand": "amp_unklar"
     },
     "1q1k A": {
       "datei": "1q1k.cif",
       "kette": "A",
-      "zustand": "tla_unklar"
+      "zustand": "prt_unklar"
     }
   },
   "referenz": "1h3d A",
@@ -32,7 +32,7 @@
     "1q1k A"
   ],
   "null": [],
-  "ligand": "TLA",
+  "ligand": "AMP",
   "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,

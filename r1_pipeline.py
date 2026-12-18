@@ -489,12 +489,21 @@ def _analyse(cfg):
             sys.exit(f"FEHLT: {p}")
         pfade[label] = p
         koords[label] = ca_koordinaten(p, s["kette"])
+        # "versatz" zieht eine abweichende Kettennummerierung gerade.
+        # Gesetzt wird er von nummerierung.py und nur mit Beleg ueber die
+        # Restnamen -- hier wird er angewandt und in der Inventur genannt,
+        # damit im Report steht, dass umnummeriert wurde (Regel 11).
+        versatz = s.get("versatz", 0)
+        if versatz:
+            koords[label] = {n + versatz: xyz
+                             for n, xyz in koords[label].items()}
         het = heteroatome(p)
         hetstr = ", ".join(f"{k}*{v}" for k, v in sorted(het.items())) or "-"
         nums = sorted(koords[label])
+        marke = f"  [Versatz {versatz:+d}]" if versatz else ""
         print(
             f"{label:12s} {s['zustand']:12s} {nums[0]}-{nums[-1]} "
-            f"({len(nums)} CA)  HET: {hetstr}"
+            f"({len(nums)} CA)  HET: {hetstr}{marke}"
         )
 
     # --- 2. gemeinsame Reste ---------------------------------------------

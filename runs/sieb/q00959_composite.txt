@@ -1,11 +1,8 @@
 === Q00959 / GLY (Vorschlag aus config_bauen.py) ===
-Modus: composite   Referenz: 4jwx A
+Modus: composite   Referenz: 2a5t B
 
 --- Inventur ---
-2a5s A       frei_unklar  7-285 (278 CA)  HET: GLU*10
 2a5t B       gly_unklar   7-284 (276 CA)  HET: GLU*10, GLY*5
-4jwx A       frei_unklar  7-286 (280 CA)  HET: 1N4*28
-4nf4 B       frei_unklar  6-284 (277 CA)  HET: 2JK*16, GLU*10
 4nf5 B       gly_unklar   7-285 (273 CA)  HET: 2JJ*12, GLY*5, GOL*18
 4nf6 B       gly_unklar   5-284 (278 CA)  HET: 2JL*28, GLY*5
 4nf8 B       gly_unklar   5-284 (280 CA)  HET: GLU*10, GLY*5
@@ -13,6 +10,81 @@ Modus: composite   Referenz: 4jwx A
 5i56 B       gly_unklar   5-284 (280 CA)  HET: 67P*31, GLU*10, GLY*5
 5i57 B       gly_unklar   7-284 (277 CA)  HET: GLU*10, GLY*5
 5i58 B       gly_unklar   6-284 (277 CA)  HET: 67R*29, GLU*10, GLY*5
-9gib A       frei_unklar  401-800 (281 CA)  HET: A1ILP*39, GLU*18, GOL*14, SO4*5
-9gj1 A       frei_unklar  402-800 (280 CA)  HET: A1IME*32, GLU*18, GOL*14
-9nyz B       frei_unklar  6-286 (281 CA)  HET: A1B7E*55, DK1*19, GLU*17
+
+gemeinsame Reste: 270  (7-284)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4nf6 B       gly_unklar       1.09     6.79
+4nf5 B       gly_unklar       0.83     4.94
+5dex B       gly_unklar       0.71     4.17
+5i58 B       gly_unklar       0.25     3.51
+5i56 B       gly_unklar       0.17     2.45
+4nf8 B       gly_unklar       0.14     1.57
+5i57 B       gly_unklar       0.14     1.75
+2a5t B       gly_unklar       0.00     0.00
+
+Signal/Rauschen: 2.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2a5t B, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          292 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.450   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.03   ab Rest 109
+  Nettoladung pH 7 +3.5   (+0.0119 je Rest)
+  pI               8.05 (EMBOSS)   8.13 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.6 %
+  hydrophob        39.4 %   laengste Folge 4
+  geladen D/E/K/R  24.7 %
+  Cysteine         7
+  max KD N-Term    +0.44   15er-Fenster ab Rest 6
+  Hinweise:
+    - pI 8.1 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+    - 7 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLY (21x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 283
+                   Resten ab (haeufigste Laenge; Konstrukt deckt 283 von
+                   1464 UniProt-Resten, ist also eine Domaene -- der Lauf
+                   vergleicht nur sie (Regel 9)), deshalb NICHT in der
+                   Config: 5tpw B (360 Reste), 5tq0 B (360 Reste), 5tq2 B
+                   (360 Reste). Verkuerzte Konstrukte und Fusionen
+                   schneiden die gemeinsamen Reste fuer alle anderen mit
+                   weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 2a5s A GLU, 4jwx A 1N4, 4nf4 B 2JK,GLU, 5jty
+                   B 2JK,6ND,GLU, 6odl A M7V, 6odl B M7V, 6usu B GLU,QGM,
+                   9da9 B CKA,GLU, 9gib A A1ILP,GLU, 9gig A A1ILO,GLU,
+                   9gj1 A A1IME,GLU, 9nyz B A1B7E,DK1,GLU. Nach Regel 3
+                   nicht in null -- vorlaeufig als holo-Kandidat
+                   gefuehrt. Von Hand entscheiden: Analytvariante (holo)
+                   oder Fremdstoff (ganz raus). Beladen, Konformation
+                   nicht aus dem Titel ablesbar: 2a5t B, 4nf5 B, 4nf6 B,
+                   4nf8 B, 5dex B, 5i56 B, 5i57 B, 5i58 B, 5i59 B, 5u8c
+                   B, 5vih B, 5vii B, 5vij B, 6ovd B, 6ove B, 6usv B,
+                   6uz6 B, 6uzg B, 6uzr B, 6uzw B, 6uzx B, 2a5s A, 4jwx
+                   A, 4nf4 B, 5jty B, 6odl A, 6odl B, 6usu B, 9da9 B,
+                   9gib A, 9gig A, 9gj1 A, 9nyz B. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).
+                   Siebfassung: 33 beladene Ketten auf 8 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

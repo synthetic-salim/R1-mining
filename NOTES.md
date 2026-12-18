@@ -897,6 +897,117 @@ zurück:
 CBP hat damit drei ligandenfreie Datensätze in zwei Raumgruppen plus ein
 apo-Paar in einer Zelle. Ob das trägt, ist nachzurechnen.
 
+## Die zehn abgebrochenen Siebläufe (18.12.2026)
+
+Zehn der 190 Configs haben nie eine Zahl geliefert, alle mit „kein
+gemeinsamer Restbereich". Die Pipeline rechnet über die **gemeinsamen**
+Reste; fällt eine einzige Kette aus der Nummerierung, ist der Schnitt leer
+und der ganze Lauf weg. Dafür gibt es jetzt
+[`nummerierung.py`](nummerierung.py), das jede Kette über die **Restnamen**
+gegen die häufigste Nummerierung belegt und den Versatz als Feld
+`"versatz"` in die Config schreibt; `r1_pipeline` und `build_site` wenden
+ihn an und nennen ihn in der Inventur.
+
+### Der gefährlichste Fall war nicht der, der abbricht
+
+Beim Suchen fiel ein zweiter Versatz auf, der **nicht** abbricht: MBPs
+`8c8f A` steht auf 2–371, sieben andere Ketten auf 1–370 — dieselbe
+Sequenz, um einen Rest weitergezählt (370 von 370 Restnamen stimmen bei
+−1, 19 von 369 bei 0). Diese Kette war die **Referenz** der Config. Die
+Pipeline paart über die Restnummer, hätte also Rest *i* der einen gegen
+Rest *i−1* der anderen gestellt. Benachbarte Cα liegen 3,8 Å auseinander:
+das ergibt eine diffuse Erhöhung über die ganze Matrix — eine Zahl, die
+nach Signal aussieht und keines ist. Ein leerer Schnitt fällt auf, ein um
+eins verschobener nicht.
+
+Gefunden wurden solche Versätze außer bei MBP auch bei Lactoferrin
+(`2bjj X`, `7jrd B`, je −1) und P42264 (`4e0w A`, `8bsu A`, je −2).
+
+Zwei Regeln dazu, beide aus Fehlversuchen dieses Tages:
+
+* **Der Anker ist die häufigste Nummerierung, nicht die längste Kette.**
+  Mit der längsten wäre es MBPs `1jvx A` gewesen — und die Prüfung hätte
+  die 16 richtigen Ketten für verschoben erklärt und die eine falsche für
+  richtig.
+* **Ein Versatz ist nur ein Vielfaches von 1000 oder ein kleiner Wert.**
+  Ohne diese Schranke fand die Suche für P42260 einen Versatz von −427,
+  der die Ligandenbindedomäne (432–799) auf die N-terminale Domäne
+  (4–253) schob und dabei 88 % Restnamen traf. Genug für jede Schwelle,
+  und trotzdem Unsinn: getrennte Domänen unter einer Accession gehören
+  nicht verschoben, sondern in zwei Configs.
+
+### Was die zehn ergeben haben
+
+| | Signal | S/N | Reste | Fläche | Ø | Ligandabstand | |
+|---|---|---|---|---|---|---|---|
+| **Q9CES5** | 1,86 Å | 25,2 | 11 | 491 Å² | 24,4 Å | 6,2–10,9 Å | **brauchbar, Gold** |
+| **P19491** | 1,77 Å | 5,3 | 8 | 479 Å² | 16,2 Å | 5,4–11,5 Å | **brauchbar, Gold** |
+| P02788 | 2,77 Å | 1,8 | 16 | 906 Å² | 26,0 Å | 25,8–39,3 Å | Patch nicht an der Bindestelle |
+| P0AEX9 (MBP) | 2,08 Å | 14,7 | 0 | — | — | — | kein Patch |
+| Q00959 | 1,09 Å | 2,2 | 0 | — | — | — | unter dem Band |
+| P0ACQ4 | 0,81 Å | 1,4 | 8 | 535 Å² | 25,0 Å | — | unter dem Band |
+| P42264 | 0,41 Å | 1,5 | 0 | — | — | — | Rauschen |
+| P42260 | 0,29 Å | 2,9 | 0 | — | — | — | Rauschen |
+| Q5SK82 | 0,15 Å | 2,2 | 0 | — | — | — | Rauschen |
+| Q837S0 | — | — | — | — | — | — | nicht zu retten: 2 Ketten, eine unvereinbar |
+
+**MBP ist das lehrreichste Ergebnis.** Das meistkristallisierte
+Substratbindeprotein überhaupt (über 470 Ketten in der Accession, 19 nach
+der Längen- und Nummerierungsprüfung), Lehrbuchbeispiel der
+Venusfliegenfalle: 2,08 Å Signal bei S/N 14,7 — und **kein Patch**. Die
+Bewegung ist da und sauber gemessen, aber keine zusammenhängende
+exponierte Fläche ändert dabei ihre eigene Form. Ein großes Signal ist
+eben keine Sensorstelle.
+
+## Vier Fehler im Sieb, die am 18.12.2026 aufgefallen sind
+
+Alle vier beim Nacharbeiten der zehn gefunden, alle vier mit Wirkung auf
+schon gemeldete Zahlen.
+
+**1. Ein Puffer als Analyt.** `triage.PUFFER` führte PEG, PGE, 1PE und
+P6G — aber nicht `PG4` (Tetraethylenglykol), nicht `XPE`, `7PE`, `P33`,
+`ETE`, `PE4`, `PE5`, `PG0`, und nicht `TLA` (die L-Weinsäure zum schon
+gelisteten D-Isomer TAR). Acht Configs waren dadurch nach einem
+Kryoschutzmittel sortiert. Die Codes sind **nicht geraten**, sondern über
+`_chem_comp.name` aus den Dateien belegt (Regel 2). Folgen:
+
+* **Q9CES5** war als Analyt „TETRAETHYLENE GLYCOL" geführt. Richtig ist
+  Glutamin — und das Protein bindet Gln, Asn **und** Arg, also derselbe
+  Mehrfachspezifitätsfall wie LAO. Nach dem Neubau: S/N 25,2 statt 16,6.
+* **P0AEY0** fiel von 3,23 Å / S/N 25,0 / 536 Å² auf 1,74 Å / S/N 14,4 /
+  170 Å². Die „stärkste Nennerzahl des Stapels" war nach einem Glykol
+  sortiert.
+* **O83923, Q2YP76, Q5SI12** haben gar keinen Nicht-Puffer-Liganden. Ihre
+  Vorschläge sind zurückgezogen, die Zeilen in `ergebnisse.tsv` tragen den
+  Grund.
+
+**2. Der Prüf-Cache hing am falschen Zeitstempel.** `pruefung.py` schrieb
+die Tabelle nach jedem Kandidaten neu und verglich *in derselben
+Schleife* gegen deren Alter. Ab dem zweiten Kandidaten war damit alles
+„aktuell": **pro Lauf wurde genau ein Kandidat neu geprüft**, der Rest
+blieb auf dem Urteil stehen, das beim ersten Einfügen galt — auch nachdem
+die Configs neu gebaut worden waren. Ein vollständiger Neulauf bewegt 15
+Urteile, neun davon nach „KEIN PATCH" (P02787, P02789, P08397, P0AEY0,
+P19493, Q63226, Q8NP91, O75787, Q9WXN8). Der Cache hängt jetzt auch am
+Alter von `pruefung.py` und `build_site.py`: ändert sich eine Schwelle,
+wird neu geurteilt.
+
+**3. Der Ligandabstand verglich zwei Kristalle.** Die Ligandenatome kamen
+aus der ersten holo-Kette, die Cα aber aus einer anderen Datei — ohne
+Superposition. Bei Q9CES5 ergab das 80–91 Å, mehr als das Protein breit
+ist, während das Glutamin tatsächlich 3,0 Å von einem Cα seiner eigenen
+Kette sitzt. Jetzt kommen beide aus derselben Kette, und zwar aus einer,
+die den Liganden auch **trägt** (bei Mehrfachspezifität ist das nicht die
+erste). **D1AWE0** bekommt dadurch zum ersten Mal einen Abstand: 7,0–16,4 Å,
+der Patch sitzt also an der Bindestelle.
+
+**4. Die Flächenschwelle war eine harte Kante.** CLAUDE.md und
+`pruefung.py` schreiben beide „~500 Å²", der Code prüfte gegen exakt
+500,0 — und verwarf Q9CES5 mit 491 Å² und P19491 mit 479 Å². Das ist
+Regel 11 wörtlich: derselbe Fehler wie XylFs Patch bei 25,1 statt 25,0 Å.
+Jetzt dieselben 8 % Toleranz wie beim Durchmesser, und der knappe Fall
+bleibt als „knapp unter 500" in der Begründung sichtbar.
+
 ## Offene Baustellen an der Pipeline
 
 1. `max_dist` in `patches()` ist mit 12,0 fest verdrahtet und nicht über die

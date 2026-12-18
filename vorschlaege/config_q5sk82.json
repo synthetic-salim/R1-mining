@@ -1,6 +1,6 @@
 {
   "name": "Q5SK82 / LAC (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 361 Resten ab (haeufigste Laenge unter 397 (UniProt 361 + Tag-Spielraum) -- was darueber liegt, ist Fusion), deshalb NICHT in der Config: 7e9y A (619 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 2zzv A, 2zzv B, 2zzw A, 2zzw B, 2zzx A, 2zzx B, 2zzx C, 2zzx D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 361 Resten ab (haeufigste Laenge unter 397 (UniProt 361 + Tag-Spielraum) -- was darueber liegt, ist Fusion), deshalb NICHT in der Config: 7e9y A (619 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 2zzv A, 2zzv B, 2zzw A, 2zzw B, 2zzx A, 2zzx B, 2zzx C, 2zzx D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Nummerierung geradegezogen: 2zzv B -1000, 2zzx B -1000, 2zzx C -2000, 2zzx D -3000. Vielfache von 1000 sind eine Konvention, kein anderes Molekuel; belegt ueber die Restnamen an den gemeinsamen Positionen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -23,7 +23,8 @@
     "2zzv B": {
       "datei": "2zzv.cif",
       "kette": "B",
-      "zustand": "lac_unklar"
+      "zustand": "lac_unklar",
+      "versatz": -1000
     },
     "2zzw A": {
       "datei": "2zzw.cif",
@@ -43,17 +44,20 @@
     "2zzx B": {
       "datei": "2zzx.cif",
       "kette": "B",
-      "zustand": "lac_unklar"
+      "zustand": "lac_unklar",
+      "versatz": -1000
     },
     "2zzx C": {
       "datei": "2zzx.cif",
       "kette": "C",
-      "zustand": "lac_unklar"
+      "zustand": "lac_unklar",
+      "versatz": -2000
     },
     "2zzx D": {
       "datei": "2zzx.cif",
       "kette": "D",
-      "zustand": "lac_unklar"
+      "zustand": "lac_unklar",
+      "versatz": -3000
     }
   },
   "referenz": "2zzv A",

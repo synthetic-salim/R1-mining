@@ -32,10 +32,19 @@ ORDNER = "kandidaten"
 # Was in Kristallen herumliegt, ohne der Ligand zu sein. Nicht vollstaendig
 # und auch nicht vollstaendig richtig: ein Phosphat KANN der Analyt sein.
 # Deshalb druckt der Bericht sie weiter mit, nur unter "ignoriert".
+# Zwei Nachtraege vom 18.12.2026, beide dieselbe Luecke: der Stoff stand
+# drin, einer seiner Codes nicht (Regel 2 -- Codes aus dem Gedaechtnis sind
+# falsch). PG4 ist Tetraethylenglykol, also dieselbe Reihe wie PEG, PGE,
+# 1PE und P6G; es war in zwei Configs der HAUPT-Ligand und sortierte damit
+# Q9CES5 nach einem Kryoschutzmittel statt nach Asparagin. TLA ist die
+# L-Weinsaeure zum schon gelisteten D-Isomer TAR, Haupt-Ligand in drei
+# weiteren. Ein Puffer als Analyt heisst: die Toepfe sind nach etwas
+# sortiert, das mit dem Protein nichts zu tun hat.
 PUFFER = {
     "HOH", "DOD", "PO4", "SO4", "GOL", "EDO", "PEG", "PGE", "1PE", "P6G",
+    "PG4", "7PE", "P33", "XPE", "ETE", "PE4", "PE5", "PG0",
     "MPD", "DMS", "ACT", "ACY", "FMT", "TRS", "MES", "EPE", "BTB", "CIT",
-    "TAR", "MLI", "IMD", "BME", "DTT", "AZI", "NO3", "CO3", "SCN",
+    "TAR", "TLA", "MLI", "IMD", "BME", "DTT", "AZI", "NO3", "CO3", "SCN",
     "CL", "BR", "IOD", "F", "NA", "K", "LI", "CS", "RB", "MG", "CA", "ZN",
     "MN", "FE", "FE2", "NI", "CU", "CD", "HG", "PT", "AU", "SR", "BA",
     "UNX", "UNL",

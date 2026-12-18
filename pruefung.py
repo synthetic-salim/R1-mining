@@ -35,7 +35,17 @@ ZIEL = os.path.join("kandidaten", "geprueft.tsv")
 OBERGRENZE = 8.0
 VERDACHT_AB = 3.0
 MIN_FLAECHE = 500.0
+# Regel 11: eine Schwelle, die als "ungefaehr" formuliert ist, darf nicht
+# binaer entscheiden. Die Flaeche stand hier als harte 500,0 -- und warf am
+# 18.12.2026 Q9CES5 mit 491 A^2 und P19491 mit 479 A^2 raus, also 2 % und
+# 4 % darunter. Derselbe Fehler wie XylFs Patch bei 25,1 statt 25,0 A.
+# Dieselben 8 % wie beim Durchmesser (27 statt 25), und der knappe Fall
+# bleibt in der Begruendung sichtbar statt stillschweigend durchzugehen.
+FLAECHE_TOLERANZ = 0.08
 EIGEN_MIN = 0.5
+
+# Gruende, die eine Zeile nicht verwerfen, sondern nur markieren.
+UNSCHAEDLICH = ("roh", "knapp")
 
 
 def kandidatenliste():
@@ -66,11 +76,15 @@ def urteil(patch, verkettet):
         return "KEIN PATCH", gruende
     if patch["eigen_max"] < EIGEN_MIN:
         gruende.append("formgleich (eigen_max %.2f)" % patch["eigen_max"])
-    if patch["flaeche"] < MIN_FLAECHE:
+    if patch["flaeche"] < MIN_FLAECHE * (1 - FLAECHE_TOLERANZ):
         gruende.append("zu klein (%.0f A^2)" % patch["flaeche"])
+    elif patch["flaeche"] < MIN_FLAECHE:
+        gruende.append("knapp unter 500 (%.0f A^2, in der Toleranz)"
+                       % patch["flaeche"])
     if patch["durchmesser"] > 27.0:
         gruende.append("noch %.0f A Durchmesser" % patch["durchmesser"])
-    return ("BRAUCHBAR" if not [g for g in gruende if "roh" not in g]
+    return ("BRAUCHBAR" if not [g for g in gruende
+                                if not g.startswith(UNSCHAEDLICH)]
             else "VERWORFEN"), gruende
 
 
@@ -87,6 +101,21 @@ def main():
     if grenze:
         liste = liste[:grenze]
 
+    # Das Urteil haengt nicht nur an der Config, sondern auch an den
+    # Regeln, die es faellen. Haengte der Cache allein am Alter der
+    # Config, bliebe nach einer geaenderten Schwelle alles stehen: am
+    # 18.12.2026 bekam die Flaeche 8 % Toleranz, und Q9CES5 stand
+    # danach immer noch mit "zu klein (491 A^2)" in der Tabelle.
+    regeln = max(os.path.getmtime(d) for d in ("pruefung.py",
+                                               "build_site.py")
+                 if os.path.exists(d))
+
+    # EINMAL vor der Schleife merken: die Tabelle wird nach jedem
+    # Kandidaten neu geschrieben, ihr Zeitstempel ist waehrend des Laufs
+    # also immer "gerade eben". Wer in der Schleife dagegen vergleicht,
+    # prueft genau einen Kandidaten und erklaert den Rest fuer aktuell.
+    stand = os.path.getmtime(ZIEL) if os.path.exists(ZIEL) else 0
+
     schon = {}
     if os.path.exists(ZIEL):
         with open(ZIEL, encoding="utf-8") as datei:
@@ -101,7 +130,7 @@ def main():
         aktuell = (name in schon
                    and os.path.exists(ZIEL)
                    and os.path.exists(pfad_c)
-                   and os.path.getmtime(pfad_c) <= os.path.getmtime(ZIEL))
+                   and max(os.path.getmtime(pfad_c), regeln) <= stand)
         if aktuell:
             continue          # unveraendert seit der letzten Pruefung
         pfad = os.path.join("vorschlaege", name)

@@ -160,7 +160,22 @@ def main():
             signal = 0.0
         if signal < schwelle:
             continue
+        # Der Ligand steht in zwei Dateien: in uebersicht.tsv, die
+        # warteschlange.py einmal geschrieben hat, und in der Config, die
+        # seither neu gebaut worden sein kann. Die Config gewinnt -- sonst
+        # stand Q9CES5 am 18.12.2026 noch mit "TETRAETHYLENE GLYCOL" in der
+        # Tabelle, nachdem PG4 als Puffer erkannt und der Kandidat auf
+        # Glutamin umgestellt worden war.
         code = u.get("Ligand", "?")
+        pfad_cfg = os.path.join("vorschlaege", e["Config"])
+        if os.path.exists(pfad_cfg):
+            try:
+                with open(pfad_cfg, encoding="utf-8") as datei:
+                    aus_config = (json.load(datei).get("ligand") or "")
+            except (ValueError, OSError):
+                aus_config = ""
+            if aus_config:
+                code = aus_config
         zeilen.append({
             "acc": stamm, "signal": signal,
             # Die Uebersicht hiess frueher "Kontrolle"; beide lesen,

@@ -1,6 +1,6 @@
 {
-  "name": "O68014 / BEZ (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 232 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 2h99 A (312 Reste), 2h99 B (312 Reste), 2h9b A (312 Reste), 2h9b B (312 Reste), 3k1m A (312 Reste), 3k1m B (312 Reste), 3k1n A (312 Reste), 3k1n B (312 Reste), 3k1p A (312 Reste), 3k1p B (312 Reste), 3m1e A (94 Reste), 4ihs A (94 Reste) ... und 7 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2f97 A PG4. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2f78 A, 2f78 B, 2f7a A, 2f7a B, 2f8d A, 2f8d B, 2f97 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "name": "o68014 / BEZ (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 232 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 2h99 A (312 Reste), 2h99 B (312 Reste), 2h9b A (312 Reste), 2h9b B (312 Reste), 3k1m A (312 Reste), 3k1m B (312 Reste), 3k1n A (312 Reste), 3k1n B (312 Reste), 3k1p A (312 Reste), 3k1p B (312 Reste), 3m1e A (94 Reste), 4ihs A (94 Reste) ... und 7 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 2f78 A, 2f78 B, 2f7a A, 2f7a B, 2f8d A, 2f8d B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,10 +9,10 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 232 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 2h99 A (312 Reste), 2h99 B (312 Reste), 2h9b A (312 Reste), 2h9b B (312 Reste), 3k1m A (312 Reste), 3k1m B (312 Reste), 3k1n A (312 Reste), 3k1n B (312 Reste), 3k1p A (312 Reste), 3k1p B (312 Reste), 3m1e A (94 Reste), 4ihs A (94 Reste) ... und 7 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2f97 A PG4. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2f78 A, 2f78 B, 2f7a A, 2f7a B, 2f8d A, 2f8d B, 2f97 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 232 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 2h99 A (312 Reste), 2h99 B (312 Reste), 2h9b A (312 Reste), 2h9b B (312 Reste), 3k1m A (312 Reste), 3k1m B (312 Reste), 3k1n A (312 Reste), 3k1n B (312 Reste), 3k1p A (312 Reste), 3k1p B (312 Reste), 3m1e A (94 Reste), 4ihs A (94 Reste) ... und 7 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 2f78 A, 2f78 B, 2f7a A, 2f7a B, 2f8d A, 2f8d B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
-  "ordner": "ApoHolo/O68014_coords",
+  "ordner": "ApoHolo/o68014_coords",
   "ausgabe": "runs/sieb/o68014_composite.txt",
   "strukturen": {
     "2f6g A": {
@@ -68,24 +68,19 @@
     "2f97 A": {
       "datei": "2f97.cif",
       "kette": "A",
-      "zustand": "pg4_unklar"
+      "zustand": "frei_unklar"
     }
   },
   "referenz": "2f6g A",
   "holo": [
-    "2f78 A",
-    "2f78 B",
-    "2f7a A",
-    "2f7a B",
-    "2f8d A",
-    "2f8d B",
-    "2f97 A"
+    "2f7a B"
   ],
   "null": [
     "2f6g A",
     "2f6g B",
     "2f6p A",
-    "2f6p B"
+    "2f6p B",
+    "2f97 A"
   ],
   "ligand": "BEZ",
   "ligand_oligo": null,

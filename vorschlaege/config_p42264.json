@@ -1,6 +1,6 @@
 {
   "name": "P42264 / KAI (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 258 Resten ab (haeufigste Laenge; Konstrukt deckt 258 von 919 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3olz A (398 Reste), 3olz B (398 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3s9e A GLU, 3s9e B GLU, 3u93 A GLU, 3u93 B GLU, 3u94 A GLU, 3u94 B GLU, 3u94 C GLU, 3u94 D GLU, 4g8n A G8M, 4igr A 3ZA, 4mh5 A GLU, 4nwc A 2QE, 4nwd A 2QD, 5nf6 A 8VN, 5nf6 B 8VN, 5o4f A 8VE, 5o4f B 8VE, 6f28 A CG8, 6f28 B CG8, 6f29 A CGW, 6jmv A SYM, 6jmv B SYM. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3u92 A, 3u92 B, 4e0w A, 8bst A, 8bst B, 8bst C, 8bst D, 8bsu A, 8bsu B, 8bsu C, 8bsu D, 8bsu E, 8bsu F, 8bsu G, 8bsu H, 3s9e A, 3s9e B, 3u93 A, 3u93 B, 3u94 A, 3u94 B, 3u94 C, 3u94 D, 4g8n A, 4igr A, 4mh5 A, 4nwc A, 4nwd A, 5nf6 A, 5nf6 B, 5o4f A, 5o4f B, 6f28 A, 6f28 B, 6f29 A, 6jmv A, 6jmv B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 37 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 258 Resten ab (haeufigste Laenge; Konstrukt deckt 258 von 919 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3olz A (398 Reste), 3olz B (398 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3s9e A GLU, 3s9e B GLU, 3u93 A GLU, 3u93 B GLU, 3u94 A GLU, 3u94 B GLU, 3u94 C GLU, 3u94 D GLU, 4g8n A G8M, 4igr A 3ZA, 4mh5 A GLU, 4nwc A 2QE, 4nwd A 2QD, 5nf6 A 8VN, 5nf6 B 8VN, 5o4f A 8VE, 5o4f B 8VE, 6f28 A CG8, 6f28 B CG8, 6f29 A CGW, 6jmv A SYM, 6jmv B SYM. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3u92 A, 3u92 B, 4e0w A, 8bst A, 8bst B, 8bst C, 8bst D, 8bsu A, 8bsu B, 8bsu C, 8bsu D, 8bsu E, 8bsu F, 8bsu G, 8bsu H, 3s9e A, 3s9e B, 3u93 A, 3u93 B, 3u94 A, 3u94 B, 3u94 C, 3u94 D, 4g8n A, 4igr A, 4mh5 A, 4nwc A, 4nwd A, 5nf6 A, 5nf6 B, 5o4f A, 5o4f B, 6f28 A, 6f28 B, 6f29 A, 6jmv A, 6jmv B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 37 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen. | Nummerierung geradegezogen: 4e0w A -2, 8bsu A -2. Vielfache von 1000 sind eine Konvention, kein anderes Molekuel; belegt ueber die Restnamen an den gemeinsamen Positionen. | Wegen unvereinbarer Restbereiche NICHT in der Config: 8bst A, 8bst B, 8bst C, 8bst D. Der gemeinsame Bereich war sonst leer oder zu klein -- bei getrennten Domaenen unter einer Accession bleibt die groessere Gruppe stehen, die andere braucht eine eigene Config.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -28,32 +28,14 @@
     "4e0w A": {
       "datei": "4e0w.cif",
       "kette": "A",
-      "zustand": "kai_unklar"
-    },
-    "8bst A": {
-      "datei": "8bst.cif",
-      "kette": "A",
-      "zustand": "kai_unklar"
-    },
-    "8bst B": {
-      "datei": "8bst.cif",
-      "kette": "B",
-      "zustand": "kai_unklar"
-    },
-    "8bst C": {
-      "datei": "8bst.cif",
-      "kette": "C",
-      "zustand": "kai_unklar"
-    },
-    "8bst D": {
-      "datei": "8bst.cif",
-      "kette": "D",
-      "zustand": "kai_unklar"
+      "zustand": "kai_unklar",
+      "versatz": -2
     },
     "8bsu A": {
       "datei": "8bsu.cif",
       "kette": "A",
-      "zustand": "kai_unklar"
+      "zustand": "kai_unklar",
+      "versatz": -2
     }
   },
   "referenz": "3u92 A",
@@ -61,20 +43,12 @@
     "3u92 A",
     "3u92 B",
     "4e0w A",
-    "8bst A",
-    "8bst B",
-    "8bst C",
-    "8bst D",
     "8bsu A"
   ],
   "null": [
     "3u92 A",
     "3u92 B",
     "4e0w A",
-    "8bst A",
-    "8bst B",
-    "8bst C",
-    "8bst D",
     "8bsu A"
   ],
   "ligand": "KAI",

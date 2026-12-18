@@ -1,6 +1,6 @@
 {
-  "name": "O75787 / GLC (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3lc8 A PG4, 3lc8 B PG4. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3lbs A, 3lbs B, 3lc8 A, 3lc8 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "name": "o75787 / GLC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3lbs A, 3lbs B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 2 Ketten, Regel 4 will 3. nur 2 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,10 +9,10 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3lc8 A PG4, 3lc8 B PG4. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3lbs A, 3lbs B, 3lc8 A, 3lc8 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3lbs A, 3lbs B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 2 Ketten, Regel 4 will 3. nur 2 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4)."
   },
   "mode": "composite",
-  "ordner": "ApoHolo/O75787_coords",
+  "ordner": "ApoHolo/o75787_coords",
   "ausgabe": "runs/sieb/o75787_composite.txt",
   "strukturen": {
     "3lbs A": {
@@ -28,24 +28,20 @@
     "3lc8 A": {
       "datei": "3lc8.cif",
       "kette": "A",
-      "zustand": "pg4_unklar"
+      "zustand": "frei_unklar"
     },
     "3lc8 B": {
       "datei": "3lc8.cif",
       "kette": "B",
-      "zustand": "pg4_unklar"
+      "zustand": "frei_unklar"
     }
   },
-  "referenz": "3lbs A",
+  "referenz": "3lc8 A",
   "holo": [
     "3lbs A",
-    "3lbs B",
-    "3lc8 A",
-    "3lc8 B"
+    "3lbs B"
   ],
   "null": [
-    "3lbs A",
-    "3lbs B",
     "3lc8 A",
     "3lc8 B"
   ],

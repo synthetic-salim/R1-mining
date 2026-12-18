@@ -1,25 +1,29 @@
-=== Q2G1E9 / P33 (Vorschlag aus config_bauen.py) ===
-Modus: composite   Referenz: 4hw8 A
+=== q2g1e9 / GLC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4hs7 A
 
 --- Inventur ---
-4hs7 A       p33_unklar   40-415 (376 CA)  HET: K*2, P33*44, PEG*14
-4hs7 B       p33_unklar   40-415 (376 CA)  HET: K*2, P33*44, PEG*14
-4hw8 A       frei_unklar  40-415 (376 CA)  HET: CL*3, GLC*46, K*4, SO4*70
-4hw8 B       frei_unklar  40-415 (376 CA)  HET: CL*3, GLC*46, K*4, SO4*70
+3qfg A       frei_unklar  54-198 (142 CA)  HET: MSE*48
+3qfg B       frei_unklar  56-197 (140 CA)  HET: MSE*48
+4hs7 A       frei_unklar  40-415 (376 CA)  HET: K*2, P33*44, PEG*14
+4hs7 B       frei_unklar  40-415 (376 CA)  HET: K*2, P33*44, PEG*14
+4hw8 A       glc_unklar   40-415 (376 CA)  HET: CL*3, GLC*46, K*4, SO4*70
+4hw8 B       glc_unklar   40-415 (376 CA)  HET: CL*3, GLC*46, K*4, SO4*70
 
-gemeinsame Reste: 376  (40-415)
+gemeinsame Reste: 140  (56-197)
 
 --- DDM-Rangfolge (gegen Referenz) ---
 Struktur     Zustand        mittel      max
-4hs7 A       p33_unklar       0.17     3.62
-4hs7 B       p33_unklar       0.16     2.76
-4hw8 B       frei_unklar      0.09     2.27
-4hw8 A       frei_unklar      0.00     0.00
+3qfg A       frei_unklar     13.62    53.65
+3qfg B       frei_unklar     13.62    53.68
+4hw8 B       glc_unklar       0.17     2.79
+4hw8 A       glc_unklar       0.16     2.88
+4hs7 B       frei_unklar      0.11     0.77
+4hs7 A       frei_unklar      0.00     0.00
 
-Signal/Rauschen: 2.5
+Signal/Rauschen: 0.0
 
 --- Restpaare, die zusammenkommen ---
-Kriterien: > 15.0 A in 4hw8 A, < 10.0 A in allen holo-Ketten
+Kriterien: > 15.0 A in 4hs7 A, < 10.0 A in allen holo-Ketten
 
 0 Paare:
 
@@ -52,17 +56,14 @@ Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
 === Steckbrief ===
   Protein          TODO
   Organismus       TODO
-  Analyt           Ligandencode P33 (2x in den Ketten)
+  Analyt           Ligandencode GLC (2x in den Ketten)
   Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
   Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
   Mechanismus      TODO
   Mehrwert fuer R1 TODO
   Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
-                   ablesbar: 4hs7 A, 4hs7 B. Von Hand entscheiden:
+                   ablesbar: 4hw8 A, 4hw8 B. Von Hand entscheiden:
                    geschlossen -> holo, offen -> null (Regel 6). Kein
                    Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
                    beladenen Ketten. Nach dem ersten Lauf aus der
-                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
-                   hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0
-                   beladen-offene Ketten -- zweite Sorte ist die
-                   Regel-6-Kontrolle
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das).

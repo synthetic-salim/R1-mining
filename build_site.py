@@ -264,7 +264,13 @@ def ein_kandidat(pfad):
     # Alle Strukturen laden, nicht nur das gezeigte Paar: der Kern muss mit
     # dem Report uebereinstimmen, und den rechnen modus_composite/modus_shift
     # ueber *alle* holo-Ketten (bzw. gegen die Nullverteilung).
-    koords = {l: ca_koordinaten(datei(l), s["kette"]) for l, s in strukturen.items()}
+    # "versatz" muss hier genauso gelten wie in r1_pipeline._analyse, sonst
+    # beurteilt die Seite eine andere Paarung als der Report. Ohne das sah
+    # Lactoferrin (P02788) hier 0 gemeinsame Reste, waehrend der Report mit
+    # 688 rechnete.
+    koords = {l: {n + s.get("versatz", 0): xyz for n, xyz
+                  in ca_koordinaten(datei(l), s["kette"]).items()}
+              for l, s in strukturen.items()}
     reste = sorted(set.intersection(*[set(k) for k in koords.values()]))
     if len(reste) < 20:
         print(f"  ! {pfad}: nur {len(reste)} gemeinsame Reste -- uebersprungen")
@@ -304,12 +310,25 @@ def ein_kandidat(pfad):
             "t": [round(v, 4) for v in (t - mitte).tolist()],
         })
 
-    lig = ligand_atome(datei(holo_label), cfg.get("ligand"))
+    # Fuer den Ligandabstand zaehlt eine Kette, die den Liganden auch
+    # TRAEGT. Bei mehrfachspezifischen Bindeproteinen ist die erste
+    # holo-Kette nicht zwangslaeufig die mit dem Haupt-Code: Q9CES5 bindet
+    # Glutamin, Asparagin und Arginin, 6fxg traegt das Asparagin -- der
+    # Abstand blieb dadurch leer, obwohl 8b5d das Glutamin zeigt, und der
+    # wichtigste Pruefwert des Kandidaten fehlte in der Tabelle.
+    lig_label = holo_label
+    if cfg.get("ligand"):
+        for kandidat in cfg["holo"]:
+            if ligand_atome(datei(kandidat), cfg["ligand"]):
+                lig_label = kandidat
+                break
+    lig = ligand_atome(datei(lig_label), cfg.get("ligand"))
+    lig_koords = koords[lig_label]
 
     # Was sitzt wirklich in der holo-Kette? Der "ligand"-Code der Config ist
     # oft nur eine Komponente: CBPs Chitobiose sind zwei NAG, AlgQ1s
     # Oligosaccharide bestehen aus BEM/LGU/MAV/MAW gemischt.
-    het = hetatm_je_kette(datei(holo_label))
+    het = hetatm_je_kette(datei(lig_label))
     code = cfg.get("ligand")
     kopien = sum(k.get(code, 0) for k in het.values()) if code else 0
     begleiter = sorted(
@@ -354,9 +373,17 @@ def ein_kandidat(pfad):
             fp = footprint(g, holo, cfg.get("linker_radius", 9.0))
             dists = []
             if lig:
+                # Die Ligandenatome und die CA MUESSEN aus derselben Kette
+                # kommen. Stammen sie aus zwei Eintraegen, misst man den
+                # Abstand zweier nicht superponierter Kristalle: bei Q9CES5
+                # kamen so 80-91 A heraus, mehr als das Protein breit ist,
+                # waehrend das Glutamin tatsaechlich 3,0 A von einem CA
+                # seiner eigenen Kette sitzt.
                 L = np.array(lig)
                 for n in g:
-                    dists.append(float(np.linalg.norm(L - holo[n], axis=1).min()))
+                    if n in lig_koords:
+                        dists.append(float(
+                            np.linalg.norm(L - lig_koords[n], axis=1).min()))
 
             # Aendert der Patch seine *eigene* Form? Nur die Restpaare
             # innerhalb des Patches, superpositionsfrei. Bleibt das unter dem

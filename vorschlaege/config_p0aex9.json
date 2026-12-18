@@ -1,6 +1,6 @@
 {
   "name": "P0AEX9 / GLC (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 370 Resten ab (haeufigste Laenge unter 435 (UniProt 396 + Tag-Spielraum) -- was darueber liegt, ist Fusion), deshalb NICHT in der Config: 1hsj A (487 Reste), 1hsj B (487 Reste), 1mg1 A (450 Reste), 1r6z A (509 Reste), 1r6z P (509 Reste), 1r6z Z (509 Reste), 1y4c A (494 Reste), 21dh A (487 Reste), 21dh B (487 Reste), 21dh C (487 Reste), 21dh D (487 Reste), 21dh E (487 Reste) ... und 458 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1fqc A GLC*2, 1fqd A GLC*2, 1lls A XE, 3hpi A FRU*2, 3hpi B FRU*2, 3lc8 A PG4, 3lc8 B PG4, 3vfj A CAC,GCS,MAN,NAG,T55, 5cbn B EYC, 6cxs C FJV, 6cxs D FJV, 6m4v A RAP, 6m4v C RAP, 7mq6 A BGC*2, 7mq7 A BGC*2, 8e0p A BGC*2,NAG,PLM, 8e0p B BGC*2,NAG, 8e0p C BGC*2,DMX,NAG,PLM, 8e0p D BGC*2,DMX,NAG, 9pqp A PG4. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1a7l A, 1a7l B, 1a7l C, 1anf A, 1dmb A, 1iud A, 1jvx A, 1jvy A, 1lax A, 1lax C, 1mdp 1, 1mdp 2, 1mdq A, 1mpd A, 1n3w A, 1nl5 A, 1nmu A, 1nmu C, 1t0k A, 1ytv A, 1ytv B, 21ok A, 21om A, 21oo A, 2ok2 A, 2ok2 B, 2r6g E, 2xz3 A, 3g7v A, 3g7v B, 3g7v C, 3g7v D, 3g7w A, 3hst A, 3hst C, 3lbs A, 3lbs B, 3mbp A, 3pgf A, 3puv E, 3puw E, 3pux E, 3puy E, 3puz E, 3pv0 E, 3q25 A, 3q26 A, 3q27 A, 3q28 A, 3q29 A, 3q29 C, 3rlf E, 3rum A, 3ser A, 3ser C, 3ses A, 3ses C, 3set A, 3set C, 3seu A, 3sev A, 3sev C, 3sev E, 3sew A, 3sex A, 3sex C, 3sey A, 3sey C, 3sey E, 3vd8 A, 3woa A, 4giz A, 4giz B, 4jbz A, 4jbz B, 4jbz C, 4khz E, 4ki0 E, 4kyc A, 4kyd A, 4kyd B, 4kye A, 4mbp A, 4my2 A, 4rg5 A, 4rg5 B, 4wgi A, 4wjv E, 4wjv F, 4wjv G, 4wjv H, 4wrn A, 4wrn B, 4wvg A, 4xhs A, 4xhs B, 4xr8 A, 4xr8 B, 4ys9 B, 5b3w A, 5b3w B, 5b3x A, 5b3y A, 5b3z A, 5b3z B, 5b3z C, 5b3z D, 5bjz A, 5bjz B, 5bk2 A, 5bk2 B, 5bmy A, 5c7r A, 5c7r B, 5e24 A, 5e24 C, 5e7u A, 5i69 A, 5ii4 A, 5jj4 A, 5jj4 B, 5jj4 C, 5jon A, 5jon B, 5lof A, 5mm3 A, 5mm3 B, 5tib A, 5tib B, 5tj2 A, 5tj2 B, 5tj2 C, 5tj2 D, 5tj4 A, 5tj4 B, 5tj4 C, 5tj4 D, 5tj4 E, 5tj4 F, 5tj4 G, 5tj4 H, 5tj4 I, 5tj4 J, 5zca A, 6dks D, 6dks H, 6eqz A, 6eqz B, 6eqz D, 6eqz G, 6gfj A, 6gfj B, 6gfj C, 6gfj D, 6lf3 A, 6lf3 B, 6lf3 C, 6lf3 D, 6lf3 E, 6lf3 F, 6m4w A, 6m4w B, 6m4w C, 6n84 A, 6n85 M, 6ob5 A, 6ob5 B, 6qug A, 6qug B, 6qug C, 6qug D, 6qug E, 6qug F, 6qug G, 6qug H, 6qug I, 6qug J, 6qug K, 6qug L, 6siv A, 6sja A, 6sjv A, 6sqc A, 6tzc A, 6usm A, 6wgz A, 6xdj A, 6xdj B, 6xdj C, 6xdj D, 6zis A, 7bg0 A, 7bg0 B, 7bg0 D, 7bg0 E, 7jij M, 7jtr A, 7jtr C, 7jtr E, 7jtr G, 7kd5 A, 7mk7 A, 7mk7 B, 7xmn A, 8g3s A, 8g3t A, 8g3u A, 8g3w A, 8g3x A, 8g3y A, 8r2o A, 8r2o B, 8y20 A, 9eko A, 9gek A, 9pq5 A, 9pq6 A, 9pq7 A, 9pw7 A, 9uyy A, 9uyz A, 9uz0 A, 9uz1 A, 9uz2 A, 9uz3 A, 9uz4 A, 9uz5 A, 1fqc A, 1fqd A, 1lls A, 3hpi A, 3hpi B, 3lc8 A, 3lc8 B, 3vfj A, 5cbn B, 6cxs C, 6cxs D, 6m4v A, 6m4v C, 7mq6 A, 7mq7 A, 8e0p A, 8e0p B, 8e0p C, 8e0p D, 9pqp A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Laut Titel beladen UND offen: 1ez9 A, 1ez9 B, 1fqa A, 1fqb A, 1jw5 A, 9kp4 A, 9kp4 B, 9kp4 C, 9kp4 D. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 65 leere Ketten auf 6 gekuerzt, 247 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 370 Resten ab (haeufigste Laenge unter 435 (UniProt 396 + Tag-Spielraum) -- was darueber liegt, ist Fusion), deshalb NICHT in der Config: 1hsj A (487 Reste), 1hsj B (487 Reste), 1mg1 A (450 Reste), 1r6z A (509 Reste), 1r6z P (509 Reste), 1r6z Z (509 Reste), 1y4c A (494 Reste), 21dh A (487 Reste), 21dh B (487 Reste), 21dh C (487 Reste), 21dh D (487 Reste), 21dh E (487 Reste) ... und 458 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1fqc A GLC*2, 1fqd A GLC*2, 1lls A XE, 3hpi A FRU*2, 3hpi B FRU*2, 3lc8 A PG4, 3lc8 B PG4, 3vfj A CAC,GCS,MAN,NAG,T55, 5cbn B EYC, 6cxs C FJV, 6cxs D FJV, 6m4v A RAP, 6m4v C RAP, 7mq6 A BGC*2, 7mq7 A BGC*2, 8e0p A BGC*2,NAG,PLM, 8e0p B BGC*2,NAG, 8e0p C BGC*2,DMX,NAG,PLM, 8e0p D BGC*2,DMX,NAG, 9pqp A PG4. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1a7l A, 1a7l B, 1a7l C, 1anf A, 1dmb A, 1iud A, 1jvx A, 1jvy A, 1lax A, 1lax C, 1mdp 1, 1mdp 2, 1mdq A, 1mpd A, 1n3w A, 1nl5 A, 1nmu A, 1nmu C, 1t0k A, 1ytv A, 1ytv B, 21ok A, 21om A, 21oo A, 2ok2 A, 2ok2 B, 2r6g E, 2xz3 A, 3g7v A, 3g7v B, 3g7v C, 3g7v D, 3g7w A, 3hst A, 3hst C, 3lbs A, 3lbs B, 3mbp A, 3pgf A, 3puv E, 3puw E, 3pux E, 3puy E, 3puz E, 3pv0 E, 3q25 A, 3q26 A, 3q27 A, 3q28 A, 3q29 A, 3q29 C, 3rlf E, 3rum A, 3ser A, 3ser C, 3ses A, 3ses C, 3set A, 3set C, 3seu A, 3sev A, 3sev C, 3sev E, 3sew A, 3sex A, 3sex C, 3sey A, 3sey C, 3sey E, 3vd8 A, 3woa A, 4giz A, 4giz B, 4jbz A, 4jbz B, 4jbz C, 4khz E, 4ki0 E, 4kyc A, 4kyd A, 4kyd B, 4kye A, 4mbp A, 4my2 A, 4rg5 A, 4rg5 B, 4wgi A, 4wjv E, 4wjv F, 4wjv G, 4wjv H, 4wrn A, 4wrn B, 4wvg A, 4xhs A, 4xhs B, 4xr8 A, 4xr8 B, 4ys9 B, 5b3w A, 5b3w B, 5b3x A, 5b3y A, 5b3z A, 5b3z B, 5b3z C, 5b3z D, 5bjz A, 5bjz B, 5bk2 A, 5bk2 B, 5bmy A, 5c7r A, 5c7r B, 5e24 A, 5e24 C, 5e7u A, 5i69 A, 5ii4 A, 5jj4 A, 5jj4 B, 5jj4 C, 5jon A, 5jon B, 5lof A, 5mm3 A, 5mm3 B, 5tib A, 5tib B, 5tj2 A, 5tj2 B, 5tj2 C, 5tj2 D, 5tj4 A, 5tj4 B, 5tj4 C, 5tj4 D, 5tj4 E, 5tj4 F, 5tj4 G, 5tj4 H, 5tj4 I, 5tj4 J, 5zca A, 6dks D, 6dks H, 6eqz A, 6eqz B, 6eqz D, 6eqz G, 6gfj A, 6gfj B, 6gfj C, 6gfj D, 6lf3 A, 6lf3 B, 6lf3 C, 6lf3 D, 6lf3 E, 6lf3 F, 6m4w A, 6m4w B, 6m4w C, 6n84 A, 6n85 M, 6ob5 A, 6ob5 B, 6qug A, 6qug B, 6qug C, 6qug D, 6qug E, 6qug F, 6qug G, 6qug H, 6qug I, 6qug J, 6qug K, 6qug L, 6siv A, 6sja A, 6sjv A, 6sqc A, 6tzc A, 6usm A, 6wgz A, 6xdj A, 6xdj B, 6xdj C, 6xdj D, 6zis A, 7bg0 A, 7bg0 B, 7bg0 D, 7bg0 E, 7jij M, 7jtr A, 7jtr C, 7jtr E, 7jtr G, 7kd5 A, 7mk7 A, 7mk7 B, 7xmn A, 8g3s A, 8g3t A, 8g3u A, 8g3w A, 8g3x A, 8g3y A, 8r2o A, 8r2o B, 8y20 A, 9eko A, 9gek A, 9pq5 A, 9pq6 A, 9pq7 A, 9pw7 A, 9uyy A, 9uyz A, 9uz0 A, 9uz1 A, 9uz2 A, 9uz3 A, 9uz4 A, 9uz5 A, 1fqc A, 1fqd A, 1lls A, 3hpi A, 3hpi B, 3lc8 A, 3lc8 B, 3vfj A, 5cbn B, 6cxs C, 6cxs D, 6m4v A, 6m4v C, 7mq6 A, 7mq7 A, 8e0p A, 8e0p B, 8e0p C, 8e0p D, 9pqp A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Laut Titel beladen UND offen: 1ez9 A, 1ez9 B, 1fqa A, 1fqb A, 1jw5 A, 9kp4 A, 9kp4 B, 9kp4 C, 9kp4 D. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 65 leere Ketten auf 6 gekuerzt, 247 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen. | Nummerierung geradegezogen: 1ez9 B -1000, 8c8f A -1. Vielfache von 1000 sind eine Konvention, kein anderes Molekuel; belegt ueber die Restnamen an den gemeinsamen Positionen. | Wegen unvereinbarer Restbereiche NICHT in der Config: 9kp4 A. Der gemeinsame Bereich war sonst leer oder zu klein -- bei getrennten Domaenen unter einer Accession bleibt die groessere Gruppe stehen, die andere braucht eine eigene Config.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -48,7 +48,8 @@
     "1ez9 B": {
       "datei": "1ez9.cif",
       "kette": "B",
-      "zustand": "glc_offen"
+      "zustand": "glc_offen",
+      "versatz": -1000
     },
     "1fqa A": {
       "datei": "1fqa.cif",
@@ -93,17 +94,13 @@
     "8c8f A": {
       "datei": "8c8f.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "frei_unklar",
+      "versatz": -1
     },
     "9clc A": {
       "datei": "9clc.cif",
       "kette": "A",
       "zustand": "frei_unklar"
-    },
-    "9kp4 A": {
-      "datei": "9kp4.cif",
-      "kette": "A",
-      "zustand": "glc_offen"
     },
     "9pql A": {
       "datei": "9pql.cif",
@@ -118,14 +115,13 @@
   },
   "referenz": "8c8f A",
   "holo": [
-    "1a7l A",
-    "1a7l B",
-    "1a7l C",
-    "1anf A",
-    "1dmb A",
-    "1iud A",
+    "1jvy A",
     "1jvx A",
-    "1jvy A"
+    "1iud A",
+    "1a7l A",
+    "1a7l C",
+    "1a7l B",
+    "1anf A"
   ],
   "null": [
     "8c8f A",
@@ -138,8 +134,7 @@
     "1ez9 B",
     "1fqa A",
     "1fqb A",
-    "1jw5 A",
-    "9kp4 A"
+    "1jw5 A"
   ],
   "ligand": "GLC",
   "ligand_oligo": null,

@@ -8,7 +8,7 @@ Modus: composite   Referenz: 8c8f A
 1anf A       glc_unklar   1-370 (370 CA)  HET: GLC*23
 1dmb A       glc_unklar   1-370 (370 CA)  HET: GLC*77
 1ez9 A       glc_offen    1-370 (370 CA)  HET: GLC*66, GLO*24
-1ez9 B       glc_offen    1001-1370 (370 CA)  HET: GLC*66, GLO*24
+1ez9 B       glc_offen    1-370 (370 CA)  HET: GLC*66, GLO*24  [Versatz -1000]
 1fqa A       glc_offen    1-370 (370 CA)  HET: GLC*33, SOR*12
 1fqb A       glc_offen    1-370 (370 CA)  HET: GLC*22, SOR*12
 1iud A       glc_unklar   4-370 (364 CA)  HET: GLC*23
@@ -17,7 +17,136 @@ Modus: composite   Referenz: 8c8f A
 1jw5 A       glc_offen    1-370 (370 CA)  HET: GLC*23
 3kjt A       frei_unklar  1-370 (370 CA)  HET: -
 5m13 A       frei_unklar  1-366 (366 CA)  HET: EDO*28
-5m14 A       frei_unklar  1-366 (366 CA)  HET: -
-8c8f A       frei_unklar  2-371 (370 CA)  HET: PEG*7
+8c8f A       frei_unklar  1-370 (370 CA)  HET: PEG*7  [Versatz -1]
 9clc A       frei_unklar  1-370 (369 CA)  HET: A1AWS*25, CD*3, EDO*110, NA*6, PEG*68, PGE*24
-9cld A       frei_unklar  0-370 (371 CA)  HET: CD*4, EDO*40, NA*6, PEG*102, PGE*48
+9pql A       frei_unklar  1-370 (369 CA)  HET: 4FW*15, CD*4, EDO*16, NA*4, PEG*7, PGE*10
+9pqn A       frei_unklar  1-370 (369 CA)  HET: A1AWS*25, CD*9, EDO*40, NA*5, PEG*34
+
+gemeinsame Reste: 354  (4-365)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+1jvy A       glc_unklar       2.08    16.38
+1jvx A       glc_unklar       2.00    16.37
+1iud A       glc_unklar       1.71    13.54
+1a7l A       glc_unklar       1.70    12.99
+1a7l C       glc_unklar       1.68    12.83
+1a7l B       glc_unklar       1.66    13.10
+1anf A       glc_unklar       1.56    12.50
+1jw5 A       glc_offen        0.47     4.83
+1ez9 A       glc_offen        0.36     5.80
+5m13 A       frei_unklar      0.35     5.21
+1dmb A       glc_unklar       0.34     5.25
+1ez9 B       glc_offen        0.29     4.76
+9pql A       frei_unklar      0.26     4.84
+3kjt A       frei_unklar      0.22     3.49
+9clc A       frei_unklar      0.21     2.93
+1fqb A       glc_offen        0.21     5.11
+1fqa A       glc_offen        0.21     4.78
+9pqn A       frei_unklar      0.19     2.36
+8c8f A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 14.7
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 8c8f A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          372 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.314   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.07   ab Rest 182
+  Nettoladung pH 7 -6.3   (-0.0170 je Rest)
+  pI               5.07 (EMBOSS)   5.31 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.6 %
+  hydrophob        43.8 %   laengste Folge 6
+  geladen D/E/K/R  25.0 %
+  Cysteine         2
+  max KD N-Term    +0.32   15er-Fenster ab Rest 8
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode GLC (548x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Konstruktlaenge weicht ueber 15 % von 370
+                   Resten ab (haeufigste Laenge unter 435 (UniProt 396 +
+                   Tag-Spielraum) -- was darueber liegt, ist Fusion),
+                   deshalb NICHT in der Config: 1hsj A (487 Reste), 1hsj
+                   B (487 Reste), 1mg1 A (450 Reste), 1r6z A (509 Reste),
+                   1r6z P (509 Reste), 1r6z Z (509 Reste), 1y4c A (494
+                   Reste), 21dh A (487 Reste), 21dh B (487 Reste), 21dh C
+                   (487 Reste), 21dh D (487 Reste), 21dh E (487 Reste)
+                   ... und 458 weitere. Verkuerzte Konstrukte und
+                   Fusionen schneiden die gemeinsamen Reste fuer alle
+                   anderen mit weg (Regel 2). Mit einem ANDEREN
+                   Nicht-Puffer-Liganden beladen: 1fqc A GLC*2, 1fqd A
+                   GLC*2, 1lls A XE, 3hpi A FRU*2, 3hpi B FRU*2, 3lc8 A
+                   PG4, 3lc8 B PG4, 3vfj A CAC,GCS,MAN,NAG,T55, 5cbn B
+                   EYC, 6cxs C FJV, 6cxs D FJV, 6m4v A RAP, 6m4v C RAP,
+                   7mq6 A BGC*2, 7mq7 A BGC*2, 8e0p A BGC*2,NAG,PLM, 8e0p
+                   B BGC*2,NAG, 8e0p C BGC*2,DMX,NAG,PLM, 8e0p D
+                   BGC*2,DMX,NAG, 9pqp A PG4. Nach Regel 3 nicht in null
+                   -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand
+                   entscheiden: Analytvariante (holo) oder Fremdstoff
+                   (ganz raus). Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 1a7l A, 1a7l B, 1a7l C, 1anf A, 1dmb A, 1iud
+                   A, 1jvx A, 1jvy A, 1lax A, 1lax C, 1mdp 1, 1mdp 2,
+                   1mdq A, 1mpd A, 1n3w A, 1nl5 A, 1nmu A, 1nmu C, 1t0k
+                   A, 1ytv A, 1ytv B, 21ok A, 21om A, 21oo A, 2ok2 A,
+                   2ok2 B, 2r6g E, 2xz3 A, 3g7v A, 3g7v B, 3g7v C, 3g7v
+                   D, 3g7w A, 3hst A, 3hst C, 3lbs A, 3lbs B, 3mbp A,
+                   3pgf A, 3puv E, 3puw E, 3pux E, 3puy E, 3puz E, 3pv0
+                   E, 3q25 A, 3q26 A, 3q27 A, 3q28 A, 3q29 A, 3q29 C,
+                   3rlf E, 3rum A, 3ser A, 3ser C, 3ses A, 3ses C, 3set
+                   A, 3set C, 3seu A, 3sev A, 3sev C, 3sev E, 3sew A,
+                   3sex A, 3sex C, 3sey A, 3sey C, 3sey E, 3vd8 A, 3woa
+                   A, 4giz A, 4giz B, 4jbz A, 4jbz B, 4jbz C, 4khz E,
+                   4ki0 E, 4kyc A, 4kyd A, 4kyd B, 4kye A, 4mbp A, 4my2
+                   A, 4rg5 A, 4rg5 B, 4wgi A, 4wjv E, 4wjv F, 4wjv G,
+                   4wjv H, 4wrn A, 4wrn B, 4wvg A, 4xhs A, 4xhs B, 4xr8
+                   A, 4xr8 B, 4ys9 B, 5b3w A, 5b3w B, 5b3x A, 5b3y A,
+                   5b3z A, 5b3z B, 5b3z C, 5b3z D, 5bjz A, 5bjz B, 5bk2
+                   A, 5bk2 B, 5bmy A, 5c7r A, 5c7r B, 5e24 A, 5e24 C,
+                   5e7u A, 5i69 A, 5ii4 A, 5jj4 A, 5jj4 B, 5jj4 C, 5jon
+                   A, 5jon B, 5lof A, 5mm3 A, 5mm3 B, 5tib A, 5tib B,
+                   5tj2 A, 5tj2 B, 5tj2 C, 5tj2 D, 5tj4 A, 5tj4 B, 5tj4
+                   C, 5tj4 D, 5tj4 E, 5tj4 F, 5tj4 G, 5tj4 H, 5tj4 I,
+                   5tj4 J, 5zca A, 6dks D, 6dks H, 6eqz A, 6eqz B, 6eqz
+                   D, 6eqz G, 6gfj A, 6gfj B, 6gfj C, 6gfj D, 6lf3 A,
+                   6lf3 B, 6lf3 C, 6lf3 D, 6lf3 E, 6lf3 F, 6m4w A, 6m4w
+                   B, 6m4w C, 6n84 A, 6n85 M, 6ob5 A, 6ob5 B, 6qug A,
+                   6qug B, 6qug C, 6qug D, 6qug E, 6qug F, 6qug G, 6qug
+                   H, 6qug I, 6qug J, 6qug K, 6qug L, 6siv A, 6sja A,
+                   6sjv A, 6sqc A, 6tzc A, 6usm A, 6wgz A, 6xdj A, 6xdj
+                   B, 6xdj C, 6xdj D, 6zis A, 7bg0 A, 7bg0 B, 7bg0 D,
+                   7bg0 E, 7jij M, 7jtr A, 7jtr C, 7jtr E, 7jtr G, 7kd5
+                   A, 7mk7 A, 7mk7 B, 7xmn A, 8g3s A, 8g3t A, 8g3u A,
+                   8g3w A, 8g3x A, 8g3y A, 8r2o A, 8r2o B, 8y20 A, 9eko
+                   A, 9gek A, 9pq5 A, 9pq6 A, 9pq7 A, 9pw7 A, 9uyy A,
+                   9uyz A, 9uz0 A, 9uz1 A, 9uz2 A, 9uz3 A, 9uz4 A, 9uz5
+                   A, 1fqc A, 1fqd A, 1lls A, 3hpi A, 3hpi B, 3lc8 A,
+                   3lc8 B, 3vfj A, 5cbn B, 6cxs C, 6cxs D, 6m4v A, 6m4v
+                   C, 7mq6 A, 7mq7 A, 8e0p A, 8e0p B, 8e0p C, 8e0p D,
+                   9pqp A. Von Hand entscheiden: geschlossen -> holo,
+                   offen -> null (Regel 6). Laut Titel beladen UND offen:
+                   1ez9 A, 1ez9 B, 1fqa A, 1fqb A, 1jw5 A, 9kp4 A, 9kp4
+                   B, 9kp4 C, 9kp4 D. Nach Regel 6 in null gesetzt, nicht
+                   in holo -- das ist die wertvollste Kontrolle. Titel
+                   gegenpruefen. Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das). Siebfassung: 65 leere Ketten
+                   auf 6 gekuerzt, 247 beladene Ketten auf 8 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

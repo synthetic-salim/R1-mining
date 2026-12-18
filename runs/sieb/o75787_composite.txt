@@ -1,4 +1,4 @@
-=== O75787 / GLC (Vorschlag aus config_bauen.py) ===
+=== o75787 / GLC (Vorschlag aus config_bauen.py) ===
 Modus: composite   Referenz: 3lc8 A
 
 --- Inventur ---
@@ -93,6 +93,6 @@ Einzelreste (verworfen): 372
                    Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
                    beladenen Ketten. Nach dem ersten Lauf aus der
                    DDM-Rangfolge neu setzen (durchlauf.py tut das). null
-                   hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0
-                   beladen-offene Ketten -- zweite Sorte ist die
-                   Regel-6-Kontrolle
+                   hat nur 2 Ketten, Regel 4 will 3. nur 2
+                   Kontrollkette(n) und unter 3 beladene -- S/N nicht
+                   lesbar (Regel 4).

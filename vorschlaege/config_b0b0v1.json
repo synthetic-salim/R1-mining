@@ -1,6 +1,6 @@
 {
   "name": "B0B0V1 / AC1*2 (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3jzj A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3k00 A GLC, 3k02 A TXT. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3jzj A, 3k00 A, 3k02 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3jzj A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3k00 A GLC, 3k02 A TXT. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3jzj A, 3k00 A, 3k02 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/B0B0V1_coords",
@@ -18,12 +18,12 @@
     "3jzj A": {
       "datei": "3jzj.cif",
       "kette": "A",
-      "zustand": "ac1*2_unklar"
+      "zustand": "ac1_unklar"
     },
     "3k00 A": {
       "datei": "3k00.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "glc_unklar"
     },
     "3k01 A": {
       "datei": "3k01.cif",
@@ -33,23 +33,25 @@
     "3k02 A": {
       "datei": "3k02.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "txt_unklar"
     }
   },
   "referenz": "3k01 A",
   "holo": [
-    "3jzj A"
+    "3jzj A",
+    "3k00 A",
+    "3k02 A"
   ],
   "null": [
-    "3k01 A",
+    "3jzj A",
     "3k00 A",
     "3k02 A"
   ],
   "ligand": "AC1",
+  "ligand_oligo": "AC1*2",
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,
   "linker_radius": 9.0,
-  "patch_min": 3,
-  "ligand_oligo": "AC1*2"
+  "patch_min": 3
 }

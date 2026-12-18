@@ -50,6 +50,7 @@ config_g4fgn8.json	1.68		18	883	33.0	Patch verkettet, Flaeche ungueltig
 config_q9jpg4.json	1.62		11	568	22.9	
 config_q9i6j0.json	1.61	12.6	11	536	19.9	
 config_q50964.json	1.59	16.8	0	0		
+config_q9kr64.json	1.54	7.2	14	778	23.2	
 config_q9x0v3.json	1.53	1.8	20	1324	35.1	Patch verkettet, Flaeche ungueltig
 config_q27gr2.json	1.48	14.5	11	586	25.6	
 config_q63226.json	1.48	5.0	11	591	20.6	
@@ -58,10 +59,13 @@ config_a9cgi0.json	1.37	2.0	6	267	11.8
 config_q9al82.json	1.37	10.7	0	0		
 config_p28635.json	1.34		11	526	19.8	
 config_q9ajf5.json	1.32	3.1	3	325	9.6	
+config_p44542.json	1.29	5.9	14	769	23.8	
 config_b0b0v1.json	1.27	1.7	8	528	14.2	
+config_a8ar30.json	1.19	119.5	15	949	25.4	
 config_h7brj8.json	1.16	0.5	8	434	17.7	
 config_p35755.json	1.14	2.4	0	0		
 config_q9x0v0.json	1.13	11.1	13	861	27.2	Patch verkettet, Flaeche ungueltig
+config_e1vbk1.json	1.12	6.8	6	360	18.8	
 config_q9vdh5.json	1.08	2.8	0	0		
 config_a9cga5.json	1.06	12.2	6	435	21.8	
 config_x5dvd1.json	1.02	2.3	9	610	21.2	
@@ -82,6 +86,7 @@ config_p06614.json	0.57	3.0	0	0
 config_p45741.json	0.54	2.2	0	0		
 config_q0pbl7.json	0.50	7.2	3	91	9.5	
 config_q8gca8.json	0.50	3.7	0	0		
+config_o83923.json	0.49	1.6	0	0		
 config_q5shv2.json	0.46	2.5	0	0		
 config_p39086.json	0.45	3.8	0	0		
 config_q2yp76.json	0.45	6.0	0	0		
@@ -122,6 +127,8 @@ config_a0abf7pg02.json	0.24	2.5	0	0
 config_p60757.json	0.24		0	0		
 config_q12879.json	0.24	2.1	0	0		
 config_q55460.json	0.24	2.7	0	0		
+config_q122c7.json	0.24		0	0		
+config_q315g1.json	0.23	2.1	0	0		
 config_o30142.json	0.22		0	0		
 config_q7d447.json	0.22	0.9	0	0		
 config_d2v4z5.json	0.21	2.3	0	0		
@@ -136,31 +143,41 @@ config_q72jg5.json	0.19	2.3	0	0
 config_o77811.json	0.18	0.6	0	0		
 config_q7bmq8.json	0.18	2.2	0	0		
 config_q9r1m7.json	0.18	0.6	0	0		
+config_a3t0d1.json	0.18	1.3	0	0		
+config_q0b2f6.json	0.18		0	0		
 config_a8w790.json	0.17	1.3	0	0		
 config_q10z45.json	0.17	2.5	0	0		
 config_q119i9.json	0.17	2.0	0	0		
 config_q2g1e9.json	0.17	2.5	0	0		
 config_q72kx2.json	0.17	2.0	0	0		
+config_a3qcw5.json	0.17	2.1	0	0		
+config_q1qun2.json	0.16	1.2	0	0		
 config_d0vwx8.json	0.14	1.7	0	0		
+config_q1qzr9.json	0.14	1.4	0	0		
 config_q92wc8.json	0.13		0	0		
 config_a0a0h2uxx1.json	0.12	1.4	0	0		
 config_q4k376.json	0.12	1.2	0	0		
 config_c3k8k1.json	0.11	1.2	0	0		
+config_a1wpv4.json	0.11		0	0		
 config_q5si12.json	0.08		0	0		
 config_q7vxw9.json	0.08	0.1	0	0		
 config_q8krb4.json	0.08	0.9	0	0		
 config_p73797.json	0.07	0.7	0	0		
 config_q03445.json	0.07		0	0		
-config_o60895.json	0.00		0	0		holo leer -- Report stammt aus einer aelteren Config
-config_q9htl4.json	0.00		0	0		holo leer -- Report stammt aus einer aelteren Config
-config_p02788.json	0.00		0	0		
-config_p0acq4.json	0.00		0	0		
-config_p0aex9.json	0.00		0	0		
-config_p19491.json	0.00		0	0		
-config_p42260.json	0.00		0	0		
-config_p42264.json	0.00		0	0		
-config_q00959.json	0.00		0	0		
-config_q837s0.json	0.00		0	0		
-config_q9ces5.json	0.00		0	0		
+config_q128m1.json	0.07		0	0		
+config_q16bc9.json	0.06		0	0		
+config_q5lsj5.json	0.05	1.1	0	0		
+config_o60895.json	0.00		0	0		holo leer
+config_p02788.json	0.00		0	0		Lauf fehlgeschlagen
+config_p0acq4.json	0.00		0	0		Lauf fehlgeschlagen
+config_p0aex9.json	0.00		0	0		Lauf fehlgeschlagen
+config_p19491.json	0.00		0	0		Lauf fehlgeschlagen
+config_p42260.json	0.00		0	0		Lauf fehlgeschlagen
+config_p42264.json	0.00		0	0		Lauf fehlgeschlagen
 config_p59213.json	0.00		0	0		holo leer
+config_q00959.json	0.00		0	0		Lauf fehlgeschlagen
 config_q7dau8.json	0.00		0	0		holo leer
+config_q837s0.json	0.00		0	0		Lauf fehlgeschlagen
+config_q9ces5.json	0.00		0	0		Lauf fehlgeschlagen
+config_q9htl4.json	0.00		0	0		holo leer
+config_q5sk82.json	0.00		0	0		Lauf fehlgeschlagen

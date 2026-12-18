@@ -58,8 +58,13 @@
   },
   "referenz": "3epe A",
   "holo": [
+    "3epe A",
+    "3epe B",
     "3fas A",
     "3fas B",
+    "3kei A",
+    "3kei B",
+    "3en3 A",
     "3fat A"
   ],
   "null": [
@@ -73,6 +78,7 @@
     "3fat A"
   ],
   "ligand": "GLU",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

@@ -58,9 +58,14 @@
   },
   "referenz": "3dln A",
   "holo": [
-    "3m3k E",
+    "3dln A",
+    "3dp4 A",
+    "3lsw A",
+    "3lsx A",
+    "3m3f A",
+    "3m3k A",
     "3m3k C",
-    "3m3k A"
+    "3m3k E"
   ],
   "null": [
     "3dln A",
@@ -73,6 +78,7 @@
     "3m3k E"
   ],
   "ligand": "NAG",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

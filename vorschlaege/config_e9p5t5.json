@@ -1,6 +1,6 @@
 {
   "name": "E9P5T5 / GLU (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4io2 A, 4io2 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 10 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4io3 A ASP, 4io3 B ASP, 4io4 A SER, 4io4 B SER, 4io5 A ALA, 4io5 B ALA, 4io6 A MET, 4io6 B MET, 4io7 A PHE, 4io7 B PHE. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4io2 A, 4io2 B, 4io3 A, 4io3 B, 4io4 A, 4io4 B, 4io5 A, 4io5 B, 4io6 A, 4io6 B, 4io7 A, 4io7 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4io2 A, 4io2 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 10 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4io3 A ASP, 4io3 B ASP, 4io4 A SER, 4io4 B SER, 4io5 A ALA, 4io5 B ALA, 4io6 A MET, 4io6 B MET, 4io7 A PHE, 4io7 B PHE. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4io2 A, 4io2 B, 4io3 A, 4io3 B, 4io4 A, 4io4 B, 4io5 A, 4io5 B, 4io6 A, 4io6 B, 4io7 A, 4io7 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/E9P5T5_coords",
@@ -28,48 +28,57 @@
     "4io3 A": {
       "datei": "4io3.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "asp_unklar"
     },
     "4io3 B": {
       "datei": "4io3.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "asp_unklar"
+    },
+    "4io4 A": {
+      "datei": "4io4.cif",
+      "kette": "A",
+      "zustand": "ser_unklar"
+    },
+    "4io4 B": {
+      "datei": "4io4.cif",
+      "kette": "B",
+      "zustand": "ser_unklar"
     },
     "4io5 A": {
       "datei": "4io5.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "ala_unklar"
     },
     "4io5 B": {
       "datei": "4io5.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
-    },
-    "4io6 A": {
-      "datei": "4io6.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "4io6 B": {
-      "datei": "4io6.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "ala_unklar"
     }
   },
-  "referenz": "4io6 A",
+  "referenz": "4io2 A",
   "holo": [
     "4io2 A",
-    "4io2 B"
-  ],
-  "null": [
-    "4io6 A",
-    "4io6 B",
+    "4io2 B",
     "4io3 A",
     "4io3 B",
+    "4io4 A",
+    "4io4 B",
+    "4io5 A",
+    "4io5 B"
+  ],
+  "null": [
+    "4io2 A",
+    "4io2 B",
+    "4io3 A",
+    "4io3 B",
+    "4io4 A",
+    "4io4 B",
     "4io5 A",
     "4io5 B"
   ],
   "ligand": "GLU",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

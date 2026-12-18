@@ -1,0 +1,42 @@
+{
+  "name": "Q122C7 / 173 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4mnc A, 4mni A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer eine Nullverteilung.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode 173 (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4mnc A, 4mni A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer eine Nullverteilung."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q122C7_coords",
+  "ausgabe": "runs/sieb/q122c7_composite.txt",
+  "strukturen": {
+    "4mnc A": {
+      "datei": "4mnc.cif",
+      "kette": "A",
+      "zustand": "173_unklar"
+    },
+    "4mni A": {
+      "datei": "4mni.cif",
+      "kette": "A",
+      "zustand": "173_unklar"
+    }
+  },
+  "referenz": "4mnc A",
+  "holo": [
+    "4mnc A",
+    "4mni A"
+  ],
+  "null": [],
+  "ligand": "173",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

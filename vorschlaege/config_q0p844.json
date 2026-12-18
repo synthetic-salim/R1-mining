@@ -1,6 +1,6 @@
 {
   "name": "Q0P844 / HIS (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4oeu A, 4oeu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4oev A OXL, 4oev B OXL. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4oeu A, 4oeu B, 4oev A, 4oev B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4oeu A, 4oeu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4oev A OXL, 4oev B OXL. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4oeu A, 4oeu B, 4oev A, 4oev B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q0P844_coords",
@@ -38,26 +38,29 @@
     "4oev A": {
       "datei": "4oev.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "oxl_unklar"
     },
     "4oev B": {
       "datei": "4oev.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "oxl_unklar"
     }
   },
-  "referenz": "4oev A",
+  "referenz": "4oet A",
   "holo": [
     "4oeu A",
-    "4oeu B"
+    "4oeu B",
+    "4oev A",
+    "4oev B"
   ],
   "null": [
+    "4oeu A",
+    "4oeu B",
     "4oev A",
-    "4oev B",
-    "4oet A",
-    "4oet B"
+    "4oev B"
   ],
   "ligand": "HIS",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

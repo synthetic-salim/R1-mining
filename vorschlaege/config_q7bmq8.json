@@ -1,15 +1,15 @@
 {
   "name": "Q7BMQ8 / MET (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3gxa A, 3gxa B, 3gxa C, 3gxa D, 3gxa E, 3gxa F, 3ir1 A, 3ir1 B, 3ir1 C, 3ir1 D, 3ir1 E, 3ir1 F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 6dzx A MED, 6dzx B MED, 6dzx C MED, 6dzx D MED, 6dzx E MED, 6dzx F MED. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3gxa A, 3gxa B, 3gxa C, 3gxa D, 3gxa E, 3gxa F, 3ir1 A, 3ir1 B, 3ir1 C, 3ir1 D, 3ir1 E, 3ir1 F, 6oja A, 6oja B, 6oja C, 6oja D, 6oja E, 6oja F, 6dzx A, 6dzx B, 6dzx C, 6dzx D, 6dzx E, 6dzx F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 24 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
-    "analyt": "Ligandencode MET (12x in den Ketten)",
+    "analyt": "Ligandencode MET (18x in den Ketten)",
     "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3gxa A, 3gxa B, 3gxa C, 3gxa D, 3gxa E, 3gxa F, 3ir1 A, 3ir1 B, 3ir1 C, 3ir1 D, 3ir1 E, 3ir1 F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 6dzx A MED, 6dzx B MED, 6dzx C MED, 6dzx D MED, 6dzx E MED, 6dzx F MED. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3gxa A, 3gxa B, 3gxa C, 3gxa D, 3gxa E, 3gxa F, 3ir1 A, 3ir1 B, 3ir1 C, 3ir1 D, 3ir1 E, 3ir1 F, 6oja A, 6oja B, 6oja C, 6oja D, 6oja E, 6oja F, 6dzx A, 6dzx B, 6dzx C, 6dzx D, 6dzx E, 6dzx F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 24 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q7BMQ8_coords",
@@ -54,9 +54,14 @@
       "datei": "3ir1.cif",
       "kette": "B",
       "zustand": "met_unklar"
+    },
+    "6cva A": {
+      "datei": "6cva.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
     }
   },
-  "referenz": "3gxa A",
+  "referenz": "6cva A",
   "holo": [
     "3gxa A",
     "3gxa B",
@@ -78,6 +83,7 @@
     "3ir1 B"
   ],
   "ligand": "MET",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

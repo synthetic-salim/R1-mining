@@ -43,7 +43,9 @@
   },
   "referenz": "1ovt A",
   "holo": [
-    "1aiv A"
+    "1aiv A",
+    "1n04 A",
+    "2d3i A"
   ],
   "null": [
     "1aiv A",
@@ -51,6 +53,7 @@
     "2d3i A"
   ],
   "ligand": "NAG",
+  "ligand_oligo": "NAG*2",
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

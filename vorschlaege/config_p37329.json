@@ -1,6 +1,6 @@
 {
   "name": "P37329 / REO (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3axf A, 3axf B, 3axf C, 3r26 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1amf A MOO, 1wod A WO4, 4xxu A CQ4, 4xxu B CQ4. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3axf A, 3axf B, 3axf C, 3r26 A, 1amf A, 1wod A, 4xxu A, 4xxu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3axf A, 3axf B, 3axf C, 3r26 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1amf A MOO, 1wod A WO4, 4xxu A CQ4, 4xxu B CQ4. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3axf A, 3axf B, 3axf C, 3r26 A, 1amf A, 1wod A, 4xxu A, 4xxu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P37329_coords",
@@ -18,12 +18,12 @@
     "1amf A": {
       "datei": "1amf.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "moo_unklar"
     },
     "1wod A": {
       "datei": "1wod.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "wo4_unklar"
     },
     "3axf A": {
       "datei": "3axf.cif",
@@ -48,28 +48,37 @@
     "4xxu A": {
       "datei": "4xxu.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "cq4_unklar"
     },
     "4xxu B": {
       "datei": "4xxu.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "cq4_unklar"
     }
   },
-  "referenz": "4xxu A",
+  "referenz": "3axf A",
   "holo": [
     "3axf A",
     "3axf B",
     "3axf C",
-    "3r26 A"
+    "3r26 A",
+    "1amf A",
+    "1wod A",
+    "4xxu A",
+    "4xxu B"
   ],
   "null": [
-    "4xxu A",
-    "4xxu B",
+    "3axf A",
+    "3axf B",
+    "3axf C",
+    "3r26 A",
     "1amf A",
-    "1wod A"
+    "1wod A",
+    "4xxu A",
+    "4xxu B"
   ],
   "ligand": "REO",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

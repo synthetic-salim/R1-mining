@@ -1,6 +1,6 @@
 {
   "name": "Q62645 / ASP (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3oek A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3oel A DGL, 3oem A OEM, 3oen A GLU, 4jwy A 1N4. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3oek A, 3oel A, 3oem A, 3oen A, 4jwy A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3oek A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3oel A DGL, 3oem A OEM, 3oen A GLU, 4jwy A 1N4. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3oek A, 3oel A, 3oem A, 3oen A, 4jwy A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q62645_coords",
@@ -23,35 +23,41 @@
     "3oel A": {
       "datei": "3oel.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "dgl_unklar"
     },
     "3oem A": {
       "datei": "3oem.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "oem_unklar"
     },
     "3oen A": {
       "datei": "3oen.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "glu_unklar"
     },
     "4jwy A": {
       "datei": "4jwy.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "1n4_unklar"
     }
   },
-  "referenz": "3oen A",
+  "referenz": "3oek A",
   "holo": [
-    "3oek A"
-  ],
-  "null": [
-    "3oen A",
+    "3oek A",
     "3oel A",
     "3oem A",
+    "3oen A",
+    "4jwy A"
+  ],
+  "null": [
+    "3oek A",
+    "3oel A",
+    "3oem A",
+    "3oen A",
     "4jwy A"
   ],
   "ligand": "ASP",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

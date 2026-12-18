@@ -1,6 +1,6 @@
 {
   "name": "Q9HXN1 / CYS (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4oyv A LEU, 4oz9 A ILE, 4p0g A AMU*2,BLG, 5aa3 A GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4owd A, 4oyv A, 4oz9 A, 4p0g A, 5aa3 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 22 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4oxv A VAL, 4oyv A LEU, 4oz9 A ILE, 4p0g A AMU*2,BLG, 5aa3 A GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4owd A, 4oxv A, 4oyv A, 4oz9 A, 4p0g A, 5aa3 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 22 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4oyv A LEU, 4oz9 A ILE, 4p0g A AMU*2,BLG, 5aa3 A GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4owd A, 4oyv A, 4oz9 A, 4p0g A, 5aa3 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 22 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4oxv A VAL, 4oyv A LEU, 4oz9 A ILE, 4p0g A AMU*2,BLG, 5aa3 A GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4owd A, 4oxv A, 4oyv A, 4oz9 A, 4p0g A, 5aa3 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 22 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q9HXN1_coords",
@@ -19,6 +19,11 @@
       "datei": "4owd.cif",
       "kette": "A",
       "zustand": "cys_unklar"
+    },
+    "4oxv A": {
+      "datei": "4oxv.cif",
+      "kette": "A",
+      "zustand": "val_unklar"
     },
     "4oyv A": {
       "datei": "4oyv.cif",
@@ -74,9 +79,11 @@
   "referenz": "5a5x A",
   "holo": [
     "4owd A",
-    "4p0g A",
+    "4oxv A",
+    "4oyv A",
     "4oz9 A",
-    "4oyv A"
+    "4p0g A",
+    "5aa3 A"
   ],
   "null": [
     "5a5x A",
@@ -87,6 +94,7 @@
     "5aa2 C"
   ],
   "ligand": "CYS",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

@@ -1,6 +1,6 @@
 {
   "name": "X5DVD1 / G6P (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6lkg A, 6lkg C, 6lkh A, 6lkh B, 6lkk A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 6lki A MLA, 6lkj A BGP, 6lkl A MLA, 6lkl B MLA. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 6lkg A, 6lkg C, 6lkh A, 6lkh B, 6lkk A, 6lki A, 6lkj A, 6lkl A, 6lkl B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6lkg A, 6lkg C, 6lkh A, 6lkh B, 6lkk A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 6lki A MLA, 6lkj A BGP, 6lkl A MLA, 6lkl B MLA. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 6lkg A, 6lkg C, 6lkh A, 6lkh B, 6lkk A, 6lki A, 6lkj A, 6lkl A, 6lkl B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/X5DVD1_coords",
@@ -38,12 +38,12 @@
     "6lki A": {
       "datei": "6lki.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "mla_unklar"
     },
     "6lkj A": {
       "datei": "6lkj.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "bgp_unklar"
     },
     "6lkk A": {
       "datei": "6lkk.cif",
@@ -53,29 +53,32 @@
     "6lkl A": {
       "datei": "6lkl.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "6lkl B": {
-      "datei": "6lkl.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "mla_unklar"
     }
   },
-  "referenz": "6lki A",
+  "referenz": "6lkg A",
   "holo": [
     "6lkg A",
     "6lkg C",
     "6lkh A",
     "6lkh B",
-    "6lkk A"
-  ],
-  "null": [
+    "6lkk A",
     "6lki A",
     "6lkj A",
-    "6lkl A",
-    "6lkl B"
+    "6lkl A"
+  ],
+  "null": [
+    "6lkg A",
+    "6lkg C",
+    "6lkh A",
+    "6lkh B",
+    "6lkk A",
+    "6lki A",
+    "6lkj A",
+    "6lkl A"
   ],
   "ligand": "G6P",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

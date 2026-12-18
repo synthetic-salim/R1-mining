@@ -1,6 +1,6 @@
 {
   "name": "A9CGI0 / BGC*2 (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4qrz A, 4qsc A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4qsd A FRU*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4qrz A, 4qsc A, 4qsd A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4qrz A, 4qsc A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4qsd A FRU*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4qrz A, 4qsc A, 4qsd A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/A9CGI0_coords",
@@ -18,17 +18,17 @@
     "4qrz A": {
       "datei": "4qrz.cif",
       "kette": "A",
-      "zustand": "bgc*2_unklar"
+      "zustand": "bgc_unklar"
     },
     "4qsc A": {
       "datei": "4qsc.cif",
       "kette": "A",
-      "zustand": "bgc*2_unklar"
+      "zustand": "bgc_unklar"
     },
     "4qsd A": {
       "datei": "4qsd.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "fru_unklar"
     },
     "4qse A": {
       "datei": "4qse.cif",
@@ -49,19 +49,19 @@
   "referenz": "4rjz A",
   "holo": [
     "4qrz A",
-    "4qsc A"
+    "4qsc A",
+    "4qsd A"
   ],
   "null": [
     "4rjz A",
-    "4qsd A",
     "4qse A",
     "4qse B"
   ],
   "ligand": "BGC",
+  "ligand_oligo": "BGC*2",
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,
   "linker_radius": 9.0,
-  "patch_min": 3,
-  "ligand_oligo": "BGC*2"
+  "patch_min": 3
 }

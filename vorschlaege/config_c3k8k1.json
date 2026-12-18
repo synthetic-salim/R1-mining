@@ -1,6 +1,6 @@
 {
   "name": "C3K8K1 / 8AR (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4f18 A, 4f19 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4f1u A PI, 4f1v A PI. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4f18 A, 4f19 A, 4f1u A, 4f1v A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,12 +9,17 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4f18 A, 4f19 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4f1u A PI, 4f1v A PI. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4f18 A, 4f19 A, 4f1u A, 4f1v A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/C3K8K1_coords",
   "ausgabe": "runs/sieb/c3k8k1_composite.txt",
   "strukturen": {
+    "2q9t A": {
+      "datei": "2q9t.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
     "4f18 A": {
       "datei": "4f18.cif",
       "kette": "A",
@@ -28,24 +33,29 @@
     "4f1u A": {
       "datei": "4f1u.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "pi_unklar"
     },
     "4f1v A": {
       "datei": "4f1v.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "pi_unklar"
     }
   },
-  "referenz": "4f1v A",
+  "referenz": "2q9t A",
   "holo": [
     "4f18 A",
-    "4f19 A"
+    "4f19 A",
+    "4f1u A",
+    "4f1v A"
   ],
   "null": [
-    "4f1v A",
-    "4f1u A"
+    "4f18 A",
+    "4f19 A",
+    "4f1u A",
+    "4f1v A"
   ],
   "ligand": "8AR",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

@@ -1,0 +1,65 @@
+=== A1WPV4 / EAX (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4p9k A
+
+--- Inventur ---
+4p9k A       eax_unklar   33-335 (296 CA)  HET: EAX*9, MSE*119
+4pak A       paf_unklar   33-335 (296 CA)  HET: MSE*152, PAF*21, SO4*30
+
+gemeinsame Reste: 296  (33-335)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4pak A       paf_unklar       0.11     2.48
+4p9k A       eax_unklar       0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4p9k A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          326 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.303   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.96   ab Rest 183
+  Nettoladung pH 7 +6.1   (+0.0188 je Rest)
+  pI               9.51 (EMBOSS)   8.91 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.9 %
+  hydrophob        42.0 %   laengste Folge 6
+  geladen D/E/K/R  22.4 %
+  Cysteine         0
+  max KD N-Term    +0.20   15er-Fenster ab Rest 22
+  --- ohne die ersten 21 Reste (erkannte Vektor-Motive) ---
+  Laenge           305
+  GRAVY            -0.255
+  Nettoladung pH 7 +6.7
+  pI               9.90 (EMBOSS)   9.26 (Bjellqvist)
+  Cysteine         0
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (2-7), TEV-Stelle (16-21). Die Werte oben gelten fuer das Konstrukt MIT diesen 21 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode EAX (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 4pak A PAF. Nach Regel 3 nicht in null --
+                   vorlaeufig als holo-Kandidat gefuehrt. Von Hand
+                   entscheiden: Analytvariante (holo) oder Fremdstoff
+                   (ganz raus). Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4p9k A, 4pak A. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer
+                   eine Nullverteilung.

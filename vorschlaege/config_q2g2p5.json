@@ -48,11 +48,12 @@
   },
   "referenz": "3rqt A",
   "holo": [
+    "3rqt A",
     "4ofj A",
-    "4xkr A",
-    "4xkq A",
     "4xkn A",
-    "4xkp A"
+    "4xkp A",
+    "4xkq A",
+    "4xkr A"
   ],
   "null": [
     "3rqt A",
@@ -63,6 +64,7 @@
     "4xkr A"
   ],
   "ligand": "HIS",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

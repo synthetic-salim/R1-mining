@@ -1,6 +1,6 @@
 {
   "name": "Q9WXN8 / BGC (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2o7i A, 4jsd A, 4jso A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Laut Titel beladen UND offen: 3i5o A, 3i5o B. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 2 Ketten, Regel 4 will 3. 0 ligandenfreie + 2 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2o7i A, 4jsd A, 4jso A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Laut Titel beladen UND offen: 3i5o A, 3i5o B. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2o7i A, 4jsd A, 4jso A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Laut Titel beladen UND offen: 3i5o A, 3i5o B. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 2 Ketten, Regel 4 will 3. 0 ligandenfreie + 2 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2o7i A, 4jsd A, 4jso A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Laut Titel beladen UND offen: 3i5o A, 3i5o B. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q9WXN8_coords",
@@ -43,14 +43,17 @@
   },
   "referenz": "3i5o A",
   "holo": [
-    "4jso A",
-    "4jsd A"
+    "2o7i A",
+    "4jsd A",
+    "4jso A"
   ],
   "null": [
-    "3i5o A",
-    "3i5o B"
+    "2o7i A",
+    "4jsd A",
+    "4jso A"
   ],
   "ligand": "BGC",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

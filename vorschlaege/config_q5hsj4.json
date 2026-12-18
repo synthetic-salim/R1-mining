@@ -78,6 +78,7 @@
     "4yb7 H"
   ],
   "ligand": "ATP",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

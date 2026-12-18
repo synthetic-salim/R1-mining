@@ -1,0 +1,49 @@
+{
+  "name": "Q0B2F6 / BDP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4n17 A GTR. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4n15 A, 4n17 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 1 Ketten, Regel 4 will 3. nur 1 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode BDP (1x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4n17 A GTR. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4n15 A, 4n17 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 1 Ketten, Regel 4 will 3. nur 1 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q0B2F6_coords",
+  "ausgabe": "runs/sieb/q0b2f6_composite.txt",
+  "strukturen": {
+    "4ln5 A": {
+      "datei": "4ln5.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4n15 A": {
+      "datei": "4n15.cif",
+      "kette": "A",
+      "zustand": "bdp_unklar"
+    },
+    "4n17 A": {
+      "datei": "4n17.cif",
+      "kette": "A",
+      "zustand": "gtr_unklar"
+    }
+  },
+  "referenz": "4ln5 A",
+  "holo": [
+    "4n15 A",
+    "4n17 A"
+  ],
+  "null": [
+    "4ln5 A"
+  ],
+  "ligand": "BDP",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

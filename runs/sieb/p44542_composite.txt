@@ -1,0 +1,133 @@
+=== P44542 / SLB (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2cey A
+
+--- Inventur ---
+2cex A       frei_unklar  2-305 (304 CA)  HET: DAN*20, GOL*18, ZN*6
+2cex C       frei_unklar  2-305 (300 CA)  HET: DAN*20, GOL*18, ZN*6
+2cex D       frei_unklar  1-305 (305 CA)  HET: DAN*20, GOL*18, ZN*6
+2cey A       frei_unklar  1-306 (306 CA)  HET: ZN*3
+2xa5 A       slb_unklar   1-309 (309 CA)  HET: SLB*21
+2xwi A       slb_unklar   1-308 (308 CA)  HET: SLB*21
+2xwk A       slb_unklar   1-309 (309 CA)  HET: SLB*21
+2xwv A       slb_unklar   1-309 (309 CA)  HET: SLB*21
+2xxk A       slb_unklar   1-308 (308 CA)  HET: SLB*21
+3b50 A       slb_unklar   1-310 (310 CA)  HET: SLB*21
+6h75 A       slb_unklar   1-308 (308 CA)  HET: SLB*21
+6h76 A       slb_unklar   1-308 (308 CA)  HET: CL*2, CS*2, SLB*21
+
+gemeinsame Reste: 300  (2-305)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+3b50 A       slb_unklar       1.29    12.16
+2xwv A       slb_unklar       1.28    12.06
+2xxk A       slb_unklar       1.27    12.02
+2xa5 A       slb_unklar       1.27    12.01
+2xwk A       slb_unklar       1.26    11.87
+6h76 A       slb_unklar       1.22    11.74
+6h75 A       slb_unklar       1.22    11.71
+2xwi A       slb_unklar       1.20    11.44
+2cex C       frei_unklar      0.50     8.36
+2cex D       frei_unklar      0.37     2.71
+2cex A       frei_unklar      0.29     2.12
+2cey A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 5.9
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 2cey A, < 10.0 A in allen holo-Ketten
+
+20 Paare:
+     47 <->   169    20.8 ->   9.7 A   (-11.1)
+     44 <->   171    18.5 ->   7.9 A   (-10.6)
+     48 <->   169    18.5 ->   7.9 A   (-10.6)
+     44 <->   169    19.4 ->   9.3 A   (-10.1)
+     43 <->   171    17.1 ->   7.2 A   (-9.8)
+     48 <->   171    19.2 ->   9.9 A   (-9.2)
+     44 <->   170    17.7 ->   8.4 A   (-9.2)
+     48 <->   170    17.4 ->   8.6 A   (-8.9)
+     10 <->   171    17.5 ->   8.7 A   (-8.9)
+     10 <->   169    18.4 ->   9.6 A   (-8.8)
+     10 <->   170    16.0 ->   7.7 A   (-8.4)
+     11 <->   171    17.2 ->   9.3 A   (-7.9)
+     43 <->   170    16.6 ->   8.8 A   (-7.8)
+     50 <->   150    17.1 ->   9.5 A   (-7.5)
+     11 <->   170    16.0 ->   8.6 A   (-7.4)
+     12 <->   171    16.8 ->   9.6 A   (-7.2)
+     48 <->   150    16.7 ->   9.9 A   (-6.8)
+     13 <->   195    15.9 ->   9.7 A   (-6.2)
+     11 <->   195    15.0 ->   8.9 A   (-6.2)
+     14 <->   196    15.2 ->   9.9 A   (-5.4)
+
+--- SASA (in 2xa5 A, Schwelle 20.0 A^2) ---
+     10     39.3 A^2
+     11     11.4 A^2   <- verworfen
+     12      7.8 A^2   <- verworfen
+     13     87.4 A^2
+     14     77.5 A^2
+     43     60.2 A^2
+     44     27.7 A^2
+     47     23.9 A^2
+     48     39.9 A^2
+     50     83.6 A^2
+    150     53.9 A^2
+    169     38.2 A^2
+    170     42.1 A^2
+    171     70.4 A^2
+    195     47.4 A^2
+    196     77.7 A^2
+
+14 exponierte Reste, 769 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 14 Reste  [10, 13, 14, 43, 44, 47, 48, 50, 150, 169, 170, 171, 195, 196]
+      Patchflaeche: 769 A^2   (Durchmesser 23.8 A, Flaeche reicht)
+      Footprint: 58 Reste, davon 24 % beweglich
+      Footprintflaeche: 2431 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu SLB: 3.9 - 12.8 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 10, 13, 14, 43, 44, 47, 48, 50, 150, 169, 170, 171, 195, 196  (14 Reste, 769 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          312 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.458   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.99   ab Rest 69
+  Nettoladung pH 7 -0.8   (-0.0027 je Rest)
+  pI               6.81 (EMBOSS)   6.34 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.6 %
+  hydrophob        42.6 %   laengste Folge 6
+  geladen D/E/K/R  24.0 %
+  Cysteine         0
+  max KD N-Term    -0.67   15er-Fenster ab Rest 28
+  Hinweise:
+    - pI 6.8 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode SLB (9x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 2cex B DAN, 2v4c A KDN, 2wx9 A NGE, 2wyk A
+                   NGE, 2wyp A KDN, 2xwo A SLM. Nach Regel 3 nicht in
+                   null -- vorlaeufig als holo-Kandidat gefuehrt. Von
+                   Hand entscheiden: Analytvariante (holo) oder
+                   Fremdstoff (ganz raus). Beladen, Konformation nicht
+                   aus dem Titel ablesbar: 2xa5 A, 2xwi A, 2xwk A, 2xwv
+                   A, 2xxk A, 3b50 A, 6h75 A, 6h76 A, 8cp7 A, 2cex B,
+                   2v4c A, 2wx9 A, 2wyk A, 2wyp A, 2xwo A. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 15 beladene Ketten auf 8 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.

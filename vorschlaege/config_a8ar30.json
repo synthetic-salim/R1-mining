@@ -1,0 +1,64 @@
+{
+  "name": "A8AR30 / BDP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4x04 A, 4x04 B, 4x04 C, 4x04 D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode BDP (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4x04 A, 4x04 B, 4x04 C, 4x04 D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A8AR30_coords",
+  "ausgabe": "runs/sieb/a8ar30_composite.txt",
+  "strukturen": {
+    "4ng7 A": {
+      "datei": "4ng7.cif",
+      "kette": "A",
+      "zustand": "frei_offen"
+    },
+    "4x04 A": {
+      "datei": "4x04.cif",
+      "kette": "A",
+      "zustand": "bdp_unklar"
+    },
+    "4x04 B": {
+      "datei": "4x04.cif",
+      "kette": "B",
+      "zustand": "bdp_unklar"
+    },
+    "4x04 C": {
+      "datei": "4x04.cif",
+      "kette": "C",
+      "zustand": "bdp_unklar"
+    },
+    "4x04 D": {
+      "datei": "4x04.cif",
+      "kette": "D",
+      "zustand": "bdp_unklar"
+    }
+  },
+  "referenz": "4ng7 A",
+  "holo": [
+    "4x04 A",
+    "4x04 B",
+    "4x04 C",
+    "4x04 D"
+  ],
+  "null": [
+    "4x04 A",
+    "4x04 B",
+    "4x04 C",
+    "4x04 D"
+  ],
+  "ligand": "BDP",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

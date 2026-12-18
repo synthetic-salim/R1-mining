@@ -1,6 +1,6 @@
 {
   "name": "P19491 / GLU (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1ftj A, 1ftj B, 1ftj C, 1lbc A, 1lbc B, 1lbc C, 2cmo B, 2gfe A, 2gfe B, 2gfe C, 2i3v A, 2i3v B, 2i3v C, 2i3v D, 2i3w A, 2i3w B, 2p2a A, 2uxa A, 2uxa B, 2uxa C, 2xx7 A, 2xx7 B, 2xx7 C, 2xx8 A, 2xx8 B, 2xx8 C, 2xx9 A, 2xx9 B, 2xx9 C, 2xxh A, 2xxh B, 2xxh C, 2xxi A, 2xxi B, 2xxi C, 3b6q A, 3b6w A, 3b6w B, 3bbr A, 3bbr B, 3dp6 A, 3dp6 B, 3dp6 C, 3h6t A, 3h6t B, 3h6t C, 3h6u A, 3h6v A, 3h6v B, 3h6w A, 3h6w B, 3ijo B, 3ijo E, 3ijo H, 3ijx B, 3ijx D, 3ijx H, 3ik6 B, 3ik6 E, 3ik6 H, 3il1 B, 3il1 E, 3il1 H, 3ilt B, 3ilt E, 3ilt H, 3ilu B, 3ilu E, 3ilu H, 3kgc A, 3lsf B, 3lsf E, 3lsf H, 3lsl A, 3lsl D, 3lsl G, 3m3l A, 3m3l D, 3m3l G, 3o28 A, 3o29 A, 3o2a A, 3o6g A, 3o6h A, 3o6i A, 3pmv A, 3pmw A, 3pmx A, 3t93 B, 3t93 D, 3t93 F, 3t9x B, 3t9x D, 3t9x F, 3tdj A, 3tdj B, 3tkd A, 3tkd B, 4fat A, 4iy5 A, 4iy5 B, 4iy6 A, 4lz5 A, 4lz5 B, 4lz5 C, 4lz7 A, 4lz7 B, 4lz7 C, 4lz8 A, 4lz8 B, 4lz8 C, 4n07 A, 4n07 B, 4n07 C, 4o3b B, 4u4s A, 4u4s B, 4u4x A, 4u4x B, 4x48 A, 4x48 B, 4x48 C, 4yu0 A, 4yu0 B, 4z0i A, 4z0i B, 5buu A, 5buu B, 5elv A, 5elv B, 5fth A, 5fth B, 5fth C, 5fti A, 5fti B, 5ns9 A, 5ns9 B, 5o9a A, 5o9a B, 5o9a C, 5o9a D, 5oew A, 5oew B, 5oew C, 6faz A, 6faz B, 6fqg A, 6fqg B, 6fqi A, 6fqi B, 6giv A, 6gl4 A, 6gl4 B, 6hc9 A, 6hc9 B, 6hcb A, 6hcb B, 6hcc A, 6hcc B, 6hch A, 6hch B, 6hch C, 6zyu A, 6zyu B, 6zyu C, 8qez A, 8qez B, 8qez C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 345 leere Ketten auf 6 gekuerzt, 168 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 263 Resten ab (haeufigste Laenge; Konstrukt deckt 263 von 883 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3h5v A (394 Reste), 3h5v B (394 Reste), 3h5v C (394 Reste), 3h5w A (394 Reste), 3h5w B (394 Reste), 3hsy A (376 Reste), 3hsy B (376 Reste), 3kg2 A (823 Reste), 3kg2 B (823 Reste), 3kg2 C (823 Reste), 3kg2 D (823 Reste), 3n6v A (374 Reste) ... und 88 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1ftk A KAI, 1ftl A DNQ, 1ftl B DNQ, 1ftm A AMQ, 1ftm B AMQ, 1ftm C AMQ, 1fw0 A KAI, 1gr2 A KAI, 1lb8 A AMQ, 1lb8 B AMQ, 1lb9 A DNQ, 1lb9 B DNQ, 1lbb A KAI, 1m5b A BN1, 1m5b B BN1, 1m5b C BN1, 1m5c A BRH, 1m5d A BRH, 1m5e A AM1, 1m5e B AM1, 1m5e C AM1, 1m5f A AM1, 1m5f B AM1, 1m5f C AM1, 1mm6 A QUS, 1mm6 B QUS, 1mm7 A QUS, 1mm7 B QUS, 1mm7 C QUS, 1mqd A SHI, 1mqd B SHI, 1mqd C SHI, 1mqd D SHI, 1mqg A IWD, 1mqg B IWD, 1mqh A BWD, 1mqi A FWD, 1mqj A HWD, 1ms7 A SHI, 1ms7 B SHI, 1ms7 C SHI, 1mxu A BWD, 1mxu B BWD, 1mxu C BWD, 1my2 A AMQ, 1my2 B AMQ, 1my2 C AMQ, 1my3 A BWD, 1my3 B BWD, 1my3 C BWD, 1my4 A IWD, 1my4 B IWD, 1my4 C IWD, 1n0t A AT1, 1n0t B AT1, 1n0t C AT1, 1n0t D AT1, 1nnk A CE2, 1nnp A CE2, 1nnp B CE2, 1p1n A KAI, 1p1o A QUS, 1p1q A AMQ, 1p1q B AMQ, 1p1q C AMQ, 1p1u A AMQ, 1p1u B AMQ, 1p1w A AMQ, 1p1w B AMQ, 1syh A CPW, 1syi A CPW, 1syi B CPW, 1wvj A IBC, 1xhy A KAI, 2aix A U1K, 2al4 A QUS, 2al4 B QUS, 2al4 C CX6,QUS, 2al4 D QUS, 2al4 E CX6,QUS, 2al4 F CX6,QUS, 2al5 A 4MP,FWD, 2al5 B FWD, 2anj A KAI, 2cmo A M1L, 2p2a B MP9, 2wjw A NAG, 3b6t A QUS, 3b7d A CNI, 3b7d B CNI, 3b7d C CNI, 3b7d D CNI, 3b7d E CNI, 3b7d F CNI, 3b7d G CNI, 3b7d H CNI, 3bft A S2P, 3bft B CAC,S2P, 3bft C S2P, 3bfu A R2P, 3bfu B R2P, 3bfu C R2P, 3bfu D R2P, 3bki B FQX, 3bki C FQX, 3bki D FQX, 3bki P FQX, 3h03 A UBP, 3h03 B UBP, 3h03 D UBP, 3h03 G UBP, 3h06 B VBP, 3h06 E VBP, 3h06 G VBP, 3h06 H VBP, 3h06 J VBP, 3h06 L VBP, 3h06 N VBP, 3h06 P VBP, 3kgc B ZK1, 3pd8 A HA7, 3pd8 B HA7, 3pd8 C CAC,HA7, 3pd9 A HA5, 3pd9 B HA5, 3rtf B CWD, 3rtf D CWD, 3rtf F CWD, 3rtw B NWD, 3rtw D NWD, 3rtw F NWD, 3t96 B IWD, 3t96 D IWD, 3t96 F IWD, 3t9h B KAI, 3t9h D KAI, 3t9h F KAI, 3t9u A CNI, 3t9u B CNI, 3t9u C CNI, 3t9v A CNI, 3t9v B CNI, 3tza A TZG, 3tza B TZG, 4g8m A G8M, 4g8m B G8M, 4gxs B 0YS, 4gxs D 0YS, 4igt A 3ZA, 4isu A IKM, 4isu B IKM, 4l17 A DNQ, 4l17 C DNQ, 4l17 E DNQ, 4l17 G DNQ, 4o3a A ASP, 4o3a B ASP, 4o3a C ASP, 4o3c A ASP, 4q30 B NWD, 4q30 D NWD, 4q30 F NWD, 4u1o A FWF,KAI, 4u1z A FWF,KAI, 4u21 A FWD, 4u21 B FWD,FWF, 4u22 A FWD,FWF, 4u23 A FWD,FWF, 4yma A 4E5, 4yma B 4E5, 5cbr A 4ZK, 5cbs A E42, 5cbs B E42, 5cbs C E42, 5cbs D E42, 5fhm A 5XP, 5fhn A 5XO, 5fho A 5XN, 5fho B 5XN,PG4, 5fho C 5XN, 5fho D 5XN, 5jei A ETE,FWD,PG0,PG4,TOE, 5ng9 A 8VN,8WQ,FLC, 5nih A 8VE, 5nih B 8VE, 6fqh A E2Q, 6fqh B E2Q, 6fqj A ZK1, 6fqj B ZK1, 6fqj C ZK1, 6fqj D ZK1, 6fqj E ZK1, 6fqj F ZK1, 6fqj G ZK1, 6fqj H ZK1, 6fqk A ZK1, 6fqk B ZK1, 6hca B FXW, 6q54 A HJ8, 6q54 B HJ8, 6q60 A HJH, 6q60 B HJH, 6yk2 A CGW, 6yk3 A NH4,PVQ, 6yk4 A CG8, 6yk5 A PVK, 6yk6 A OUB, 9j8k A A1L33. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1ftj A, 1ftj B, 1ftj C, 1lbc A, 1lbc B, 1lbc C, 2cmo B, 2gfe A, 2gfe B, 2gfe C, 2i3v A, 2i3v B, 2i3v C, 2i3v D, 2i3w A, 2i3w B, 2p2a A, 2uxa A, 2uxa B, 2uxa C, 2xx7 A, 2xx7 B, 2xx7 C, 2xx8 A, 2xx8 B, 2xx8 C, 2xx9 A, 2xx9 B, 2xx9 C, 2xxh A, 2xxh B, 2xxh C, 2xxi A, 2xxi B, 2xxi C, 3b6q A, 3b6w A, 3b6w B, 3bbr A, 3bbr B, 3dp6 A, 3dp6 B, 3dp6 C, 3h6t A, 3h6t B, 3h6t C, 3h6u A, 3h6v A, 3h6v B, 3h6w A, 3h6w B, 3ijo B, 3ijo E, 3ijo H, 3ijx B, 3ijx D, 3ijx H, 3ik6 B, 3ik6 E, 3ik6 H, 3il1 B, 3il1 E, 3il1 H, 3ilt B, 3ilt E, 3ilt H, 3ilu B, 3ilu E, 3ilu H, 3kgc A, 3lsf B, 3lsf E, 3lsf H, 3lsl A, 3lsl D, 3lsl G, 3m3l A, 3m3l D, 3m3l G, 3o28 A, 3o29 A, 3o2a A, 3o6g A, 3o6h A, 3o6i A, 3pmv A, 3pmw A, 3pmx A, 3t93 B, 3t93 D, 3t93 F, 3t9x B, 3t9x D, 3t9x F, 3tdj A, 3tdj B, 3tkd A, 3tkd B, 4fat A, 4iy5 A, 4iy5 B, 4iy6 A, 4lz5 A, 4lz5 B, 4lz5 C, 4lz7 A, 4lz7 B, 4lz7 C, 4lz8 A, 4lz8 B, 4lz8 C, 4n07 A, 4n07 B, 4n07 C, 4o3b B, 4u4s A, 4u4s B, 4u4x A, 4u4x B, 4x48 A, 4x48 B, 4x48 C, 4yu0 A, 4yu0 B, 4z0i A, 4z0i B, 5buu A, 5buu B, 5elv A, 5elv B, 5fth A, 5fth B, 5fth C, 5fti A, 5fti B, 5ns9 A, 5ns9 B, 5o9a A, 5o9a B, 5o9a C, 5o9a D, 5oew A, 5oew B, 5oew C, 6faz A, 6faz B, 6fqg A, 6fqg B, 6fqi A, 6fqi B, 6giv A, 6gl4 A, 6gl4 B, 6hc9 A, 6hc9 B, 6hcb A, 6hcb B, 6hcc A, 6hcc B, 6hch A, 6hch B, 6hch C, 6zyu A, 6zyu B, 6zyu C, 8qez A, 8qez B, 8qez C, 1ftk A, 1ftl A, 1ftl B, 1ftm A, 1ftm B, 1ftm C, 1fw0 A, 1gr2 A, 1lb8 A, 1lb8 B, 1lb9 A, 1lb9 B, 1lbb A, 1m5b A, 1m5b B, 1m5b C, 1m5c A, 1m5d A, 1m5e A, 1m5e B, 1m5e C, 1m5f A, 1m5f B, 1m5f C, 1mm6 A, 1mm6 B, 1mm7 A, 1mm7 B, 1mm7 C, 1mqd A, 1mqd B, 1mqd C, 1mqd D, 1mqg A, 1mqg B, 1mqh A, 1mqi A, 1mqj A, 1ms7 A, 1ms7 B, 1ms7 C, 1mxu A, 1mxu B, 1mxu C, 1my2 A, 1my2 B, 1my2 C, 1my3 A, 1my3 B, 1my3 C, 1my4 A, 1my4 B, 1my4 C, 1n0t A, 1n0t B, 1n0t C, 1n0t D, 1nnk A, 1nnp A, 1nnp B, 1p1n A, 1p1o A, 1p1q A, 1p1q B, 1p1q C, 1p1u A, 1p1u B, 1p1w A, 1p1w B, 1syh A, 1syi A, 1syi B, 1wvj A, 1xhy A, 2aix A, 2al4 A, 2al4 B, 2al4 C, 2al4 D, 2al4 E, 2al4 F, 2al5 A, 2al5 B, 2anj A, 2cmo A, 2p2a B, 2wjw A, 3b6t A, 3b7d A, 3b7d B, 3b7d C, 3b7d D, 3b7d E, 3b7d F, 3b7d G, 3b7d H, 3bft A, 3bft B, 3bft C, 3bfu A, 3bfu B, 3bfu C, 3bfu D, 3bki B, 3bki C, 3bki D, 3bki P, 3h03 A, 3h03 B, 3h03 D, 3h03 G, 3h06 B, 3h06 E, 3h06 G, 3h06 H, 3h06 J, 3h06 L, 3h06 N, 3h06 P, 3kgc B, 3pd8 A, 3pd8 B, 3pd8 C, 3pd9 A, 3pd9 B, 3rtf B, 3rtf D, 3rtf F, 3rtw B, 3rtw D, 3rtw F, 3t96 B, 3t96 D, 3t96 F, 3t9h B, 3t9h D, 3t9h F, 3t9u A, 3t9u B, 3t9u C, 3t9v A, 3t9v B, 3tza A, 3tza B, 4g8m A, 4g8m B, 4gxs B, 4gxs D, 4igt A, 4isu A, 4isu B, 4l17 A, 4l17 C, 4l17 E, 4l17 G, 4o3a A, 4o3a B, 4o3a C, 4o3c A, 4q30 B, 4q30 D, 4q30 F, 4u1o A, 4u1z A, 4u21 A, 4u21 B, 4u22 A, 4u23 A, 4yma A, 4yma B, 5cbr A, 5cbs A, 5cbs B, 5cbs C, 5cbs D, 5fhm A, 5fhn A, 5fho A, 5fho B, 5fho C, 5fho D, 5jei A, 5ng9 A, 5nih A, 5nih B, 6fqh A, 6fqh B, 6fqj A, 6fqj B, 6fqj C, 6fqj D, 6fqj E, 6fqj F, 6fqj G, 6fqj H, 6fqk A, 6fqk B, 6hca B, 6q54 A, 6q54 B, 6q60 A, 6q60 B, 6yk2 A, 6yk3 A, 6yk4 A, 6yk5 A, 6yk6 A, 9j8k A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 41 leere Ketten auf 6 gekuerzt, 376 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1ftj A, 1ftj B, 1ftj C, 1lbc A, 1lbc B, 1lbc C, 2cmo B, 2gfe A, 2gfe B, 2gfe C, 2i3v A, 2i3v B, 2i3v C, 2i3v D, 2i3w A, 2i3w B, 2p2a A, 2uxa A, 2uxa B, 2uxa C, 2xx7 A, 2xx7 B, 2xx7 C, 2xx8 A, 2xx8 B, 2xx8 C, 2xx9 A, 2xx9 B, 2xx9 C, 2xxh A, 2xxh B, 2xxh C, 2xxi A, 2xxi B, 2xxi C, 3b6q A, 3b6w A, 3b6w B, 3bbr A, 3bbr B, 3dp6 A, 3dp6 B, 3dp6 C, 3h6t A, 3h6t B, 3h6t C, 3h6u A, 3h6v A, 3h6v B, 3h6w A, 3h6w B, 3ijo B, 3ijo E, 3ijo H, 3ijx B, 3ijx D, 3ijx H, 3ik6 B, 3ik6 E, 3ik6 H, 3il1 B, 3il1 E, 3il1 H, 3ilt B, 3ilt E, 3ilt H, 3ilu B, 3ilu E, 3ilu H, 3kgc A, 3lsf B, 3lsf E, 3lsf H, 3lsl A, 3lsl D, 3lsl G, 3m3l A, 3m3l D, 3m3l G, 3o28 A, 3o29 A, 3o2a A, 3o6g A, 3o6h A, 3o6i A, 3pmv A, 3pmw A, 3pmx A, 3t93 B, 3t93 D, 3t93 F, 3t9x B, 3t9x D, 3t9x F, 3tdj A, 3tdj B, 3tkd A, 3tkd B, 4fat A, 4iy5 A, 4iy5 B, 4iy6 A, 4lz5 A, 4lz5 B, 4lz5 C, 4lz7 A, 4lz7 B, 4lz7 C, 4lz8 A, 4lz8 B, 4lz8 C, 4n07 A, 4n07 B, 4n07 C, 4o3b B, 4u4s A, 4u4s B, 4u4x A, 4u4x B, 4x48 A, 4x48 B, 4x48 C, 4yu0 A, 4yu0 B, 4z0i A, 4z0i B, 5buu A, 5buu B, 5elv A, 5elv B, 5fth A, 5fth B, 5fth C, 5fti A, 5fti B, 5ns9 A, 5ns9 B, 5o9a A, 5o9a B, 5o9a C, 5o9a D, 5oew A, 5oew B, 5oew C, 6faz A, 6faz B, 6fqg A, 6fqg B, 6fqi A, 6fqi B, 6giv A, 6gl4 A, 6gl4 B, 6hc9 A, 6hc9 B, 6hcb A, 6hcb B, 6hcc A, 6hcc B, 6hch A, 6hch B, 6hch C, 6zyu A, 6zyu B, 6zyu C, 8qez A, 8qez B, 8qez C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 345 leere Ketten auf 6 gekuerzt, 168 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 263 Resten ab (haeufigste Laenge; Konstrukt deckt 263 von 883 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3h5v A (394 Reste), 3h5v B (394 Reste), 3h5v C (394 Reste), 3h5w A (394 Reste), 3h5w B (394 Reste), 3hsy A (376 Reste), 3hsy B (376 Reste), 3kg2 A (823 Reste), 3kg2 B (823 Reste), 3kg2 C (823 Reste), 3kg2 D (823 Reste), 3n6v A (374 Reste) ... und 88 weitere. Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1ftk A KAI, 1ftl A DNQ, 1ftl B DNQ, 1ftm A AMQ, 1ftm B AMQ, 1ftm C AMQ, 1fw0 A KAI, 1gr2 A KAI, 1lb8 A AMQ, 1lb8 B AMQ, 1lb9 A DNQ, 1lb9 B DNQ, 1lbb A KAI, 1m5b A BN1, 1m5b B BN1, 1m5b C BN1, 1m5c A BRH, 1m5d A BRH, 1m5e A AM1, 1m5e B AM1, 1m5e C AM1, 1m5f A AM1, 1m5f B AM1, 1m5f C AM1, 1mm6 A QUS, 1mm6 B QUS, 1mm7 A QUS, 1mm7 B QUS, 1mm7 C QUS, 1mqd A SHI, 1mqd B SHI, 1mqd C SHI, 1mqd D SHI, 1mqg A IWD, 1mqg B IWD, 1mqh A BWD, 1mqi A FWD, 1mqj A HWD, 1ms7 A SHI, 1ms7 B SHI, 1ms7 C SHI, 1mxu A BWD, 1mxu B BWD, 1mxu C BWD, 1my2 A AMQ, 1my2 B AMQ, 1my2 C AMQ, 1my3 A BWD, 1my3 B BWD, 1my3 C BWD, 1my4 A IWD, 1my4 B IWD, 1my4 C IWD, 1n0t A AT1, 1n0t B AT1, 1n0t C AT1, 1n0t D AT1, 1nnk A CE2, 1nnp A CE2, 1nnp B CE2, 1p1n A KAI, 1p1o A QUS, 1p1q A AMQ, 1p1q B AMQ, 1p1q C AMQ, 1p1u A AMQ, 1p1u B AMQ, 1p1w A AMQ, 1p1w B AMQ, 1syh A CPW, 1syi A CPW, 1syi B CPW, 1wvj A IBC, 1xhy A KAI, 2aix A U1K, 2al4 A QUS, 2al4 B QUS, 2al4 C CX6,QUS, 2al4 D QUS, 2al4 E CX6,QUS, 2al4 F CX6,QUS, 2al5 A 4MP,FWD, 2al5 B FWD, 2anj A KAI, 2cmo A M1L, 2p2a B MP9, 2wjw A NAG, 3b6t A QUS, 3b7d A CNI, 3b7d B CNI, 3b7d C CNI, 3b7d D CNI, 3b7d E CNI, 3b7d F CNI, 3b7d G CNI, 3b7d H CNI, 3bft A S2P, 3bft B CAC,S2P, 3bft C S2P, 3bfu A R2P, 3bfu B R2P, 3bfu C R2P, 3bfu D R2P, 3bki B FQX, 3bki C FQX, 3bki D FQX, 3bki P FQX, 3h03 A UBP, 3h03 B UBP, 3h03 D UBP, 3h03 G UBP, 3h06 B VBP, 3h06 E VBP, 3h06 G VBP, 3h06 H VBP, 3h06 J VBP, 3h06 L VBP, 3h06 N VBP, 3h06 P VBP, 3kgc B ZK1, 3pd8 A HA7, 3pd8 B HA7, 3pd8 C CAC,HA7, 3pd9 A HA5, 3pd9 B HA5, 3rtf B CWD, 3rtf D CWD, 3rtf F CWD, 3rtw B NWD, 3rtw D NWD, 3rtw F NWD, 3t96 B IWD, 3t96 D IWD, 3t96 F IWD, 3t9h B KAI, 3t9h D KAI, 3t9h F KAI, 3t9u A CNI, 3t9u B CNI, 3t9u C CNI, 3t9v A CNI, 3t9v B CNI, 3tza A TZG, 3tza B TZG, 4g8m A G8M, 4g8m B G8M, 4gxs B 0YS, 4gxs D 0YS, 4igt A 3ZA, 4isu A IKM, 4isu B IKM, 4l17 A DNQ, 4l17 C DNQ, 4l17 E DNQ, 4l17 G DNQ, 4o3a A ASP, 4o3a B ASP, 4o3a C ASP, 4o3c A ASP, 4q30 B NWD, 4q30 D NWD, 4q30 F NWD, 4u1o A FWF,KAI, 4u1z A FWF,KAI, 4u21 A FWD, 4u21 B FWD,FWF, 4u22 A FWD,FWF, 4u23 A FWD,FWF, 4yma A 4E5, 4yma B 4E5, 5cbr A 4ZK, 5cbs A E42, 5cbs B E42, 5cbs C E42, 5cbs D E42, 5fhm A 5XP, 5fhn A 5XO, 5fho A 5XN, 5fho B 5XN,PG4, 5fho C 5XN, 5fho D 5XN, 5jei A ETE,FWD,PG0,PG4,TOE, 5ng9 A 8VN,8WQ,FLC, 5nih A 8VE, 5nih B 8VE, 6fqh A E2Q, 6fqh B E2Q, 6fqj A ZK1, 6fqj B ZK1, 6fqj C ZK1, 6fqj D ZK1, 6fqj E ZK1, 6fqj F ZK1, 6fqj G ZK1, 6fqj H ZK1, 6fqk A ZK1, 6fqk B ZK1, 6hca B FXW, 6q54 A HJ8, 6q54 B HJ8, 6q60 A HJH, 6q60 B HJH, 6yk2 A CGW, 6yk3 A NH4,PVQ, 6yk4 A CG8, 6yk5 A PVK, 6yk6 A OUB, 9j8k A A1L33. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1ftj A, 1ftj B, 1ftj C, 1lbc A, 1lbc B, 1lbc C, 2cmo B, 2gfe A, 2gfe B, 2gfe C, 2i3v A, 2i3v B, 2i3v C, 2i3v D, 2i3w A, 2i3w B, 2p2a A, 2uxa A, 2uxa B, 2uxa C, 2xx7 A, 2xx7 B, 2xx7 C, 2xx8 A, 2xx8 B, 2xx8 C, 2xx9 A, 2xx9 B, 2xx9 C, 2xxh A, 2xxh B, 2xxh C, 2xxi A, 2xxi B, 2xxi C, 3b6q A, 3b6w A, 3b6w B, 3bbr A, 3bbr B, 3dp6 A, 3dp6 B, 3dp6 C, 3h6t A, 3h6t B, 3h6t C, 3h6u A, 3h6v A, 3h6v B, 3h6w A, 3h6w B, 3ijo B, 3ijo E, 3ijo H, 3ijx B, 3ijx D, 3ijx H, 3ik6 B, 3ik6 E, 3ik6 H, 3il1 B, 3il1 E, 3il1 H, 3ilt B, 3ilt E, 3ilt H, 3ilu B, 3ilu E, 3ilu H, 3kgc A, 3lsf B, 3lsf E, 3lsf H, 3lsl A, 3lsl D, 3lsl G, 3m3l A, 3m3l D, 3m3l G, 3o28 A, 3o29 A, 3o2a A, 3o6g A, 3o6h A, 3o6i A, 3pmv A, 3pmw A, 3pmx A, 3t93 B, 3t93 D, 3t93 F, 3t9x B, 3t9x D, 3t9x F, 3tdj A, 3tdj B, 3tkd A, 3tkd B, 4fat A, 4iy5 A, 4iy5 B, 4iy6 A, 4lz5 A, 4lz5 B, 4lz5 C, 4lz7 A, 4lz7 B, 4lz7 C, 4lz8 A, 4lz8 B, 4lz8 C, 4n07 A, 4n07 B, 4n07 C, 4o3b B, 4u4s A, 4u4s B, 4u4x A, 4u4x B, 4x48 A, 4x48 B, 4x48 C, 4yu0 A, 4yu0 B, 4z0i A, 4z0i B, 5buu A, 5buu B, 5elv A, 5elv B, 5fth A, 5fth B, 5fth C, 5fti A, 5fti B, 5ns9 A, 5ns9 B, 5o9a A, 5o9a B, 5o9a C, 5o9a D, 5oew A, 5oew B, 5oew C, 6faz A, 6faz B, 6fqg A, 6fqg B, 6fqi A, 6fqi B, 6giv A, 6gl4 A, 6gl4 B, 6hc9 A, 6hc9 B, 6hcb A, 6hcb B, 6hcc A, 6hcc B, 6hch A, 6hch B, 6hch C, 6zyu A, 6zyu B, 6zyu C, 8qez A, 8qez B, 8qez C, 1ftk A, 1ftl A, 1ftl B, 1ftm A, 1ftm B, 1ftm C, 1fw0 A, 1gr2 A, 1lb8 A, 1lb8 B, 1lb9 A, 1lb9 B, 1lbb A, 1m5b A, 1m5b B, 1m5b C, 1m5c A, 1m5d A, 1m5e A, 1m5e B, 1m5e C, 1m5f A, 1m5f B, 1m5f C, 1mm6 A, 1mm6 B, 1mm7 A, 1mm7 B, 1mm7 C, 1mqd A, 1mqd B, 1mqd C, 1mqd D, 1mqg A, 1mqg B, 1mqh A, 1mqi A, 1mqj A, 1ms7 A, 1ms7 B, 1ms7 C, 1mxu A, 1mxu B, 1mxu C, 1my2 A, 1my2 B, 1my2 C, 1my3 A, 1my3 B, 1my3 C, 1my4 A, 1my4 B, 1my4 C, 1n0t A, 1n0t B, 1n0t C, 1n0t D, 1nnk A, 1nnp A, 1nnp B, 1p1n A, 1p1o A, 1p1q A, 1p1q B, 1p1q C, 1p1u A, 1p1u B, 1p1w A, 1p1w B, 1syh A, 1syi A, 1syi B, 1wvj A, 1xhy A, 2aix A, 2al4 A, 2al4 B, 2al4 C, 2al4 D, 2al4 E, 2al4 F, 2al5 A, 2al5 B, 2anj A, 2cmo A, 2p2a B, 2wjw A, 3b6t A, 3b7d A, 3b7d B, 3b7d C, 3b7d D, 3b7d E, 3b7d F, 3b7d G, 3b7d H, 3bft A, 3bft B, 3bft C, 3bfu A, 3bfu B, 3bfu C, 3bfu D, 3bki B, 3bki C, 3bki D, 3bki P, 3h03 A, 3h03 B, 3h03 D, 3h03 G, 3h06 B, 3h06 E, 3h06 G, 3h06 H, 3h06 J, 3h06 L, 3h06 N, 3h06 P, 3kgc B, 3pd8 A, 3pd8 B, 3pd8 C, 3pd9 A, 3pd9 B, 3rtf B, 3rtf D, 3rtf F, 3rtw B, 3rtw D, 3rtw F, 3t96 B, 3t96 D, 3t96 F, 3t9h B, 3t9h D, 3t9h F, 3t9u A, 3t9u B, 3t9u C, 3t9v A, 3t9v B, 3tza A, 3tza B, 4g8m A, 4g8m B, 4gxs B, 4gxs D, 4igt A, 4isu A, 4isu B, 4l17 A, 4l17 C, 4l17 E, 4l17 G, 4o3a A, 4o3a B, 4o3a C, 4o3c A, 4q30 B, 4q30 D, 4q30 F, 4u1o A, 4u1z A, 4u21 A, 4u21 B, 4u22 A, 4u23 A, 4yma A, 4yma B, 5cbr A, 5cbs A, 5cbs B, 5cbs C, 5cbs D, 5fhm A, 5fhn A, 5fho A, 5fho B, 5fho C, 5fho D, 5jei A, 5ng9 A, 5nih A, 5nih B, 6fqh A, 6fqh B, 6fqj A, 6fqj B, 6fqj C, 6fqj D, 6fqj E, 6fqj F, 6fqj G, 6fqj H, 6fqk A, 6fqk B, 6hca B, 6q54 A, 6q54 B, 6q60 A, 6q60 B, 6yk2 A, 6yk3 A, 6yk4 A, 6yk5 A, 6yk6 A, 9j8k A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 41 leere Ketten auf 6 gekuerzt, 376 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P19491_coords",
@@ -55,38 +55,38 @@
       "kette": "A",
       "zustand": "glu_unklar"
     },
-    "4igt A": {
-      "datei": "4igt.cif",
+    "3b6w C": {
+      "datei": "3b6w.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "4u2r A": {
+      "datei": "4u2r.cif",
       "kette": "A",
       "zustand": "frei_unklar"
     },
-    "5jei A": {
-      "datei": "5jei.cif",
-      "kette": "A",
+    "4u2r B": {
+      "datei": "4u2r.cif",
+      "kette": "B",
       "zustand": "frei_unklar"
     },
-    "5ng9 A": {
-      "datei": "5ng9.cif",
-      "kette": "A",
+    "4u2r C": {
+      "datei": "4u2r.cif",
+      "kette": "C",
       "zustand": "frei_unklar"
     },
-    "6yk3 A": {
-      "datei": "6yk3.cif",
-      "kette": "A",
+    "4u2r D": {
+      "datei": "4u2r.cif",
+      "kette": "D",
       "zustand": "frei_unklar"
     },
-    "6yk4 A": {
-      "datei": "6yk4.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "6yk5 A": {
-      "datei": "6yk5.cif",
-      "kette": "A",
+    "5fhm B": {
+      "datei": "5fhm.cif",
+      "kette": "B",
       "zustand": "frei_unklar"
     }
   },
-  "referenz": "6yk4 A",
+  "referenz": "4u2r A",
   "holo": [
     "1ftj A",
     "1ftj B",
@@ -98,14 +98,15 @@
     "2gfe A"
   ],
   "null": [
-    "6yk4 A",
-    "5ng9 A",
-    "6yk5 A",
-    "6yk3 A",
-    "5jei A",
-    "4igt A"
+    "4u2r A",
+    "4u2r B",
+    "4u2r C",
+    "4u2r D",
+    "5fhm B",
+    "3b6w C"
   ],
   "ligand": "GLU",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

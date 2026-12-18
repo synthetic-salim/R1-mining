@@ -1,6 +1,6 @@
 {
   "name": "Q5SLD7 / GLC (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6j9w A, 6j9y A, 6jah A, 6jai A, 6jam A, 6jan A, 6jaq A, 6jar A, 6jaz A, 6jb0 A, 6jb4 A, 6jbe A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 7 leere Ketten auf 6 gekuerzt, 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 6jad A GLC*2, 6jag A FRU*2, 6jao A GLC*2, 6jap A FRU*2, 6jba A GLC*2, 6jbb A FRU*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 6j9w A, 6j9y A, 6jah A, 6jai A, 6jam A, 6jan A, 6jaq A, 6jar A, 6jaz A, 6jb0 A, 6jb4 A, 6jbe A, 6jad A, 6jag A, 6jao A, 6jap A, 6jba A, 6jbb A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 18 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6j9w A, 6j9y A, 6jah A, 6jai A, 6jam A, 6jan A, 6jaq A, 6jar A, 6jaz A, 6jb0 A, 6jb4 A, 6jbe A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 7 leere Ketten auf 6 gekuerzt, 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 6jad A GLC*2, 6jag A FRU*2, 6jao A GLC*2, 6jap A FRU*2, 6jba A GLC*2, 6jbb A FRU*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 6j9w A, 6j9y A, 6jah A, 6jai A, 6jam A, 6jan A, 6jaq A, 6jar A, 6jaz A, 6jb0 A, 6jb4 A, 6jbe A, 6jad A, 6jag A, 6jao A, 6jap A, 6jba A, 6jbb A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 18 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q5SLD7_coords",
@@ -24,16 +24,6 @@
       "datei": "6j9y.cif",
       "kette": "A",
       "zustand": "glc_unklar"
-    },
-    "6jad A": {
-      "datei": "6jad.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "6jag A": {
-      "datei": "6jag.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
     },
     "6jah A": {
       "datei": "6jah.cif",
@@ -60,16 +50,6 @@
       "kette": "A",
       "zustand": "glc_unklar"
     },
-    "6jao A": {
-      "datei": "6jao.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "6jap A": {
-      "datei": "6jap.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
     "6jaq A": {
       "datei": "6jaq.cif",
       "kette": "A",
@@ -79,11 +59,6 @@
       "datei": "6jar.cif",
       "kette": "A",
       "zustand": "glc_unklar"
-    },
-    "6jbb A": {
-      "datei": "6jbb.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
     }
   },
   "referenz": "6jal A",
@@ -98,14 +73,17 @@
     "6jar A"
   ],
   "null": [
-    "6jal A",
-    "6jao A",
-    "6jap A",
-    "6jag A",
-    "6jad A",
-    "6jbb A"
+    "6j9w A",
+    "6j9y A",
+    "6jah A",
+    "6jai A",
+    "6jam A",
+    "6jan A",
+    "6jaq A",
+    "6jar A"
   ],
   "ligand": "GLC",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

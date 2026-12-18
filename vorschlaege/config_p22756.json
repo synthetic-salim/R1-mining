@@ -1,6 +1,6 @@
 {
   "name": "P22756 / KAI (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3c31 A, 3c31 B, 3c32 A, 3c32 B, 3c33 A, 3c33 B, 3c34 A, 3c34 B, 3c35 A, 3c35 B, 3c36 A, 3c36 B, 4e0x A, 4e0x B, 5mfq A, 5mfq B, 5mfv A, 5mfv B, 5mfw A, 5mfw B, 8r36 A, 8r36 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 51 leere Ketten auf 6 gekuerzt, 22 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1txf A GLU, 1vso A AT1, 1ycj A GLU, 2f34 A UBA, 2f34 B UBA, 2f35 A UBC, 2f35 B UBC, 2f36 A GLU, 2ojt A UBA, 2ojt B UBA, 2pbw A DOQ, 2pbw B DOQ, 2qs1 A UB1, 2qs1 B UB1, 2qs2 A UBF, 2qs2 B UBF, 2qs3 A UBE, 2qs3 B UBE, 2qs4 A LY5,NH4, 2qs4 B LY5, 2qs4 C LY5, 2qs4 D LY5,NH4, 2wky A IBC, 2wky B IBC, 2zns A GLU, 2znt A DYH, 2znu A NDZ, 3fuz A GLU, 3fuz B GLU, 3fv1 A DYH, 3fv1 B DYH, 3fv2 A NDZ, 3fv2 B NDZ, 3fvg A MS8, 3fvg B MS8, 3fvk A 8DX, 3fvk B 8DX, 3fvn A 9DX, 3fvn B 9DX, 3fvo A 8EP, 3fvo B 8EP, 3gba A DYH, 3gba B DYH, 3gba C DYH, 3gba D DYH, 3gbb A MS8, 3gbb B MS8, 3s2v A 3HU, 3s2v B 3HU, 4dld A TZG, 4dld B TZG, 4mf3 A SXI, 4mf3 B SXI, 4qf9 A 35K,PG4, 4qf9 B 35K,PG4, 4qf9 C 35K, 4ymb A 4E7, 4ymb B 4E7, 5m2v A 7E5, 5m2v B 7E5, 5neb A 8VE, 5neb B 8VE, 5nf5 A 8VN, 5nf5 B 8VN, 6fz4 A EC8, 6sbt A L5H. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3c31 A, 3c31 B, 3c32 A, 3c32 B, 3c33 A, 3c33 B, 3c34 A, 3c34 B, 3c35 A, 3c35 B, 3c36 A, 3c36 B, 4e0x A, 4e0x B, 5mfq A, 5mfq B, 5mfv A, 5mfv B, 5mfw A, 5mfw B, 8r36 A, 8r36 B, 1txf A, 1vso A, 1ycj A, 2f34 A, 2f34 B, 2f35 A, 2f35 B, 2f36 A, 2ojt A, 2ojt B, 2pbw A, 2pbw B, 2qs1 A, 2qs1 B, 2qs2 A, 2qs2 B, 2qs3 A, 2qs3 B, 2qs4 A, 2qs4 B, 2qs4 C, 2qs4 D, 2wky A, 2wky B, 2zns A, 2znt A, 2znu A, 3fuz A, 3fuz B, 3fv1 A, 3fv1 B, 3fv2 A, 3fv2 B, 3fvg A, 3fvg B, 3fvk A, 3fvk B, 3fvn A, 3fvn B, 3fvo A, 3fvo B, 3gba A, 3gba B, 3gba C, 3gba D, 3gbb A, 3gbb B, 3s2v A, 3s2v B, 4dld A, 4dld B, 4mf3 A, 4mf3 B, 4qf9 A, 4qf9 B, 4qf9 C, 4ymb A, 4ymb B, 5m2v A, 5m2v B, 5neb A, 5neb B, 5nf5 A, 5nf5 B, 6fz4 A, 6sbt A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 88 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,20 +9,30 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3c31 A, 3c31 B, 3c32 A, 3c32 B, 3c33 A, 3c33 B, 3c34 A, 3c34 B, 3c35 A, 3c35 B, 3c36 A, 3c36 B, 4e0x A, 4e0x B, 5mfq A, 5mfq B, 5mfv A, 5mfv B, 5mfw A, 5mfw B, 8r36 A, 8r36 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 51 leere Ketten auf 6 gekuerzt, 22 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1txf A GLU, 1vso A AT1, 1ycj A GLU, 2f34 A UBA, 2f34 B UBA, 2f35 A UBC, 2f35 B UBC, 2f36 A GLU, 2ojt A UBA, 2ojt B UBA, 2pbw A DOQ, 2pbw B DOQ, 2qs1 A UB1, 2qs1 B UB1, 2qs2 A UBF, 2qs2 B UBF, 2qs3 A UBE, 2qs3 B UBE, 2qs4 A LY5,NH4, 2qs4 B LY5, 2qs4 C LY5, 2qs4 D LY5,NH4, 2wky A IBC, 2wky B IBC, 2zns A GLU, 2znt A DYH, 2znu A NDZ, 3fuz A GLU, 3fuz B GLU, 3fv1 A DYH, 3fv1 B DYH, 3fv2 A NDZ, 3fv2 B NDZ, 3fvg A MS8, 3fvg B MS8, 3fvk A 8DX, 3fvk B 8DX, 3fvn A 9DX, 3fvn B 9DX, 3fvo A 8EP, 3fvo B 8EP, 3gba A DYH, 3gba B DYH, 3gba C DYH, 3gba D DYH, 3gbb A MS8, 3gbb B MS8, 3s2v A 3HU, 3s2v B 3HU, 4dld A TZG, 4dld B TZG, 4mf3 A SXI, 4mf3 B SXI, 4qf9 A 35K,PG4, 4qf9 B 35K,PG4, 4qf9 C 35K, 4ymb A 4E7, 4ymb B 4E7, 5m2v A 7E5, 5m2v B 7E5, 5neb A 8VE, 5neb B 8VE, 5nf5 A 8VN, 5nf5 B 8VN, 6fz4 A EC8, 6sbt A L5H. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3c31 A, 3c31 B, 3c32 A, 3c32 B, 3c33 A, 3c33 B, 3c34 A, 3c34 B, 3c35 A, 3c35 B, 3c36 A, 3c36 B, 4e0x A, 4e0x B, 5mfq A, 5mfq B, 5mfv A, 5mfv B, 5mfw A, 5mfw B, 8r36 A, 8r36 B, 1txf A, 1vso A, 1ycj A, 2f34 A, 2f34 B, 2f35 A, 2f35 B, 2f36 A, 2ojt A, 2ojt B, 2pbw A, 2pbw B, 2qs1 A, 2qs1 B, 2qs2 A, 2qs2 B, 2qs3 A, 2qs3 B, 2qs4 A, 2qs4 B, 2qs4 C, 2qs4 D, 2wky A, 2wky B, 2zns A, 2znt A, 2znu A, 3fuz A, 3fuz B, 3fv1 A, 3fv1 B, 3fv2 A, 3fv2 B, 3fvg A, 3fvg B, 3fvk A, 3fvk B, 3fvn A, 3fvn B, 3fvo A, 3fvo B, 3gba A, 3gba B, 3gba C, 3gba D, 3gbb A, 3gbb B, 3s2v A, 3s2v B, 4dld A, 4dld B, 4mf3 A, 4mf3 B, 4qf9 A, 4qf9 B, 4qf9 C, 4ymb A, 4ymb B, 5m2v A, 5m2v B, 5neb A, 5neb B, 5nf5 A, 5nf5 B, 6fz4 A, 6sbt A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 88 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P22756_coords",
   "ausgabe": "runs/sieb/p22756_composite.txt",
   "strukturen": {
-    "2qs4 A": {
-      "datei": "2qs4.cif",
-      "kette": "A",
+    "1ycj B": {
+      "datei": "1ycj.cif",
+      "kette": "B",
       "zustand": "frei_unklar"
     },
-    "2qs4 B": {
-      "datei": "2qs4.cif",
+    "2f36 B": {
+      "datei": "2f36.cif",
       "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "2f36 C": {
+      "datei": "2f36.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "2f36 D": {
+      "datei": "2f36.cif",
+      "kette": "D",
       "zustand": "frei_unklar"
     },
     "3c31 A": {
@@ -64,29 +74,9 @@
       "datei": "3c34.cif",
       "kette": "B",
       "zustand": "kai_unklar"
-    },
-    "3gba A": {
-      "datei": "3gba.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "3gba B": {
-      "datei": "3gba.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
-    },
-    "3gba C": {
-      "datei": "3gba.cif",
-      "kette": "C",
-      "zustand": "frei_unklar"
-    },
-    "3gba D": {
-      "datei": "3gba.cif",
-      "kette": "D",
-      "zustand": "frei_unklar"
     }
   },
-  "referenz": "3gba A",
+  "referenz": "1ycj B",
   "holo": [
     "3c31 A",
     "3c31 B",
@@ -98,14 +88,13 @@
     "3c34 B"
   ],
   "null": [
-    "3gba A",
-    "3gba B",
-    "3gba C",
-    "3gba D",
-    "2qs4 A",
-    "2qs4 B"
+    "1ycj B",
+    "2f36 B",
+    "2f36 C",
+    "2f36 D"
   ],
   "ligand": "KAI",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

@@ -1,0 +1,61 @@
+{
+  "name": "SPUD / PUT (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ttm A, 3ttm B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode PUT (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ttm A, 3ttm B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/SPUD_coords",
+  "ausgabe": "runs/sieb/spud_composite.txt",
+  "strukturen": {
+    "3ttk A": {
+      "datei": "3ttk.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3ttk B": {
+      "datei": "3ttk.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "3ttk C": {
+      "datei": "3ttk.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "3ttm A": {
+      "datei": "3ttm.cif",
+      "kette": "A",
+      "zustand": "put_unklar"
+    },
+    "3ttm B": {
+      "datei": "3ttm.cif",
+      "kette": "B",
+      "zustand": "put_unklar"
+    }
+  },
+  "referenz": "3ttk A",
+  "holo": [
+    "3ttm A",
+    "3ttm B"
+  ],
+  "null": [
+    "3ttk A",
+    "3ttk B",
+    "3ttk C"
+  ],
+  "ligand": "PUT",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

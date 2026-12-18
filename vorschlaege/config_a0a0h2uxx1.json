@@ -1,6 +1,6 @@
 {
   "name": "A0A0H2UXX1 / GLU (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 287 Resten ab (Median -- keine Laenge wiederholt sich), deshalb NICHT in der Config: 9fbu A (520 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 2ia4 A, 2ia4 B, 2vha A, 2vha B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 287 Resten ab (haeufigste Laenge unter 332 (UniProt 302 + Tag-Spielraum) -- was darueber liegt, ist Fusion), deshalb NICHT in der Config: 9fbu A (520 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 8ovo A ASP, 8ovo B ASP, 8ovp A ASP, 8ovp B ASP. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2ia4 A, 2ia4 B, 2vha A, 2vha B, 8ovo A, 8ovo B, 8ovp A, 8ovp B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 287 Resten ab (Median -- keine Laenge wiederholt sich), deshalb NICHT in der Config: 9fbu A (520 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 2ia4 A, 2ia4 B, 2vha A, 2vha B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 287 Resten ab (haeufigste Laenge unter 332 (UniProt 302 + Tag-Spielraum) -- was darueber liegt, ist Fusion), deshalb NICHT in der Config: 9fbu A (520 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 8ovo A ASP, 8ovo B ASP, 8ovp A ASP, 8ovp B ASP. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2ia4 A, 2ia4 B, 2vha A, 2vha B, 8ovo A, 8ovo B, 8ovp A, 8ovp B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/A0A0H2UXX1_coords",
@@ -34,22 +34,56 @@
       "datei": "2vha.cif",
       "kette": "B",
       "zustand": "glu_unklar"
+    },
+    "8ovn A": {
+      "datei": "8ovn.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "8ovo A": {
+      "datei": "8ovo.cif",
+      "kette": "A",
+      "zustand": "asp_unklar"
+    },
+    "8ovo B": {
+      "datei": "8ovo.cif",
+      "kette": "B",
+      "zustand": "asp_unklar"
+    },
+    "8ovp A": {
+      "datei": "8ovp.cif",
+      "kette": "A",
+      "zustand": "asp_unklar"
+    },
+    "8ovp B": {
+      "datei": "8ovp.cif",
+      "kette": "B",
+      "zustand": "asp_unklar"
     }
   },
-  "referenz": "2ia4 A",
+  "referenz": "8ovn A",
   "holo": [
     "2ia4 A",
     "2ia4 B",
     "2vha A",
-    "2vha B"
+    "2vha B",
+    "8ovo A",
+    "8ovo B",
+    "8ovp A",
+    "8ovp B"
   ],
   "null": [
     "2ia4 A",
     "2ia4 B",
     "2vha A",
-    "2vha B"
+    "2vha B",
+    "8ovo A",
+    "8ovo B",
+    "8ovp A",
+    "8ovp B"
   ],
   "ligand": "GLU",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

@@ -73,7 +73,13 @@
   },
   "referenz": "2f6g A",
   "holo": [
-    "2f7a B"
+    "2f78 A",
+    "2f78 B",
+    "2f7a A",
+    "2f7a B",
+    "2f8d A",
+    "2f8d B",
+    "2f97 A"
   ],
   "null": [
     "2f6g A",
@@ -82,6 +88,7 @@
     "2f6p B"
   ],
   "ligand": "BEZ",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

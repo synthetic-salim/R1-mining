@@ -1,20 +1,30 @@
 {
   "name": "Q4K376 / ZTP (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3tel A, 3tep A, 3tfl A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2xxp A DSL, 4de8 A 0K3. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2xxq A, 3tel A, 3tep A, 3tfl A, 2xxp A, 4de8 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
-    "analyt": "Ligandencode ZTP (3x in den Ketten)",
+    "analyt": "Ligandencode ZTP (4x in den Ketten)",
     "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3tel A, 3tep A, 3tfl A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2xxp A DSL, 4de8 A 0K3. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2xxq A, 3tel A, 3tep A, 3tfl A, 2xxp A, 4de8 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q4K376_coords",
   "ausgabe": "runs/sieb/q4k376_composite.txt",
   "strukturen": {
+    "2xxp A": {
+      "datei": "2xxp.cif",
+      "kette": "A",
+      "zustand": "dsl_unklar"
+    },
+    "2xxq A": {
+      "datei": "2xxq.cif",
+      "kette": "A",
+      "zustand": "ztp_unklar"
+    },
     "3tel A": {
       "datei": "3tel.cif",
       "kette": "A",
@@ -29,20 +39,32 @@
       "datei": "3tfl.cif",
       "kette": "A",
       "zustand": "ztp_unklar"
+    },
+    "4de8 A": {
+      "datei": "4de8.cif",
+      "kette": "A",
+      "zustand": "0k3_unklar"
     }
   },
-  "referenz": "3tel A",
+  "referenz": "2xxq A",
   "holo": [
+    "2xxq A",
     "3tel A",
     "3tep A",
-    "3tfl A"
+    "3tfl A",
+    "2xxp A",
+    "4de8 A"
   ],
   "null": [
+    "2xxq A",
     "3tel A",
     "3tep A",
-    "3tfl A"
+    "3tfl A",
+    "2xxp A",
+    "4de8 A"
   ],
   "ligand": "ZTP",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

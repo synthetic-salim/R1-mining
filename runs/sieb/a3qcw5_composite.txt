@@ -1,0 +1,80 @@
+=== A3QCW5 / LMR (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4o7m A
+
+--- Inventur ---
+4o7m A       lmr_unklar   33-336 (297 CA)  HET: LMR*36, MSE*462, SO4*5
+4o7m B       lmr_unklar   32-336 (298 CA)  HET: LMR*36, MSE*462, SO4*5
+4o7m C       lmr_unklar   32-314 (276 CA)  HET: LMR*36, MSE*462, SO4*5
+4o7m D       lmr_unklar   33-335 (296 CA)  HET: LMR*36, MSE*462, SO4*5
+4oa4 A       sin_unklar   33-336 (297 CA)  HET: CL*9, MSE*476, SIN*48
+4oa4 B       sin_unklar   32-336 (298 CA)  HET: CL*9, MSE*476, SIN*48
+4oa4 C       sin_unklar   32-336 (298 CA)  HET: CL*9, MSE*476, SIN*48
+4oa4 D       sin_unklar   33-335 (296 CA)  HET: CL*9, MSE*476, SIN*48
+
+gemeinsame Reste: 275  (33-314)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4oa4 B       sin_unklar       0.17     2.33
+4o7m B       lmr_unklar       0.14     2.19
+4oa4 C       sin_unklar       0.12     1.59
+4oa4 D       sin_unklar       0.11     1.15
+4o7m C       lmr_unklar       0.11     0.96
+4o7m D       lmr_unklar       0.11     1.10
+4oa4 A       sin_unklar       0.08     1.67
+4o7m A       lmr_unklar       0.00     0.00
+
+Signal/Rauschen: 2.1
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4o7m A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          328 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.365   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.19   ab Rest 169
+  Nettoladung pH 7 +1.2   (+0.0036 je Rest)
+  pI               7.37 (EMBOSS)   6.84 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     22.0 %
+  hydrophob        42.4 %   laengste Folge 4
+  geladen D/E/K/R  22.9 %
+  Cysteine         0
+  max KD N-Term    +0.28   15er-Fenster ab Rest 20
+  --- ohne die ersten 21 Reste (erkannte Vektor-Motive) ---
+  Laenge           307
+  GRAVY            -0.321
+  Nettoladung pH 7 +1.7
+  pI               8.66 (EMBOSS)   7.94 (Bjellqvist)
+  Cysteine         0
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (2-7), TEV-Stelle (16-21). Die Werte oben gelten fuer das Konstrukt MIT diesen 21 Resten.
+    - pI 7.4 liegt unter 1 Einheit am Arbeits-pH 7.4 -- dort ist die Nettoladung ~0 und die Loeslichkeit am geringsten
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode LMR (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 4oa4 A SIN, 4oa4 B SIN, 4oa4 C SIN, 4oa4 D
+                   SIN. Nach Regel 3 nicht in null -- vorlaeufig als
+                   holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   4o7m A, 4o7m B, 4o7m C, 4o7m D, 4oa4 A, 4oa4 B, 4oa4
+                   C, 4oa4 D. Von Hand entscheiden: geschlossen -> holo,
+                   offen -> null (Regel 6). Kein Titel nennt 'closed' --
+                   holo enthaelt vorlaeufig alle beladenen Ketten. Nach
+                   dem ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

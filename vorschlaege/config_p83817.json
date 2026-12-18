@@ -1,15 +1,15 @@
 {
   "name": "P83817 / GLU (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1us4 A, 1us5 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer eine Nullverteilung.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1us4 A, 1us5 A, 8u79 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
-    "analyt": "Ligandencode GLU (2x in den Ketten)",
+    "analyt": "Ligandencode GLU (3x in den Ketten)",
     "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1us4 A, 1us5 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 0 Ketten, Regel 4 will 3. zu wenig Ketten fuer eine Nullverteilung."
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1us4 A, 1us5 A, 8u79 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P83817_coords",
@@ -24,15 +24,26 @@
       "datei": "1us5.cif",
       "kette": "A",
       "zustand": "glu_unklar"
+    },
+    "8u79 A": {
+      "datei": "8u79.cif",
+      "kette": "A",
+      "zustand": "glu_unklar"
     }
   },
   "referenz": "1us4 A",
   "holo": [
     "1us4 A",
-    "1us5 A"
+    "1us5 A",
+    "8u79 A"
   ],
-  "null": [],
+  "null": [
+    "1us4 A",
+    "1us5 A",
+    "8u79 A"
+  ],
   "ligand": "GLU",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

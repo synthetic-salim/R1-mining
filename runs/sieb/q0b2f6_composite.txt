@@ -1,0 +1,62 @@
+=== Q0B2F6 / BDP (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4ln5 A
+
+--- Inventur ---
+4ln5 A       frei_unklar  27-328 (302 CA)  HET: CL*2, GOL*6
+4n15 A       bdp_unklar   27-327 (301 CA)  HET: BDP*13, MG*1
+4n17 A       gtr_unklar   27-327 (301 CA)  HET: CA*2, CL*1, GTR*13
+
+gemeinsame Reste: 301  (27-327)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4n17 A       gtr_unklar       0.18     2.96
+4n15 A       bdp_unklar       0.17     2.86
+4ln5 A       frei_unklar      0.00     0.00
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4ln5 A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          335 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.244   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.52   ab Rest 11
+  Nettoladung pH 7 +3.2   (+0.0096 je Rest)
+  pI               9.07 (EMBOSS)   8.54 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     20.3 %
+  hydrophob        44.5 %   laengste Folge 8
+  geladen D/E/K/R  23.3 %
+  Cysteine         0
+  max KD N-Term    +1.82   15er-Fenster ab Rest 10
+  Hinweise:
+    - N-Terminus hydrophob: KD +1.82 im 15er-Fenster ab Rest 10 -- Signalpeptid moeglich, dann gehoert dieser Abschnitt nicht zum reifen Protein
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BDP (1x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 4n17 A GTR. Nach Regel 3 nicht in null --
+                   vorlaeufig als holo-Kandidat gefuehrt. Von Hand
+                   entscheiden: Analytvariante (holo) oder Fremdstoff
+                   (ganz raus). Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4n15 A, 4n17 A. Von Hand entscheiden:
+                   geschlossen -> holo, offen -> null (Regel 6). Kein
+                   Titel nennt 'closed' -- holo enthaelt vorlaeufig alle
+                   beladenen Ketten. Nach dem ersten Lauf aus der
+                   DDM-Rangfolge neu setzen (durchlauf.py tut das). null
+                   hat nur 1 Ketten, Regel 4 will 3. nur 1
+                   Kontrollkette(n) und unter 3 beladene -- S/N nicht
+                   lesbar (Regel 4).

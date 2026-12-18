@@ -1,0 +1,87 @@
+{
+  "name": "A3QCW5 / LMR (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4oa4 A SIN, 4oa4 B SIN, 4oa4 C SIN, 4oa4 D SIN. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4o7m A, 4o7m B, 4o7m C, 4o7m D, 4oa4 A, 4oa4 B, 4oa4 C, 4oa4 D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode LMR (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4oa4 A SIN, 4oa4 B SIN, 4oa4 C SIN, 4oa4 D SIN. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4o7m A, 4o7m B, 4o7m C, 4o7m D, 4oa4 A, 4oa4 B, 4oa4 C, 4oa4 D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A3QCW5_coords",
+  "ausgabe": "runs/sieb/a3qcw5_composite.txt",
+  "strukturen": {
+    "4o7m A": {
+      "datei": "4o7m.cif",
+      "kette": "A",
+      "zustand": "lmr_unklar"
+    },
+    "4o7m B": {
+      "datei": "4o7m.cif",
+      "kette": "B",
+      "zustand": "lmr_unklar"
+    },
+    "4o7m C": {
+      "datei": "4o7m.cif",
+      "kette": "C",
+      "zustand": "lmr_unklar"
+    },
+    "4o7m D": {
+      "datei": "4o7m.cif",
+      "kette": "D",
+      "zustand": "lmr_unklar"
+    },
+    "4oa4 A": {
+      "datei": "4oa4.cif",
+      "kette": "A",
+      "zustand": "sin_unklar"
+    },
+    "4oa4 B": {
+      "datei": "4oa4.cif",
+      "kette": "B",
+      "zustand": "sin_unklar"
+    },
+    "4oa4 C": {
+      "datei": "4oa4.cif",
+      "kette": "C",
+      "zustand": "sin_unklar"
+    },
+    "4oa4 D": {
+      "datei": "4oa4.cif",
+      "kette": "D",
+      "zustand": "sin_unklar"
+    }
+  },
+  "referenz": "4o7m A",
+  "holo": [
+    "4o7m A",
+    "4o7m B",
+    "4o7m C",
+    "4o7m D",
+    "4oa4 A",
+    "4oa4 B",
+    "4oa4 C",
+    "4oa4 D"
+  ],
+  "null": [
+    "4o7m A",
+    "4o7m B",
+    "4o7m C",
+    "4o7m D",
+    "4oa4 A",
+    "4oa4 B",
+    "4oa4 C",
+    "4oa4 D"
+  ],
+  "ligand": "LMR",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

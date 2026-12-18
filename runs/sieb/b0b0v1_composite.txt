@@ -55,6 +55,7 @@ Kriterien: > 15.0 A in 3k01 A, < 10.0 A in allen holo-Ketten
       Patchflaeche: 528 A^2   (Durchmesser 14.2 A, Flaeche reicht)
       Footprint: 41 Reste, davon 20 % beweglich
       Footprintflaeche: 1827 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu AC1: 13.7 - 23.7 A
 
 === Epitop-Kandidaten ===
 Patch 1: 29, 30, 31, 257, 258, 260, 261, 323  (8 Reste, 528 A^2)

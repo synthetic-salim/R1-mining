@@ -1,75 +1,89 @@
 {
-  "name": "Q72JG5 / SLZ (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3vv5 A, 3vv5 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "name": "Q72JG5 / A1A43 (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3qtc A 0A1,ANP, 3vv5 A SLZ, 3vv5 B SLZ, 3vvd A ORN, 3vvd B ORN, 3vve A LYS, 3vve B LYS, 3vvf A ARG, 3vvf B ARG, 5gul A POP, 5gul B POP, 5gul C POP, 5gul D POP, 6itd A IKT, 6k36 A CWF, 6k37 A CWL,NAD, 6k38 A CWF, 7vws A 83B,AO6, 7vws B 83B,AO6. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 9die A, 9die B, 9ozo A, 9ozo B, 9ozs A, 9ozs B, 3qtc A, 3vv5 A, 3vv5 B, 3vvd A, 3vvd B, 3vve A, 3vve B, 3vvf A, 3vvf B, 5gul A, 5gul B, 5gul C, 5gul D, 6itd A, 6k36 A, 6k37 A, 6k38 A, 7vws A, 7vws B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 25 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
-    "analyt": "Ligandencode SLZ (2x in den Ketten)",
+    "analyt": "Ligandencode A1A43 (6x in den Ketten)",
     "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3vv5 A, 3vv5 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3qtc A 0A1,ANP, 3vv5 A SLZ, 3vv5 B SLZ, 3vvd A ORN, 3vvd B ORN, 3vve A LYS, 3vve B LYS, 3vvf A ARG, 3vvf B ARG, 5gul A POP, 5gul B POP, 5gul C POP, 5gul D POP, 6itd A IKT, 6k36 A CWF, 6k37 A CWL,NAD, 6k38 A CWF, 7vws A 83B,AO6, 7vws B 83B,AO6. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 9die A, 9die B, 9ozo A, 9ozo B, 9ozs A, 9ozs B, 3qtc A, 3vv5 A, 3vv5 B, 3vvd A, 3vvd B, 3vve A, 3vve B, 3vvf A, 3vvf B, 5gul A, 5gul B, 5gul C, 5gul D, 6itd A, 6k36 A, 6k37 A, 6k38 A, 7vws A, 7vws B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 25 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q72JG5_coords",
   "ausgabe": "runs/sieb/q72jg5_composite.txt",
   "strukturen": {
+    "3qtc A": {
+      "datei": "3qtc.cif",
+      "kette": "A",
+      "zustand": "0a1_unklar"
+    },
     "3vv5 A": {
       "datei": "3vv5.cif",
       "kette": "A",
       "zustand": "slz_unklar"
     },
-    "3vv5 B": {
-      "datei": "3vv5.cif",
-      "kette": "B",
-      "zustand": "slz_unklar"
-    },
-    "3vvd A": {
-      "datei": "3vvd.cif",
+    "4q6x A": {
+      "datei": "4q6x.cif",
       "kette": "A",
       "zustand": "frei_unklar"
     },
-    "3vvd B": {
-      "datei": "3vvd.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
-    },
-    "3vve A": {
-      "datei": "3vve.cif",
+    "9die A": {
+      "datei": "9die.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "a1a43_unklar"
     },
-    "3vve B": {
-      "datei": "3vve.cif",
+    "9die B": {
+      "datei": "9die.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "a1a43_unklar"
     },
-    "3vvf A": {
-      "datei": "3vvf.cif",
+    "9ozo A": {
+      "datei": "9ozo.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "a1a43_unklar"
     },
-    "3vvf B": {
-      "datei": "3vvf.cif",
+    "9ozo B": {
+      "datei": "9ozo.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "a1a43_unklar"
+    },
+    "9ozs A": {
+      "datei": "9ozs.cif",
+      "kette": "A",
+      "zustand": "a1a43_unklar"
+    },
+    "9ozs B": {
+      "datei": "9ozs.cif",
+      "kette": "B",
+      "zustand": "a1a43_unklar"
     }
   },
-  "referenz": "3vvf A",
+  "referenz": "4q6x A",
   "holo": [
-    "3vv5 A",
-    "3vv5 B"
+    "9die A",
+    "9die B",
+    "9ozo A",
+    "9ozo B",
+    "9ozs A",
+    "9ozs B",
+    "3qtc A",
+    "3vv5 A"
   ],
   "null": [
-    "3vvf A",
-    "3vvf B",
-    "3vve A",
-    "3vve B",
-    "3vvd A",
-    "3vvd B"
+    "9die A",
+    "9die B",
+    "9ozo A",
+    "9ozo B",
+    "9ozs A",
+    "9ozs B",
+    "3qtc A",
+    "3vv5 A"
   ],
-  "ligand": "SLZ",
+  "ligand": "A1A43",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

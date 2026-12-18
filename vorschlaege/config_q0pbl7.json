@@ -1,6 +1,6 @@
 {
   "name": "Q0PBL7 / FLC (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2hxw A, 2hxw B, 3fir A, 3fir B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3fj7 A PEQ, 3fj7 B PEQ, 3fjg A 3PG, 3fjg B 3PG, 3fjg C 3PG, 3fjg D 3PG. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2hxw A, 2hxw B, 3fir A, 3fir B, 3fj7 A, 3fj7 B, 3fjg A, 3fjg B, 3fjg C, 3fjg D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 10 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2hxw A, 2hxw B, 3fir A, 3fir B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3fj7 A PEQ, 3fj7 B PEQ, 3fjg A 3PG, 3fjg B 3PG, 3fjg C 3PG, 3fjg D 3PG. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2hxw A, 2hxw B, 3fir A, 3fir B, 3fj7 A, 3fj7 B, 3fjg A, 3fjg B, 3fjg C, 3fjg D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 10 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q0PBL7_coords",
@@ -38,22 +38,22 @@
     "3fj7 A": {
       "datei": "3fj7.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "peq_unklar"
     },
     "3fj7 B": {
       "datei": "3fj7.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "peq_unklar"
     },
     "3fjg A": {
       "datei": "3fjg.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "3pg_unklar"
     },
     "3fjg B": {
       "datei": "3fjg.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "3pg_unklar"
     },
     "3fjm A": {
       "datei": "3fjm.cif",
@@ -68,17 +68,27 @@
   },
   "referenz": "3fjm A",
   "holo": [
-    "3fir B"
+    "2hxw A",
+    "2hxw B",
+    "3fir A",
+    "3fir B",
+    "3fj7 A",
+    "3fj7 B",
+    "3fjg A",
+    "3fjg B"
   ],
   "null": [
-    "3fjm A",
-    "3fjm B",
+    "2hxw A",
+    "2hxw B",
+    "3fir A",
+    "3fir B",
     "3fj7 A",
     "3fj7 B",
     "3fjg A",
     "3fjg B"
   ],
   "ligand": "FLC",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

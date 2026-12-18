@@ -1,0 +1,87 @@
+{
+  "name": "Q315G1 / DTR (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4pgn A 3IO, 4pgn B 3IO, 4pgn C 3IO, 4pgn D 3IO, 4pgp A IAC, 4pgp B IAC, 4pgp C IAC, 4pgp D IAC. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4nap A, 4nap B, 4nap C, 4nap D, 4pgn A, 4pgn B, 4pgn C, 4pgn D, 4pgp A, 4pgp B, 4pgp C, 4pgp D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode DTR (4x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4pgn A 3IO, 4pgn B 3IO, 4pgn C 3IO, 4pgn D 3IO, 4pgp A IAC, 4pgp B IAC, 4pgp C IAC, 4pgp D IAC. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4nap A, 4nap B, 4nap C, 4nap D, 4pgn A, 4pgn B, 4pgn C, 4pgn D, 4pgp A, 4pgp B, 4pgp C, 4pgp D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q315G1_coords",
+  "ausgabe": "runs/sieb/q315g1_composite.txt",
+  "strukturen": {
+    "4nap A": {
+      "datei": "4nap.cif",
+      "kette": "A",
+      "zustand": "dtr_unklar"
+    },
+    "4nap B": {
+      "datei": "4nap.cif",
+      "kette": "B",
+      "zustand": "dtr_unklar"
+    },
+    "4nap C": {
+      "datei": "4nap.cif",
+      "kette": "C",
+      "zustand": "dtr_unklar"
+    },
+    "4nap D": {
+      "datei": "4nap.cif",
+      "kette": "D",
+      "zustand": "dtr_unklar"
+    },
+    "4pgn A": {
+      "datei": "4pgn.cif",
+      "kette": "A",
+      "zustand": "3io_unklar"
+    },
+    "4pgn B": {
+      "datei": "4pgn.cif",
+      "kette": "B",
+      "zustand": "3io_unklar"
+    },
+    "4pgn C": {
+      "datei": "4pgn.cif",
+      "kette": "C",
+      "zustand": "3io_unklar"
+    },
+    "4pgn D": {
+      "datei": "4pgn.cif",
+      "kette": "D",
+      "zustand": "3io_unklar"
+    }
+  },
+  "referenz": "4nap A",
+  "holo": [
+    "4nap A",
+    "4nap B",
+    "4nap C",
+    "4nap D",
+    "4pgn A",
+    "4pgn B",
+    "4pgn C",
+    "4pgn D"
+  ],
+  "null": [
+    "4nap A",
+    "4nap B",
+    "4nap C",
+    "4nap D",
+    "4pgn A",
+    "4pgn B",
+    "4pgn C",
+    "4pgn D"
+  ],
+  "ligand": "DTR",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

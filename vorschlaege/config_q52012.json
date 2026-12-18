@@ -1,6 +1,6 @@
 {
   "name": "Q52012 / 4GL*2 (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4ze9 A, 4zeb A, 4zeb B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 13 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4ra1 A ALX,BNX, 4zec A C84, 4zed A AGW, 4zei A LAO, 4zek A LAH,TOE, 6i7w A H6Q,H6Z, 8ckd A Y45,Y4H, 8cke A FRU*2,LAO,VDF, 8cko A ALX,BNX,FRU*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4ze9 A, 4zeb A, 4zeb B, 4ra1 A, 4zec A, 4zed A, 4zei A, 4zek A, 6i7w A, 8ckd A, 8cke A, 8cko A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,12 +9,17 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4ze9 A, 4zeb A, 4zeb B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 13 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4ra1 A ALX,BNX, 4zec A C84, 4zed A AGW, 4zei A LAO, 4zek A LAH,TOE, 6i7w A H6Q,H6Z, 8ckd A Y45,Y4H, 8cke A FRU*2,LAO,VDF, 8cko A ALX,BNX,FRU*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4ze9 A, 4zeb A, 4zeb B, 4ra1 A, 4zec A, 4zed A, 4zei A, 4zek A, 6i7w A, 8ckd A, 8cke A, 8cko A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q52012_coords",
   "ausgabe": "runs/sieb/q52012_composite.txt",
   "strukturen": {
+    "4ra1 A": {
+      "datei": "4ra1.cif",
+      "kette": "A",
+      "zustand": "alx_unklar"
+    },
     "4ze8 A": {
       "datei": "4ze8.cif",
       "kette": "A",
@@ -30,56 +35,69 @@
       "kette": "C",
       "zustand": "frei_unklar"
     },
+    "4ze8 D": {
+      "datei": "4ze8.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
     "4ze9 A": {
       "datei": "4ze9.cif",
       "kette": "A",
-      "zustand": "4gl*2_unklar"
+      "zustand": "4gl_unklar"
     },
     "4zeb A": {
       "datei": "4zeb.cif",
       "kette": "A",
-      "zustand": "4gl*2_unklar"
+      "zustand": "4gl_unklar"
     },
     "4zeb B": {
       "datei": "4zeb.cif",
       "kette": "B",
-      "zustand": "4gl*2_unklar"
+      "zustand": "4gl_unklar"
     },
-    "8ckd A": {
-      "datei": "8ckd.cif",
+    "4zec A": {
+      "datei": "4zec.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "c84_unklar"
     },
-    "8cke A": {
-      "datei": "8cke.cif",
+    "4zed A": {
+      "datei": "4zed.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "agw_unklar"
     },
-    "8cko A": {
-      "datei": "8cko.cif",
+    "4zei A": {
+      "datei": "4zei.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "lao_unklar"
+    },
+    "4zek A": {
+      "datei": "4zek.cif",
+      "kette": "A",
+      "zustand": "lah_unklar"
     }
   },
-  "referenz": "8cke A",
+  "referenz": "4ze8 A",
   "holo": [
     "4ze9 A",
     "4zeb A",
-    "4zeb B"
+    "4zeb B",
+    "4ra1 A",
+    "4zec A",
+    "4zed A",
+    "4zei A",
+    "4zek A"
   ],
   "null": [
-    "8cke A",
-    "8cko A",
-    "8ckd A",
     "4ze8 A",
     "4ze8 B",
-    "4ze8 C"
+    "4ze8 C",
+    "4ze8 D"
   ],
   "ligand": "4GL",
+  "ligand_oligo": "4GL*2",
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,
   "linker_radius": 9.0,
-  "patch_min": 3,
-  "ligand_oligo": "4GL*2"
+  "patch_min": 3
 }

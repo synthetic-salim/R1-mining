@@ -1,0 +1,93 @@
+=== E1VBK1 / 4CS (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 3gyy A
+
+--- Inventur ---
+2vpn A       4cs_unklar   1-310 (306 CA)  HET: 4CS*20, MG*8
+2vpn B       4cs_unklar   1-310 (310 CA)  HET: 4CS*20, MG*8
+2vpo A       6cs_unklar   1-311 (307 CA)  HET: 6CS*22, MG*2
+2vpo B       6cs_unklar   1-311 (311 CA)  HET: 6CS*22, MG*2
+3gyy A       frei_unklar  1-308 (304 CA)  HET: ZN*36
+3gyy B       frei_unklar  1-311 (307 CA)  HET: ZN*36
+3gyy C       frei_unklar  1-311 (309 CA)  HET: ZN*36
+3gyy D       frei_unklar  1-311 (311 CA)  HET: ZN*36
+
+gemeinsame Reste: 303  (1-308)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+2vpn B       4cs_unklar       1.12     9.64
+2vpo B       6cs_unklar       1.12     9.82
+2vpn A       4cs_unklar       1.11     9.50
+2vpo A       6cs_unklar       1.09     9.29
+3gyy D       frei_unklar      0.37     2.65
+3gyy B       frei_unklar      0.29     2.45
+3gyy C       frei_unklar      0.28     2.15
+3gyy A       frei_unklar      0.00     0.00
+
+Signal/Rauschen: 6.8
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 3gyy A, < 10.0 A in allen holo-Ketten
+
+4 Paare:
+     40 <->   168    16.3 ->   9.1 A   (-7.2)
+     66 <->   166    15.5 ->   9.0 A   (-6.5)
+     39 <->   168    15.6 ->   9.5 A   (-6.1)
+      9 <->   192    15.0 ->   9.9 A   (-5.1)
+
+--- SASA (in 2vpn A, Schwelle 20.0 A^2) ---
+      9      7.1 A^2   <- verworfen
+     39     74.1 A^2
+     40     68.3 A^2
+     66     55.2 A^2
+    166     65.8 A^2
+    168     63.9 A^2
+    192     33.1 A^2
+
+6 exponierte Reste, 360 A^2
+
+--- Patches (Footprint-Radius 9.0 A) ---
+  Patch 1: 6 Reste  [39, 40, 66, 166, 168, 192]
+      Patchflaeche: 360 A^2   (Durchmesser 18.8 A, Flaeche unter ~500, zu klein)
+      Footprint: 45 Reste, davon 13 % beweglich
+      Footprintflaeche: 1665 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu 4CS: 6.0 - 11.3 A
+
+=== Epitop-Kandidaten ===
+Patch 1: 39, 40, 66, 166, 168, 192  (6 Reste, 360 A^2)
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          316 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.503   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.16   ab Rest 65
+  Nettoladung pH 7 -40.5   (-0.1283 je Rest)
+  pI               3.87 (EMBOSS)   4.14 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     20.6 %
+  hydrophob        38.9 %   laengste Folge 4
+  geladen D/E/K/R  25.3 %
+  Cysteine         0
+  max KD N-Term    +0.12   15er-Fenster ab Rest 12
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode 4CS (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 2vpo A 6CS, 2vpo B 6CS. Nach Regel 3 nicht in
+                   null -- vorlaeufig als holo-Kandidat gefuehrt. Von
+                   Hand entscheiden: Analytvariante (holo) oder
+                   Fremdstoff (ganz raus). Beladen, Konformation nicht
+                   aus dem Titel ablesbar: 2vpn A, 2vpn B, 2vpo A, 2vpo
+                   B. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

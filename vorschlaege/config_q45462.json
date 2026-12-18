@@ -58,8 +58,14 @@
   },
   "referenz": "3r6u A",
   "holo": [
+    "3r6u A",
+    "6eyq A",
+    "6eyq B",
+    "5nxy A",
     "5nxy C",
-    "5nxy A"
+    "6eyg A",
+    "6eyh A",
+    "6eyl A"
   ],
   "null": [
     "3r6u A",
@@ -72,6 +78,7 @@
     "6eyl A"
   ],
   "ligand": "CHT",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

@@ -1,6 +1,6 @@
 {
   "name": "P35439 / GLY (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 292 Resten ab (haeufigste Laenge; Konstrukt deckt 292 von 938 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 2hqw B (24 Reste), 3q41 A (384 Reste), 3q41 B (384 Reste), 3q41 C (384 Reste), 4pe5 A (825 Reste), 4pe5 C (825 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1pb8 A DSN, 1pb9 A 4AX, 1pbq A DK1, 1pbq B DK1, 1y1m A AC5, 1y1m B AC5, 1y1z A 192, 1y20 A 1AC, 4kfq A KFQ, 4kfq B KFQ, 4nf4 A 2JK,GLU, 5jty A 2JK,6ND,GLU, 6usu A GLU,QGM, 9da9 A CKA,GLU, 9nyz A A1B7E,DK1,GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1pb7 A, 2a5t A, 4nf5 A, 4nf6 A, 4nf8 A, 5dex A, 5i56 A, 5i57 A, 5i58 A, 5i59 A, 5u8c A, 5vih A, 5vii A, 5vij A, 6ovd A, 6ove A, 6usv A, 6uz6 A, 6uzg A, 6uzr A, 6uzw A, 6uzx A, 1pb8 A, 1pb9 A, 1pbq A, 1pbq B, 1y1m A, 1y1m B, 1y1z A, 1y20 A, 4kfq A, 4kfq B, 4nf4 A, 5jty A, 6usu A, 9da9 A, 9nyz A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 37 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 292 Resten ab (haeufigste Laenge; Konstrukt deckt 292 von 938 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 2hqw B (24 Reste), 3q41 A (384 Reste), 3q41 B (384 Reste), 3q41 C (384 Reste), 4pe5 A (825 Reste), 4pe5 C (825 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1pb8 A DSN, 1pb9 A 4AX, 1pbq A DK1, 1pbq B DK1, 1y1m A AC5, 1y1m B AC5, 1y1z A 192, 1y20 A 1AC, 4kfq A KFQ, 4kfq B KFQ, 4nf4 A 2JK,GLU, 5jty A 2JK,6ND,GLU, 6usu A GLU,QGM, 9da9 A CKA,GLU, 9gic A A1ILQ, 9gid A A1ILT, 9gie A A1ILS, 9gie B A1ILS, 9gif A A1ILR, 9nyz A A1B7E,DK1,GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1pb7 A, 2a5t A, 4nf5 A, 4nf6 A, 4nf8 A, 5dex A, 5i56 A, 5i57 A, 5i58 A, 5i59 A, 5u8c A, 5vih A, 5vii A, 5vij A, 6ovd A, 6ove A, 6usv A, 6uz6 A, 6uzg A, 6uzr A, 6uzw A, 6uzx A, 1pb8 A, 1pb9 A, 1pbq A, 1pbq B, 1y1m A, 1y1m B, 1y1z A, 1y20 A, 4kfq A, 4kfq B, 4nf4 A, 5jty A, 6usu A, 9da9 A, 9gic A, 9gid A, 9gie A, 9gie B, 9gif A, 9nyz A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 42 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 292 Resten ab (haeufigste Laenge; Konstrukt deckt 292 von 938 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 2hqw B (24 Reste), 3q41 A (384 Reste), 3q41 B (384 Reste), 3q41 C (384 Reste), 4pe5 A (825 Reste), 4pe5 C (825 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1pb8 A DSN, 1pb9 A 4AX, 1pbq A DK1, 1pbq B DK1, 1y1m A AC5, 1y1m B AC5, 1y1z A 192, 1y20 A 1AC, 4kfq A KFQ, 4kfq B KFQ, 4nf4 A 2JK,GLU, 5jty A 2JK,6ND,GLU, 6usu A GLU,QGM, 9da9 A CKA,GLU, 9nyz A A1B7E,DK1,GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1pb7 A, 2a5t A, 4nf5 A, 4nf6 A, 4nf8 A, 5dex A, 5i56 A, 5i57 A, 5i58 A, 5i59 A, 5u8c A, 5vih A, 5vii A, 5vij A, 6ovd A, 6ove A, 6usv A, 6uz6 A, 6uzg A, 6uzr A, 6uzw A, 6uzx A, 1pb8 A, 1pb9 A, 1pbq A, 1pbq B, 1y1m A, 1y1m B, 1y1z A, 1y20 A, 4kfq A, 4kfq B, 4nf4 A, 5jty A, 6usu A, 9da9 A, 9nyz A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 37 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 292 Resten ab (haeufigste Laenge; Konstrukt deckt 292 von 938 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 2hqw B (24 Reste), 3q41 A (384 Reste), 3q41 B (384 Reste), 3q41 C (384 Reste), 4pe5 A (825 Reste), 4pe5 C (825 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1pb8 A DSN, 1pb9 A 4AX, 1pbq A DK1, 1pbq B DK1, 1y1m A AC5, 1y1m B AC5, 1y1z A 192, 1y20 A 1AC, 4kfq A KFQ, 4kfq B KFQ, 4nf4 A 2JK,GLU, 5jty A 2JK,6ND,GLU, 6usu A GLU,QGM, 9da9 A CKA,GLU, 9gic A A1ILQ, 9gid A A1ILT, 9gie A A1ILS, 9gie B A1ILS, 9gif A A1ILR, 9nyz A A1B7E,DK1,GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1pb7 A, 2a5t A, 4nf5 A, 4nf6 A, 4nf8 A, 5dex A, 5i56 A, 5i57 A, 5i58 A, 5i59 A, 5u8c A, 5vih A, 5vii A, 5vij A, 6ovd A, 6ove A, 6usv A, 6uz6 A, 6uzg A, 6uzr A, 6uzw A, 6uzx A, 1pb8 A, 1pb9 A, 1pbq A, 1pbq B, 1y1m A, 1y1m B, 1y1z A, 1y20 A, 4kfq A, 4kfq B, 4nf4 A, 5jty A, 6usu A, 9da9 A, 9gic A, 9gid A, 9gie A, 9gie B, 9gif A, 9nyz A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 42 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P35439_coords",
@@ -63,7 +63,14 @@
   },
   "referenz": "4kcc A",
   "holo": [
-    "5i56 A"
+    "1pb7 A",
+    "2a5t A",
+    "4nf5 A",
+    "4nf6 A",
+    "4nf8 A",
+    "5dex A",
+    "5i56 A",
+    "5i57 A"
   ],
   "null": [
     "1pb7 A",
@@ -76,6 +83,7 @@
     "5i57 A"
   ],
   "ligand": "GLY",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

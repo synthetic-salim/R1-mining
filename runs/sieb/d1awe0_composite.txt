@@ -120,10 +120,12 @@ Kriterien: > 15.0 A in 5gx8 A, < 10.0 A in allen holo-Ketten
       Patchflaeche: 982 A^2   (Durchmesser 32.4 A > ~25, verkettet - Flaeche erst nach Neuclustern gueltig)
       Footprint: 81 Reste, davon 20 % beweglich
       Footprintflaeche: 3803 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu GCD: 7.0 - 18.8 A
   Patch 2: 4 Reste  [94, 100, 101, 446]
       Patchflaeche: 292 A^2   (Durchmesser 10.5 A, Flaeche unter ~500, zu klein)
       Footprint: 34 Reste, davon 12 % beweglich
       Footprintflaeche: 1365 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu GCD: 21.2 - 30.0 A
 
 === Epitop-Kandidaten ===
 Patch 1: 37, 68, 69, 206, 207, 266, 270, 293, 294, 380, 381, 382, 385, 386, 389, 390  (16 Reste, 982 A^2)

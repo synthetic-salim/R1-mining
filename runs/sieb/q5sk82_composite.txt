@@ -1,0 +1,12 @@
+=== Q5SK82 / LAC (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 2zzv A
+
+--- Inventur ---
+2zzv A       lac_unklar   32-361 (330 CA)  HET: CA*2, LAC*12
+2zzv B       lac_unklar   1032-1361 (330 CA)  HET: CA*2, LAC*12
+2zzw A       lac_unklar   32-361 (330 CA)  HET: LAC*12, ZN*2
+2zzw B       lac_unklar   32-361 (330 CA)  HET: LAC*12, ZN*2
+2zzx A       lac_unklar   32-361 (330 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10
+2zzx B       lac_unklar   1033-1360 (328 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10
+2zzx C       lac_unklar   2032-2357 (326 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10
+2zzx D       lac_unklar   3033-3361 (329 CA)  HET: CA*1, GOL*12, LAC*24, PO4*10

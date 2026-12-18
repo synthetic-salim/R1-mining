@@ -63,7 +63,9 @@
   },
   "referenz": "3fxq A",
   "holo": [
-    "3fxu B"
+    "3fxu A",
+    "3fxu B",
+    "3fxr A"
   ],
   "null": [
     "3fxq A",
@@ -74,6 +76,7 @@
     "3fzj C"
   ],
   "ligand": "TSU",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

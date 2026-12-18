@@ -1,6 +1,6 @@
 {
   "name": "Q92AS8 / BGC*2 (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5ysd A, 5ysd B, 5yse A, 5yse B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5ysd A, 5ysd B, 5yse A, 5yse B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Laut Titel beladen UND offen: 5ysf A, 5ysf B. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5ysd A, 5ysd B, 5yse A, 5yse B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5ysd A, 5ysd B, 5yse A, 5yse B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Laut Titel beladen UND offen: 5ysf A, 5ysf B. Nach Regel 6 in null gesetzt, nicht in holo -- das ist die wertvollste Kontrolle. Titel gegenpruefen. Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q92AS8_coords",
@@ -28,35 +28,35 @@
     "5ysd A": {
       "datei": "5ysd.cif",
       "kette": "A",
-      "zustand": "bgc*2_unklar"
+      "zustand": "bgc_unklar"
     },
     "5ysd B": {
       "datei": "5ysd.cif",
       "kette": "B",
-      "zustand": "bgc*2_unklar"
+      "zustand": "bgc_unklar"
     },
     "5yse A": {
       "datei": "5yse.cif",
       "kette": "A",
-      "zustand": "bgc*2_unklar"
+      "zustand": "bgc_unklar"
     },
     "5yse B": {
       "datei": "5yse.cif",
       "kette": "B",
-      "zustand": "bgc*2_unklar"
+      "zustand": "bgc_unklar"
     },
     "5ysf A": {
       "datei": "5ysf.cif",
       "kette": "A",
-      "zustand": "frei_offen"
+      "zustand": "bgc_offen"
     },
     "5ysf B": {
       "datei": "5ysf.cif",
       "kette": "B",
-      "zustand": "frei_offen"
+      "zustand": "bgc_offen"
     }
   },
-  "referenz": "5ysf A",
+  "referenz": "5ysb A",
   "holo": [
     "5ysd A",
     "5ysd B",
@@ -64,16 +64,16 @@
     "5yse B"
   ],
   "null": [
-    "5ysf A",
-    "5ysf B",
     "5ysb A",
-    "5ysb B"
+    "5ysb B",
+    "5ysf A",
+    "5ysf B"
   ],
   "ligand": "BGC",
+  "ligand_oligo": "BGC*2",
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,
   "linker_radius": 9.0,
-  "patch_min": 3,
-  "ligand_oligo": "BGC*2"
+  "patch_min": 3
 }

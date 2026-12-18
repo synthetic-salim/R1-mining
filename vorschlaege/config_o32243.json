@@ -1,6 +1,6 @@
 {
   "name": "O32243 / DCK (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ppo A, 3ppo B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3ppp A BET, 3ppp B BET, 3ppq A CHT, 3ppq B CHT, 3ppr A 4CS, 3ppr B 4CS. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3ppo A, 3ppo B, 3ppp A, 3ppp B, 3ppq A, 3ppq B, 3ppr A, 3ppr B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ppo A, 3ppo B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3ppp A BET, 3ppp B BET, 3ppq A CHT, 3ppq B CHT, 3ppr A 4CS, 3ppr B 4CS. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3ppo A, 3ppo B, 3ppp A, 3ppp B, 3ppq A, 3ppq B, 3ppr A, 3ppr B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/O32243_coords",
@@ -35,41 +35,60 @@
       "kette": "B",
       "zustand": "dck_unklar"
     },
+    "3ppp A": {
+      "datei": "3ppp.cif",
+      "kette": "A",
+      "zustand": "bet_unklar"
+    },
+    "3ppp B": {
+      "datei": "3ppp.cif",
+      "kette": "B",
+      "zustand": "bet_unklar"
+    },
     "3ppq A": {
       "datei": "3ppq.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "cht_unklar"
     },
     "3ppq B": {
       "datei": "3ppq.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "cht_unklar"
     },
     "3ppr A": {
       "datei": "3ppr.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "4cs_unklar"
     },
     "3ppr B": {
       "datei": "3ppr.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "4cs_unklar"
     }
   },
-  "referenz": "3ppq A",
+  "referenz": "3ppn A",
   "holo": [
     "3ppo A",
-    "3ppo B"
-  ],
-  "null": [
+    "3ppo B",
+    "3ppp A",
+    "3ppp B",
     "3ppq A",
     "3ppq B",
     "3ppr A",
-    "3ppr B",
-    "3ppn A",
-    "3ppn B"
+    "3ppr B"
+  ],
+  "null": [
+    "3ppo A",
+    "3ppo B",
+    "3ppp A",
+    "3ppp B",
+    "3ppq A",
+    "3ppq B",
+    "3ppr A",
+    "3ppr B"
   ],
   "ligand": "DCK",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

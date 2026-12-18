@@ -1,6 +1,6 @@
 {
   "name": "P42264 / KAI (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3u92 A, 3u92 B, 4e0w A, 8bst A, 8bst B, 8bst C, 8bst D, 8bsu A, 8bsu B, 8bsu C, 8bsu D, 8bsu E, 8bsu F, 8bsu G, 8bsu H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 24 leere Ketten auf 6 gekuerzt, 15 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 258 Resten ab (haeufigste Laenge; Konstrukt deckt 258 von 919 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3olz A (398 Reste), 3olz B (398 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3s9e A GLU, 3s9e B GLU, 3u93 A GLU, 3u93 B GLU, 3u94 A GLU, 3u94 B GLU, 3u94 C GLU, 3u94 D GLU, 4g8n A G8M, 4igr A 3ZA, 4mh5 A GLU, 4nwc A 2QE, 4nwd A 2QD, 5nf6 A 8VN, 5nf6 B 8VN, 5o4f A 8VE, 5o4f B 8VE, 6f28 A CG8, 6f28 B CG8, 6f29 A CGW, 6jmv A SYM, 6jmv B SYM. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3u92 A, 3u92 B, 4e0w A, 8bst A, 8bst B, 8bst C, 8bst D, 8bsu A, 8bsu B, 8bsu C, 8bsu D, 8bsu E, 8bsu F, 8bsu G, 8bsu H, 3s9e A, 3s9e B, 3u93 A, 3u93 B, 3u94 A, 3u94 B, 3u94 C, 3u94 D, 4g8n A, 4igr A, 4mh5 A, 4nwc A, 4nwd A, 5nf6 A, 5nf6 B, 5o4f A, 5o4f B, 6f28 A, 6f28 B, 6f29 A, 6jmv A, 6jmv B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 37 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,22 +9,12 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3u92 A, 3u92 B, 4e0w A, 8bst A, 8bst B, 8bst C, 8bst D, 8bsu A, 8bsu B, 8bsu C, 8bsu D, 8bsu E, 8bsu F, 8bsu G, 8bsu H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 24 leere Ketten auf 6 gekuerzt, 15 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 258 Resten ab (haeufigste Laenge; Konstrukt deckt 258 von 919 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 3olz A (398 Reste), 3olz B (398 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3s9e A GLU, 3s9e B GLU, 3u93 A GLU, 3u93 B GLU, 3u94 A GLU, 3u94 B GLU, 3u94 C GLU, 3u94 D GLU, 4g8n A G8M, 4igr A 3ZA, 4mh5 A GLU, 4nwc A 2QE, 4nwd A 2QD, 5nf6 A 8VN, 5nf6 B 8VN, 5o4f A 8VE, 5o4f B 8VE, 6f28 A CG8, 6f28 B CG8, 6f29 A CGW, 6jmv A SYM, 6jmv B SYM. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3u92 A, 3u92 B, 4e0w A, 8bst A, 8bst B, 8bst C, 8bst D, 8bsu A, 8bsu B, 8bsu C, 8bsu D, 8bsu E, 8bsu F, 8bsu G, 8bsu H, 3s9e A, 3s9e B, 3u93 A, 3u93 B, 3u94 A, 3u94 B, 3u94 C, 3u94 D, 4g8n A, 4igr A, 4mh5 A, 4nwc A, 4nwd A, 5nf6 A, 5nf6 B, 5o4f A, 5o4f B, 6f28 A, 6f28 B, 6f29 A, 6jmv A, 6jmv B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 37 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P42264_coords",
   "ausgabe": "runs/sieb/p42264_composite.txt",
   "strukturen": {
-    "3s9e A": {
-      "datei": "3s9e.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "3s9e B": {
-      "datei": "3s9e.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
-    },
     "3u92 A": {
       "datei": "3u92.cif",
       "kette": "A",
@@ -35,30 +25,10 @@
       "kette": "B",
       "zustand": "kai_unklar"
     },
-    "3u93 A": {
-      "datei": "3u93.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
     "4e0w A": {
       "datei": "4e0w.cif",
       "kette": "A",
       "zustand": "kai_unklar"
-    },
-    "4mh5 A": {
-      "datei": "4mh5.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "6jmv A": {
-      "datei": "6jmv.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "6jmv B": {
-      "datei": "6jmv.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
     },
     "8bst A": {
       "datei": "8bst.cif",
@@ -86,7 +56,7 @@
       "zustand": "kai_unklar"
     }
   },
-  "referenz": "3s9e A",
+  "referenz": "3u92 A",
   "holo": [
     "3u92 A",
     "3u92 B",
@@ -98,14 +68,17 @@
     "8bsu A"
   ],
   "null": [
-    "3s9e A",
-    "3s9e B",
-    "4mh5 A",
-    "6jmv A",
-    "6jmv B",
-    "3u93 A"
+    "3u92 A",
+    "3u92 B",
+    "4e0w A",
+    "8bst A",
+    "8bst B",
+    "8bst C",
+    "8bst D",
+    "8bsu A"
   ],
   "ligand": "KAI",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

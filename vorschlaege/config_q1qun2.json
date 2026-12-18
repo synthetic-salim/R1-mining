@@ -1,0 +1,52 @@
+{
+  "name": "Q1QUN2 / BDP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4p1l A, 4p1l B, 4p3l A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode BDP (3x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4p1l A, 4p1l B, 4p3l A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q1QUN2_coords",
+  "ausgabe": "runs/sieb/q1qun2_composite.txt",
+  "strukturen": {
+    "4p1l A": {
+      "datei": "4p1l.cif",
+      "kette": "A",
+      "zustand": "bdp_unklar"
+    },
+    "4p1l B": {
+      "datei": "4p1l.cif",
+      "kette": "B",
+      "zustand": "bdp_unklar"
+    },
+    "4p3l A": {
+      "datei": "4p3l.cif",
+      "kette": "A",
+      "zustand": "bdp_unklar"
+    }
+  },
+  "referenz": "4p1l A",
+  "holo": [
+    "4p1l A",
+    "4p1l B",
+    "4p3l A"
+  ],
+  "null": [
+    "4p1l A",
+    "4p1l B",
+    "4p3l A"
+  ],
+  "ligand": "BDP",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

@@ -195,3 +195,23 @@ Q9TUM0     Q9TUM0   # 2 Eintraege, Camelus dromedarius
 Q9VDH5     Q9VDH5   # 2 Eintraege, Drosophila melanogaster
 Q9WXC7     Q9WXC7   # 2 Eintraege, Cupriavidus necator
 Q9Z869     Q9Z869   # 2 Eintraege, Chlamydia pneumoniae
+
+# --- CATH 3.40.190.170, 2026-12-15 ---
+P44542     P44542   # 15 Eintraege, Haemophilus influenzae
+E1VBK1     E1VBK1   # 3 Eintraege, Halomonas elongata
+O83923     O83923   # 3 Eintraege, Treponema pallidum subsp. pallidum str. 
+Q0B2F6     Q0B2F6   # 3 Eintraege, Burkholderia ambifaria AMMD
+Q315G1     Q315G1   # 3 Eintraege, Oleidesulfovibrio alaskensis G20
+Q5LSJ5     Q5LSJ5   # 3 Eintraege, Ruegeria pomeroyi DSS-3
+Q5SK82     Q5SK82   # 3 Eintraege, Thermus thermophilus HB8
+A1WPV4     A1WPV4   # 2 Eintraege, Verminephrobacter eiseniae EF01-2
+A3QCW5     A3QCW5   # 2 Eintraege, Shewanella loihica PV-4
+A3T0D1     A3T0D1   # 2 Eintraege, Sulfitobacter sp. NAS-14.1
+A8AR30     A8AR30   # 2 Eintraege, Citrobacter koseri ATCC BAA-895
+Q122C7     Q122C7   # 2 Eintraege, Polaromonas sp. JS666
+Q128M1     Q128M1   # 2 Eintraege, Polaromonas sp. JS666
+Q16BC9     Q16BC9   # 2 Eintraege, Roseobacter denitrificans OCh 114
+Q1QUN2     Q1QUN2   # 2 Eintraege, Chromohalobacter israelensis DSM 3043
+Q1QZR9     Q1QZR9   # 2 Eintraege, Chromohalobacter israelensis DSM 3043
+Q21XD7     Q21XD7   # 2 Eintraege, Rhodoferax ferrireducens T118
+Q9KR64     Q9KR64   # 2 Eintraege, Vibrio cholerae MJ-1236

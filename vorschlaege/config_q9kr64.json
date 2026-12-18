@@ -1,0 +1,115 @@
+{
+  "name": "Q9KR64 / SLB (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4mag A CO. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 7a5q A, 7a5q B, 9fve A, 9fve C, 9fve E, 9fve G, 9fve I, 9fve K, 9fve M, 9fve O, 9fve Q, 9fve U, 9fve W, 9fve Y, 4mag A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt, 15 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode SLB (14x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4mag A CO. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 7a5q A, 7a5q B, 9fve A, 9fve C, 9fve E, 9fve G, 9fve I, 9fve K, 9fve M, 9fve O, 9fve Q, 9fve U, 9fve W, 9fve Y, 4mag A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt, 15 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q9KR64_coords",
+  "ausgabe": "runs/sieb/q9kr64_composite.txt",
+  "strukturen": {
+    "5ltc A": {
+      "datei": "5ltc.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5ltc B": {
+      "datei": "5ltc.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "7a5c A": {
+      "datei": "7a5c.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "7a5c B": {
+      "datei": "7a5c.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "7a5q A": {
+      "datei": "7a5q.cif",
+      "kette": "A",
+      "zustand": "slb_unklar"
+    },
+    "7a5q B": {
+      "datei": "7a5q.cif",
+      "kette": "B",
+      "zustand": "slb_unklar"
+    },
+    "9fvb A": {
+      "datei": "9fvb.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "9fvb B": {
+      "datei": "9fvb.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
+    "9fve A": {
+      "datei": "9fve.cif",
+      "kette": "A",
+      "zustand": "slb_unklar"
+    },
+    "9fve C": {
+      "datei": "9fve.cif",
+      "kette": "C",
+      "zustand": "slb_unklar"
+    },
+    "9fve E": {
+      "datei": "9fve.cif",
+      "kette": "E",
+      "zustand": "slb_unklar"
+    },
+    "9fve G": {
+      "datei": "9fve.cif",
+      "kette": "G",
+      "zustand": "slb_unklar"
+    },
+    "9fve I": {
+      "datei": "9fve.cif",
+      "kette": "I",
+      "zustand": "slb_unklar"
+    },
+    "9fve K": {
+      "datei": "9fve.cif",
+      "kette": "K",
+      "zustand": "slb_unklar"
+    }
+  },
+  "referenz": "9fvb A",
+  "holo": [
+    "7a5q A",
+    "7a5q B",
+    "9fve A",
+    "9fve C",
+    "9fve E",
+    "9fve G",
+    "9fve I",
+    "9fve K"
+  ],
+  "null": [
+    "9fvb A",
+    "9fvb B",
+    "5ltc A",
+    "5ltc B",
+    "7a5c A",
+    "7a5c B"
+  ],
+  "ligand": "SLB",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

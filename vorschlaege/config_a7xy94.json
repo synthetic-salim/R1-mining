@@ -38,6 +38,7 @@
   },
   "referenz": "5un1 B",
   "holo": [
+    "5un1 B",
     "5un1 D",
     "5un1 F",
     "5un1 H"
@@ -49,6 +50,7 @@
     "5un1 H"
   ],
   "ligand": "NAG",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

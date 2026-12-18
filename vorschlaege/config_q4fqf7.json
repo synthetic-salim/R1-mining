@@ -1,6 +1,6 @@
 {
   "name": "Q4FQF7 / PRP (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6fca A, 6fct A, 6fcy A, 6ftt E, 6ftt F, 6ftt G, 6ftt H, 6fu2 C, 6fu2 D, 6fua C, 6fua D, 6r02 E, 6r02 F, 6r02 G, 6r02 H, 7z6r C, 7z6r D, 7z8u A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 9 leere Ketten auf 6 gekuerzt, 18 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 6fcc A TLA, 6fcw A PRT, 6fd9 A AMP, 6fu7 C PRT, 6fu7 D PRT. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 6fca A, 6fct A, 6fcy A, 6ftt E, 6ftt F, 6ftt G, 6ftt H, 6fu2 C, 6fu2 D, 6fua C, 6fua D, 6r02 E, 6r02 F, 6r02 G, 6r02 H, 7z6r C, 7z6r D, 7z8u A, 6fcc A, 6fcw A, 6fd9 A, 6fu7 C, 6fu7 D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 23 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6fca A, 6fct A, 6fcy A, 6ftt E, 6ftt F, 6ftt G, 6ftt H, 6fu2 C, 6fu2 D, 6fua C, 6fua D, 6r02 E, 6r02 F, 6r02 G, 6r02 H, 7z6r C, 7z6r D, 7z8u A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 9 leere Ketten auf 6 gekuerzt, 18 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 6fcc A TLA, 6fcw A PRT, 6fd9 A AMP, 6fu7 C PRT, 6fu7 D PRT. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 6fca A, 6fct A, 6fcy A, 6ftt E, 6ftt F, 6ftt G, 6ftt H, 6fu2 C, 6fu2 D, 6fua C, 6fua D, 6r02 E, 6r02 F, 6r02 G, 6r02 H, 7z6r C, 7z6r D, 7z8u A, 6fcc A, 6fcw A, 6fd9 A, 6fu7 C, 6fu7 D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 23 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q4FQF7_coords",
@@ -20,35 +20,35 @@
       "kette": "E",
       "zustand": "frei_unklar"
     },
+    "5m8h F": {
+      "datei": "5m8h.cif",
+      "kette": "F",
+      "zustand": "frei_unklar"
+    },
+    "5m8h G": {
+      "datei": "5m8h.cif",
+      "kette": "G",
+      "zustand": "frei_unklar"
+    },
+    "5m8h H": {
+      "datei": "5m8h.cif",
+      "kette": "H",
+      "zustand": "frei_unklar"
+    },
     "6fca A": {
       "datei": "6fca.cif",
       "kette": "A",
       "zustand": "prp_unklar"
-    },
-    "6fcc A": {
-      "datei": "6fcc.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
     },
     "6fct A": {
       "datei": "6fct.cif",
       "kette": "A",
       "zustand": "prp_unklar"
     },
-    "6fcw A": {
-      "datei": "6fcw.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
     "6fcy A": {
       "datei": "6fcy.cif",
       "kette": "A",
       "zustand": "prp_unklar"
-    },
-    "6fd9 A": {
-      "datei": "6fd9.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
     },
     "6ftt E": {
       "datei": "6ftt.cif",
@@ -74,19 +74,9 @@
       "datei": "6fu2.cif",
       "kette": "C",
       "zustand": "prp_unklar"
-    },
-    "6fu7 C": {
-      "datei": "6fu7.cif",
-      "kette": "C",
-      "zustand": "frei_unklar"
-    },
-    "6fu7 D": {
-      "datei": "6fu7.cif",
-      "kette": "D",
-      "zustand": "frei_unklar"
     }
   },
-  "referenz": "6fcc A",
+  "referenz": "5m8h E",
   "holo": [
     "6fca A",
     "6fct A",
@@ -98,14 +88,13 @@
     "6fu2 C"
   ],
   "null": [
-    "6fcc A",
-    "6fcw A",
-    "6fd9 A",
-    "6fu7 C",
-    "6fu7 D",
-    "5m8h E"
+    "5m8h E",
+    "5m8h F",
+    "5m8h G",
+    "5m8h H"
   ],
   "ligand": "PRP",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

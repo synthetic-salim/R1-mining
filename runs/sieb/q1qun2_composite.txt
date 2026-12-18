@@ -1,0 +1,64 @@
+=== Q1QUN2 / BDP (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4p1l A
+
+--- Inventur ---
+4p1l A       bdp_unklar   35-336 (293 CA)  HET: BDP*26, GOL*6, MSE*306, SO4*25
+4p1l B       bdp_unklar   35-335 (292 CA)  HET: BDP*26, GOL*6, MSE*306, SO4*25
+4p3l A       bdp_unklar   34-336 (294 CA)  HET: BDP*13, CL*2, MSE*153
+
+gemeinsame Reste: 292  (35-335)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4p3l A       bdp_unklar       0.16     1.22
+4p1l B       bdp_unklar       0.15     1.60
+4p1l A       bdp_unklar       0.00     0.00
+
+Signal/Rauschen: 1.2
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4p1l A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          326 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.526   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.29   ab Rest 90
+  Nettoladung pH 7 -25.2   (-0.0772 je Rest)
+  pI               4.40 (EMBOSS)   4.66 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     23.9 %
+  hydrophob        40.5 %   laengste Folge 5
+  geladen D/E/K/R  24.5 %
+  Cysteine         2
+  max KD N-Term    -0.13   15er-Fenster ab Rest 9
+  --- ohne die ersten 21 Reste (erkannte Vektor-Motive) ---
+  Laenge           305
+  GRAVY            -0.493
+  Nettoladung pH 7 -24.6
+  pI               4.23 (EMBOSS)   4.49 (Bjellqvist)
+  Cysteine         2
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (2-7), TEV-Stelle (16-21). Die Werte oben gelten fuer das Konstrukt MIT diesen 21 Resten.
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode BDP (3x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Beladen, Konformation nicht aus dem Titel
+                   ablesbar: 4p1l A, 4p1l B, 4p3l A. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das).

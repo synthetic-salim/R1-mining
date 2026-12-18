@@ -1,6 +1,6 @@
 {
   "name": "P08397 / DPM (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ecr A, 3ecr B, 3eq1 A, 3eq1 B, 5m7f A, 5m7f B, 7aaj A, 7aaj B, 7ccx A, 7ccx C, 7ccy A, 7ccy C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 10 leere Ketten auf 6 gekuerzt, 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5m6r A 7J8, 5m6r B 7J8, 7aak A 7J8, 7aak B 7J8, 7ccz A 7J8, 7ccz B 7J8, 7cd0 A 7J8, 7cd0 B 7J8,FWL, 8pnd A ZWW, 8pnd B ZWW. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3ecr A, 3ecr B, 3eq1 A, 3eq1 B, 5m7f A, 5m7f B, 7aaj A, 7aaj B, 7ccx A, 7ccx C, 7ccy A, 7ccy C, 5m6r A, 5m6r B, 7aak A, 7aak B, 7ccz A, 7ccz B, 7cd0 A, 7cd0 B, 8pnd A, 8pnd B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 22 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ecr A, 3ecr B, 3eq1 A, 3eq1 B, 5m7f A, 5m7f B, 7aaj A, 7aaj B, 7ccx A, 7ccx C, 7ccy A, 7ccy C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 10 leere Ketten auf 6 gekuerzt, 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 5m6r A 7J8, 5m6r B 7J8, 7aak A 7J8, 7aak B 7J8, 7ccz A 7J8, 7ccz B 7J8, 7cd0 A 7J8, 7cd0 B 7J8,FWL, 8pnd A ZWW, 8pnd B ZWW. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3ecr A, 3ecr B, 3eq1 A, 3eq1 B, 5m7f A, 5m7f B, 7aaj A, 7aaj B, 7ccx A, 7ccx C, 7ccy A, 7ccy C, 5m6r A, 5m6r B, 7aak A, 7aak B, 7ccz A, 7ccz B, 7cd0 A, 7cd0 B, 8pnd A, 8pnd B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 22 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P08397_coords",
@@ -54,52 +54,31 @@
       "datei": "7aaj.cif",
       "kette": "B",
       "zustand": "dpm_unklar"
-    },
-    "7aak A": {
-      "datei": "7aak.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "7aak B": {
-      "datei": "7aak.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
-    },
-    "7ccz A": {
-      "datei": "7ccz.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "7ccz B": {
-      "datei": "7ccz.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
-    },
-    "8pnd A": {
-      "datei": "8pnd.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "8pnd B": {
-      "datei": "8pnd.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
     }
   },
-  "referenz": "7aak A",
+  "referenz": "3ecr A",
   "holo": [
     "3ecr A",
-    "3ecr B"
+    "3ecr B",
+    "3eq1 A",
+    "3eq1 B",
+    "5m7f A",
+    "5m7f B",
+    "7aaj A",
+    "7aaj B"
   ],
   "null": [
-    "7aak A",
-    "7aak B",
-    "7ccz A",
-    "7ccz B",
-    "8pnd A",
-    "8pnd B"
+    "3ecr A",
+    "3ecr B",
+    "3eq1 A",
+    "3eq1 B",
+    "5m7f A",
+    "5m7f B",
+    "7aaj A",
+    "7aaj B"
   ],
   "ligand": "DPM",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

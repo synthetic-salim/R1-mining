@@ -43,9 +43,10 @@
   },
   "referenz": "1nh7 A",
   "holo": [
-    "5lht A",
+    "1nh8 A",
     "5lhu A",
-    "1nh8 A"
+    "5lht A",
+    "5u99 A"
   ],
   "null": [
     "1nh8 A",
@@ -54,6 +55,7 @@
     "5u99 A"
   ],
   "ligand": "HIS",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

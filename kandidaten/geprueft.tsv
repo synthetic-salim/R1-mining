@@ -31,3 +31,17 @@ config_a3n294.json	1.98	VERWORFEN	8	442	19.3	14.21	3.9-11.8	13.0	roh verkettet; 
 config_p02911.json	1.89	BRAUCHBAR	16	710	21.1	14.05	4.8-11.5	25.0	
 config_a0a822va67.json	1.84	VERWORFEN	8	412	17.6	11.14	4.9-10.5	21.0	roh verkettet; zu klein (412 A^2)
 config_q63226.json	1.48	BRAUCHBAR	11	591	20.6	11.43	7.8-13.2	17.0	
+config_p94678.json	7.61	KEIN PATCH	0	0					ueber 3 A -- Vergleichbarkeit der Eintraege pruefen
+config_q8np91.json	6.36	BRAUCHBAR	12	756	25.1	12.13	12.2-30.8	17.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen; roh verkettet
+config_q9hxn1.json	5.84	BRAUCHBAR	16	938	24.2	25.47	18.1-26.7	26.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen
+config_q2g2p5.json	4.96	VERWORFEN	13	1023	28.1	12.78	20.6-31.3	26.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen; roh verkettet; noch 28 A Durchmesser
+config_p08397.json	4.83	BRAUCHBAR	18	1183	26.2	13.59	8.3-27.5	34.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen; roh verkettet
+config_p56410.json	4.45	BRAUCHBAR	6	510	14.0	15.08		21.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen; roh verkettet
+config_p19493.json	3.89	BRAUCHBAR	11	696	16.6	12.79	11.5-24.7	24.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen; roh verkettet
+config_p37902.json	3.56	BRAUCHBAR	7	596	17.4	9.26	16.3-29.1	16.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen
+config_p02789.json	3.53	BRAUCHBAR	9	645	17.8	18.25	27.8-44.9	16.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen; roh verkettet
+config_p35439.json	3.36	VERWORFEN	5	440	9.0	32.11	21.4-26.7	23.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen; zu klein (440 A^2)
+config_p0aey0.json	3.23	BRAUCHBAR	10	536	18.0	9.54	10.4-22.4	20.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen; roh verkettet
+config_a0acd6baw2.json	3.22	BRAUCHBAR	12	671	23.4	14.16	6.2-16.5	20.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen; roh verkettet
+config_o69052.json	3.07	BRAUCHBAR	9	624	21.8	19.30	7.2-15.5	20.0	ueber 3 A -- Vergleichbarkeit der Eintraege pruefen; roh verkettet
+config_q9kr64.json	1.54	BRAUCHBAR	14	778	23.2	12.51	4.0-12.6	24.0	

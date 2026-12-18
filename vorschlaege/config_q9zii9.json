@@ -1,15 +1,15 @@
 {
-  "name": "Q9ZII9 / DSL (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2xxp A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "name": "Q9ZII9 / ZTP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2xxp A DSL, 4de8 A 0K3. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2xxq A, 3tel A, 3tep A, 3tfl A, 2xxp A, 4de8 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
-    "analyt": "Ligandencode DSL (1x in den Ketten)",
+    "analyt": "Ligandencode ZTP (4x in den Ketten)",
     "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2xxp A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2xxp A DSL, 4de8 A 0K3. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2xxq A, 3tel A, 3tep A, 3tfl A, 2xxp A, 4de8 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q9ZII9_coords",
@@ -23,23 +23,48 @@
     "2xxq A": {
       "datei": "2xxq.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "ztp_unklar"
+    },
+    "3tel A": {
+      "datei": "3tel.cif",
+      "kette": "A",
+      "zustand": "ztp_unklar"
+    },
+    "3tep A": {
+      "datei": "3tep.cif",
+      "kette": "A",
+      "zustand": "ztp_unklar"
+    },
+    "3tfl A": {
+      "datei": "3tfl.cif",
+      "kette": "A",
+      "zustand": "ztp_unklar"
     },
     "4de8 A": {
       "datei": "4de8.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "0k3_unklar"
     }
   },
   "referenz": "2xxq A",
   "holo": [
-    "2xxp A"
+    "2xxq A",
+    "3tel A",
+    "3tep A",
+    "3tfl A",
+    "2xxp A",
+    "4de8 A"
   ],
   "null": [
     "2xxq A",
+    "3tel A",
+    "3tep A",
+    "3tfl A",
+    "2xxp A",
     "4de8 A"
   ],
-  "ligand": "DSL",
+  "ligand": "ZTP",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

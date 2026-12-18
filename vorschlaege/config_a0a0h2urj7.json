@@ -48,42 +48,42 @@
     "2i58 A": {
       "datei": "2i58.cif",
       "kette": "A",
-      "zustand": "fru*3_unklar"
+      "zustand": "fru_unklar"
     },
     "2i58 B": {
       "datei": "2i58.cif",
       "kette": "B",
-      "zustand": "fru*3_unklar"
+      "zustand": "fru_unklar"
     },
     "6pql A": {
       "datei": "6pql.cif",
       "kette": "A",
-      "zustand": "fru*3_unklar"
+      "zustand": "fru_unklar"
     },
     "6pql B": {
       "datei": "6pql.cif",
       "kette": "B",
-      "zustand": "fru*3_unklar"
+      "zustand": "fru_unklar"
     },
     "6pql C": {
       "datei": "6pql.cif",
       "kette": "C",
-      "zustand": "fru*3_unklar"
+      "zustand": "fru_unklar"
     },
     "6pql D": {
       "datei": "6pql.cif",
       "kette": "D",
-      "zustand": "fru*3_unklar"
+      "zustand": "fru_unklar"
     },
     "6pre A": {
       "datei": "6pre.cif",
       "kette": "A",
-      "zustand": "fru*3_unklar"
+      "zustand": "fru_unklar"
     },
     "6pre B": {
       "datei": "6pre.cif",
       "kette": "B",
-      "zustand": "fru*3_unklar"
+      "zustand": "fru_unklar"
     }
   },
   "referenz": "2heu A",
@@ -106,10 +106,10 @@
     "2hfb B"
   ],
   "ligand": "FRU",
+  "ligand_oligo": "FRU*3",
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,
   "linker_radius": 9.0,
-  "patch_min": 3,
-  "ligand_oligo": "FRU*3"
+  "patch_min": 3
 }

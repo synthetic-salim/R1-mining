@@ -1,6 +1,6 @@
 {
   "name": "Q9I6J0 / SPD (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ttn A, 3ttn B, 6ikm A, 6ikm B, 6ikm C, 6ikm D, 6ikm E, 6ikm F, 6ikm G, 6ikm H, 6ikm I, 6ikm J, 6ikm K, 6ikm L, 6ikm M, 6ikm N, 6ikm O, 6ikm P, 6ikm Q, 6ikm R. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 20 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen. | null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ttn A, 3ttn B, 6ikm A, 6ikm B, 6ikm C, 6ikm D, 6ikm E, 6ikm F, 6ikm G, 6ikm H, 6ikm I, 6ikm J, 6ikm K, 6ikm L, 6ikm M, 6ikm N, 6ikm O, 6ikm P, 6ikm Q, 6ikm R. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 20 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ttn A, 3ttn B, 6ikm A, 6ikm B, 6ikm C, 6ikm D, 6ikm E, 6ikm F, 6ikm G, 6ikm H, 6ikm I, 6ikm J, 6ikm K, 6ikm L, 6ikm M, 6ikm N, 6ikm O, 6ikm P, 6ikm Q, 6ikm R. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 20 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen. null hat nur 2 Ketten, Regel 4 will 3. 2 ligandenfreie + 0 beladen-offene Ketten -- zweite Sorte ist die Regel-6-Kontrolle"
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3ttn A, 3ttn B, 6ikm A, 6ikm B, 6ikm C, 6ikm D, 6ikm E, 6ikm F, 6ikm G, 6ikm H, 6ikm I, 6ikm J, 6ikm K, 6ikm L, 6ikm M, 6ikm N, 6ikm O, 6ikm P, 6ikm Q, 6ikm R. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 20 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q9I6J0_coords",
@@ -78,10 +78,17 @@
     "6ikm F"
   ],
   "null": [
-    "3ttl A",
-    "3ttl B"
+    "3ttn A",
+    "3ttn B",
+    "6ikm A",
+    "6ikm B",
+    "6ikm C",
+    "6ikm D",
+    "6ikm E",
+    "6ikm F"
   ],
   "ligand": "SPD",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

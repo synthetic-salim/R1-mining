@@ -1,6 +1,6 @@
 {
   "name": "O29280 / PBE (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1sw1 A, 1sw1 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1sw2 A BET, 1sw4 A TMA, 1sw4 B TMA, 3mam A BET. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1sw1 A, 1sw1 B, 1sw2 A, 1sw4 A, 1sw4 B, 3mam A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1sw1 A, 1sw1 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1sw2 A BET, 1sw4 A TMA, 1sw4 B TMA, 3mam A BET. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1sw1 A, 1sw1 B, 1sw2 A, 1sw4 A, 1sw4 B, 3mam A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/O29280_coords",
@@ -25,10 +25,20 @@
       "kette": "B",
       "zustand": "pbe_unklar"
     },
+    "1sw2 A": {
+      "datei": "1sw2.cif",
+      "kette": "A",
+      "zustand": "bet_unklar"
+    },
     "1sw4 A": {
       "datei": "1sw4.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "tma_unklar"
+    },
+    "1sw4 B": {
+      "datei": "1sw4.cif",
+      "kette": "B",
+      "zustand": "tma_unklar"
     },
     "1sw5 A": {
       "datei": "1sw5.cif",
@@ -53,23 +63,26 @@
     "3mam A": {
       "datei": "3mam.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "bet_unklar"
     }
   },
   "referenz": "1sw5 A",
   "holo": [
     "1sw1 A",
-    "1sw1 B"
+    "1sw1 B",
+    "1sw2 A",
+    "1sw4 A",
+    "1sw4 B",
+    "3mam A"
   ],
   "null": [
     "1sw5 A",
     "1sw5 B",
     "1sw5 C",
-    "1sw5 D",
-    "3mam A",
-    "1sw4 A"
+    "1sw5 D"
   ],
   "ligand": "PBE",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

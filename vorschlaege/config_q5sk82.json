@@ -1,0 +1,87 @@
+{
+  "name": "Q5SK82 / LAC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 361 Resten ab (haeufigste Laenge unter 397 (UniProt 361 + Tag-Spielraum) -- was darueber liegt, ist Fusion), deshalb NICHT in der Config: 7e9y A (619 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Beladen, Konformation nicht aus dem Titel ablesbar: 2zzv A, 2zzv B, 2zzw A, 2zzw B, 2zzx A, 2zzx B, 2zzx C, 2zzx D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode LAC (8x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 361 Resten ab (haeufigste Laenge unter 397 (UniProt 361 + Tag-Spielraum) -- was darueber liegt, ist Fusion), deshalb NICHT in der Config: 7e9y A (619 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Beladen, Konformation nicht aus dem Titel ablesbar: 2zzv A, 2zzv B, 2zzw A, 2zzw B, 2zzx A, 2zzx B, 2zzx C, 2zzx D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q5SK82_coords",
+  "ausgabe": "runs/sieb/q5sk82_composite.txt",
+  "strukturen": {
+    "2zzv A": {
+      "datei": "2zzv.cif",
+      "kette": "A",
+      "zustand": "lac_unklar"
+    },
+    "2zzv B": {
+      "datei": "2zzv.cif",
+      "kette": "B",
+      "zustand": "lac_unklar"
+    },
+    "2zzw A": {
+      "datei": "2zzw.cif",
+      "kette": "A",
+      "zustand": "lac_unklar"
+    },
+    "2zzw B": {
+      "datei": "2zzw.cif",
+      "kette": "B",
+      "zustand": "lac_unklar"
+    },
+    "2zzx A": {
+      "datei": "2zzx.cif",
+      "kette": "A",
+      "zustand": "lac_unklar"
+    },
+    "2zzx B": {
+      "datei": "2zzx.cif",
+      "kette": "B",
+      "zustand": "lac_unklar"
+    },
+    "2zzx C": {
+      "datei": "2zzx.cif",
+      "kette": "C",
+      "zustand": "lac_unklar"
+    },
+    "2zzx D": {
+      "datei": "2zzx.cif",
+      "kette": "D",
+      "zustand": "lac_unklar"
+    }
+  },
+  "referenz": "2zzv A",
+  "holo": [
+    "2zzv A",
+    "2zzv B",
+    "2zzw A",
+    "2zzw B",
+    "2zzx A",
+    "2zzx B",
+    "2zzx C",
+    "2zzx D"
+  ],
+  "null": [
+    "2zzv A",
+    "2zzv B",
+    "2zzw A",
+    "2zzw B",
+    "2zzx A",
+    "2zzx B",
+    "2zzx C",
+    "2zzx D"
+  ],
+  "ligand": "LAC",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

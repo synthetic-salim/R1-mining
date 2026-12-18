@@ -33,8 +33,9 @@
   },
   "referenz": "3n26 A",
   "holo": [
-    "3qax B",
-    "3qax A"
+    "3n26 A",
+    "3qax A",
+    "3qax B"
   ],
   "null": [
     "3n26 A",
@@ -42,6 +43,7 @@
     "3qax B"
   ],
   "ligand": "ARG",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

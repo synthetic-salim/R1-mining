@@ -56,10 +56,12 @@ Kriterien: > 15.0 A in 4rjz A, < 10.0 A in allen holo-Ketten
       Patchflaeche: 267 A^2   (Durchmesser 11.8 A, Flaeche unter ~500, zu klein)
       Footprint: 33 Reste, davon 18 % beweglich
       Footprintflaeche: 1199 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu BGC: 7.0 - 14.6 A
   Patch 2: 4 Reste  [66, 195, 196, 244]
       Patchflaeche: 140 A^2   (Durchmesser 9.5 A, Flaeche unter ~500, zu klein)
       Footprint: 36 Reste, davon 11 % beweglich
       Footprintflaeche: 1130 A^2   (Scaffold-Paratop deckt typisch 700-900)
+      Abstand zu BGC: 4.6 - 10.0 A
 
 === Epitop-Kandidaten ===
 Patch 1: 40, 41, 268, 269, 330, 331  (6 Reste, 267 A^2)

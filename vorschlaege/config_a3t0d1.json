@@ -1,0 +1,59 @@
+{
+  "name": "A3T0D1 / X1X (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4ovp A MAV, 4ovp B MAV. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4nx1 A, 4nx1 B, 4ovp A, 4ovp B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode X1X (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4ovp A MAV, 4ovp B MAV. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4nx1 A, 4nx1 B, 4ovp A, 4ovp B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/A3T0D1_coords",
+  "ausgabe": "runs/sieb/a3t0d1_composite.txt",
+  "strukturen": {
+    "4nx1 A": {
+      "datei": "4nx1.cif",
+      "kette": "A",
+      "zustand": "x1x_unklar"
+    },
+    "4nx1 B": {
+      "datei": "4nx1.cif",
+      "kette": "B",
+      "zustand": "x1x_unklar"
+    },
+    "4ovp A": {
+      "datei": "4ovp.cif",
+      "kette": "A",
+      "zustand": "mav_unklar"
+    },
+    "4ovp B": {
+      "datei": "4ovp.cif",
+      "kette": "B",
+      "zustand": "mav_unklar"
+    }
+  },
+  "referenz": "4nx1 A",
+  "holo": [
+    "4nx1 A",
+    "4nx1 B",
+    "4ovp A",
+    "4ovp B"
+  ],
+  "null": [
+    "4nx1 A",
+    "4nx1 B",
+    "4ovp A",
+    "4ovp B"
+  ],
+  "ligand": "X1X",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

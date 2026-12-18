@@ -1,6 +1,6 @@
 {
   "name": "C6XGT2 / CYS (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6a80 A, 6a80 B, 6a8s A, 6a8s B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 6aal A ARG, 8gtu A KG2, 8gtu B KG2, 8gu1 A 1II, 8gu1 B 1II. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 6a80 A, 6a80 B, 6a8s A, 6a8s B, 6aal A, 8gtu A, 8gtu B, 8gu1 A, 8gu1 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 6a80 A, 6a80 B, 6a8s A, 6a8s B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 6aal A ARG, 8gtu A KG2, 8gtu B KG2, 8gu1 A 1II, 8gu1 B 1II. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 6a80 A, 6a80 B, 6a8s A, 6a8s B, 6aal A, 8gtu A, 8gtu B, 8gu1 A, 8gu1 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/C6XGT2_coords",
@@ -48,7 +48,7 @@
     "6aal A": {
       "datei": "6aal.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "arg_unklar"
     },
     "6aal B": {
       "datei": "6aal.cif",
@@ -58,12 +58,17 @@
     "8gtu A": {
       "datei": "8gtu.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "kg2_unklar"
     },
     "8gtu B": {
       "datei": "8gtu.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "kg2_unklar"
+    },
+    "8gu1 A": {
+      "datei": "8gu1.cif",
+      "kette": "A",
+      "zustand": "1ii_unklar"
     }
   },
   "referenz": "6aa1 A",
@@ -71,17 +76,19 @@
     "6a80 A",
     "6a80 B",
     "6a8s A",
-    "6a8s B"
+    "6a8s B",
+    "6aal A",
+    "8gtu A",
+    "8gtu B",
+    "8gu1 A"
   ],
   "null": [
     "6aa1 A",
     "6aa1 B",
-    "8gtu A",
-    "8gtu B",
-    "6aal A",
     "6aal B"
   ],
   "ligand": "CYS",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

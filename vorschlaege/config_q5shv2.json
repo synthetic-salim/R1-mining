@@ -1,6 +1,6 @@
 {
   "name": "Q5SHV2 / BCT (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3wae A, 3wae B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 16 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3waf A IPA, 3waf B IPA. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 3wae A, 3wae B, 3waf A, 3waf B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 14 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3wae A, 3wae B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 16 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 3waf A IPA, 3waf B IPA. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 3wae A, 3wae B, 3waf A, 3waf B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 14 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q5SHV2_coords",
@@ -28,12 +28,12 @@
     "3waf A": {
       "datei": "3waf.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "ipa_unklar"
     },
     "3waf B": {
       "datei": "3waf.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "ipa_unklar"
     },
     "4elo A": {
       "datei": "4elo.cif",
@@ -43,6 +43,16 @@
     "4elo B": {
       "datei": "4elo.cif",
       "kette": "B",
+      "zustand": "frei_offen"
+    },
+    "4elo C": {
+      "datei": "4elo.cif",
+      "kette": "C",
+      "zustand": "frei_offen"
+    },
+    "4elo D": {
+      "datei": "4elo.cif",
+      "kette": "D",
       "zustand": "frei_offen"
     },
     "4elq A": {
@@ -56,20 +66,23 @@
       "zustand": "frei_unklar"
     }
   },
-  "referenz": "3waf A",
+  "referenz": "4elq A",
   "holo": [
     "3wae A",
-    "3wae B"
+    "3wae B",
+    "3waf A",
+    "3waf B"
   ],
   "null": [
-    "3waf A",
-    "3waf B",
     "4elq A",
     "4elq B",
     "4elo A",
-    "4elo B"
+    "4elo B",
+    "4elo C",
+    "4elo D"
   ],
   "ligand": "BCT",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

@@ -1,6 +1,6 @@
 {
   "name": "P35120 / 6DB (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5ito A, 5ito B, 5itp A, 5itp B, 5ot8 A, 5ot8 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 14 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4pow A OP1, 4pow B OP1, 4pp0 A OP1, 4pp0 B OP1, 5ot9 A AOZ, 5ot9 B AOZ, 5ota A AQQ, 5ota B AQQ, 5otc A AQK, 5otc B AQK, 5ovz A 2W2, 5ovz B 2W2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 5ito A, 5ito B, 5itp A, 5itp B, 5ot8 A, 5ot8 B, 4pow A, 4pow B, 4pp0 A, 4pp0 B, 5ot9 A, 5ot9 B, 5ota A, 5ota B, 5otc A, 5otc B, 5ovz A, 5ovz B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 18 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,31 +9,31 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 5ito A, 5ito B, 5itp A, 5itp B, 5ot8 A, 5ot8 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 14 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4pow A OP1, 4pow B OP1, 4pp0 A OP1, 4pp0 B OP1, 5ot9 A AOZ, 5ot9 B AOZ, 5ota A AQQ, 5ota B AQQ, 5otc A AQK, 5otc B AQK, 5ovz A 2W2, 5ovz B 2W2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 5ito A, 5ito B, 5itp A, 5itp B, 5ot8 A, 5ot8 B, 4pow A, 4pow B, 4pp0 A, 4pp0 B, 5ot9 A, 5ot9 B, 5ota A, 5ota B, 5otc A, 5otc B, 5ovz A, 5ovz B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 18 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P35120_coords",
   "ausgabe": "runs/sieb/p35120_composite.txt",
   "strukturen": {
+    "4p0i A": {
+      "datei": "4p0i.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "4p0i B": {
+      "datei": "4p0i.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
+    },
     "4pow A": {
       "datei": "4pow.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "op1_unklar"
     },
     "4pow B": {
       "datei": "4pow.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
-    },
-    "4pp0 A": {
-      "datei": "4pp0.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "4pp0 B": {
-      "datei": "4pp0.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "op1_unklar"
     },
     "5ito A": {
       "datei": "5ito.cif",
@@ -64,36 +64,31 @@
       "datei": "5ot8.cif",
       "kette": "B",
       "zustand": "6db_unklar"
-    },
-    "5ovz A": {
-      "datei": "5ovz.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "5ovz B": {
-      "datei": "5ovz.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
     }
   },
-  "referenz": "4pow A",
+  "referenz": "4p0i A",
   "holo": [
     "5ito A",
     "5ito B",
     "5itp A",
     "5itp B",
     "5ot8 A",
-    "5ot8 B"
+    "5ot8 B",
+    "4pow A",
+    "4pow B"
   ],
   "null": [
+    "5ito A",
+    "5ito B",
+    "5itp A",
+    "5itp B",
+    "5ot8 A",
+    "5ot8 B",
     "4pow A",
-    "4pow B",
-    "4pp0 A",
-    "4pp0 B",
-    "5ovz A",
-    "5ovz B"
+    "4pow B"
   ],
   "ligand": "6DB",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

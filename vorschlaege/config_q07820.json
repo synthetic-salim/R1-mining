@@ -106,6 +106,7 @@
     "2nl9 A"
   ],
   "ligand": "GLC",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

@@ -15,6 +15,16 @@
   "ordner": "ApoHolo/P24627_coords",
   "ausgabe": "runs/sieb/p24627_composite.txt",
   "strukturen": {
+    "1biy A": {
+      "datei": "1biy.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "1ce2 A": {
+      "datei": "1ce2.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
     "1nkx A": {
       "datei": "1nkx.cif",
       "kette": "A",
@@ -56,7 +66,7 @@
       "zustand": "nag_unklar"
     }
   },
-  "referenz": "1nkx A",
+  "referenz": "1ce2 A",
   "holo": [
     "1nkx A",
     "2alu A",
@@ -78,6 +88,7 @@
     "2ds9 A"
   ],
   "ligand": "NAG",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

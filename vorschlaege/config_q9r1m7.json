@@ -1,6 +1,6 @@
 {
   "name": "Q9R1M7 / 1AC (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2rc9 A, 2rc9 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2rc7 B GLY, 2rc8 A DSN. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2rc9 A, 2rc9 B, 2rc7 B, 2rc8 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2rc9 A, 2rc9 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2rc7 B GLY, 2rc8 A DSN. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2rc9 A, 2rc9 B, 2rc7 B, 2rc8 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q9R1M7_coords",
@@ -23,12 +23,12 @@
     "2rc7 B": {
       "datei": "2rc7.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "gly_unklar"
     },
     "2rc8 A": {
       "datei": "2rc8.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "dsn_unklar"
     },
     "2rc8 B": {
       "datei": "2rc8.cif",
@@ -56,20 +56,21 @@
       "zustand": "frei_unklar"
     }
   },
-  "referenz": "2rc8 A",
+  "referenz": "2rc8 B",
   "holo": [
     "2rc9 A",
-    "2rc9 B"
+    "2rc9 B",
+    "2rc7 B",
+    "2rc8 A"
   ],
   "null": [
-    "2rc8 A",
     "2rc8 B",
     "2rc7 A",
-    "2rc7 B",
     "4kcd A",
     "4kcd B"
   ],
   "ligand": "1AC",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

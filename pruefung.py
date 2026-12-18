@@ -28,6 +28,12 @@ import traceback
 import build_site
 
 ZIEL = os.path.join("kandidaten", "geprueft.tsv")
+# Frueher 3,0: alles darueber galt als unvergleichbare Eintraege und wurde
+# gar nicht geprueft. Die Neuclusterung entscheidet das aber besser als
+# eine Zahl -- ein Signal von 5,8 A mit 24 A Patchdurchmesser ist etwas
+# anderes als eines mit 70 A. Ueber 3,0 bekommt die Zeile einen Vermerk.
+OBERGRENZE = 8.0
+VERDACHT_AB = 3.0
 MIN_FLAECHE = 500.0
 EIGEN_MIN = 0.5
 
@@ -44,8 +50,8 @@ def kandidatenliste():
             signal = float(z["Signal_A"])
         except ValueError:
             continue
-        if signal < 1.4 or signal > 3.0:
-            continue          # unter dem Band oder kein Scharnier mehr
+        if signal < 1.4 or signal > OBERGRENZE:
+            continue          # unter dem Band oder jenseits jeder Deutung
         if int(z.get("Patchreste") or 0) < 1:
             continue          # ohne Patch kein Epitop
         raus.append((z["Config"], signal))
@@ -68,6 +74,11 @@ def urteil(patch, verkettet):
             else "VERWORFEN"), gruende
 
 
+def _verdacht(signal):
+    return ("ueber %.0f A -- Vergleichbarkeit der Eintraege pruefen"
+            % VERDACHT_AB) if signal > VERDACHT_AB else ""
+
+
 def main():
     grenze = None
     if "--max" in sys.argv:
@@ -86,8 +97,13 @@ def main():
           % (len(liste), len(schon)))
 
     for nummer, (name, signal) in enumerate(liste, 1):
-        if name in schon:
-            continue
+        pfad_c = os.path.join("vorschlaege", name)
+        aktuell = (name in schon
+                   and os.path.exists(ZIEL)
+                   and os.path.exists(pfad_c)
+                   and os.path.getmtime(pfad_c) <= os.path.getmtime(ZIEL))
+        if aktuell:
+            continue          # unveraendert seit der letzten Pruefung
         pfad = os.path.join("vorschlaege", name)
         if not os.path.exists(pfad):
             pfad = name
@@ -105,6 +121,9 @@ def main():
             continue
         patch = (k.get("patches") or [None])[0]
         u, gruende = urteil(patch, k.get("verkettet"))
+        hinweis = _verdacht(signal)
+        if hinweis:
+            gruende = [hinweis] + gruende
         schon[name] = {
             "Config": name, "Signal": "%.2f" % signal, "Urteil": u,
             "Gruende": "; ".join(gruende),

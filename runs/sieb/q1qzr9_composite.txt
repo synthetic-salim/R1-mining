@@ -1,0 +1,71 @@
+=== Q1QZR9 / ETA (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4uab A
+
+--- Inventur ---
+4uab A       eta_unklar   33-347 (309 CA)  HET: CL*4, ETA*16, MSE*204
+4uab B       eta_unklar   34-347 (308 CA)  HET: CL*4, ETA*16, MSE*204
+4xf5 A       2a1_unklar   32-348 (317 CA)  HET: 2A1*10, CL*4
+4xf5 B       2a1_unklar   32-348 (317 CA)  HET: 2A1*10, CL*4
+
+gemeinsame Reste: 308  (34-347)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4xf5 B       2a1_unklar       0.14     1.77
+4uab B       eta_unklar       0.12     3.30
+4xf5 A       2a1_unklar       0.09     0.74
+4uab A       eta_unklar       0.00     0.00
+
+Signal/Rauschen: 1.4
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4uab A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          347 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.385   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +0.97   ab Rest 173
+  Nettoladung pH 7 -17.0   (-0.0489 je Rest)
+  pI               4.81 (EMBOSS)   5.03 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     19.3 %
+  hydrophob        43.5 %   laengste Folge 4
+  geladen D/E/K/R  23.6 %
+  Cysteine         4
+  max KD N-Term    +0.10   15er-Fenster ab Rest 30
+  --- ohne die ersten 21 Reste (erkannte Vektor-Motive) ---
+  Laenge           326
+  GRAVY            -0.345
+  Nettoladung pH 7 -16.4
+  pI               4.56 (EMBOSS)   4.83 (Bjellqvist)
+  Cysteine         4
+  Hinweise:
+    - Vektor-Motive am N-Terminus: His6-Tag (2-7), TEV-Stelle (16-21). Die Werte oben gelten fuer das Konstrukt MIT diesen 21 Resten.
+    - 4 Cysteine: Fehlpaarung bei cytoplasmatischer Expression moeglich
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode ETA (2x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 4xf5 A 2A1, 4xf5 B 2A1. Nach Regel 3 nicht in
+                   null -- vorlaeufig als holo-Kandidat gefuehrt. Von
+                   Hand entscheiden: Analytvariante (holo) oder
+                   Fremdstoff (ganz raus). Beladen, Konformation nicht
+                   aus dem Titel ablesbar: 4uab A, 4uab B, 4xf5 A, 4xf5
+                   B. Von Hand entscheiden: geschlossen -> holo, offen ->
+                   null (Regel 6). Kein Titel nennt 'closed' -- holo
+                   enthaelt vorlaeufig alle beladenen Ketten. Nach dem
+                   ersten Lauf aus der DDM-Rangfolge neu setzen
+                   (durchlauf.py tut das).

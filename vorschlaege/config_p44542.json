@@ -1,0 +1,103 @@
+{
+  "name": "P44542 / SLB (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2cex B DAN, 2v4c A KDN, 2wx9 A NGE, 2wyk A NGE, 2wyp A KDN, 2xwo A SLM. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2xa5 A, 2xwi A, 2xwk A, 2xwv A, 2xxk A, 3b50 A, 6h75 A, 6h76 A, 8cp7 A, 2cex B, 2v4c A, 2wx9 A, 2wyk A, 2wyp A, 2xwo A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 15 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode SLB (9x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2cex B DAN, 2v4c A KDN, 2wx9 A NGE, 2wyk A NGE, 2wyp A KDN, 2xwo A SLM. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2xa5 A, 2xwi A, 2xwk A, 2xwv A, 2xxk A, 3b50 A, 6h75 A, 6h76 A, 8cp7 A, 2cex B, 2v4c A, 2wx9 A, 2wyk A, 2wyp A, 2xwo A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 15 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/P44542_coords",
+  "ausgabe": "runs/sieb/p44542_composite.txt",
+  "strukturen": {
+    "2cex A": {
+      "datei": "2cex.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2cex C": {
+      "datei": "2cex.cif",
+      "kette": "C",
+      "zustand": "frei_unklar"
+    },
+    "2cex D": {
+      "datei": "2cex.cif",
+      "kette": "D",
+      "zustand": "frei_unklar"
+    },
+    "2cey A": {
+      "datei": "2cey.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "2xa5 A": {
+      "datei": "2xa5.cif",
+      "kette": "A",
+      "zustand": "slb_unklar"
+    },
+    "2xwi A": {
+      "datei": "2xwi.cif",
+      "kette": "A",
+      "zustand": "slb_unklar"
+    },
+    "2xwk A": {
+      "datei": "2xwk.cif",
+      "kette": "A",
+      "zustand": "slb_unklar"
+    },
+    "2xwv A": {
+      "datei": "2xwv.cif",
+      "kette": "A",
+      "zustand": "slb_unklar"
+    },
+    "2xxk A": {
+      "datei": "2xxk.cif",
+      "kette": "A",
+      "zustand": "slb_unklar"
+    },
+    "3b50 A": {
+      "datei": "3b50.cif",
+      "kette": "A",
+      "zustand": "slb_unklar"
+    },
+    "6h75 A": {
+      "datei": "6h75.cif",
+      "kette": "A",
+      "zustand": "slb_unklar"
+    },
+    "6h76 A": {
+      "datei": "6h76.cif",
+      "kette": "A",
+      "zustand": "slb_unklar"
+    }
+  },
+  "referenz": "2cey A",
+  "holo": [
+    "2xa5 A",
+    "2xwi A",
+    "2xwk A",
+    "2xwv A",
+    "2xxk A",
+    "3b50 A",
+    "6h75 A",
+    "6h76 A"
+  ],
+  "null": [
+    "2cey A",
+    "2cex A",
+    "2cex C",
+    "2cex D"
+  ],
+  "ligand": "SLB",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

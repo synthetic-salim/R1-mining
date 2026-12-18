@@ -1,6 +1,6 @@
 {
   "name": "Q02129 / WO4 (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1z7m E, 1z7m F, 1z7m G, 1z7m H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1z7n E PRP, 1z7n F PRP, 1z7n G PRP, 1z7n H PRP. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1z7m E, 1z7m F, 1z7m G, 1z7m H, 1z7n E, 1z7n F, 1z7n G, 1z7n H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1z7m E, 1z7m F, 1z7m G, 1z7m H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1z7n E PRP, 1z7n F PRP, 1z7n G PRP, 1z7n H PRP. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1z7m E, 1z7m F, 1z7m G, 1z7m H, 1z7n E, 1z7n F, 1z7n G, 1z7n H. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q02129_coords",
@@ -38,38 +38,47 @@
     "1z7n E": {
       "datei": "1z7n.cif",
       "kette": "E",
-      "zustand": "frei_unklar"
+      "zustand": "prp_unklar"
     },
     "1z7n F": {
       "datei": "1z7n.cif",
       "kette": "F",
-      "zustand": "frei_unklar"
+      "zustand": "prp_unklar"
     },
     "1z7n G": {
       "datei": "1z7n.cif",
       "kette": "G",
-      "zustand": "frei_unklar"
+      "zustand": "prp_unklar"
     },
     "1z7n H": {
       "datei": "1z7n.cif",
       "kette": "H",
-      "zustand": "frei_unklar"
+      "zustand": "prp_unklar"
     }
   },
-  "referenz": "1z7n E",
+  "referenz": "1z7m E",
   "holo": [
     "1z7m E",
     "1z7m F",
     "1z7m G",
-    "1z7m H"
+    "1z7m H",
+    "1z7n E",
+    "1z7n F",
+    "1z7n G",
+    "1z7n H"
   ],
   "null": [
+    "1z7m E",
+    "1z7m F",
+    "1z7m G",
+    "1z7m H",
     "1z7n E",
     "1z7n F",
     "1z7n G",
     "1z7n H"
   ],
   "ligand": "WO4",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

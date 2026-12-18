@@ -1,6 +1,6 @@
 {
   "name": "Q00959 / GLY (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2a5t B, 4nf5 B, 4nf6 B, 4nf8 B, 5dex B, 5i56 B, 5i57 B, 5i58 B, 5i59 B, 5u8c B, 5vih B, 5vii B, 5vij B, 6ovd B, 6ove B, 6usv B, 6uz6 B, 6uzg B, 6uzr B, 6uzw B, 6uzx B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 15 leere Ketten auf 6 gekuerzt, 21 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 283 Resten ab (haeufigste Laenge; Konstrukt deckt 283 von 1464 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 5tpw B (360 Reste), 5tq0 B (360 Reste), 5tq2 B (360 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2a5s A GLU, 4jwx A 1N4, 4nf4 B 2JK,GLU, 5jty B 2JK,6ND,GLU, 6odl A M7V, 6odl B M7V, 6usu B GLU,QGM, 9da9 B CKA,GLU, 9gib A A1ILP,GLU, 9gig A A1ILO,GLU, 9gj1 A A1IME,GLU, 9nyz B A1B7E,DK1,GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2a5t B, 4nf5 B, 4nf6 B, 4nf8 B, 5dex B, 5i56 B, 5i57 B, 5i58 B, 5i59 B, 5u8c B, 5vih B, 5vii B, 5vij B, 6ovd B, 6ove B, 6usv B, 6uz6 B, 6uzg B, 6uzr B, 6uzw B, 6uzx B, 2a5s A, 4jwx A, 4nf4 B, 5jty B, 6odl A, 6odl B, 6usu B, 9da9 B, 9gib A, 9gig A, 9gj1 A, 9nyz B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 33 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,31 +9,16 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2a5t B, 4nf5 B, 4nf6 B, 4nf8 B, 5dex B, 5i56 B, 5i57 B, 5i58 B, 5i59 B, 5u8c B, 5vih B, 5vii B, 5vij B, 6ovd B, 6ove B, 6usv B, 6uz6 B, 6uzg B, 6uzr B, 6uzw B, 6uzx B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 15 leere Ketten auf 6 gekuerzt, 21 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 283 Resten ab (haeufigste Laenge; Konstrukt deckt 283 von 1464 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 5tpw B (360 Reste), 5tq0 B (360 Reste), 5tq2 B (360 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2a5s A GLU, 4jwx A 1N4, 4nf4 B 2JK,GLU, 5jty B 2JK,6ND,GLU, 6odl A M7V, 6odl B M7V, 6usu B GLU,QGM, 9da9 B CKA,GLU, 9gib A A1ILP,GLU, 9gig A A1ILO,GLU, 9gj1 A A1IME,GLU, 9nyz B A1B7E,DK1,GLU. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2a5t B, 4nf5 B, 4nf6 B, 4nf8 B, 5dex B, 5i56 B, 5i57 B, 5i58 B, 5i59 B, 5u8c B, 5vih B, 5vii B, 5vij B, 6ovd B, 6ove B, 6usv B, 6uz6 B, 6uzg B, 6uzr B, 6uzw B, 6uzx B, 2a5s A, 4jwx A, 4nf4 B, 5jty B, 6odl A, 6odl B, 6usu B, 9da9 B, 9gib A, 9gig A, 9gj1 A, 9nyz B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 33 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q00959_coords",
   "ausgabe": "runs/sieb/q00959_composite.txt",
   "strukturen": {
-    "2a5s A": {
-      "datei": "2a5s.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
     "2a5t B": {
       "datei": "2a5t.cif",
       "kette": "B",
       "zustand": "gly_unklar"
-    },
-    "4jwx A": {
-      "datei": "4jwx.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "4nf4 B": {
-      "datei": "4nf4.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
     },
     "4nf5 B": {
       "datei": "4nf5.cif",
@@ -69,24 +54,9 @@
       "datei": "5i58.cif",
       "kette": "B",
       "zustand": "gly_unklar"
-    },
-    "9gib A": {
-      "datei": "9gib.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "9gj1 A": {
-      "datei": "9gj1.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "9nyz B": {
-      "datei": "9nyz.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
     }
   },
-  "referenz": "4jwx A",
+  "referenz": "2a5t B",
   "holo": [
     "2a5t B",
     "4nf5 B",
@@ -98,14 +68,17 @@
     "5i58 B"
   ],
   "null": [
-    "4jwx A",
-    "9gj1 A",
-    "2a5s A",
-    "9nyz B",
-    "9gib A",
-    "4nf4 B"
+    "2a5t B",
+    "4nf5 B",
+    "4nf6 B",
+    "4nf8 B",
+    "5dex B",
+    "5i56 B",
+    "5i57 B",
+    "5i58 B"
   ],
   "ligand": "GLY",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

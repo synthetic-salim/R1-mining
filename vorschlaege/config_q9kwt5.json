@@ -1,6 +1,6 @@
 {
   "name": "Q9KWT5 / BEM*2 (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4tqu Q, 4xig Q, 5h71 A, 5h71 B, 6jhx A, 6jhx B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1j1n A BEM*3, 1j1n B BEM*3, 4xtc Q BEM, 5h6u A BEM, 5h6u B BEM. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4tqu Q, 4xig Q, 5h71 A, 5h71 B, 6jhx A, 6jhx B, 1j1n A, 1j1n B, 4xtc Q, 5h6u A, 5h6u B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 11 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,12 +9,22 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4tqu Q, 4xig Q, 5h71 A, 5h71 B, 6jhx A, 6jhx B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1j1n A BEM*3, 1j1n B BEM*3, 4xtc Q BEM, 5h6u A BEM, 5h6u B BEM. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4tqu Q, 4xig Q, 5h71 A, 5h71 B, 6jhx A, 6jhx B, 1j1n A, 1j1n B, 4xtc Q, 5h6u A, 5h6u B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 11 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q9KWT5_coords",
   "ausgabe": "runs/sieb/q9kwt5_composite.txt",
   "strukturen": {
+    "1j1n A": {
+      "datei": "1j1n.cif",
+      "kette": "A",
+      "zustand": "bem_unklar"
+    },
+    "1j1n B": {
+      "datei": "1j1n.cif",
+      "kette": "B",
+      "zustand": "bem_unklar"
+    },
     "1kwh A": {
       "datei": "1kwh.cif",
       "kette": "A",
@@ -23,47 +33,32 @@
     "4tqu Q": {
       "datei": "4tqu.cif",
       "kette": "Q",
-      "zustand": "bem*2_unklar"
+      "zustand": "bem_unklar"
     },
     "4xig Q": {
       "datei": "4xig.cif",
       "kette": "Q",
-      "zustand": "bem*2_unklar"
-    },
-    "4xtc Q": {
-      "datei": "4xtc.cif",
-      "kette": "Q",
-      "zustand": "frei_unklar"
-    },
-    "5h6u A": {
-      "datei": "5h6u.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "5h6u B": {
-      "datei": "5h6u.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "bem_unklar"
     },
     "5h71 A": {
       "datei": "5h71.cif",
       "kette": "A",
-      "zustand": "bem*2_unklar"
+      "zustand": "bem_unklar"
     },
     "5h71 B": {
       "datei": "5h71.cif",
       "kette": "B",
-      "zustand": "bem*2_unklar"
+      "zustand": "bem_unklar"
     },
     "6jhx A": {
       "datei": "6jhx.cif",
       "kette": "A",
-      "zustand": "bem*2_unklar"
+      "zustand": "bem_unklar"
     },
     "6jhx B": {
       "datei": "6jhx.cif",
       "kette": "B",
-      "zustand": "bem*2_unklar"
+      "zustand": "bem_unklar"
     }
   },
   "referenz": "1kwh A",
@@ -73,19 +68,25 @@
     "5h71 A",
     "5h71 B",
     "6jhx A",
-    "6jhx B"
+    "6jhx B",
+    "1j1n A",
+    "1j1n B"
   ],
   "null": [
-    "1kwh A",
-    "5h6u A",
-    "5h6u B",
-    "4xtc Q"
+    "4tqu Q",
+    "4xig Q",
+    "5h71 A",
+    "5h71 B",
+    "6jhx A",
+    "6jhx B",
+    "1j1n A",
+    "1j1n B"
   ],
   "ligand": "BEM",
+  "ligand_oligo": "BEM*2",
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,
   "linker_radius": 9.0,
-  "patch_min": 3,
-  "ligand_oligo": "BEM*2"
+  "patch_min": 3
 }

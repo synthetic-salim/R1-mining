@@ -1,0 +1,49 @@
+{
+  "name": "BXLE / XYP (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3vxc A, 3vxc B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | null hat nur 1 Ketten, Regel 4 will 3. nur 1 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode XYP (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 3vxc A, 3vxc B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). null hat nur 1 Ketten, Regel 4 will 3. nur 1 Kontrollkette(n) und unter 3 beladene -- S/N nicht lesbar (Regel 4)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/BXLE_coords",
+  "ausgabe": "runs/sieb/bxle_composite.txt",
+  "strukturen": {
+    "3vxb A": {
+      "datei": "3vxb.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "3vxc A": {
+      "datei": "3vxc.cif",
+      "kette": "A",
+      "zustand": "xyp_unklar"
+    },
+    "3vxc B": {
+      "datei": "3vxc.cif",
+      "kette": "B",
+      "zustand": "xyp_unklar"
+    }
+  },
+  "referenz": "3vxb A",
+  "holo": [
+    "3vxc A",
+    "3vxc B"
+  ],
+  "null": [
+    "3vxb A"
+  ],
+  "ligand": "XYP",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

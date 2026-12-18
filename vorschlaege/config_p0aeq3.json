@@ -1,6 +1,6 @@
 {
   "name": "P0AEQ3 / GLN (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1wdn A, 8eyz A, 8eyz B, 8eyz C, 8eyz D, 8eyz E, 8eyz F, 8eyz G, 8eyz H, 8eyz I, 8eyz J, 8eyz K, 8eyz L, 8hnj A, 8hnj B, 8hnj C, 8hnj D, 8hnj E, 8hnj F, 9p4d A, 9p4d B, 9p4d C, 9p4d D, 9p4d E, 9p4d F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 25 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 8vi8 A X5Z, 8vi8 B X5Z, 8vi8 C X5Z, 8vi8 D X5Z, 8vi8 E X5Z, 8vi8 F X5Z, 9p4e C A1C21,GD3. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1wdn A, 8eyz A, 8eyz B, 8eyz C, 8eyz D, 8eyz E, 8eyz F, 8eyz G, 8eyz H, 8eyz I, 8eyz J, 8eyz K, 8eyz L, 8hnj A, 8hnj B, 8hnj C, 8hnj D, 8hnj E, 8hnj F, 9p4d A, 9p4d B, 9p4d C, 9p4d D, 9p4d E, 9p4d F, 8vi8 A, 8vi8 B, 8vi8 C, 8vi8 D, 8vi8 E, 8vi8 F, 9p4e C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 32 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1wdn A, 8eyz A, 8eyz B, 8eyz C, 8eyz D, 8eyz E, 8eyz F, 8eyz G, 8eyz H, 8eyz I, 8eyz J, 8eyz K, 8eyz L, 8hnj A, 8hnj B, 8hnj C, 8hnj D, 8hnj E, 8hnj F, 9p4d A, 9p4d B, 9p4d C, 9p4d D, 9p4d E, 9p4d F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 25 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 8vi8 A X5Z, 8vi8 B X5Z, 8vi8 C X5Z, 8vi8 D X5Z, 8vi8 E X5Z, 8vi8 F X5Z, 9p4e C A1C21,GD3. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1wdn A, 8eyz A, 8eyz B, 8eyz C, 8eyz D, 8eyz E, 8eyz F, 8eyz G, 8eyz H, 8eyz I, 8eyz J, 8eyz K, 8eyz L, 8hnj A, 8hnj B, 8hnj C, 8hnj D, 8hnj E, 8hnj F, 9p4d A, 9p4d B, 9p4d C, 9p4d D, 9p4d E, 9p4d F, 8vi8 A, 8vi8 B, 8vi8 C, 8vi8 D, 8vi8 E, 8vi8 F, 9p4e C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 32 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P0AEQ3_coords",
@@ -64,14 +64,9 @@
       "datei": "8eyz.cif",
       "kette": "G",
       "zustand": "gln_unklar"
-    },
-    "9p4e C": {
-      "datei": "9p4e.cif",
-      "kette": "C",
-      "zustand": "frei_unklar"
     }
   },
-  "referenz": "9p4e C",
+  "referenz": "1ggg A",
   "holo": [
     "1wdn A",
     "8eyz A",
@@ -83,11 +78,17 @@
     "8eyz G"
   ],
   "null": [
-    "9p4e C",
-    "1ggg A",
-    "1ggg B"
+    "1wdn A",
+    "8eyz A",
+    "8eyz B",
+    "8eyz C",
+    "8eyz D",
+    "8eyz E",
+    "8eyz F",
+    "8eyz G"
   ],
   "ligand": "GLN",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

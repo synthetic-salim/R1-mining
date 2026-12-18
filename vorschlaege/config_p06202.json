@@ -1,6 +1,6 @@
 {
   "name": "P06202 / IUM (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1b1h A, 1b32 A, 1b3f A, 1b3g A, 1b3l C, 1b40 A, 1b46 A, 1b4z A, 1b51 A, 1b52 A, 1b58 A, 1b9j A, 1jet A, 1jeu A, 1jev A, 1ola A, 1olc A, 1qka A, 1qkb A, 2olb A, 2rkm A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 12 leere Ketten auf 6 gekuerzt, 21 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1b05 A U1, 1b0h A U1, 1b2h A U1, 1b3h A U1, 1b4h A U1, 1b5h A U1, 1b5i A U1, 1b5j A U1, 1b6h A U1, 1b7h A U1. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1b1h A, 1b32 A, 1b3f A, 1b3g A, 1b3l C, 1b40 A, 1b46 A, 1b4z A, 1b51 A, 1b52 A, 1b58 A, 1b9j A, 1jet A, 1jeu A, 1jev A, 1ola A, 1olc A, 1qka A, 1qkb A, 2olb A, 2rkm A, 1b05 A, 1b0h A, 1b2h A, 1b3h A, 1b4h A, 1b5h A, 1b5i A, 1b5j A, 1b6h A, 1b7h A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 31 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,26 +9,16 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 1b1h A, 1b32 A, 1b3f A, 1b3g A, 1b3l C, 1b40 A, 1b46 A, 1b4z A, 1b51 A, 1b52 A, 1b58 A, 1b9j A, 1jet A, 1jeu A, 1jev A, 1ola A, 1olc A, 1qka A, 1qkb A, 2olb A, 2rkm A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 12 leere Ketten auf 6 gekuerzt, 21 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1b05 A U1, 1b0h A U1, 1b2h A U1, 1b3h A U1, 1b4h A U1, 1b5h A U1, 1b5i A U1, 1b5j A U1, 1b6h A U1, 1b7h A U1. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1b1h A, 1b32 A, 1b3f A, 1b3g A, 1b3l C, 1b40 A, 1b46 A, 1b4z A, 1b51 A, 1b52 A, 1b58 A, 1b9j A, 1jet A, 1jeu A, 1jev A, 1ola A, 1olc A, 1qka A, 1qkb A, 2olb A, 2rkm A, 1b05 A, 1b0h A, 1b2h A, 1b3h A, 1b4h A, 1b5h A, 1b5i A, 1b5j A, 1b6h A, 1b7h A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 31 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P06202_coords",
   "ausgabe": "runs/sieb/p06202_composite.txt",
   "strukturen": {
-    "1b0h A": {
-      "datei": "1b0h.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
     "1b1h A": {
       "datei": "1b1h.cif",
       "kette": "A",
       "zustand": "ium_unklar"
-    },
-    "1b2h A": {
-      "datei": "1b2h.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
     },
     "1b32 A": {
       "datei": "1b32.cif",
@@ -45,6 +35,11 @@
       "kette": "A",
       "zustand": "ium_unklar"
     },
+    "1b3l A": {
+      "datei": "1b3l.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
     "1b3l C": {
       "datei": "1b3l.cif",
       "kette": "C",
@@ -60,33 +55,18 @@
       "kette": "A",
       "zustand": "ium_unklar"
     },
-    "1b4h A": {
-      "datei": "1b4h.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
     "1b4z A": {
       "datei": "1b4z.cif",
       "kette": "A",
       "zustand": "ium_unklar"
     },
-    "1b5h A": {
-      "datei": "1b5h.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "1b5j A": {
-      "datei": "1b5j.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "1b6h A": {
-      "datei": "1b6h.cif",
+    "1rkm A": {
+      "datei": "1rkm.cif",
       "kette": "A",
       "zustand": "frei_unklar"
     }
   },
-  "referenz": "1b5j A",
+  "referenz": "1b3l A",
   "holo": [
     "1b1h A",
     "1b32 A",
@@ -98,14 +78,17 @@
     "1b4z A"
   ],
   "null": [
-    "1b5j A",
-    "1b6h A",
-    "1b0h A",
-    "1b2h A",
-    "1b4h A",
-    "1b5h A"
+    "1b1h A",
+    "1b32 A",
+    "1b3f A",
+    "1b3g A",
+    "1b3l C",
+    "1b40 A",
+    "1b46 A",
+    "1b4z A"
   ],
   "ligand": "IUM",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

@@ -1,6 +1,6 @@
 {
   "name": "D0VWX8 / ARG (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2q2a A, 2q2a B, 2q2a C, 2q2a D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2pvu A LYS, 2q2c A HIS, 2q2c B HIS, 2q2c C HIS, 2q2c D HIS. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2q2a A, 2q2a B, 2q2a C, 2q2a D, 2pvu A, 2q2c A, 2q2c B, 2q2c C, 2q2c D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2q2a A, 2q2a B, 2q2a C, 2q2a D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2pvu A LYS, 2q2c A HIS, 2q2c B HIS, 2q2c C HIS, 2q2c D HIS. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2q2a A, 2q2a B, 2q2a C, 2q2a D, 2pvu A, 2q2c A, 2q2c B, 2q2c C, 2q2c D. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/D0VWX8_coords",
@@ -18,7 +18,7 @@
     "2pvu A": {
       "datei": "2pvu.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "lys_unklar"
     },
     "2q2a A": {
       "datei": "2q2a.cif",
@@ -43,39 +43,42 @@
     "2q2c A": {
       "datei": "2q2c.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "his_unklar"
     },
     "2q2c B": {
       "datei": "2q2c.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "his_unklar"
     },
     "2q2c C": {
       "datei": "2q2c.cif",
       "kette": "C",
-      "zustand": "frei_unklar"
-    },
-    "2q2c D": {
-      "datei": "2q2c.cif",
-      "kette": "D",
-      "zustand": "frei_unklar"
+      "zustand": "his_unklar"
     }
   },
-  "referenz": "2pvu A",
+  "referenz": "2q2a A",
   "holo": [
     "2q2a A",
     "2q2a B",
     "2q2a C",
-    "2q2a D"
-  ],
-  "null": [
+    "2q2a D",
     "2pvu A",
     "2q2c A",
     "2q2c B",
-    "2q2c C",
-    "2q2c D"
+    "2q2c C"
+  ],
+  "null": [
+    "2q2a A",
+    "2q2a B",
+    "2q2a C",
+    "2q2a D",
+    "2pvu A",
+    "2q2c A",
+    "2q2c B",
+    "2q2c C"
   ],
   "ligand": "ARG",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

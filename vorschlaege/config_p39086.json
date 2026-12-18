@@ -1,6 +1,6 @@
 {
   "name": "P39086 / GLU (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2zns A, 3fuz A, 3fuz B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 16 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2znt A DYH, 2znu A NDZ, 3fv1 A DYH, 3fv1 B DYH, 3fv2 A NDZ, 3fv2 B NDZ, 3fvg A MS8, 3fvg B MS8, 3fvk A 8DX, 3fvk B 8DX, 3fvn A 9DX, 3fvn B 9DX, 3fvo A 8EP, 3fvo B 8EP, 4mf3 A SXI, 4mf3 B SXI. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2zns A, 3fuz A, 3fuz B, 2znt A, 2znu A, 3fv1 A, 3fv1 B, 3fv2 A, 3fv2 B, 3fvg A, 3fvg B, 3fvk A, 3fvk B, 3fvn A, 3fvn B, 3fvo A, 3fvo B, 4mf3 A, 4mf3 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 19 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2zns A, 3fuz A, 3fuz B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 16 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2znt A DYH, 2znu A NDZ, 3fv1 A DYH, 3fv1 B DYH, 3fv2 A NDZ, 3fv2 B NDZ, 3fvg A MS8, 3fvg B MS8, 3fvk A 8DX, 3fvk B 8DX, 3fvn A 9DX, 3fvn B 9DX, 3fvo A 8EP, 3fvo B 8EP, 4mf3 A SXI, 4mf3 B SXI. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2zns A, 3fuz A, 3fuz B, 2znt A, 2znu A, 3fv1 A, 3fv1 B, 3fv2 A, 3fv2 B, 3fvg A, 3fvg B, 3fvk A, 3fvk B, 3fvn A, 3fvn B, 3fvo A, 3fvo B, 4mf3 A, 4mf3 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 19 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P39086_coords",
@@ -19,6 +19,16 @@
       "datei": "2zns.cif",
       "kette": "A",
       "zustand": "glu_unklar"
+    },
+    "2znt A": {
+      "datei": "2znt.cif",
+      "kette": "A",
+      "zustand": "dyh_unklar"
+    },
+    "2znu A": {
+      "datei": "2znu.cif",
+      "kette": "A",
+      "zustand": "ndz_unklar"
     },
     "3fuz A": {
       "datei": "3fuz.cif",
@@ -33,49 +43,42 @@
     "3fv1 A": {
       "datei": "3fv1.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "dyh_unklar"
     },
     "3fv1 B": {
       "datei": "3fv1.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "dyh_unklar"
     },
     "3fv2 A": {
       "datei": "3fv2.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "3fv2 B": {
-      "datei": "3fv2.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
-    },
-    "3fvg A": {
-      "datei": "3fvg.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "3fvg B": {
-      "datei": "3fvg.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "ndz_unklar"
     }
   },
-  "referenz": "3fv1 A",
+  "referenz": "2zns A",
   "holo": [
     "2zns A",
     "3fuz A",
-    "3fuz B"
-  ],
-  "null": [
+    "3fuz B",
+    "2znt A",
+    "2znu A",
     "3fv1 A",
     "3fv1 B",
-    "3fv2 A",
-    "3fv2 B",
-    "3fvg A",
-    "3fvg B"
+    "3fv2 A"
+  ],
+  "null": [
+    "2zns A",
+    "3fuz A",
+    "3fuz B",
+    "2znt A",
+    "2znu A",
+    "3fv1 A",
+    "3fv1 B",
+    "3fv2 A"
   ],
   "ligand": "GLU",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

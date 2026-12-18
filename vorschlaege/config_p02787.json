@@ -88,12 +88,14 @@
   },
   "referenz": "4x1b A",
   "holo": [
-    "3s9n D",
-    "3s9n C",
-    "3s9m C",
+    "3qyt A",
     "3s9l C",
+    "3s9l D",
+    "3s9m C",
     "3s9m D",
-    "3s9l D"
+    "3s9n C",
+    "3s9n D",
+    "4h0w A"
   ],
   "null": [
     "4x1b A",
@@ -104,6 +106,7 @@
     "2hav B"
   ],
   "ligand": "NAG",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

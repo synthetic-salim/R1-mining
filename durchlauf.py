@@ -18,6 +18,7 @@ BRAUCHT NETZ fuer den Download. Danach rechnet es offline.
     python durchlauf.py --ohne-download  # Strukturen liegen schon da
 """
 
+import csv
 import glob
 import json
 import os
@@ -172,6 +173,20 @@ def einen_rechnen(config_pfad, ohne_download):
     return werte
 
 
+SPALTEN = ["Config", "Signal_A", "S/N", "Patchreste", "Patchflaeche",
+           "Durchmesser", "Hinweis"]
+
+
+def _tabelle_lesen():
+    """Die Tabelle, wie sie auf der Platte steht: {Config: Zeile}."""
+    if not os.path.exists(ERGEBNISSE):
+        return {}
+    with open(ERGEBNISSE, encoding="utf-8") as quelle:
+        return {z["Config"]: z
+                for z in csv.DictReader(quelle, delimiter="\t")
+                if z.get("Config")}
+
+
 def tabelle_schreiben(zeilen):
     """Nach JEDEM Kandidaten schreiben, nicht erst am Ende.
 
@@ -179,17 +194,38 @@ def tabelle_schreiben(zeilen):
     Strg+C, ein zugeklapptes Notebook, ein weggebrochenes WLAN. Wer erst
     zum Schluss schreibt, verliert dann alles und kann waehrenddessen
     auch nicht nachsehen, wie weit es ist.
+
+    Und zusammengefuehrt, nicht ueberschrieben: ein Lauf kennt nur seine
+    eigenen Configs. Mit "w" und nur diesen Zeilen schneidet ein Teillauf
+    die Tabelle auf seine Laenge zusammen -- nach dem Einzellauf fuer
+    config_q07820.json stand genau eine Zeile von 165 drin, und die
+    anderen 164 mussten aus den Reports zurueckgelesen werden
+    (14.12.2026). Der frische Wert gewinnt, alles andere bleibt stehen.
     """
     os.makedirs("kandidaten", exist_ok=True)
-    sortiert = sorted(zeilen, key=lambda z: -z.get("signal", 0))
-    with open(ERGEBNISSE, "w", encoding="utf-8") as ziel:
-        ziel.write("Config\tSignal_A\tS/N\tPatchreste\tPatchflaeche\t"
-                   "Durchmesser\tHinweis\n")
-        for z in sortiert:
-            ziel.write("%s\t%.2f\t%s\t%d\t%d\t%s\t%s\n"
-                       % (z["name"], z.get("signal", 0), z.get("sn", ""),
-                          z.get("patch_reste", 0), z.get("patch_flaeche", 0),
-                          z.get("durchmesser", ""), z.get("hinweis", "")))
+    alle = _tabelle_lesen()
+    for z in zeilen:
+        alle[z["name"]] = {
+            "Config": z["name"],
+            "Signal_A": "%.2f" % z.get("signal", 0),
+            "S/N": z.get("sn", "") or "",
+            "Patchreste": "%d" % z.get("patch_reste", 0),
+            "Patchflaeche": "%d" % z.get("patch_flaeche", 0),
+            "Durchmesser": z.get("durchmesser", "") or "",
+            "Hinweis": z.get("hinweis", "") or "",
+        }
+
+    def nach_signal(zeile):
+        try:
+            return -float(zeile.get("Signal_A") or 0)
+        except ValueError:
+            return 0.0
+
+    with open(ERGEBNISSE, "w", encoding="utf-8", newline="") as ziel:
+        ziel.write("\t".join(SPALTEN) + "\n")
+        for zeile in sorted(alle.values(), key=nach_signal):
+            ziel.write("\t".join(str(zeile.get(s) or "")
+                                  for s in SPALTEN) + "\n")
 
 
 def main():

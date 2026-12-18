@@ -1,6 +1,6 @@
 {
   "name": "Q8VUD7 / SAL (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2y7k A, 2y7k B, 2y7k C, 2y7k D, 2y7p A, 2y7w A, 2y7w B, 2y7w C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 29 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2y7k A, 2y7k B, 2y7k C, 2y7k D, 2y7p A, 2y7w A, 2y7w B, 2y7w C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 25 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,22 +9,12 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2y7k A, 2y7k B, 2y7k C, 2y7k D, 2y7p A, 2y7w A, 2y7w B, 2y7w C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 29 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2y7k A, 2y7k B, 2y7k C, 2y7k D, 2y7p A, 2y7w A, 2y7w B, 2y7w C. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 25 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q8VUD7_coords",
   "ausgabe": "runs/sieb/q8vud7_composite.txt",
   "strukturen": {
-    "1uth A": {
-      "datei": "1uth.cif",
-      "kette": "A",
-      "zustand": "frei_unklar"
-    },
-    "1uth B": {
-      "datei": "1uth.cif",
-      "kette": "B",
-      "zustand": "frei_unklar"
-    },
     "2uye A": {
       "datei": "2uye.cif",
       "kette": "A",
@@ -84,23 +74,39 @@
       "datei": "2y7w.cif",
       "kette": "C",
       "zustand": "sal_unklar"
+    },
+    "5ae5 A": {
+      "datei": "5ae5.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "5ae5 B": {
+      "datei": "5ae5.cif",
+      "kette": "B",
+      "zustand": "frei_unklar"
     }
   },
-  "referenz": "1uth A",
+  "referenz": "2uye A",
   "holo": [
-    "2y7p A",
     "2y7k A",
-    "2y7k B"
+    "2y7k B",
+    "2y7k C",
+    "2y7k D",
+    "2y7p A",
+    "2y7w A",
+    "2y7w B",
+    "2y7w C"
   ],
   "null": [
-    "1uth A",
-    "1uth B",
     "2uye A",
     "2uye B",
     "2uyf A",
-    "2uyf B"
+    "2uyf B",
+    "5ae5 A",
+    "5ae5 B"
   ],
   "ligand": "SAL",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

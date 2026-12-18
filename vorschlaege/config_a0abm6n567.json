@@ -1,10 +1,10 @@
 {
-  "name": "A0ABM6N567 / PHE (Vorschlag aus config_bauen.py)",
+  "name": "A0ABM6N567 / ALA (Vorschlag aus config_bauen.py)",
   "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4qfn A GLU,GLY, 4qfn B GLU,GLY, 4qfo A LEU,MET, 4qfo B LEU,MET, 4qfp A THR,VAL, 4qfp B THR,VAL. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4qfl A, 4qfl B, 4qfn A, 4qfn B, 4qfo A, 4qfo B, 4qfp A, 4qfp B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 8 leere Ketten auf 6 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
-    "analyt": "Ligandencode PHE (2x in den Ketten)",
+    "analyt": "Ligandencode ALA (2x in den Ketten)",
     "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
@@ -48,12 +48,12 @@
     "4qfl A": {
       "datei": "4qfl.cif",
       "kette": "A",
-      "zustand": "phe_unklar"
+      "zustand": "ala_unklar"
     },
     "4qfl B": {
       "datei": "4qfl.cif",
       "kette": "B",
-      "zustand": "phe_unklar"
+      "zustand": "ala_unklar"
     },
     "4qfn A": {
       "datei": "4qfn.cif",
@@ -105,7 +105,8 @@
     "4qfk E",
     "4qfk F"
   ],
-  "ligand": "PHE",
+  "ligand": "ALA",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

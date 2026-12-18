@@ -1,88 +1,112 @@
 {
-  "name": "Q50964 / HF5 (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1o7t D HF3, 1o7t G PHF, 1o7t H PHF, 1o7t I PHF. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1o7t A, 1o7t B, 1o7t C, 1o7t E, 1o7t F, 1o7t D, 1o7t G, 1o7t H, 1o7t I. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "name": "Q50964 / ZRC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1o7t A HF5, 1o7t B HF5, 1o7t C HF5, 1o7t D HF3, 1o7t E HF5, 1o7t F HF5, 1o7t G PHF, 1o7t H PHF, 1o7t I PHF, 1r1n A CNB, 1r1n B CNB, 1r1n C CN1, 1r1n D CNB, 1r1n E CN1, 1r1n F CNF, 1r1n G CN1, 1r1n H CNB, 1r1n I CN1. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1xc1 A, 1xc1 B, 1xc1 C, 1xc1 D, 1xc1 E, 1xc1 F, 1xc1 G, 1xc1 H, 1xc1 I, 1o7t A, 1o7t B, 1o7t C, 1o7t D, 1o7t E, 1o7t F, 1o7t G, 1o7t H, 1o7t I, 1r1n A, 1r1n B, 1r1n C, 1r1n D, 1r1n E, 1r1n F, 1r1n G, 1r1n H, 1r1n I. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 10 leere Ketten auf 6 gekuerzt, 27 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
-    "analyt": "Ligandencode HF5 (5x in den Ketten)",
+    "analyt": "Ligandencode ZRC (9x in den Ketten)",
     "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1o7t D HF3, 1o7t G PHF, 1o7t H PHF, 1o7t I PHF. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1o7t A, 1o7t B, 1o7t C, 1o7t E, 1o7t F, 1o7t D, 1o7t G, 1o7t H, 1o7t I. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 9 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1o7t A HF5, 1o7t B HF5, 1o7t C HF5, 1o7t D HF3, 1o7t E HF5, 1o7t F HF5, 1o7t G PHF, 1o7t H PHF, 1o7t I PHF, 1r1n A CNB, 1r1n B CNB, 1r1n C CN1, 1r1n D CNB, 1r1n E CN1, 1r1n F CNF, 1r1n G CN1, 1r1n H CNB, 1r1n I CN1. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1xc1 A, 1xc1 B, 1xc1 C, 1xc1 D, 1xc1 E, 1xc1 F, 1xc1 G, 1xc1 H, 1xc1 I, 1o7t A, 1o7t B, 1o7t C, 1o7t D, 1o7t E, 1o7t F, 1o7t G, 1o7t H, 1o7t I, 1r1n A, 1r1n B, 1r1n C, 1r1n D, 1r1n E, 1r1n F, 1r1n G, 1r1n H, 1r1n I. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 10 leere Ketten auf 6 gekuerzt, 27 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q50964_coords",
   "ausgabe": "runs/sieb/q50964_composite.txt",
   "strukturen": {
-    "1d9y A": {
-      "datei": "1d9y.cif",
+    "1xc1 A": {
+      "datei": "1xc1.cif",
+      "kette": "A",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 B": {
+      "datei": "1xc1.cif",
+      "kette": "B",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 C": {
+      "datei": "1xc1.cif",
+      "kette": "C",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 D": {
+      "datei": "1xc1.cif",
+      "kette": "D",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 E": {
+      "datei": "1xc1.cif",
+      "kette": "E",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 F": {
+      "datei": "1xc1.cif",
+      "kette": "F",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 G": {
+      "datei": "1xc1.cif",
+      "kette": "G",
+      "zustand": "zrc_unklar"
+    },
+    "1xc1 H": {
+      "datei": "1xc1.cif",
+      "kette": "H",
+      "zustand": "zrc_unklar"
+    },
+    "3tyh A": {
+      "datei": "3tyh.cif",
       "kette": "A",
       "zustand": "frei_unklar"
     },
-    "1o7t A": {
-      "datei": "1o7t.cif",
-      "kette": "A",
-      "zustand": "hf5_unklar"
-    },
-    "1o7t B": {
-      "datei": "1o7t.cif",
+    "3tyh B": {
+      "datei": "3tyh.cif",
       "kette": "B",
-      "zustand": "hf5_unklar"
+      "zustand": "frei_unklar"
     },
-    "1o7t C": {
-      "datei": "1o7t.cif",
+    "3tyh C": {
+      "datei": "3tyh.cif",
       "kette": "C",
-      "zustand": "hf5_unklar"
+      "zustand": "frei_unklar"
     },
-    "1o7t D": {
-      "datei": "1o7t.cif",
+    "3tyh D": {
+      "datei": "3tyh.cif",
       "kette": "D",
-      "zustand": "hf3_unklar"
+      "zustand": "frei_unklar"
     },
-    "1o7t E": {
-      "datei": "1o7t.cif",
+    "3tyh E": {
+      "datei": "3tyh.cif",
       "kette": "E",
-      "zustand": "hf5_unklar"
+      "zustand": "frei_unklar"
     },
-    "1o7t F": {
-      "datei": "1o7t.cif",
+    "3tyh F": {
+      "datei": "3tyh.cif",
       "kette": "F",
-      "zustand": "hf5_unklar"
-    },
-    "1o7t G": {
-      "datei": "1o7t.cif",
-      "kette": "G",
-      "zustand": "phf_unklar"
-    },
-    "1o7t H": {
-      "datei": "1o7t.cif",
-      "kette": "H",
-      "zustand": "phf_unklar"
+      "zustand": "frei_unklar"
     }
   },
-  "referenz": "1d9y A",
+  "referenz": "3tyh A",
   "holo": [
-    "1o7t A",
-    "1o7t B",
-    "1o7t C",
-    "1o7t E",
-    "1o7t F",
-    "1o7t D",
-    "1o7t G",
-    "1o7t H"
+    "1xc1 A",
+    "1xc1 B",
+    "1xc1 C",
+    "1xc1 D",
+    "1xc1 E",
+    "1xc1 F",
+    "1xc1 G",
+    "1xc1 H"
   ],
   "null": [
-    "1o7t A",
-    "1o7t B",
-    "1o7t C",
-    "1o7t E",
-    "1o7t F",
-    "1o7t D",
-    "1o7t G",
-    "1o7t H"
+    "3tyh A",
+    "3tyh B",
+    "3tyh C",
+    "3tyh D",
+    "3tyh E",
+    "3tyh F"
   ],
-  "ligand": "HF5",
+  "ligand": "ZRC",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

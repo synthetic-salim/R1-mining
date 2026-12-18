@@ -1,6 +1,6 @@
 {
   "name": "Q9X0V3 / BMA (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4pfu A, 4pfu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4pfw A BMA*2, 4pfw B BMA*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4pfu A, 4pfu B, 4pfw A, 4pfw B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 4pfu A, 4pfu B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4pfw A BMA*2, 4pfw B BMA*2. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4pfu A, 4pfu B, 4pfw A, 4pfw B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q9X0V3_coords",
@@ -28,12 +28,12 @@
     "4pfw A": {
       "datei": "4pfw.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "bma_unklar"
     },
     "4pfw B": {
       "datei": "4pfw.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
+      "zustand": "bma_unklar"
     },
     "5hm4 B": {
       "datei": "5hm4.cif",
@@ -44,14 +44,18 @@
   "referenz": "5hm4 B",
   "holo": [
     "4pfu A",
-    "4pfu B"
+    "4pfu B",
+    "4pfw A",
+    "4pfw B"
   ],
   "null": [
-    "5hm4 B",
+    "4pfu A",
+    "4pfu B",
     "4pfw A",
     "4pfw B"
   ],
   "ligand": "BMA",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

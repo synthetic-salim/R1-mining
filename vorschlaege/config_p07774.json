@@ -48,8 +48,9 @@
   },
   "referenz": "2f7b A",
   "holo": [
-    "3glb B",
+    "2f7c A",
     "3glb A",
+    "3glb B",
     "3glb C",
     "3glb D"
   ],
@@ -61,6 +62,7 @@
     "3glb D"
   ],
   "ligand": "CCU",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

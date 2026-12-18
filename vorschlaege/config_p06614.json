@@ -1,20 +1,25 @@
 {
-  "name": "P06614 / OAS (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 239 Resten ab (haeufigste Laenge; Konstrukt deckt 239 von 324 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4gwo A (330 Reste), 4gwo B (330 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4m4g A SAC. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4lq2 A, 4lq5 A, 4m4g A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "name": "P06614 / SAC (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 239 Resten ab (haeufigste Laenge; Konstrukt deckt 239 von 324 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4gwo A (330 Reste), 4gwo B (330 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4lq2 A OAS, 4lq5 A OAS. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4m4g A, 9f14 A, 9f14 B, 9fdd A, 9fdd B, 9fdd C, 9fdd D, 9fdd E, 9fdd F, 9fdd G, 9fdd H, 4lq2 A, 4lq5 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 13 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
-    "analyt": "Ligandencode OAS (2x in den Ketten)",
+    "analyt": "Ligandencode SAC (11x in den Ketten)",
     "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 239 Resten ab (haeufigste Laenge; Konstrukt deckt 239 von 324 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4gwo A (330 Reste), 4gwo B (330 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4m4g A SAC. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4lq2 A, 4lq5 A, 4m4g A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 239 Resten ab (haeufigste Laenge; Konstrukt deckt 239 von 324 UniProt-Resten, ist also eine Domaene -- der Lauf vergleicht nur sie (Regel 9)), deshalb NICHT in der Config: 4gwo A (330 Reste), 4gwo B (330 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4lq2 A OAS, 4lq5 A OAS. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4m4g A, 9f14 A, 9f14 B, 9fdd A, 9fdd B, 9fdd C, 9fdd D, 9fdd E, 9fdd F, 9fdd G, 9fdd H, 4lq2 A, 4lq5 A. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 13 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/P06614_coords",
   "ausgabe": "runs/sieb/p06614_composite.txt",
   "strukturen": {
+    "1al3 A": {
+      "datei": "1al3.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
     "4gxa A": {
       "datei": "4gxa.cif",
       "kette": "A",
@@ -35,33 +40,67 @@
       "kette": "B",
       "zustand": "frei_unklar"
     },
-    "4lq2 A": {
-      "datei": "4lq2.cif",
-      "kette": "A",
-      "zustand": "oas_unklar"
-    },
-    "4lq5 A": {
-      "datei": "4lq5.cif",
-      "kette": "A",
-      "zustand": "oas_unklar"
-    },
     "4m4g A": {
       "datei": "4m4g.cif",
       "kette": "A",
       "zustand": "sac_unklar"
+    },
+    "9f14 A": {
+      "datei": "9f14.cif",
+      "kette": "A",
+      "zustand": "sac_unklar"
+    },
+    "9f14 B": {
+      "datei": "9f14.cif",
+      "kette": "B",
+      "zustand": "sac_unklar"
+    },
+    "9fdd A": {
+      "datei": "9fdd.cif",
+      "kette": "A",
+      "zustand": "sac_unklar"
+    },
+    "9fdd B": {
+      "datei": "9fdd.cif",
+      "kette": "B",
+      "zustand": "sac_unklar"
+    },
+    "9fdd C": {
+      "datei": "9fdd.cif",
+      "kette": "C",
+      "zustand": "sac_unklar"
+    },
+    "9fdd D": {
+      "datei": "9fdd.cif",
+      "kette": "D",
+      "zustand": "sac_unklar"
+    },
+    "9fdd E": {
+      "datei": "9fdd.cif",
+      "kette": "E",
+      "zustand": "sac_unklar"
     }
   },
-  "referenz": "4lon B",
+  "referenz": "1al3 A",
   "holo": [
-    "4lq5 A"
+    "4m4g A",
+    "9f14 A",
+    "9f14 B",
+    "9fdd A",
+    "9fdd B",
+    "9fdd C",
+    "9fdd D",
+    "9fdd E"
   ],
   "null": [
+    "1al3 A",
     "4lon B",
     "4lp2 B",
     "4gxa A",
     "4gxa B"
   ],
-  "ligand": "OAS",
+  "ligand": "SAC",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

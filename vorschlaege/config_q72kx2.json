@@ -1,6 +1,6 @@
 {
   "name": "Q72KX2 / GAL (Vorschlag aus config_bauen.py)",
-  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2b3f A, 2b3f B, 2b3f C, 2b3f D, 2b3f E, 2b3f F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2b3b A GLC, 2b3b B GLC, 2b3b C BGC, 2b3b D BGC, 2b3b E GLC, 2b3b F GLC. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 2b3f A, 2b3f B, 2b3f C, 2b3f D, 2b3f E, 2b3f F, 2b3b A, 2b3b B, 2b3b C, 2b3b D, 2b3b E, 2b3b F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
   "steckbrief": {
     "protein": "TODO",
     "organismus": "TODO",
@@ -9,7 +9,7 @@
     "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
     "mechanismus": "TODO",
     "mehrwert": "TODO",
-    "vorbehalt": "Ungeprueft. Beladen, Konformation nicht aus dem Titel ablesbar: 2b3f A, 2b3f B, 2b3f C, 2b3f D, 2b3f E, 2b3f F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 2b3b A GLC, 2b3b B GLC, 2b3b C BGC, 2b3b D BGC, 2b3b E GLC, 2b3b F GLC. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 2b3f A, 2b3f B, 2b3f C, 2b3f D, 2b3f E, 2b3f F, 2b3b A, 2b3b B, 2b3b C, 2b3b D, 2b3b E, 2b3b F. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
   },
   "mode": "composite",
   "ordner": "ApoHolo/Q72KX2_coords",
@@ -18,32 +18,12 @@
     "2b3b A": {
       "datei": "2b3b.cif",
       "kette": "A",
-      "zustand": "frei_unklar"
+      "zustand": "glc_unklar"
     },
     "2b3b B": {
       "datei": "2b3b.cif",
       "kette": "B",
-      "zustand": "frei_unklar"
-    },
-    "2b3b C": {
-      "datei": "2b3b.cif",
-      "kette": "C",
-      "zustand": "frei_unklar"
-    },
-    "2b3b D": {
-      "datei": "2b3b.cif",
-      "kette": "D",
-      "zustand": "frei_unklar"
-    },
-    "2b3b E": {
-      "datei": "2b3b.cif",
-      "kette": "E",
-      "zustand": "frei_unklar"
-    },
-    "2b3b F": {
-      "datei": "2b3b.cif",
-      "kette": "F",
-      "zustand": "frei_unklar"
+      "zustand": "glc_unklar"
     },
     "2b3f A": {
       "datei": "2b3f.cif",
@@ -76,24 +56,29 @@
       "zustand": "gal_unklar"
     }
   },
-  "referenz": "2b3b A",
+  "referenz": "2b3f A",
   "holo": [
     "2b3f A",
     "2b3f B",
     "2b3f C",
     "2b3f D",
     "2b3f E",
-    "2b3f F"
+    "2b3f F",
+    "2b3b A",
+    "2b3b B"
   ],
   "null": [
+    "2b3f A",
+    "2b3f B",
+    "2b3f C",
+    "2b3f D",
+    "2b3f E",
+    "2b3f F",
     "2b3b A",
-    "2b3b B",
-    "2b3b C",
-    "2b3b D",
-    "2b3b E",
-    "2b3b F"
+    "2b3b B"
   ],
   "ligand": "GAL",
+  "ligand_oligo": null,
   "d_offen": 15.0,
   "d_zu": 10.0,
   "sasa_min": 20.0,

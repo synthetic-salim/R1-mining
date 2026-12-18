@@ -1,0 +1,109 @@
+{
+  "name": "LAO / ARG (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Konstruktlaenge weicht ueber 15 % von 238 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 6xks A (145 Reste), 6xks B (145 Reste), 6xks C (145 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). | Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1lag E HIS, 1lah E ORN, 1lst A LYS, 5owf A GLN, 6mkw A HIS, 6mli E HIS, 6mlp E HIS. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 1laf E, 6ft2 A, 6mku E, 6ml9 E, 6mla E, 6mle E, 6mlg E, 6mlj A, 6mlj B, 6mln E, 6mlo E, 1lag E, 1lah E, 1lst A, 5owf A, 6mkw A, 6mli E, 6mlp E. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). | Siebfassung: 18 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen.",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode ARG (11x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Konstruktlaenge weicht ueber 15 % von 238 Resten ab (haeufigste Laenge), deshalb NICHT in der Config: 6xks A (145 Reste), 6xks B (145 Reste), 6xks C (145 Reste). Verkuerzte Konstrukte und Fusionen schneiden die gemeinsamen Reste fuer alle anderen mit weg (Regel 2). Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 1lag E HIS, 1lah E ORN, 1lst A LYS, 5owf A GLN, 6mkw A HIS, 6mli E HIS, 6mlp E HIS. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 1laf E, 6ft2 A, 6mku E, 6ml9 E, 6mla E, 6mle E, 6mlg E, 6mlj A, 6mlj B, 6mln E, 6mlo E, 1lag E, 1lah E, 1lst A, 5owf A, 6mkw A, 6mli E, 6mlp E. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das). Siebfassung: 18 beladene Ketten auf 8 gekuerzt (bestaufgeloeste zuerst). Fuer einen Befund die Config von Hand mit allen Eintraegen neu bauen."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/LAO_coords",
+  "ausgabe": "runs/sieb/lao_composite.txt",
+  "strukturen": {
+    "1laf E": {
+      "datei": "1laf.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "2lao A": {
+      "datei": "2lao.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6ft2 A": {
+      "datei": "6ft2.cif",
+      "kette": "A",
+      "zustand": "arg_unklar"
+    },
+    "6mku E": {
+      "datei": "6mku.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mkx A": {
+      "datei": "6mkx.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6ml0 A": {
+      "datei": "6ml0.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6ml9 E": {
+      "datei": "6ml9.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mla E": {
+      "datei": "6mla.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mld A": {
+      "datei": "6mld.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    },
+    "6mle E": {
+      "datei": "6mle.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mlg E": {
+      "datei": "6mlg.cif",
+      "kette": "E",
+      "zustand": "arg_unklar"
+    },
+    "6mlj A": {
+      "datei": "6mlj.cif",
+      "kette": "A",
+      "zustand": "arg_unklar"
+    },
+    "6mlv A": {
+      "datei": "6mlv.cif",
+      "kette": "A",
+      "zustand": "frei_unklar"
+    }
+  },
+  "referenz": "6mld A",
+  "holo": [
+    "1laf E",
+    "6ft2 A",
+    "6mku E",
+    "6ml9 E",
+    "6mla E",
+    "6mle E",
+    "6mlg E",
+    "6mlj A"
+  ],
+  "null": [
+    "6mld A",
+    "6ml0 A",
+    "2lao A",
+    "6mlv A",
+    "6mkx A"
+  ],
+  "ligand": "ARG",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

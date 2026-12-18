@@ -1,0 +1,59 @@
+{
+  "name": "Q1QZR9 / ETA (Vorschlag aus config_bauen.py)",
+  "notiz": "AUTOMATISCH ERZEUGT, ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4xf5 A 2A1, 4xf5 B 2A1. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). | Beladen, Konformation nicht aus dem Titel ablesbar: 4uab A, 4uab B, 4xf5 A, 4xf5 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). | Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das).",
+  "steckbrief": {
+    "protein": "TODO",
+    "organismus": "TODO",
+    "analyt": "Ligandencode ETA (2x in den Ketten)",
+    "rolle": "TODO -- aus _struct.title der mmCIF belegen (Regel 9)",
+    "domaene": "TODO -- aus _struct_keywords belegen (Regel 9)",
+    "mechanismus": "TODO",
+    "mehrwert": "TODO",
+    "vorbehalt": "Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden beladen: 4xf5 A 2A1, 4xf5 B 2A1. Nach Regel 3 nicht in null -- vorlaeufig als holo-Kandidat gefuehrt. Von Hand entscheiden: Analytvariante (holo) oder Fremdstoff (ganz raus). Beladen, Konformation nicht aus dem Titel ablesbar: 4uab A, 4uab B, 4xf5 A, 4xf5 B. Von Hand entscheiden: geschlossen -> holo, offen -> null (Regel 6). Kein Titel nennt 'closed' -- holo enthaelt vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf aus der DDM-Rangfolge neu setzen (durchlauf.py tut das)."
+  },
+  "mode": "composite",
+  "ordner": "ApoHolo/Q1QZR9_coords",
+  "ausgabe": "runs/sieb/q1qzr9_composite.txt",
+  "strukturen": {
+    "4uab A": {
+      "datei": "4uab.cif",
+      "kette": "A",
+      "zustand": "eta_unklar"
+    },
+    "4uab B": {
+      "datei": "4uab.cif",
+      "kette": "B",
+      "zustand": "eta_unklar"
+    },
+    "4xf5 A": {
+      "datei": "4xf5.cif",
+      "kette": "A",
+      "zustand": "2a1_unklar"
+    },
+    "4xf5 B": {
+      "datei": "4xf5.cif",
+      "kette": "B",
+      "zustand": "2a1_unklar"
+    }
+  },
+  "referenz": "4uab A",
+  "holo": [
+    "4uab A",
+    "4uab B",
+    "4xf5 A",
+    "4xf5 B"
+  ],
+  "null": [
+    "4uab A",
+    "4uab B",
+    "4xf5 A",
+    "4xf5 B"
+  ],
+  "ligand": "ETA",
+  "ligand_oligo": null,
+  "d_offen": 15.0,
+  "d_zu": 10.0,
+  "sasa_min": 20.0,
+  "linker_radius": 9.0,
+  "patch_min": 3
+}

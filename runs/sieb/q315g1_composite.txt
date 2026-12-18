@@ -1,0 +1,75 @@
+=== Q315G1 / DTR (Vorschlag aus config_bauen.py) ===
+Modus: composite   Referenz: 4nap A
+
+--- Inventur ---
+4nap A       dtr_unklar   32-339 (292 CA)  HET: DTR*60, MSE*1088
+4nap B       dtr_unklar   31-339 (293 CA)  HET: DTR*60, MSE*1088
+4nap C       dtr_unklar   32-340 (293 CA)  HET: DTR*60, MSE*1088
+4nap D       dtr_unklar   32-341 (294 CA)  HET: DTR*60, MSE*1088
+4pgn A       3io_unklar   32-339 (308 CA)  HET: 3IO*92, EDO*42
+4pgn B       3io_unklar   31-339 (309 CA)  HET: 3IO*92, EDO*42
+4pgn C       3io_unklar   32-341 (310 CA)  HET: 3IO*92, EDO*42
+4pgn D       3io_unklar   32-341 (310 CA)  HET: 3IO*92, EDO*42
+
+gemeinsame Reste: 292  (32-339)
+
+--- DDM-Rangfolge (gegen Referenz) ---
+Struktur     Zustand        mittel      max
+4pgn C       3io_unklar       0.23     2.28
+4pgn D       3io_unklar       0.21     2.10
+4nap C       dtr_unklar       0.20     2.23
+4nap D       dtr_unklar       0.19     2.06
+4pgn B       3io_unklar       0.17     1.57
+4pgn A       3io_unklar       0.13     1.51
+4nap B       dtr_unklar       0.11     1.04
+4nap A       dtr_unklar       0.00     0.00
+
+Signal/Rauschen: 2.1
+
+--- Restpaare, die zusammenkommen ---
+Kriterien: > 15.0 A in 4nap A, < 10.0 A in allen holo-Ketten
+
+0 Paare:
+
+Kein Kern gefunden -- Kriterien lockern oder Kandidat verwerfen.
+
+--- Loeslichkeits-Screen (Sequenzdeskriptoren, KEIN Vorhersagemodell) ---
+  Sequenz          312 Reste (hinterlegte Konstruktsequenz)
+  GRAVY            -0.078   (Kyte-Doolittle; < 0 = hydrophil)
+  max KD im 19er   +1.43   ab Rest 64
+  Nettoladung pH 7 -5.1   (-0.0165 je Rest)
+  pI               5.86 (EMBOSS)   5.64 (Bjellqvist/ProtParam)
+  Turn N/G/P/S     20.8 %
+  hydrophob        45.8 %   laengste Folge 5
+  geladen D/E/K/R  20.2 %
+  Cysteine         2
+  max KD N-Term    +0.36   15er-Fenster ab Rest 6
+  Kein Gesamturteil: die veroeffentlichten Modelle sind trainiert (Protein-Sol)
+  oder ihre Koeffizienten in den Quellen widerspruechlich (Wilkinson-Harrison).
+  Fuer eine validierte Zahl die FASTA in protein-sol.manchester.ac.uk geben.
+
+========================================================================
+=== Steckbrief ===
+  Protein          TODO
+  Organismus       TODO
+  Analyt           Ligandencode DTR (4x in den Ketten)
+  Sensorfunktion   TODO -- aus _struct.title der mmCIF belegen (Regel 9)
+  Domaenentyp      TODO -- aus _struct_keywords belegen (Regel 9)
+  Mechanismus      TODO
+  Mehrwert fuer R1 TODO
+  Vorbehalt        Ungeprueft. Mit einem ANDEREN Nicht-Puffer-Liganden
+                   beladen: 4pgn A 3IO, 4pgn B 3IO, 4pgn C 3IO, 4pgn D
+                   3IO, 4pgp A IAC, 4pgp B IAC, 4pgp C IAC, 4pgp D IAC.
+                   Nach Regel 3 nicht in null -- vorlaeufig als
+                   holo-Kandidat gefuehrt. Von Hand entscheiden:
+                   Analytvariante (holo) oder Fremdstoff (ganz raus).
+                   Beladen, Konformation nicht aus dem Titel ablesbar:
+                   4nap A, 4nap B, 4nap C, 4nap D, 4pgn A, 4pgn B, 4pgn
+                   C, 4pgn D, 4pgp A, 4pgp B, 4pgp C, 4pgp D. Von Hand
+                   entscheiden: geschlossen -> holo, offen -> null (Regel
+                   6). Kein Titel nennt 'closed' -- holo enthaelt
+                   vorlaeufig alle beladenen Ketten. Nach dem ersten Lauf
+                   aus der DDM-Rangfolge neu setzen (durchlauf.py tut
+                   das). Siebfassung: 12 beladene Ketten auf 8 gekuerzt
+                   (bestaufgeloeste zuerst). Fuer einen Befund die Config
+                   von Hand mit allen Eintraegen neu bauen.
